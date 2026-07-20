@@ -6,7 +6,7 @@ aliases: []
 terrain: []
 inhabited_by: []
 provinces: []
-settlements: []
+cities: []
 mountains: []
 rivers: []
 created: <% tp.date.now("YYYY-MM-DD") %>
