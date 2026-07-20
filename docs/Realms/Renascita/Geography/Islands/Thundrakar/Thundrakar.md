@@ -1,8 +1,20 @@
 ---
-aliases:
 type: city
-continent: ""
-province: ""
+status: draft
+tags: []
+aliases: []
+continent: ''
+province: ''
+size: great-city
+climate: ''
+controlled_by: "[[Stormbound of Thundrakar]]"
+populated_by: []
+defenses: ''
+economy: ''
+population: ''
+founded_era: ''
+created: '2025-04-19'
+updated: '2026-07-20'
 society: "[[Stormbound of Thundrakar]]"
 leadership:
   - "[[Aundril Voxhammer]]"

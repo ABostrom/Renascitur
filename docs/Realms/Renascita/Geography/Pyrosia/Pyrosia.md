@@ -1,5 +1,8 @@
 ---
 type: continent
+status: draft
+tags: []
+aliases: []
 terrain:
   - mountains
   - volcanic plains
@@ -38,8 +41,9 @@ rivers:
   - "[[Redwash River]]"
   - "[[Glowtongue Stream]]"
   - "[[Moltren Delta]]"
+created: '2023-06-18'
+updated: '2026-07-20'
 ---
-
 
 
 **Pyrosia** is a vast and diverse land of elemental tension, tectonic fire, and sprawling nations. Bordered by volcanic coastlines and inland mountain arcs, the continent hosts an enormous range of biomes — from the charred [[Ashgatar]] highlands to the verdant woodlands near [[Raining Bay]].

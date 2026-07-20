@@ -1,5 +1,8 @@
 ---
 type: continent
+status: draft
+tags: []
+aliases: []
 terrain:
   - jungle
   - rainforests
@@ -31,8 +34,9 @@ rivers:
   - "[[Coatl's Vein]]"
   - "[[Mira'ko Stream]]"
   - "[[River of Ancients]]"
+created: '2025-05-18'
+updated: '2026-07-20'
 ---
-
 **Mokoweri** is a lush and vibrant continent of tangled life — a primeval realm where rivers run like veins and trees stretch toward the sun in layers of living canopy. It is the home of the [[Mokuun]], the [[Mokoweri Human]], and the bioengineered [[Saurian]], all united in their reverence for the sacred world tree [[Irasandra]].
 
 The vast [[Zyran River]] winds through the [[Riverlands]] and past cities like [[Aeloria]] and [[Port Zyranzaru]], fed by thousands of hidden tributaries such as the [[Tir'Zal Tributary]] and [[Coatl's Vein]]. Towering ridges like the [[Obsidian Spine]] loom above the forest, hiding ancient [[Solaran]] ruins and pulse-reactive flora.

@@ -1,5 +1,8 @@
 ---
 type: continent
+status: draft
+tags: []
+aliases: []
 terrain:
   - mountains
   - glaciers
@@ -24,8 +27,9 @@ rivers:
   - "[[Tharic Runoff]]"
   - "[[Icevein River]]"
   - "[[Shadelake Tributary]]"
+created: '2025-05-18'
+updated: '2026-07-20'
 ---
-
 
 **Arcturia** is a frigid, rugged continent shaped by ice, stone, and ancestral memory. Its frozen forests and jagged ridgelines conceal the remnants of [[Solaran]] influence and the enduring legacy of the [[Grundthain]].
 
