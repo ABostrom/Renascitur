@@ -1,4 +1,26 @@
-
+---
+type: faction
+status: draft
+tags: []
+aliases: []
+scale: nation
+continent: ''
+realm: ''
+era_founded: ''
+era_dissolved: ''
+alignment: ''
+leadership:
+  - "[[Dagrin Thorne]]"
+seats_of_power:
+  - "[[Draumhavn]]"
+allied_factions:
+  - "[[Icebound of Uftine]]"
+  - "[[Stormbound of Thundrakar]]"
+  - "[[Flamebound of Magnus' Rest]]"
+rival_factions: []
+created: '2025-05-26'
+updated: '2026-07-20'
+---
 The [[Dwarf|dwarves]] of [[Draumhavn]] are known as the **[[Tidebound]]**. They are not mountain-folk but sea-dwellers, their lives shaped by storm and salt. Rather than religion, they follow a **Creed**—a philosophy of survival, discipline, and bond.
 
 They revere the elemental forces of the sea without worshipping them, naming them:

@@ -1,3 +1,26 @@
+---
+type: faction
+status: draft
+tags: []
+aliases: []
+scale: nation
+continent: ''
+realm: ''
+era_founded: ''
+era_dissolved: ''
+alignment: ''
+leadership:
+  - "[[Maerra Vulkess]]"
+seats_of_power:
+  - "[[Magnus's Rest]]"
+allied_factions:
+  - "[[Tidebound of Draumhavn]]"
+  - "[[Icebound of Uftine]]"
+  - "[[Stormbound of Thundrakar]]"
+rival_factions: []
+created: '2025-05-26'
+updated: '2026-07-20'
+---
 ## Cultural Themes – The [[Flamebound]] [[Dwarf|Dwarves]]
 
 The [[Dwarf|dwarves]] of Magnus's Rest are known as the **[[Flamebound]]**, and they live by the creed of **rebirth through fire**. Fire is more than a tool—it is a crucible of the [[soul]]. Through radiant heat, they believe that all things are tested, all weakness burned away.

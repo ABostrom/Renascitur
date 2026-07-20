@@ -1,3 +1,16 @@
+---
+type: culture
+status: draft
+tags: []
+aliases: []
+races:
+  - "[[Dwarf]]"
+homeland: ''
+era_bloom: ''
+era_decline: ''
+created: '2025-04-18'
+updated: '2026-07-20'
+---
 ## Overview
 Each dwarven city is descended from the ancient [[Grundthain]] and shaped by an elemental tradition tied unknowingly to a Great Elemental:
 
