@@ -1,13 +1,31 @@
 ---
 type: faction
-tags: [faction]
-continent: 
+status: draft
+tags: []
+aliases: []
+scale: nation    # nation | order | cult | guild | tribe | religion
+continent: ""
+realm: ""
+era_founded: ""
+era_dissolved: ""
+alignment: ""
+leadership: []
+seats_of_power: []
+allied_factions: []
+rival_factions: []
+created: <% tp.date.now("YYYY-MM-DD") %>
+updated: <% tp.date.now("YYYY-MM-DD") %>
 ---
-
 # {{title}}
 
-## 🛡️ Description
-_Who are they? What do they believe or want?_
+## Origins
 
-## 🔗 Connection
-- **Continent or Region**: [[ ]]
+## Beliefs / Agenda
+
+## Structure
+
+## Notable Figures
+
+## History
+
+## Adventure Hooks

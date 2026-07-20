@@ -1,0 +1,21 @@
+---
+type: culture
+status: draft
+tags: []
+aliases: []
+races: []
+homeland: ""
+era_bloom: ""
+era_decline: ""
+created: <% tp.date.now("YYYY-MM-DD") %>
+updated: <% tp.date.now("YYYY-MM-DD") %>
+---
+# {{title}}
+
+## Overview
+
+## Values and Beliefs
+
+## Practices
+
+## History
