@@ -7,7 +7,7 @@ aliases: [Cannith Tower]
 - [[House Cannith]]
 
 ## City
-- [[Magnus’ Rest]]
+- [[Magnus's Rest]]
 
 ## Description
-Cannith Tower serves as the central stronghold or operational base of House Cannith. Situated in the city of [[Magnus’ Rest]], it reflects the culture and function of the house it represents.
+Cannith Tower serves as the central stronghold or operational base of House Cannith. Situated in the city of [[Magnus's Rest]], it reflects the culture and function of the house it represents.

@@ -22,7 +22,7 @@ Its lifeline lies beneath the earth: the **Deep Road**, a vast subterranean rail
 A secret, rune-reinforced tunnel system that connects Draumhavn to:
 - [[Uftine Human]]
 - [[Thundrakar]]
-- [[Magnus’ Rest]]
+- [[Magnus's Rest]]
 - [[Thelassia]]
 
 No tunnel runs south. The earth there falls away into the void.

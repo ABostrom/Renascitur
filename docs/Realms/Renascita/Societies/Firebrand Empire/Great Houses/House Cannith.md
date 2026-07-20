@@ -11,7 +11,7 @@ _Responsible for construction, weapons development, and engineering within the F
 - **Race**: [[Human]]
 
 ## Headquarters
-- **City**: [[Magnus’ Rest]]
+- **City**: [[Magnus's Rest]]
 - **Primary Seat**: [[Cannith Tower]]
 
 ## Political Alignment
@@ -21,4 +21,4 @@ _Responsible for construction, weapons development, and engineering within the F
 
 ## Overview
 
-House Cannith serves a critical role within the Firebrand Empire, overseeing construction, weapons development, and engineering. Known for their domain of making, they are headquartered in [[Magnus’ Rest]] at the [[Cannith Tower]].
+House Cannith serves a critical role within the Firebrand Empire, overseeing construction, weapons development, and engineering. Known for their domain of making, they are headquartered in [[Magnus's Rest]] at the [[Cannith Tower]].

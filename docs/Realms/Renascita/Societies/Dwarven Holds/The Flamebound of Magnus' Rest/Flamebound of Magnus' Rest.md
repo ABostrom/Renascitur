@@ -1,6 +1,6 @@
 ## Cultural Themes – The [[Flamebound]] [[Dwarf|Dwarves]]
 
-The [[Dwarf|dwarves]] of Magnus’ Rest are known as the **[[Flamebound]]**, and they live by the creed of **rebirth through fire**. Fire is more than a tool—it is a crucible of the [[soul]]. Through radiant heat, they believe that all things are tested, all weakness burned away.
+The [[Dwarf|dwarves]] of Magnus's Rest are known as the **[[Flamebound]]**, and they live by the creed of **rebirth through fire**. Fire is more than a tool—it is a crucible of the [[soul]]. Through radiant heat, they believe that all things are tested, all weakness burned away.
 
 They revere [[Magnus]] not only as a divine protector but as the living embodiment of radiant defiance. His doctrine, passed down through the [[Magnesium Devouts]], teaches that in the face of overwhelming night, the only righteous answer is to burn brighter.
 

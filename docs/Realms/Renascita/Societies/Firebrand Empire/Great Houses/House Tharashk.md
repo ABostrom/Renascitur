@@ -11,7 +11,7 @@ _Responsible for hunting threats, scouting, and frontier operations within the F
 - **Race**: [[Leonin]]
 
 ## Headquarters
-- **City**: [[Lion’s Rest]]
+- **City**: [[Lion's Rest]]
 - **Primary Seat**: [[The Den]]
 
 ## Political Alignment
@@ -21,4 +21,4 @@ _Responsible for hunting threats, scouting, and frontier operations within the F
 
 ## Overview
 
-House Tharashk serves a critical role within the Firebrand Empire, overseeing hunting threats, scouting, and frontier operations. Known for their domain of finding, they are headquartered in [[Lion’s Rest]] at the [[The Den]].
+House Tharashk serves a critical role within the Firebrand Empire, overseeing hunting threats, scouting, and frontier operations. Known for their domain of finding, they are headquartered in [[Lion's Rest]] at the [[The Den]].

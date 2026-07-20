@@ -1,5 +1,5 @@
 ---
-aliases: [Lion’s Rest]
+aliases: [Lion's Rest]
 tags: [city, location]
 ---
 

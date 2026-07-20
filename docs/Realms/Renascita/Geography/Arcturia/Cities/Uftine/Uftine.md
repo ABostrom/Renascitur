@@ -29,7 +29,7 @@ Each dwarven city was founded over such a prison, and each holds vigil over a co
 ## Relations
 
 - View the [[Draumhavn|Tidebound]] of [[Draumhavn]] as bold but reckless
-- Respect the silence of [[Magnus’ Rest]], though find them overly insular
+- Respect the silence of [[Magnus's Rest]], though find them overly insular
 - Collaborate closely with [[Thundrakar]] on rune engineering, though debate philosophy  
 
 > “Ice breaks slowly. That is its strength.”

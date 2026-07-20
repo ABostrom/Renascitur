@@ -30,7 +30,7 @@ Their rune magic embraces:
 An extension of the [[Deep Road]], the [[Uftine Express]] is a marvel of subterranean glacial engineering:
 - Heated rune-rails resist ice creep
 - Pressure valves and wind-vents harmonize tunnel flow
-- Regularly connects to [[Draumhavn]], [[Thundrakar]], and [[Magnus’ Rest]]
+- Regularly connects to [[Draumhavn]], [[Thundrakar]], and [[Magnus's Rest]]
 
 
 ## Beliefs

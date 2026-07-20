@@ -10,7 +10,7 @@ aliases:
 
 ## Overview
 
-**Volgrin Flameward**, First [[Pyrethane]] of [[Magnus’ Rest]], was not born a leader, warrior, or prophet. He was a frightened young [[dwarf]]—barely into his second decade—when the [[Psychic Schism]] shattered his home and stole his family. He would have died in the dark, if not for a stranger wreathed in flame who pulled him from the rubble.
+**Volgrin Flameward**, First [[Pyrethane]] of [[Magnus's Rest]], was not born a leader, warrior, or prophet. He was a frightened young [[dwarf]]—barely into his second decade—when the [[Psychic Schism]] shattered his home and stole his family. He would have died in the dark, if not for a stranger wreathed in flame who pulled him from the rubble.
 
 That stranger was [[Magnus]].
 
@@ -32,7 +32,7 @@ He never left his side again.
 
 ## The Thousand Nights
 
-Volgrin grew up with the [[Forge Clerics]] during the building of [[Magnus’ Rest]], learning to wield hammer and shield while the walls rose. Though still young, he fought during the **Thousand Nights of Flamegate**, defending the mountain pass from endless waves of aberrant horrors.
+Volgrin grew up with the [[Forge Clerics]] during the building of [[Magnus's Rest]], learning to wield hammer and shield while the walls rose. Though still young, he fought during the **Thousand Nights of Flamegate**, defending the mountain pass from endless waves of aberrant horrors.
 
 It was during this siege that he received his soulmark and forged the first [[Everburn Blade]], guided by the hand of [[Magnus]].
 

@@ -1,5 +1,5 @@
 > *"We held the gates for a thousand nights, and in that furnace, the future was forged."*  
-> — [[Volgrin Flameward]], First [[Pyrethane]] of [[Magnus’ Rest]]
+> — [[Volgrin Flameward]], First [[Pyrethane]] of [[Magnus's Rest]]
 
 
 ## Province
@@ -10,11 +10,11 @@
 ![[Pasted image 20250419175621.png]]
 ## Overview
 
-[[Magnus’ Rest]] was the city founded by the god-forged hero [[Magnus]] shortly after the [[Psychic Schism]]. In the chaos that followed, he gathered a band of [[Dwarf|dwarves]], humans, and other refugees and led them into the volcanic mountains of southern [[Pyrosia]].
+[[Magnus's Rest]] was the city founded by the god-forged hero [[Magnus]] shortly after the [[Psychic Schism]]. In the chaos that followed, he gathered a band of [[Dwarf|dwarves]], humans, and other refugees and led them into the volcanic mountains of southern [[Pyrosia]].
 
 There, beside a smouldering caldera of [[Mount Earthspur]], [[Magnus]] and his [[Forge Clerics]] defended the entrance to the nascent city for **a thousand nights**, waging endless battle against the horrors of the night. When at last the final stones were laid and the forges lit, the gates were sealed—not in retreat, but in preparation.
 
-Magnus’ Rest became a **beacon of radiant fire**, an **enclave for all who fled the darkness**, in the days before the rise of the [[Firebrand Empire]] or the coming of the [[Unimus|Lightbringer]].
+Magnus's Rest became a **beacon of radiant fire**, an **enclave for all who fled the darkness**, in the days before the rise of the [[Firebrand Empire]] or the coming of the [[Unimus|Lightbringer]].
 
 
 ## Imperial Presence
@@ -26,7 +26,7 @@ Magnus’ Rest became a **beacon of radiant fire**, an **enclave for all who fle
 
 ## Geography & Structure
 
-Magnus’ Rest is carved into the inner walls of a **volcanic caldera**, its tiers rising in concentric rings of black basalt and radiant stone. Lava channels flow throughout the city, directed by rune-forged sluices and reinforced with wards of light.
+Magnus's Rest is carved into the inner walls of a **volcanic caldera**, its tiers rising in concentric rings of black basalt and radiant stone. Lava channels flow throughout the city, directed by rune-forged sluices and reinforced with wards of light.
 
 The skyline is dominated by [[The Ember Crown]]—a towering vent of [[Radiant Obsidian]] and [[Sun Topaz]], crowned with golden light and sacred flame. It houses the [[Eternal Flame]], the bound essence of [[Phenos]], and is considered the holiest place in the city.
 
@@ -39,7 +39,7 @@ The city is structured in three levels:
 ---
 ## Leadership
 
-Magnus’ Rest is ruled by the **[[Volgrin Flameward|High Pyrethane]]**, a title meaning “Keeper of the Living Flame.” The Pyrethane serves as both high priest and military commander, guiding the city with fierce devotion and pragmatic resolve.
+Magnus's Rest is ruled by the **[[Volgrin Flameward|High Pyrethane]]**, a title meaning “Keeper of the Living Flame.” The Pyrethane serves as both high priest and military commander, guiding the city with fierce devotion and pragmatic resolve.
 
 [[Volgrin Flameward|High Pyrethane Volgrin Flameward]] is the current ruler , a battle-scarred veteran and devout follower of [[Magnus]] who once wielded an Everburn greatsword during the city’s founding wars.
 
@@ -54,7 +54,7 @@ Magnus’ Rest is ruled by the **[[Volgrin Flameward|High Pyrethane]]**, a title
 
 ## The [[Eternal Flame]]
 
-At the heart of Magnus’ Rest burns the [[Eternal Flame]]—a living fire unlike any other. Its light never dims. Its heat never fades. It is the bound essence of [[Phenos]], the Great Elemental of Flame and Renewal, sealed beneath the caldera in the waning days of [[the First Age]].
+At the heart of Magnus's Rest burns the [[Eternal Flame]]—a living fire unlike any other. Its light never dims. Its heat never fades. It is the bound essence of [[Phenos]], the Great Elemental of Flame and Renewal, sealed beneath the caldera in the waning days of [[the First Age]].
 
 It was [[Muradin]], god of craft and sacrifice, who bound [[Phenos]]—not out of fear or hatred, but out of **love and foresight**. [[Muradin]] saw what had become of the other Elemental Kin—[[Zaratan]], [[Tempus]], and [[Leviathan]]—each falling prey to the creeping entropy of [[Ishna]]. Their primal forms twisted into monstrous echoes of themselves.
 
@@ -79,13 +79,13 @@ The Eternal Flame:
 
 ## Hidden Legacy – [[Solaran]] Stone and the Buried Gate
 
-Long before the founding of Magnus’ Rest—before even the rise of the [[Dwarf|dwarves]]—this mountain was a site of **intense [[Solaran]] activity**.
+Long before the founding of Magnus's Rest—before even the rise of the [[Dwarf|dwarves]]—this mountain was a site of **intense [[Solaran]] activity**.
 
 Drawn by the rich veins of [[Radiant Obsidian]] and [[Sun Topaz]], [[Solaran]] researchers and architects carved deep into the volcanic rock, shaping vaults and cathedrals of fire-channeling crystal. Their purpose is lost to time, but some speculate they sought to **harvest and weaponize the primal flame** they discovered sealed beneath the earth—perhaps even [[Phenos]] himself.
 
 Over millennia, their works collapsed, melted, and became twisted by time and tectonic shifts. Yet **some remnants remain**.
 
-Among the deepest chambers of Magnus’ Rest—beyond the [[Ember Veins]] and sealed by forgotten sigils—lie fragments of [[Solaran]] stonework, half-melded into basalt, the light of the topaz long extinguished. The walls whisper, the metal sings, and the old glyphs pulse faintly when the [[Eternal Flame]] flares.
+Among the deepest chambers of Magnus's Rest—beyond the [[Ember Veins]] and sealed by forgotten sigils—lie fragments of [[Solaran]] stonework, half-melded into basalt, the light of the topaz long extinguished. The walls whisper, the metal sings, and the old glyphs pulse faintly when the [[Eternal Flame]] flares.
 
 Most [[Dwarf|dwarves]] dismiss it as residual magic or old forge echoes.
 

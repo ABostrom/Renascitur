@@ -27,8 +27,8 @@ cities:
   - "[[Old Westgate]]"
   - "[[Port Ardere]]"
   - "[[Raining Bay]]"
-  - "[[Lion’s Rest]]"
-  - "[[Magnus’ Rest]]"
+  - "[[Lion's Rest]]"
+  - "[[Magnus's Rest]]"
 mountains:
   - "[[Mount Earthspur]]"
   - "[[Ashen Range]]"
