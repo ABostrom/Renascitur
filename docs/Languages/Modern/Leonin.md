@@ -12,9 +12,9 @@ spoken-by:
   - "[[Leonin]]"
 ---
 
-# [[docs/Races/Kyojin/Leonin/Leonin|Leonin]]
+# [[Races/Kyojin/Leonin/Leonin|Leonin]]
 
-**[[docs/Races/Kyojin/Leonin/Leonin|Leonin]]** is the tactical and precise dialect of [[Natsugen]], used by the [[Leonin]] for leadership, strategy, and martial communication. It is known for its clarity and directness, emphasizing effective communication on and off the battlefield.
+**[[Races/Kyojin/Leonin/Leonin|Leonin]]** is the tactical and precise dialect of [[Natsugen]], used by the [[Leonin]] for leadership, strategy, and martial communication. It is known for its clarity and directness, emphasizing effective communication on and off the battlefield.
 
 ---
 

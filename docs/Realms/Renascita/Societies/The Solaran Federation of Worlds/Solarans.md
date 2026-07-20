@@ -74,7 +74,7 @@ This event ignited [[The Forge Wars]]—a cataclysmic conflict that shattered [[
 ## Legacy and Splintering  
 As their empire fell, the [[Solaran|Solarans]] fractured. Each surviving group clung to one of the Three Pillars:
 
-- [[docs/Races/Solaran/Mokoweri]]: Embraced harmony with nature.  
+- [[Mokoweri]]: Embraced harmony with nature.  
 - [[Ferrun]]: Retreated underground, becoming stewards of technology and industry.  
 - [[Arcanii]]: Turned inward to pure arcane pursuit, severing all other ties.
 

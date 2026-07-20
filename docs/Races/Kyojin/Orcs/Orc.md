@@ -1,7 +1,7 @@
 ---
 aliases: [Orcs]
 tags: [race, cultural-variant, kyojin, primal]
-lineage: "[[docs/Races/Kyojin/Leonin/Leonin|Leonin]]"
+lineage: "[[Races/Kyojin/Leonin/Leonin|Leonin]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: distinct
 spoken-language: 

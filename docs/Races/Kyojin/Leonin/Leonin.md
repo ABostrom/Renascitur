@@ -6,11 +6,11 @@ tags:
   - cultural-variant
   - kyojin
   - primal
-lineage: "[[docs/Races/Kyojin/Leonin/Leonin|Leonin]]"
+lineage: "[[Races/Kyojin/Leonin/Leonin|Leonin]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: distinct
 spoken-language: 
-- "[[docs/Languages/Modern/Leonin|Leonin]]"
+- "[[Languages/Modern/Leonin|Leonin]]"
 ---
 
 # Leonin
