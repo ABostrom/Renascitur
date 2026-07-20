@@ -4,7 +4,7 @@ status: draft
 tags: []
 aliases: []
 continent: ""
-region: ""
+province: ""
 inside: ""      # parent settlement, if this is a district/site within a city
 nature: ""      # e.g. divine, arcane, ruin, natural
 controlled_by: ""

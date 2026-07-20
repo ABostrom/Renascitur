@@ -4,7 +4,7 @@ status: draft
 tags: []
 aliases: []
 continent: ""
-region: ""
+province: ""
 size: village    # hamlet | village | town | city | great-city | hold
 climate: ""
 terrain: ""
