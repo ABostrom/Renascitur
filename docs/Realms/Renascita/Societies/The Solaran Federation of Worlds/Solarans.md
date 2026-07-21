@@ -1,3 +1,23 @@
+---
+type: faction
+status: draft
+tags: []
+aliases:
+  - The Solaran Federation of Worlds
+scale: nation
+continent: ''
+realm: "[[Renascita]]"
+era_founded: ''
+era_dissolved: "[[Second Age]]"
+alignment: ''
+leadership: []
+seats_of_power:
+  - "[[Solara]]"
+allied_factions: []
+rival_factions: []
+created: '2025-04-20'
+updated: '2026-07-20'
+---
 *Ancient Architects of Light, Harmony, and [[Weave|the Weave]]*
 
 ---

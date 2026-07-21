@@ -1,6 +1,14 @@
 ---
+type: tradition
+status: draft
+tags: []
 aliases:
   - Seshem-tem
+culture: ''
+realm: "[[Renascita]]"
+era: ''
+created: '2025-04-20'
+updated: '2026-07-20'
 ---
 Solartificers are skilled craftsmen and artisans who specialise in creating magical items and artefacts powered by the energy of the sun. They possess a deep understanding of the workings of magic and the energy of the sun, and are able to combine these two elements in order to create powerful and unique objects.
 

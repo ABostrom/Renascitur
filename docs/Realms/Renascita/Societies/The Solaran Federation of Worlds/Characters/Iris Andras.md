@@ -1,3 +1,31 @@
+---
+type: character
+status: draft
+tags: []
+aliases:
+  - Irasandra
+race: "[[Solaran]]"
+culture: ''
+affiliation:
+  - "[[Solarans]]"
+house: ''
+location: ''
+continent: ''
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: ascended
+nature: mortal (ascended / merged with the Weave)
+importance: major
+alignment: ''
+gender: ''
+role:
+  - scientist
+  - bio-engineer
+magic: []
+created: '2023-11-12'
+updated: '2026-07-20'
+---
 Iris Andras, the esteemed [[Solaran]] scientist, is renowned for her pioneering work in bio-engineering [[Saurian|Saurians]] into sentient creatures, breathing intelligence into their ancient forms. Her legacy echoes through the annals of [[Solaran]] history.
 
 ## Mythos

@@ -1,3 +1,14 @@
+---
+type: technology
+status: draft
+tags: []
+aliases: []
+era_of_invention: ''
+invented_by: "[[Solaran]]"
+discipline: arcanometric transportation
+created: '2025-04-20'
+updated: '2026-07-20'
+---
 *Gateways of Light, Folded [[Weave]], and [[Solaran]] Ambition*
 
 ---

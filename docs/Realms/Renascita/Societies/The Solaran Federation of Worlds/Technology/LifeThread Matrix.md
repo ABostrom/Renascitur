@@ -1,3 +1,14 @@
+---
+type: technology
+status: draft
+tags: []
+aliases: []
+era_of_invention: ''
+invented_by: "[[Solaran]]"
+discipline: genetics / soul theory
+created: '2024-12-29'
+updated: '2026-07-20'
+---
 The **LifeThread Matrix** represents a profound concept within [[Solaran]] culture, embodying their understanding of the fundamental essence that binds the spiritual, genetic, and ancestral dimensions of existence. This term is used to describe the complex, interwoven structure of life's blueprint as seen through the eyes of the [[Solaran|Solarans]], who perceive their biological DNA not merely as a sequence of genes, but as a sacred tapestry woven with the threads of magic, spirit, and lineage.
 
 ### Description of the LifeThread Matrix

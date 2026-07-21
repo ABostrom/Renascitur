@@ -1,3 +1,18 @@
+---
+type: artifact
+status: draft
+tags: []
+aliases: []
+era_of_creation: ''
+created_by: "[[Solaran]]"
+current_location: ''
+material:
+  - sun-infused alloys
+  - sun topaz
+historical_bearers: []
+created: '2024-12-29'
+updated: '2026-07-20'
+---
 ### [[Solaran]] Airship: The Radiant Dawn
 
 
