@@ -1,3 +1,23 @@
+---
+type: faction
+status: draft
+tags: []
+aliases: []
+scale: nation
+continent: "[[Qethusiyya]]"
+realm: "[[Renascita]]"
+era_founded: "[[Third Age]]"
+era_dissolved: ''
+alignment: lawful neutral (feudal, oath-bound)
+leadership:
+  - "[[Vaelira Lyrandar]]"
+seats_of_power:
+  - "[[Calvereth]]"
+allied_factions: []
+rival_factions: []
+created: '2025-05-18'
+updated: '2026-07-20'
+---
 **Type**:: Sovereign Protectorate  
 **Capital**:: [[Calvereth]]  
 **Ruler**:: [[Vaelira Lyrandar|Vaelira]], *The Lady of Velkhar*  
