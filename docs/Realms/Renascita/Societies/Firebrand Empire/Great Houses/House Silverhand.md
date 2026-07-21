@@ -1,7 +1,22 @@
 ---
-aliases: [Silverhand]
+type: house
+status: draft
+tags: []
+aliases:
+  - Silverhand
+parent_faction: "[[Firebrand Empire]]"
+domain: Hospitality
+current_head: "[[Yoren Silverhand]]"
+race: "[[Gnome]]"
+seat_city: "[[Lion's Rest]]"
+primary_seat: "[[Gatherhold]]"
+allied_houses: []
+rival_houses: []
+era_founded: ''
+era_extinct: ''
+created: '2023-06-18'
+updated: '2026-07-20'
 ---
-
 ## Domain
 *Hospitality*
 _Responsible for trade, inns, taverns, and diplomacy within the Firebrand Empire._

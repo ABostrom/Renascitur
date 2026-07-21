@@ -1,7 +1,22 @@
 ---
-aliases: [Lyrandar]
+type: house
+status: draft
+tags: []
+aliases:
+  - Lyrandar
+parent_faction: "[[Firebrand Empire]]"
+domain: Storm
+current_head: "[[Esravash Lyrandar]]"
+race: "[[Human]]"
+seat_city: "[[Raining Bay]]"
+primary_seat: "[[Stormhome]]"
+allied_houses: []
+rival_houses: []
+era_founded: ''
+era_extinct: ''
+created: '2023-06-18'
+updated: '2026-07-20'
 ---
-
 ## Domain
 *Storm*
 _Responsible for weather control, navigation, and prophecy within the Firebrand Empire._

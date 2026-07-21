@@ -1,7 +1,22 @@
 ---
-aliases: [Cannith]
+type: house
+status: draft
+tags: []
+aliases:
+  - Cannith
+parent_faction: "[[Firebrand Empire]]"
+domain: Making
+current_head: "[[Zorlan Cannith]]"
+race: "[[Human]]"
+seat_city: "[[Magnus's Rest]]"
+primary_seat: "[[Cannith Tower]]"
+allied_houses: []
+rival_houses: []
+era_founded: ''
+era_extinct: ''
+created: '2023-06-18'
+updated: '2026-07-20'
 ---
-
 ## Domain
 *Making*
 _Responsible for construction, weapons development, and engineering within the Firebrand Empire._

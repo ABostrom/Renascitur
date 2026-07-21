@@ -1,7 +1,22 @@
 ---
-aliases: [Deneith]
+type: house
+status: draft
+tags: []
+aliases:
+  - Deneith
+parent_faction: "[[Firebrand Empire]]"
+domain: Sentinel
+current_head: "[[Breven Deneith]]"
+race: "[[Leonin]]"
+seat_city: "[[Lion's Rest]]"
+primary_seat: "[[Vigilants Watch]]"
+allied_houses: []
+rival_houses: []
+era_founded: ''
+era_extinct: ''
+created: '2023-06-18'
+updated: '2026-07-20'
 ---
-
 ## Domain
 *Sentinel*
 _Responsible for internal defense, lawkeeping, and martial order within the Firebrand Empire._

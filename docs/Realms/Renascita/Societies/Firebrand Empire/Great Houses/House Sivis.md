@@ -1,7 +1,22 @@
 ---
-aliases: [Sivis]
+type: house
+status: draft
+tags: []
+aliases:
+  - Sivis
+parent_faction: "[[Firebrand Empire]]"
+domain: Scribing
+current_head: "[[Lysse Lyrruman Sivis]]"
+race: "[[Human]]"
+seat_city: "[[Lux Oescus]]"
+primary_seat: "[[The Labyrinth]]"
+allied_houses: []
+rival_houses: []
+era_founded: ''
+era_extinct: ''
+created: '2023-06-18'
+updated: '2026-07-20'
 ---
-
 ## Domain
 *Scribing*
 _Responsible for communication, bureaucracy, and encoded records within the Firebrand Empire._

@@ -1,7 +1,22 @@
 ---
-aliases: [Vadalis]
+type: house
+status: draft
+tags: []
+aliases:
+  - Vadalis
+parent_faction: "[[Firebrand Empire]]"
+domain: Handling
+current_head: "[[Dalin Vadalis]]"
+race: "[[Human]]"
+seat_city: "[[Old Westgate]]"
+primary_seat: "[[Foalswood]]"
+allied_houses: []
+rival_houses: []
+era_founded: ''
+era_extinct: ''
+created: '2023-06-18'
+updated: '2026-07-20'
 ---
-
 ## Domain
 *Handling*
 _Responsible for animal husbandry and mounted logistics within the Firebrand Empire._

@@ -1,7 +1,22 @@
 ---
-aliases: [Phiarlan]
+type: house
+status: draft
+tags: []
+aliases:
+  - Phiarlan
+parent_faction: "[[Firebrand Empire]]"
+domain: Shadow
+current_head: "[[Elar Phiarlan]]"
+race: "[[Leonin]]"
+seat_city: "[[Raining Bay]]"
+primary_seat: "[[The Serpentine Citadel]]"
+allied_houses: []
+rival_houses: []
+era_founded: ''
+era_extinct: ''
+created: '2023-06-18'
+updated: '2026-07-20'
 ---
-
 ## Domain
 *Shadow*
 _Responsible for espionage, assassination, and manipulation within the Firebrand Empire._

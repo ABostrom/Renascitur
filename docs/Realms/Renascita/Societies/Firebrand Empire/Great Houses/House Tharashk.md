@@ -1,7 +1,22 @@
 ---
-aliases: [Tharashk]
+type: house
+status: draft
+tags: []
+aliases:
+  - Tharashk
+parent_faction: "[[Firebrand Empire]]"
+domain: Finding
+current_head: "[[Broxiz Tharashk]]"
+race: "[[Leonin]]"
+seat_city: "[[Lion's Rest]]"
+primary_seat: "[[The Den]]"
+allied_houses: []
+rival_houses: []
+era_founded: ''
+era_extinct: ''
+created: '2023-06-18'
+updated: '2026-07-20'
 ---
-
 ## Domain
 *Finding*
 _Responsible for hunting threats, scouting, and frontier operations within the Firebrand Empire._
