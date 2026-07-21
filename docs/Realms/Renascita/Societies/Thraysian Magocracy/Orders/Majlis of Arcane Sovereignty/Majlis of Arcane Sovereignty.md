@@ -1,16 +1,27 @@
 ---
-tags: [eltabarr, majlis, institution]
-aliases: [Majlis, Arcane Sovereignty]
+type: organisation
+status: draft
+tags:
+  - eltabarr
+  - majlis
+  - institution
+aliases:
+  - Majlis
+  - Arcane Sovereignty
+parent_faction: "[[Thraysian Magocracy]]"
+realm: "[[Renascita]]"
+era_founded: ''
+created: '2025-05-17'
+updated: '2026-07-20'
 ---
-
 # Majlis of Arcane Sovereignty
 
-## ## Overview
+## Overview
 
-## ## Structure & Roles
+## Structure & Roles
 
-## ## Law & Governance
+## Law & Governance
 
-## ## Magical Rites
+## Magical Rites
 
-## ## Internal Conflicts
+## Internal Conflicts

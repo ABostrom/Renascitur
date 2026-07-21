@@ -1,14 +1,24 @@
 ---
-tags: [majlis, rites, arcane]
-aliases: [Ascension Rites]
+type: tradition
+status: draft
+tags:
+  - majlis
+  - rites
+  - arcane
+aliases:
+  - Ascension Rites
+culture: "[[Thraysian]]"
+realm: "[[Thraysian Magocracy]]"
+era: ''
+created: '2025-05-17'
+updated: '2026-07-20'
 ---
-
 # Rites of Ascension
 
-## ## Ritual Description
+## Ritual Description
 
-## ## Required Materials
+## Required Materials
 
-## ## Symbolism
+## Symbolism
 
-## ## Political Ramifications
+## Political Ramifications

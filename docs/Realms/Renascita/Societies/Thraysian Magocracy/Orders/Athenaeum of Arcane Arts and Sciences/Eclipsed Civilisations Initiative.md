@@ -1,8 +1,19 @@
 ---
-tags: [athenaeum, research, history]
-aliases: [ECI, Eclipsed Civilizations]
+type: organisation
+status: draft
+tags:
+  - athenaeum
+  - research
+  - history
+aliases:
+  - ECI
+  - Eclipsed Civilizations
+parent_faction: "[[Athenaeum of Arcane Arts and Sciences]]"
+realm: "[[Renascita]]"
+era_founded: ''
+created: '2024-03-19'
+updated: '2026-07-20'
 ---
-
 
 **Research Lead:** Professor Arthur Denison, with contributions from various faculties
 

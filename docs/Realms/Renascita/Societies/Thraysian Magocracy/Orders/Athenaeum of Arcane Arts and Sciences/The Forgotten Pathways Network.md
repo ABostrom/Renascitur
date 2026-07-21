@@ -1,3 +1,14 @@
+---
+type: technology
+status: draft
+tags: []
+aliases: []
+era_of_invention: ''
+invented_by: "[[Solaran]]"
+discipline: spatial magic / ley lines
+created: '2024-03-19'
+updated: '2026-07-20'
+---
 In the shadowed corridors of history, the Forgotten Pathways Network emerges as a pinnacle of the ancient [[Solaran]] civilization's achievements, a complex system intertwining the mystic with the scientific in ways that modern scholars of Eltabarr's Athenaeum of Arcane Arts and Sciences find both fascinating and unfathomable. This network, rediscovered through meticulous research and exploration, showcases Solara's unique approach to the amalgamation of magic and science, far beyond the understanding of contemporary Arcanometry.
 
 ### Overview
