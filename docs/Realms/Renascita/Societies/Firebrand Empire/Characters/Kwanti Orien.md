@@ -1,8 +1,32 @@
 ---
-tags: [leader, House Orien]
-aliases: [Kwanti]
+type: character
+status: draft
+tags:
+  - leader
+  - House Orien
+aliases:
+  - Kwanti
+race: ''
+culture: ''
+affiliation:
+  - "[[House Orien]]"
+house: "[[House Orien]]"
+location: ''
+continent: "[[Pyrosia]]"
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: living
+nature: mortal
+importance: notable
+alignment: ''
+gender: ''
+role:
+  - head of house
+magic: []
+created: '2025-04-21'
+updated: '2026-07-20'
 ---
-
 ## Affiliation
 - **House**: [[House Orien]]
 

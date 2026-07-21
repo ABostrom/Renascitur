@@ -1,3 +1,11 @@
+---
+type: essay
+status: draft
+tags: []
+topic: Firebrand Great Houses - domains, political blocs, and tensions
+created: '2023-06-18'
+updated: '2026-07-20'
+---
 # The Twelve Great Houses of the Firebrand Empire
 
 The Firebrand Empire is ruled by a [[Races/Kyojin/Leonin/Leonin|Leonin]] Emperor, but its strength and longevity depend on the governance of the Twelve Great Houses. These noble dynasties form the backbone of imperial society, each entrusted with a specific domain of influence and responsibility.

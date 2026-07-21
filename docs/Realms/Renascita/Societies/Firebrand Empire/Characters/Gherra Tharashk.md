@@ -1,8 +1,32 @@
 ---
-tags: [city-overseer, House Tharashk]
-aliases: [Tharashk, Ashgatar Overseer]
+type: character
+status: draft
+tags:
+  - city-overseer
+  - House Tharashk
+aliases:
+  - Tharashk
+  - Ashgatar Overseer
+race: ''
+culture: ''
+affiliation:
+  - "[[House Tharashk]]"
+house: "[[House Tharashk]]"
+location: ''
+continent: "[[Pyrosia]]"
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: living
+nature: mortal
+importance: ''
+alignment: ''
+gender: ''
+role: []
+magic: []
+created: '2025-04-25'
+updated: '2026-07-20'
 ---
-
 ## Title
 - Overseer of [[Ashgatar]]
 

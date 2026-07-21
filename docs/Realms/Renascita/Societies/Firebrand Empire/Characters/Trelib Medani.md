@@ -1,8 +1,32 @@
 ---
-tags: [leader, House Medani]
-aliases: [Trelib]
+type: character
+status: draft
+tags:
+  - leader
+  - House Medani
+aliases:
+  - Trelib
+race: ''
+culture: ''
+affiliation:
+  - "[[House Medani]]"
+house: "[[House Medani]]"
+location: ''
+continent: "[[Pyrosia]]"
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: living
+nature: mortal
+importance: notable
+alignment: ''
+gender: ''
+role:
+  - head of house
+magic: []
+created: '2025-04-21'
+updated: '2026-07-20'
 ---
-
 ## Affiliation
 - **House**: [[House Medani]]
 

@@ -1,3 +1,11 @@
+---
+type: essay
+status: draft
+tags: []
+topic: Firebrand Emperors gallery
+created: '2024-12-29'
+updated: '2026-07-20'
+---
 ![[Unimus - First Emperor]]
 ![[Duo - Second Emperor]]
 ![[Tertia - Third Empress]]

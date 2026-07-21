@@ -1,8 +1,32 @@
 ---
-tags: [leader, House Cannith]
-aliases: [Zorlan]
+type: character
+status: draft
+tags:
+  - leader
+  - House Cannith
+aliases:
+  - Zorlan
+race: ''
+culture: ''
+affiliation:
+  - "[[House Cannith]]"
+house: "[[House Cannith]]"
+location: ''
+continent: "[[Pyrosia]]"
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: living
+nature: mortal
+importance: notable
+alignment: ''
+gender: ''
+role:
+  - head of house
+magic: []
+created: '2025-04-21'
+updated: '2026-07-20'
 ---
-
 ## Affiliation
 - **House**: [[House Cannith]]
 

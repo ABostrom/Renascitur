@@ -1,3 +1,29 @@
+---
+type: character
+status: draft
+tags: []
+aliases: []
+race: "[[Races/Kyojin/Leonin/Leonin|Leonin]]"
+culture: ''
+affiliation:
+  - "[[Firebrand Empire]]"
+house: ''
+location: ''
+continent: "[[Pyrosia]]"
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: deceased
+nature: mortal
+importance: major
+alignment: ''
+gender: ''
+role:
+  - emperor
+magic: []
+created: '2024-12-29'
+updated: '2026-07-20'
+---
 - **Appearance**: Duo is portrayed as a powerful [[Races/Kyojin/Leonin/Leonin|Leonin]] warrior with a mane of deep crimson, symbolizing his fierce spirit and passion for expanding the empire. His eyes are a fiery orange, and his armor is decorated with motifs of flames and swords, representing his conquests.
 - **Quote**: "An empire is not built on peace alone; it must be forged in the fires of battle."
 - **Life Achievement**: Duo expanded the Empire of [[Pyrosia]], leading successful campaigns that nearly doubled its size. He is also credited with founding the first imperial legions and establishing the empire's military might.

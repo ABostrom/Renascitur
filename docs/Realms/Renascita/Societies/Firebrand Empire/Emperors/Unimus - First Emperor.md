@@ -1,4 +1,29 @@
-
+---
+type: character
+status: draft
+tags: []
+aliases: []
+race: "[[Races/Kyojin/Leonin/Leonin|Leonin]]"
+culture: ''
+affiliation:
+  - "[[Firebrand Empire]]"
+house: ''
+location: ''
+continent: "[[Pyrosia]]"
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: deceased
+nature: divine
+importance: major
+alignment: ''
+gender: ''
+role:
+  - emperor
+magic: []
+created: '2024-12-29'
+updated: '2026-07-20'
+---
 - **Appearance**: [[Unimus]] is depicted as a towering [[Races/Kyojin/Leonin/Leonin|Leonin]], his mane a brilliant gold that seems to shimmer with an inner light. His piercing amber eyes reflect both wisdom and the fierce determination that led him to ascend to godhood. He wears ornate armor adorned with celestial symbols, a cloak of lion's fur draped over his broad shoulders.
 - **Quote**: "In the darkness of the [[Night War]], I found the light within myself and led my people to a new dawn."
 - **Life Achievement**: [[Unimus]] founded the [[Firebrand Empire]] of [[Pyrosia]], built the city of Lion's Rest, and ascended to godhood after leading his people to victory in the [[Night War]], a conflict that threatened the very existence of their continent.
