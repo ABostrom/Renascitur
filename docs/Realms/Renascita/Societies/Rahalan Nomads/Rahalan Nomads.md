@@ -1,3 +1,21 @@
+---
+type: faction
+status: draft
+tags: []
+aliases: []
+scale: tribe
+continent: "[[Qethusiyya]]"
+realm: "[[Renascita]]"
+era_founded: ''
+era_dissolved: ''
+alignment: ''
+leadership: []
+seats_of_power: []
+allied_factions: []
+rival_factions: []
+created: '2023-06-18'
+updated: '2026-07-20'
+---
 In the heart of the vast deserts surrounding the mystical city of Eltabarr lies the nomadic and enigmatic culture of the Rahalans. Governed by the principles of matriarchy and reverence for their elders, the Rahalans have cultivated a society deeply rooted in spiritual connections and a harmonious relationship with nature.
 
 # Leadership and Governance
