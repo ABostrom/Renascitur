@@ -1,8 +1,23 @@
 ---
+type: faction
+status: draft
+tags: []
 aliases:
   - The Souls of the Devourer
+scale: cult
+continent: "[[Qethusiyya]]"
+realm: "[[Renascita]]"
+era_founded: ''
+era_dissolved: ''
+alignment: ''
+leadership: []
+seats_of_power: []
+allied_factions: []
+rival_factions:
+  - "[[Firebrand Empire]]"
+created: '2023-06-18'
+updated: '2026-07-22'
 ---
-
 
 
 Symbol: שקש๔

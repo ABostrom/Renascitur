@@ -5,20 +5,23 @@ tags: []
 aliases: []
 race: ''
 culture: ''
-affiliation: []
+affiliation:
+  - "[[VPVD]]"
 house: ''
 location: ''
 continent: "[[Pyrosia]]"
 era: ''
 era_of_birth: ''
 era_of_death: ''
-living_status: ''
+living_status: living
 nature: mortal
-importance: ''
+importance: notable
 alignment: ''
 gender: ''
-role: []
+role:
+  - leader of the VPVD
+  - most wanted man in the empire
 magic: []
 created: '2023-06-18'
-updated: '2026-07-20'
+updated: '2026-07-22'
 ---

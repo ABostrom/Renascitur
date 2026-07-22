@@ -1,13 +1,29 @@
 ---
+type: faction
+status: draft
+tags:
+  - faction
+  - cult
+  - hobgoblin
 aliases:
   - Weaver of Agony
   - Weavers of Agony
   - Cult of Arachnie
   - Hobgoblin Cult of Arachnie
-tags:
-  - faction
-  - cult
-  - hobgoblin
+scale: cult
+continent: "[[The World Beneath]]"
+realm: "[[Renascita]]"
+era_founded: ''
+era_dissolved: ''
+alignment: ''
+leadership:
+  - "[[Varkhaal Bloodlash]]"
+seats_of_power:
+  - "[[The Hollowed Warrens]]"
+allied_factions: []
+rival_factions: []
+created: '2025-04-13'
+updated: '2026-07-22'
 ---
 # [[Weavers of Agony]]
 
