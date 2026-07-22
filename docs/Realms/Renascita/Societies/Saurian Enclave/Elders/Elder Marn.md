@@ -1,3 +1,29 @@
+---
+type: character
+status: draft
+tags: []
+aliases: []
+race: "[[Saurian]]"
+culture: ''
+affiliation: []
+house: ''
+location: "[[Aeloria]]"
+continent: "[[Mokoweri]]"
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: living
+nature: mortal
+importance: notable
+alignment: ''
+gender: ''
+role:
+  - Elder
+  - spiritual guide / seer
+magic: []
+created: '2024-12-29'
+updated: '2026-07-22'
+---
 ### Elder Marn
 
 **Appearance:** Marn's appearance is distinctly marked by his deep blue scales, interwoven with streaks of silver. His eyes are soft, reflecting a life spent in contemplation and spiritual search. He wears a simple robe, but around his neck hangs a pendant of an ancient tree, symbolizing his deep connection to the spiritual paths of Aeloria.

@@ -1,3 +1,29 @@
+---
+type: character
+status: draft
+tags: []
+aliases: []
+race: "[[Saurian]]"
+culture: ''
+affiliation: []
+house: ''
+location: "[[Aeloria]]"
+continent: "[[Mokoweri]]"
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: living
+nature: mortal
+importance: notable
+alignment: ''
+gender: ''
+role:
+  - Elder
+  - lawkeeper
+magic: []
+created: '2024-12-29'
+updated: '2026-07-22'
+---
 ### Elder Thrasuun
 
 **Appearance:** Elder Thrasuun is a towering figure, his scales a deep emerald that shimmers with specks of gold when he moves. His eyes, wise and penetrating, glint with a hint of mirth that belies his otherwise stoic appearance. His robes are richly textured, dyed in shades of forest green and adorned with intricate beadwork depicting the Tree of Life, a symbol of continuity and growth.

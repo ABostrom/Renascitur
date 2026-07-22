@@ -1,3 +1,31 @@
+---
+type: character
+status: draft
+tags:
+  - archivist
+aliases: []
+race: "[[Saurian]]"
+culture: ''
+affiliation: []
+house: ''
+location: "[[Aeloria]]"
+continent: "[[Mokoweri]]"
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: living
+nature: mortal
+importance: notable
+alignment: ''
+gender: ''
+role:
+  - Elder
+  - keeper of the Archive of the Ancients
+  - scholar of Solaran technology
+magic: []
+created: '2024-12-29'
+updated: '2026-07-22'
+---
 ### Elder Vellara
 
 **Appearance:** Elder Vellara's scales are an ancient ivory, etched with lines of age and experience. Her eyes, a piercing shade of amber, seem to hold centuries of knowledge. Her robe is a tapestry of history, embroidered with scenes from [[Solaran]] lore, signifying her role as the keeper of knowledge.

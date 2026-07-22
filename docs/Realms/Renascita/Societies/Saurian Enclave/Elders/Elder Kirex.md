@@ -1,3 +1,30 @@
+---
+type: character
+status: draft
+tags:
+  - youngest-elder
+aliases: []
+race: "[[Saurian]]"
+culture: ''
+affiliation: []
+house: ''
+location: "[[Aeloria]]"
+continent: "[[Mokoweri]]"
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: living
+nature: mortal
+importance: notable
+alignment: ''
+gender: ''
+role:
+  - Elder
+  - guardian / warrior
+magic: []
+created: '2024-12-29'
+updated: '2026-07-22'
+---
 ### Elder Kirex
 
 **Appearance:** As the youngest Elder, Kirex has an athletic build, his scales a vibrant bronze that speaks of his frequent patrols under the sun. His attire is less ornate, functional yet dignified, with a cloak clasped with a brooch shaped like a guardian’s shield. His gaze is direct, challenging yet fair.

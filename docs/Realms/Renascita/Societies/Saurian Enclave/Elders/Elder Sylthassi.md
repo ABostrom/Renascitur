@@ -1,3 +1,29 @@
+---
+type: character
+status: draft
+tags: []
+aliases: []
+race: "[[Saurian]]"
+culture: ''
+affiliation: []
+house: ''
+location: "[[Aeloria]]"
+continent: "[[Mokoweri]]"
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: living
+nature: mortal
+importance: notable
+alignment: ''
+gender: ''
+role:
+  - Elder
+  - healer
+magic: []
+created: '2024-12-29'
+updated: '2026-07-22'
+---
 ### Elder Sylthassi
 
 **Appearance:** Elder Sylthassi is more diminutive than her counterparts, her scales a soft blue with a silvery luster. Her eyes are gentle but sharp, observing the world with a healer’s precision. She wears a simple tunic that flows like water, edged with silver threads that catch the light with every subtle movement, reflecting her connection to the healing waters of Aeloria.
