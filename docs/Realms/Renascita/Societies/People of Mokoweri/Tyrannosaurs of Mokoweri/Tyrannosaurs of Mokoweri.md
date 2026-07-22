@@ -1,3 +1,23 @@
+---
+type: faction
+status: draft
+tags: []
+aliases: []
+scale: tribe
+continent: "[[Mokoweri]]"
+realm: "[[Renascita]]"
+era_founded: ''
+era_dissolved: ''
+alignment: ''
+leadership:
+  - "[[Titus]]"
+seats_of_power:
+  - Canopy Heights
+allied_factions: []
+rival_factions: []
+created: '2023-11-12'
+updated: '2026-07-22'
+---
 In the heart of the jungle on the island of [[Mokoweri]], where the dense foliage reaches toward the sky in the region known as the Canopy Heights, a formidable clan of colossal carnivorous dinosaurs roams freely. This territory, near the border of the ancient ruins, is ruled by none other than [[Titus]], the mighty and imposing Tyrannosaurus Rex, alongside his bold and audacious teenage son, [[Rexaris]].
 
 Titus, a creature of immense power and age, stands as a symbol of authority and wisdom among the clan. With his towering frame, sharp teeth, and thunderous roar, he commands respect and loyalty from his subjects. His crimson eyes, wise and ancient, bear the weight of countless years of experience, and the scars etched into his thick, armored hide tell tales of battles fought and won.

@@ -1,4 +1,14 @@
-
+---
+type: tradition
+status: draft
+tags: []
+aliases: []
+culture: "[[Tyrannosaurs of Mokoweri]]"
+realm: "[[Renascita]]"
+era: ''
+created: '2023-11-12'
+updated: '2026-07-22'
+---
 "The [[Solaran|Solarans]] were guardians of wisdom and keepers of balance. They valued harmony between the natural world and the power they harnessed. Can you truly embody these ideals?"
 
 Titus regards them silently for a moment before nodding, his expression softened. "You have shown potential," he admits. "But the path to earning our trust is long and arduous. The trials you face will not be easy, but they will test your commitment to the [[Solaran]] ways."
