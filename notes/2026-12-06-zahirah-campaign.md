@@ -181,5 +181,6 @@ Aaron posted recommended structures (labelled by him as recommendations, not pri
 - **Settled (Aaron, 6 Dec):** ALL magic is super rare and generally shunned or kept quiet; Thraysia is one of the only cultures that uses it in any form. (Corrects the earlier nafsar-only reading.) Eltabarr's note already says "a world where magic is feared".
 - **Settled (Aaron, 6 Dec):** magic is expressly banned in the Firebrand Empire; practising it made Cyrus Odorous a heretic.
 - **Settled (Aaron, 6 Dec):** tilsim = Weave forms (via arcanometry) + Corruption power (aberration blood).
-- **Flag for Aaron:** Mages of High Sorcery (seat Eltabarr) aren't placed in the institution table.
+
 - **Settled (Aaron, 6 Dec):** the Empire bans Soul- and Weave-based magic. Dwarven rune magic is permitted because the dwarves are guests of the Empire as a house (Kundarak); rune magic isn't Soul or Weave. Navigation and weather magic aren't either; House Lyrandar are hypocrites living on the edge of acceptable.
+- **Settled (Aaron, 6 Dec):** the Mages of High Sorcery are the three most important mages in the Magocracy, its leaders (the three grand sorcerers). **Open:** the older note calls them a world-spanning pseudo-secret organisation; wider order headed by the three, or only the three?
