@@ -17,11 +17,15 @@ founded_era: ''
 created: '2025-05-17'
 updated: '2026-12-06'
 ---
+![[zahirah-bazaar-canal.webp]]
+
 Zahirah is the thriving heart of commerce in the [[Vasir]], nestled among fertile deltas and intersecting roads of the [[The Pardah|Pardah]]. Known for its sprawling bazaar, floating canal markets, and colorful canvas awnings enchanted with protective runes, it is a melting pot of culture, trade, and low-tier enchantment.
 
 The city is governed loosely by a council of merchant guilds, with magical regulation enforced only lightly. While not openly defiant, Zahirah is viewed with suspicion by the Magocracy in [[Eltabarr]] for its tolerance of glyph innovation and rumour of Brimmed Cap artifacts passing through its underground markets.
 
 ## Geography
+
+![[zahirah-canal.webp]]
 
 Zahirah is built around the mouth and delta of the [[River Muzahir]], on the coast, where the river meets the sea. That makes it the gateway through which foreign goods, people and ideas enter the Magocracy. The coral reef of the [[Shazir Coast]] lies within reach.
 
