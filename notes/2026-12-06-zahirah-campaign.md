@@ -110,3 +110,10 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 - **Settled:** Khalgar is a province of Qethusiyya but not Magocracy land; the Velkhar Dominion is its sovereign power. **Proposed:** Qethusiyya's powers claim it historically. **Open:** is Calvereth in Khalgar?
 - **Settled:** the old English Khadiyat names are working nicknames (aliases), not official names.
 - **Proposed, not contradicted:** Talvareh–Vasir, Saramun–Kaldar, Zinnarat–Shazir Coast, Azdaham–Al-Ramal.
+
+## Velkhar and Khalgar (recovered, 6 December)
+
+- **Written up:** the Bargain, the vampires as feudal aristocrats (vampiric Rohan), why they exist (undead immune to Ishna's corruption), Vaelira's former life (House Lyrandar, sister of Esravash) and transformation by Vecna, Calvereth's look.
+- **Open:** Khalgar's political status (the Velkhar chat calls it unresolved; Khalgar currently has controlled_by Velkhar Dominion — confirm); is Calvereth inside Khalgar; who claims Khalgar; origin of the mists; Vaelira and Vecna's relationship; vampire houses and hierarchy; Thraysian exile mages (proposed).
+- **Not canon (old assistant proposals):** Vaelira can't leave Calvereth, permanently veiled, a Crimson Court, mists destroy corruption.
+- **Note:** the Velkhar overview (older vault text) calls Vaelira "veiled" and says the mists and Glyph Magic shield from corruption, which the old chat lists as not established.
