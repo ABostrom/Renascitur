@@ -60,3 +60,10 @@ The Rahalan are nomadic desert tribes descended from Terran humans. Known for th
 ---
 
 > “The sands hide many secrets.”
+
+---
+
+## Behind the Screen
+
+- The Rahalan are of mixed descent, in part from the [[Solaran|Solarans]]. So much time has passed that the Solaran trace in their blood is faint, and they are simply a people of the desert now, far removed from that ancestry.
+- Their care of the Gaia ships is ancient Solaran bioscience. The Rahalan practise it as a spiritual tradition and do not know it is a science.

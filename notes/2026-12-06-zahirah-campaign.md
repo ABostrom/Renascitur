@@ -1,0 +1,91 @@
+# Zahirah mini campaign: decisions and open questions
+
+Planning note from a brainstorm with Aaron, 6 December 2026. **Settled** items are Aaron's decisions and
+can go into the wiki as canon. **Proposed** items are Claude's ideas that Aaron hasn't confirmed yet: don't
+write them into notes as fact.
+
+## The campaign
+
+- **Settled:** a merchant in [[Zahirah]] tasks the party with travelling north and establishing the first
+  trade route with the [[Rahalan Nomads|Rahalan]].
+- **Settled:** tone is grimdark and no-win. The world is fully broken (whether it can ever be fixed is
+  undecided), but mortals can have small wins in their own stories.
+- **Settled:** Zahirah's lore (city, Khadiyats, Khadis, Sultan) is to be filled out properly as part of this.
+- **Proposed:** the patron is after Gaia heartwood or heartseeds from the start; a desperate house squeezed by
+  the Majlis, with worse buyers behind them. The route itself is the harm.
+- **Open:** the vault already hints at Rahalan trade (Azdaham's `rahalan` tag, Khadir Zahir's "Rahalan Trade"
+  heading, Miral's alliances with edge city-states). What makes this route the *first*?
+
+## Zahirah and the Majlis
+
+- **Settled:** Zahirah is a vassal state. The [[Majlis of Arcane Sovereignty|Majlis]] is the all-powerful,
+  bureaucratic force in the region, but Zahirah's mercantile groups hold a lot of power. Model: a vassal whose
+  autonomy is being eroded (Aaron's comparison: Ukraine and Russia).
+- **Settled:** don't go deep into ancient history. The [[Solaran]] era was eons ago; these societies formed
+  more recently, with power concentrated in the aftermath of the [[Psychic Schism|Schism]].
+- **Proposed:** Vasir's grain is the vassal's leverage (Eltabarr can't crush the breadbasket); vassal pact of
+  grain tribute in exchange for self-rule plus Majlis glyph inspection; the Sultan holds the Seal but each Sultan
+  must be confirmed by the Majlis; the Khadiyats are the merchant guilds, each holding a glyph licence; Khadi
+  split loyalist (Talvareh, Saramun) / autonomist (Nehrun, Zinnarat) / swing (Azdaham).
+- **Open:** how the "council of merchant guilds" on the Zahirah page relates to the Sultan and Khadi stubs.
+- **Open:** what Brimmed Cap artifacts are.
+
+## The Schism in Qethusiyya
+
+- **Settled:** the Schism hit [[Qethusiyya]] far less badly than the [[Firebrand Empire]], because of the
+  concentration of Solaran ruins deep beneath the sands. It's still not great, but nothing like the Empire,
+  which is authoritarian and confined within its walls.
+
+## Glyphroads
+
+- **Settled:** glyphroads must not be the same as the [[Vialux]]. They are less efficient: not all-protecting.
+- **Settled ("this all sounds good"):** waystones ward pools with gaps between them; glyphs conceal rather than
+  repel; glyphs drift and need re-carving and re-inking (Saramun, Nehrun); long use costs memory.
+
+## The sky: Sol, Umbra and Black Noon
+
+- **Settled:** a binary system. [[Sol]] is the real sun; [[Umbra]] is the Endless Sun, now corrupted. It is
+  in the night sky, not buried.
+- **Settled:** danger is phased to Umbra like a moon, on a **28-day** cycle.
+- **Settled:** **Black Noon** exists: Umbra eclipsing Sol by day.
+- **Proposed:** phases The Absence (new, 3 nights), The Opening Eye (waxing, 10), The Blind Night (full, 3),
+  The Closing Eye (waning, 12); the Majlis keeps time by Sol, the Rahalan by Umbra; caravan contracts priced by
+  phase.
+
+## Solara and the deep desert
+
+- **Settled:** the deep desert is where [[Solara]] is buried and forgotten, with a deep connection to the
+  Endless Sun, which [[Ishna]] corrupted at the end of the First Age.
+- **Proposed:** Solara's solar wells still link to Umbra and act as a lightning rod, so the corruption
+  pours into the Dead Sands instead of across the continent.
+- **Proposed:** the Dreamweavers' spirits are Solara's unreborn dead.
+
+## The Rahalan and the Gaia
+
+- **Settled:** nomads on living sand ships crossing the dunes (similar to the Fremen); the Gaia ships play the
+  role of Dune's worms.
+- **Settled:** Gaia come from the seeds of the Eversoul Grove and the World Trees. They **cannot be corrupted**.
+- **Settled:** [[Irasandra]] and the Solaran World Tree ([[Mokoruuth]]) are essentially the same thing.
+- **Settled:** "Earth Mother" Soraya's title deliberately echoes Irasandra.
+- **Settled:** the Rahalan are of **mixed descent** from Solaran people. So much time has passed that the
+  Solaran trace is faint and they are simply a people now. They practise ancient bioscience through tending
+  their ships without knowing it is a spiritual bioscience.
+  - Needs a wiki fix: `Races/Humans/Terran/Variants/Rahalan.md` says `lineage: "[[Terran]]"`. Ask Aaron
+    how to record the mixed descent.
+- **Settled elsewhere:** the two Eversoul Groves (Mokoweri and Al-Ramal) were resolved in another chat; one
+  will be renamed.
+- **Proposed:** wild Gaia (feral ships whose Grove Shaper died without merging); the Moonblood Ceremony and
+  Grove Shaper merging are degraded Solaran protocol; the leadership blood ritual unknowingly selects the
+  strongest Solaran trace, so only the matriarch line can still wake the Grove; World Tree lineage is
+  incorruptible but mortal (can starve, burn, be cut).
+
+## Written up (6 December)
+
+Zahirah (vassalage, province), Vasir, Qethusiyya (the Schism), Al-Ramal (Solara), Glyphroads (new), Rahalan race and Rahalan Nomads (Behind the Screen). Sol and Umbra: the Endless Sun, the Broken Sun and Umbra are one thing known by different names over time (Aaron, 6 Dec), so The Broken Sun note was merged into Umbra as an alias. 28-day cycle and Black Noon written in; the named phases are still proposed.
+
+- **Settled:** Zahirah needs its own faction within the Magocracy for the city's government. **Open:** its name, and whether the Khadiyats and the Sultan move under it.
+
+## Next
+
+Zahirah's districts (proposed: one quarter per Khadiyat, the Grand Bazaar at the centre, the underground
+market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the patron.

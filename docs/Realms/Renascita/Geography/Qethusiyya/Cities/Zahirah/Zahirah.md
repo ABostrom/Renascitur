@@ -4,7 +4,7 @@ status: draft
 tags: []
 aliases: []
 continent: "[[Qethusiyya]]"
-province: ''
+province: "[[Vasir]]"
 size: ''
 climate: ''
 terrain: []
@@ -20,3 +20,7 @@ updated: '2026-12-06'
 Zahirah is the thriving heart of commerce in the [[Vasir]], nestled among fertile deltas and intersecting glyphroads. Known for its sprawling bazaar, floating canal markets, and colorful canvas awnings enchanted with protective runes, it is a melting pot of culture, trade, and low-tier enchantment.
 
 The city is governed loosely by a council of merchant guilds, with magical regulation enforced only lightly. While not openly defiant, Zahirah is viewed with suspicion by the Magocracy in [[Eltabarr]] for its tolerance of glyph innovation and rumour of Brimmed Cap artifacts passing through its underground markets.
+
+## Vassalage
+
+Zahirah is a vassal of the [[Thraysian Magocracy]]. The [[Majlis of Arcane Sovereignty|Majlis]] in [[Eltabarr]] is the dominant power of the region, vast, bureaucratic and unchallenged, and Zahirah answers to it. Yet the city's mercantile groups hold a great deal of power of their own. The bond is an uneasy one: a subject that insists it is its own place, and an overlord that regards it as rightfully its own.

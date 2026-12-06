@@ -14,5 +14,7 @@ settlements: []
 created: '2025-05-17'
 updated: '2026-12-06'
 ---
-Al-Ramal is a vast, arid wasteland to the north of [[Qethusiyya]]. Once the heart of a forgotten [[Solaran]] civilization, it is now a grave of memory
+Al-Ramal is a vast, arid wasteland to the north of [[Qethusiyya]]. Once the heart of a forgotten [[Solaran]] civilization, it is now a grave of memory.
+
+Beneath its sands lies [[Solara]], buried and forgotten. The deep desert is bound to the [[Endless Sun]], which [[Ishna]] corrupted at the end of [[The First Age|the First Age]].
 
