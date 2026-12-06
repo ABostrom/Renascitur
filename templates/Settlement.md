@@ -3,6 +3,7 @@ components: [settlement]
 status: draft
 tags: []
 aliases: []
+realm: ""        # only outside Renascita, e.g. Elementis Aqua
 continent: ""
 province: ""
 size: ""    # hamlet | village | town | city | great-city | hold
