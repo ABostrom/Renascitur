@@ -25,7 +25,7 @@ The players should leave knowing: who Razan is and what he wants; that the Khadi
 
 **Umbra:** the session starts with [[Umbra]] waning. By the time they leave the city it is beginning to wax, and each night on the road is a little worse than the last.
 
-**Running time:** about 3½ hours. The city is roughly the first half and the road the second. If time is short, cut Scene 3 down to one beat and run the road as a single night plus the arrival.
+**Running time:** about 3½ to 4 hours. The city is roughly the first half and the road the second. If time is short, cut Scene 3 down to one beat, drop Day three, and keep the dusk run: it's the session's one real fight.
 
 ## Part One: The City
 
@@ -77,21 +77,66 @@ At dawn, a few hundred yards past the ward, they find an Azdaham caravan that di
 
 Bahram won't touch the jars and won't say why. Whatever the party does with them (leave them, take them, break one open), someone in Zahirah will want to know.
 
-### 7. Days two and three (20 min, montage)
-Roll or choose one beat each day, and one each night:
+### 7. Day two: the dusk run (30 min, a fight)
+Something slows them on day two: the drifted stone (below), a broken axle, or the time they spent at the wreck. The sun is going down and the next pardah-stone is still half a mile off. Bahram stops talking and starts walking fast.
+
+They're caught on the open road by a pack: **three Nakhuns** at first, and a **Gurzan** that arrives at the start of round 3. **The goal is the ward, not the kill.** Anyone who reaches the circle and goes quiet drops out of the pack's senses, and once the whole party is inside, the survivors circle once and leave. That gives the players a choice: run for the stone, or stand and fight in the open as it gets dark.
+
+Built for four level 1 characters: Hard if they fight it out, Medium if they run.
+
+**Afterwards.** Bahram shows them how to drain and bottle the blood from the bodies, quickly, before full dark. Azdaham's agents pay well for aberration blood: *"For the tanneries,"* he says, and believes it. (It goes to Nehrun to become ink. See [[Glyph Magic]].) Whether they bottle it is a good early moral flag for you to watch.
+
+> **Nakhun**
+> *Small aberration, unaligned*
+>
+> **AC** 13 · **HP** 9 (2d6 + 2) · **Speed** 30 ft., climb 30 ft.
+>
+> | STR | DEX | CON | INT | WIS | CHA |
+> |---|---|---|---|---|---|
+> | 8 (−1) | 15 (+2) | 12 (+1) | 4 (−3) | 11 (+0) | 4 (−3) |
+>
+> **Senses** darkvision 60 ft., passive Perception 10 · **Challenge** 1/4 (50 XP)
+>
+> ***Pack Tactics.*** It has advantage on an attack roll against a creature if at least one of its allies is within 5 feet of the creature and isn't incapacitated.
+>
+> ***Skitter.*** It can take the Disengage or Hide action as a bonus action.
+>
+> ***Bite.*** *Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) piercing damage.
+>
+> *Too many joints, too many teeth. They run on all fours and stand up to bite.*
+
+> **Gurzan**
+> *Medium aberration, unaligned*
+>
+> **AC** 12 · **HP** 22 (3d8 + 9) · **Speed** 30 ft.
+>
+> | STR | DEX | CON | INT | WIS | CHA |
+> |---|---|---|---|---|---|
+> | 16 (+3) | 11 (+0) | 16 (+3) | 5 (−3) | 10 (+0) | 5 (−3) |
+>
+> **Senses** darkvision 60 ft., passive Perception 10 · **Challenge** 1/2 (100 XP)
+>
+> ***Aggressive.*** As a bonus action, it can move up to its speed towards a hostile creature it can see.
+>
+> ***Bone Maul.*** *Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 9 (1d12 + 3) bludgeoning damage.
+>
+> *One arm has grown into a club of fused bone. It might once have been a man.*
+
+### 8. Day three (10 min, montage)
+Roll or choose one beat by day and one by night:
 
 | d6 | By day | By night |
 |---|---|---|
 | 1 | A caravan heading south, its drivers hollow-eyed, trading news for water | A light out on the road beyond the ward, moving slowly closer, then gone |
 | 2 | An Azdaham patrol checks their papers and notes the Zinnarat seal | Bahram talks in his sleep, giving directions to a place none of them know |
-| 3 | A pardah-stone whose carving has **drifted**: half the tilsim worn away. The ward is half the size tonight | Something tests the ward all night, circling, never crossing |
-| 4 | A sandstorm forces a choice: push on to the stone or shelter in the open | A player wakes and can't remember the day before, just for a moment |
-| 5 | A sail on the horizon, too far to see clearly, moving fast across the dunes with no wind: a Gaia ship | Total silence; even the insects stop. Then the sound of something enormous passing far away |
-| 6 | A shrine at the roadside, scratched with Rahalan marks, with offerings of bone and blood | A Rahalan voice singing, far off, in a language none of them speak |
+| 3 | A pardah-stone whose carving has **drifted**, with half its tilsim worn away. The ward is half its usual size tonight | Something tests the ward all night, circling, never crossing |
+| 4 | A sandstorm forces a choice: push on to the stone, or shelter in the open | A player wakes and, for a moment, can't remember the day before |
+| 5 | A sail on the horizon, too far off to see clearly, moving fast across the dunes with no wind: a Gaia ship | Total silence; even the insects stop. Then the sound of something enormous passing far away |
+| 6 | A roadside shrine scratched with Rahalan marks, with offerings of bone and blood | A Rahalan voice singing, far off, in a language none of them speak |
 
-**The drifted stone (beat 3) is worth forcing** if you can. It shows the pardah is failing and needs upkeep, and nobody in the party knows how to fix it. Only the licensed do.
+**The drifted stone (beat 3) is worth forcing,** either here or as the cause of the dusk run. It shows the pardah is failing and needs upkeep, and nobody in the party knows how to fix it. Only the licensed do.
 
-### 8. The last stone (20 min)
+### 9. The last stone (20 min)
 Dusk on the fourth day. The last pardah-stone stands at the edge of the dunes, older and more worn than the others. Beyond it there is nothing marked: no road, no wards, only the [[Al-Ramal|Dead Sands]].
 
 Someone is already inside the ward: **the outcast**, a young Rahalan, alone, with a small fire they put out the moment they see the party. They have been waiting. They saw the Zinnarat seal on the road two days ago, and they know what it means: someone in Zahirah wants to go around Azdaham.
