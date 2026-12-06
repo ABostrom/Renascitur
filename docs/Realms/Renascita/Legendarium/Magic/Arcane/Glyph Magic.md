@@ -30,3 +30,6 @@ In the [[Thraysian Magocracy]] glyph magic is called **tilsim**, and someone who
 > **The ink** is the other half of the secret. Tilsim-ink is made from the harvested blood of [[Aberrations|aberrations]]. The magic that orders the Magocracy is written in the blood of the corruption it claims to hold back.
 >
 > **The cost.** Practised, the sirrat is corrupting and evil. Working tilsim means working with aberration blood, and it marks those who do it. So the Majlis's secrecy is not only a grip on power. It is also a quarantine: the Redactors are both the Magocracy's tyranny and the thing that keeps the corruption from spreading. Both are true.
+>
+> **A land soaked in blood.** Centuries of tilsim have soaked the Magocracy in aberration blood: its waystones, its fields, its walls and its people. The natives are changing, very slightly, and so the [[Aberrations|aberrants]] don't register them as much. That is why the region is, for all its horrors, not quite as dangerous as it ought to be. It is safer because it is corrupted.
+

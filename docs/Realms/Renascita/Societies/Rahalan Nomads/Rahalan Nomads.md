@@ -86,3 +86,7 @@ For the Rahalans, the Gaia vessels are more than architectural marvels; they are
 - **A science they don't know is one.** The Rahalan are of mixed descent, in part from the [[Solaran|Solarans]], though the trace is faint after so long (see [[Rahalan]]). The Grove Shapers' craft and the rites that sustain the Gaia are ancient Solaran bioscience, practised as spirituality by people who don't know what it is.
 - **Earth Mother.** The title of Earth Mother Soraya, the tribe's healer, echoes [[Irasandra]], the Earth Mother.
 - **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms.
+
+### The Rahalan and the ink
+
+The Rahalan are the best aberration hunters in the world. They make their weapons and armour from the monsters of the deep desert. If the Majlis, or anyone else, works out what that means, the Rahalan become a source of tilsim-ink as well as a key to [[Solara]]. Every new door into their desert brings that day closer.

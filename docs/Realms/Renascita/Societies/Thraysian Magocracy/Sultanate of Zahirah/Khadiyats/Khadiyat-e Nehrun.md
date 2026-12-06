@@ -39,3 +39,7 @@ Nehrun holds the charter for tilsim-ink: every licensed tilsim in Zahirah is wri
 
 ## Cultural Notes
 "The Indigo Smoke" is a working nickname, a description of the Khadiyat's trade rather than its official name.
+
+## Behind the Screen
+
+Nehrun's ink is made from aberration blood brought in by the [[Khadiyat-e Azdaham]]. It is the one thing that, in the wrong hands, would end the Majlis's monopoly on tilsim, which is why the [[The Inscripted Order|Inscripted Order]] watches Nehrun more closely than any other Khadiyat. See [[Glyph Magic]].

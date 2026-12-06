@@ -50,3 +50,7 @@ Elegant, quiet and precise, with ink-stained fingers she refuses to hide. People
 - **Patient and exact.** She speaks slowly and never wastes a word, and she has an archivist's eye for what doesn't add up.
 - **Collects people the way she collects documents.** She files them, cross-references them, and keeps them for later.
 - **Notices Razan.** She knows [[Razan Sharal]] writes his own letters, and finds that very interesting.
+
+## Behind the Screen
+
+Tamirah was redacted for working out what her ink is made of, and what that means: that anyone with the ink and a steady hand could be a tilsimar. The Redactors took the knowledge. They couldn't take the instinct that led her to it, and her quiet push for Zahirah's freedom is that instinct at work.

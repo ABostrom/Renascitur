@@ -35,3 +35,7 @@ The Pardah (from an old word for a veil) is the network of warded trade roads ac
 ## Applications
 
 [[Zahirah]] stands where the roads of the Pardah cross, and its trade depends on them. Keeping the tilsim carved and inked falls to the city's stone and ink trades, the [[Khadiyat-e Saramun]] and the [[Khadiyat-e Nehrun]].
+
+## Behind the Screen
+
+The pardah-stones are inked in aberration blood (see [[Glyph Magic]]). That is why the Pardah conceals rather than repels: under the ward, travellers read to the [[Aberrations|aberrants]] as something closer to their own kind. It is also why long use costs memory. The roads draw a little of the corruption into the people sheltering under them.
