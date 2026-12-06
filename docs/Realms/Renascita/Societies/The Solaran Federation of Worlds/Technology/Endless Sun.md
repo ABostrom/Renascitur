@@ -16,4 +16,4 @@ However, when the [[Machinery of Death]] began to malfunction and souls were no 
 In response, the [[Solaran|Solarans]] sought to create the Endless Sun, a new source of life energy that could sustain the universe and ensure the continued transmigration of souls. They believed that this was the only way to restore balance and prevent the impending collapse of existence. The endless sun drew it's energy from the cosmos itself. Orbiting the sun as an artificial moon drawing on the energy of the Star itself. 
 
 ## The Broken Sun
-The Endless Sun's broken, corrupted remnants still hang in the sky. People call it the Broken Sun, but they don't know what it is: it's just a celestial body far away. (See [[Constellations]].)
+The Endless Sun's broken, corrupted remnants still hang in the sky. People call it the Broken Sun, but they don't know what it is: it's just a celestial body far away. (See [[The Broken Sun]].)

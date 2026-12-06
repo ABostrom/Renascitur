@@ -50,6 +50,7 @@ components instead.
 | house | a great house, noble family or clan | `R/Societies/<Faction>/Great Houses/` (or `Clans/`) |
 | organisation | a body inside a faction | `R/Societies/<Faction>/Orders/` (or `Guilds/`) |
 | character | a person | `R/Societies/<Faction>/Characters/`, or `R/Legendarium/Characters/` if they belong to no society |
+| celestial | a sun, black sun, moon, star, constellation or remnant in the sky (`kind`, `remembers`) | `R/Sky/` (constellations in `R/Sky/Constellations/`) |
 | title | a title that passes between holders: Forgeborn Prime, Emperor (`holders` in order) | beside what it belongs to |
 | tradition | a craft, rite or custom | `R/Societies/<Faction>/Traditions/` |
 | culture | a people as a culture | beside the faction it describes |
@@ -77,6 +78,7 @@ parent's list in the same change. `scripts/check_vault.py` flags any pair that o
 | feature `continent:` | continent `features:` |
 | feature `province:` | region `features:` |
 | character `titles:` | title `holders:` |
+| celestial `paired_with:` | celestial `paired_with:` |
 | cosmic-force `part_of:` | cosmic-force `members:` |
 
 These links are one-way by design, but always set them:

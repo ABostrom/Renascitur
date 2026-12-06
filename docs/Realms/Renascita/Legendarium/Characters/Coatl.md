@@ -12,7 +12,7 @@ updated: '2026-12-06'
 ---
 # Coatl
 
-Coatl, the coiled sage, was a great serpent of wisdom in [[The First Age]]. Coatl coiled around the [[Elder Races|Elder Races']] knowledge and kept it safe through the [[Collapse of Solara]]. The sky remembers Coatl as the Serpent's Coil (see [[Constellations]]), and the river [[Coatl's Vein]] in [[Mokoweri]] bears the name.
+Coatl, the coiled sage, was a great serpent of wisdom in [[The First Age]]. Coatl coiled around the [[Elder Races|Elder Races']] knowledge and kept it safe through the [[Collapse of Solara]]. The sky remembers Coatl as [[The Serpent's Coil]], and the river [[Coatl's Vein]] in [[Mokoweri]] bears the name.
 
 ## Appearance
 
