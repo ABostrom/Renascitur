@@ -1,3 +1,13 @@
+---
+components: [cosmic-force]
+status: draft
+tags: []
+aliases: []
+opposed_by: ''
+related_forces: []
+created: '2025-04-19'
+updated: '2026-12-06'
+---
 
 **Nature**: The primal language of the cosmos  
 **Used By**: [[Aeternum]]  

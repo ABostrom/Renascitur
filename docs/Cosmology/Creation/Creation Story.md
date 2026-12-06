@@ -1,3 +1,15 @@
+---
+components: [myth]
+status: draft
+tags: []
+aliases: []
+era: ''
+cultures_of_origin: []
+related_events: []
+chronicled_in: []
+created: '2025-05-25'
+updated: '2026-12-06'
+---
 ## The [[Aeternum]] and the [[Machinery of Death]]
 
 _(A Creation Myth as Told by the [[Elder Races]] of Renascitur)_

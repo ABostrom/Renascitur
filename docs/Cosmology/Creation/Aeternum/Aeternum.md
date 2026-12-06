@@ -1,6 +1,18 @@
 ---
+components: [cosmic-force]
+status: draft
+tags: []
 aliases:
   - The Aeternum
+opposed_by: ''
+related_forces: []
+members:
+  - "[[Aelion]]"
+  - "[[Sylara]]"
+  - "[[Tharamos]]"
+  - "[[Valtor]]"
+created: '2025-02-01'
+updated: '2026-12-06'
 ---
 # [[Aeternum]], The Cosmic Architects
 

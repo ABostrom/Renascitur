@@ -1,3 +1,14 @@
+---
+components: [cosmic-force]
+status: draft
+tags: []
+aliases: []
+opposed_by: ''
+related_forces: []
+part_of: "[[Aeternum]]"
+created: '2025-02-01'
+updated: '2026-12-06'
+---
 # [[Aelion]], The First Dawn
 
 ## Overview
