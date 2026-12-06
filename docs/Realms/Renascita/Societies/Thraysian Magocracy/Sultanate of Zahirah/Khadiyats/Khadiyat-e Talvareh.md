@@ -33,6 +33,7 @@ Whoever controls the grain controls who eats, so Talvareh's reach goes far beyon
 Talvareh holds the charter for preservation and growth glyphs on the fields and granaries of [[Vasir]]. Each Khadiyat holds a glyph charter from the [[Majlis of Arcane Sovereignty|Majlis]], audited by [[The Inscripted Order]]. Losing it would ruin the house.
 
 ## Key Figures
+- [[Sariv al-Ruhana]], Khadi of Talvareh
 
 ## Political Relationships
 

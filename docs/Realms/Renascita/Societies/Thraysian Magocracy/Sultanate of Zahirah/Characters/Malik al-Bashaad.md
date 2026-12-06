@@ -22,21 +22,31 @@ living_status: living
 nature: mortal
 importance: notable
 alignment: ''
-gender: ''
+gender: male
 role:
   - Khadi of Saramun
 magic: []
 created: '2025-05-17'
-updated: '2026-07-20'
+updated: '2026-12-06'
 ---
 # Malik al-Bashaad
 
-## ## Role
+## Role
+Malik al-Bashaad is the Khadi of [[Khadiyat-e Saramun|Saramun]]: stone, glass, ore and the materials that build Zahirah and [[Eltabarr]] alike.
 
-## ## Infrastructure Oversight
+## Infrastructure Oversight
+Saramun's masons carve the waystones of the [[Glyphroads]] and keep the city's walls, quays and bridges standing. Malik treats every crack as a personal insult.
 
-## ## Soulglass Authority
+## Soulglass Authority
+Saramun holds Zahirah's soulglass licence, the most heavily inspected charter in the city. Malik keeps that part of his house's work entirely to himself.
 
-## ## Public Works
+## Public Works
+Malik is young. He inherited the Khadiyat when his mother died in a collapse in the Kaldar quarries, and he has spent every year since rebuilding: new bridges, deeper cisterns, waystones re-carved on schedule. Zahirah's poor quarters like him more than any other Khadi, because his works give them work.
 
-## ## Political Entanglements
+## Political Entanglements
+Saramun's biggest client is Eltabarr. Its towers, vaults and glyph installations eat Saramun stone and glass, and the contracts keep the house afloat. Malik is loyal because he can't afford not to be. He resents it, and he hides that badly.
+
+## Personality
+- **Earnest and direct.** He is an engineer before a politician, and he has no talent for lying.
+- **Proud and quick to take offence.** He knows the older Khadis think him a boy.
+- **The Khadi most likely to be manipulated**, and the one who would be most dangerous once he realised it.

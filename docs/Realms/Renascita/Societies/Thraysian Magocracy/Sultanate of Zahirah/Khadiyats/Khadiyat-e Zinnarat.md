@@ -37,6 +37,7 @@ Zinnarat is responsible for making sure foreign magical materials are inspected 
 Zinnarat holds the charter for **glyph quarantine**: every foreign glyph, relic or warded cargo that arrives by sea is held and inspected before it enters Thraysian markets. Each Khadiyat holds a glyph charter from the [[Majlis of Arcane Sovereignty|Majlis]], audited by [[The Inscripted Order]]. Losing it would ruin the house.
 
 ## Key Figures
+- [[Razan Sharal]], Khadi of Zinnarat
 
 ## Political Relationships
 

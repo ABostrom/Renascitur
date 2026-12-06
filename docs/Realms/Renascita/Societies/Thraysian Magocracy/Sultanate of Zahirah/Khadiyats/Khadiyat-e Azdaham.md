@@ -35,6 +35,7 @@ It deals in what comes out of the deep desert: the goods of the [[Rahalan Nomads
 Azdaham holds the charter for **relic enforcement**: it seizes relics on the north road and decides who gets them, which is exactly what the [[The Inscripted Order|Inscripted Order]] wants to watch. Each Khadiyat holds a glyph charter from the [[Majlis of Arcane Sovereignty|Majlis]], audited by [[The Inscripted Order]]. Losing it would ruin the house.
 
 ## Key Figures
+- [[Khadir Zahir]], Khadi of Azdaham
 
 ## Political Relationships
 Azdaham is at odds with the [[Athenaeum of Arcane Arts and Sciences]], and with [[Arthur Denison]] and the [[Eclipsed Civilisations Initiative]] in particular. Azdaham wants to sell what comes out of the desert; Denison wants to study it. Some finds are sold before the Athenaeum learns they exist, and others are deliberately kept from its researchers.
