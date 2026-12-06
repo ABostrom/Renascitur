@@ -6,7 +6,7 @@ tags:
   - House Phiarlan
 aliases:
   - Elar
-race: ''
+race: "[[Human]]"
 culture: ''
 affiliation:
   - "[[House Phiarlan]]"
@@ -20,18 +20,18 @@ living_status: living
 nature: mortal
 importance: notable
 alignment: ''
-gender: ''
+gender: male
 role:
   - head of house
 magic: []
 created: '2025-04-21'
-updated: '2026-07-20'
+updated: '2026-12-06'
 ---
 ## Affiliation
 - **House**: [[House Phiarlan]]
 
 ## Race
-- [[Leonin]]
+- [[Human]]
 
 ## Description
 Elar is as enigmatic as his house’s domain. Known for theatrical elegance and a silver tongue, he is as comfortable in the shadows as he is at court. Rumors surround him — some say he has never aged, others that he knows every secret in the Empire.
