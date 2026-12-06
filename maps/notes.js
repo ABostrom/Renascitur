@@ -2879,14 +2879,6 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Mages of High Sorcery",
-"components": [
-"faction"
-],
-"path": "Realms/Renascita/Factions/Organisations/Mages of High Sorcery.md",
-"place": false
-},
-{
 "name": "Magic in Thraysia",
 "components": [
 "handout"
