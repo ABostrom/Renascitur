@@ -3,9 +3,6 @@ components: [event]
 status: draft
 tags: []
 aliases: []
-aat-event-start-date: ''
-aat-event-end-date: ''
-aat-render-enabled: ''
 timelines: []
 era: ''
 location: ''

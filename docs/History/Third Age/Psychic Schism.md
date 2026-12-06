@@ -4,9 +4,6 @@ status: draft
 tags: []
 aliases:
   - Schism
-aat-event-start-date: ''
-aat-event-end-date: ''
-aat-render-enabled: ''
 timelines: []
 era: ''
 location: ''
