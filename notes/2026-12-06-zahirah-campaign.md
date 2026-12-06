@@ -129,5 +129,5 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 ## Thraysian terms (6 December)
 
 - **Settled:** Thraysian naming is Persian-based, blended with Arabic, so it reads as fantasy. No "house" for trading powers.
-- **Settled:** tilsim = the Thraysian word for glyph magic (tilsimar = practitioner); "glyph" stays the scholarly/cosmic word (Aetherglyphs). The roads are the Pardah ("under the pardah", pardah-stones); Glyphroads is now an alias.
+- **Settled:** tilsim = the Thraysian word for glyph magic (tilsimar = practitioner); "glyph" stays the scholarly/cosmic word (Aetherglyphs). The roads are the Pardah; "glyphroads" is what outsiders call them ("under the pardah", pardah-stones); Glyphroads is now an alias.
 - **Liked, role open:** Sirrat (from sirr, secret).

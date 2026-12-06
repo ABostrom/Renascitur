@@ -16,7 +16,7 @@ updated: '2026-12-06'
 
 ## Principle
 
-The Pardah (from an old word for a veil) is the network of warded trade roads across [[Qethusiyya]]. Scholars call them glyphroads; caravaners say they travel "under the pardah". They are nothing like the [[Vialux]] of the [[Firebrand Empire]]: they are far less efficient, and they never protect a traveller completely.
+The Pardah (from an old word for a veil) is the network of warded trade roads across [[Qethusiyya]]. Outsiders call them the glyphroads; Thraysians say they travel "under the pardah". They are nothing like the [[Vialux]] of the [[Firebrand Empire]]: they are far less efficient, and they never protect a traveller completely.
 
 - **Waystones.** A road of the Pardah is a chain of waystones carved with [[Glyph Magic|tilsim]], which caravaners call pardah-stones. Each stone wards a circle around itself, and the road between the stones is unprotected. Caravans travel from stone to stone and must reach the next ward before dark.
 - **Concealment, not protection.** The tilsim drive nothing away. They hide whoever is inside the ward, and the things of the night pass by without noticing them. Noise, bloodshed, open flame or panic can break the concealment.
