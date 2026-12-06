@@ -16,8 +16,8 @@ population: ''
 founded_era: ''
 created: '2023-06-18'
 updated: '2026-12-06'
-leadership:
-  - "[[Kheros Medani]]"
+leadership: []
+overseer: "[[Kheros Medani]]"
 houses:
   - "[[House Medani]]"
   - "[[House Tharashk]]"

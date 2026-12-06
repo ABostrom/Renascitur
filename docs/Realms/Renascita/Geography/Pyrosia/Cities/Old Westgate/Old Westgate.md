@@ -16,8 +16,8 @@ population: ''
 founded_era: ''
 created: '2025-04-20'
 updated: '2026-12-06'
-leadership:
-  - "[[Tressa Vadalis]]"
+leadership: []
+overseer: "[[Tressa Vadalis]]"
 houses:
   - "[[House Vadalis]]"
 ---

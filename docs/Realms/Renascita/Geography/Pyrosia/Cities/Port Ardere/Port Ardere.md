@@ -16,8 +16,8 @@ population: ''
 founded_era: ''
 created: '2023-06-18'
 updated: '2026-12-06'
-leadership:
-  - "[[Brakka Orien]]"
+leadership: []
+overseer: "[[Brakka Orien]]"
 houses:
   - "[[House Orien]]"
 ---

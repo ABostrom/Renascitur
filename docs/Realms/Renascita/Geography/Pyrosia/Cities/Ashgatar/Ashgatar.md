@@ -10,8 +10,8 @@ climate: ''
 terrain: ''
 controlled_by: ''
 society: ''
-leadership:
-  - "[[Gherra Tharashk]]"
+leadership: []
+overseer: "[[Gherra Tharashk]]"
 houses: []
 populated_by: []
 defenses: ''
