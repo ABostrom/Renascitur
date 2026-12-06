@@ -204,14 +204,6 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
-"name": "Delta Iksandrun",
-"components": [
-"waterway"
-],
-"path": "Realms/Renascita/Geography/Qethusiyya/Rivers/Delta Iksandrun.md",
-"place": true
-},
-{
 "name": "Draumhavn",
 "components": [
 "settlement"
@@ -396,6 +388,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Iksandrun",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Rivers/Iksandrun.md",
+"place": true
+},
+{
 "name": "Imperium",
 "components": [
 "realm"
@@ -556,11 +556,27 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Muzahir",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Rivers/Muzahir.md",
+"place": true
+},
+{
 "name": "Muzari Heights",
 "components": [
 "range"
 ],
 "path": "Realms/Renascita/Geography/Qethusiyya/Mountains/Muzari Heights.md",
+"place": true
+},
+{
+"name": "Nahr-e Sarab",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Rivers/Nahr-e Sarab.md",
 "place": true
 },
 {
@@ -685,27 +701,11 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
-"name": "River Muzahir",
-"components": [
-"waterway"
-],
-"path": "Realms/Renascita/Geography/Qethusiyya/Rivers/River Muzahir.md",
-"place": true
-},
-{
 "name": "River of Ancients",
 "components": [
 "waterway"
 ],
 "path": "Realms/Renascita/Geography/Mokoweri/Rivers/River of Ancients.md",
-"place": true
-},
-{
-"name": "River Talinur",
-"components": [
-"waterway"
-],
-"path": "Realms/Renascita/Geography/Qethusiyya/Rivers/River Talinur.md",
 "place": true
 },
 {
@@ -842,6 +842,22 @@ window.VAULT_NOTES = [
 "range"
 ],
 "path": "Realms/Renascita/Geography/Qethusiyya/Mountains/Sulamir Escarpment.md",
+"place": true
+},
+{
+"name": "Talinur",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Rivers/Talinur.md",
+"place": true
+},
+{
+"name": "Tang-e Iksandrun",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Rivers/Tang-e Iksandrun.md",
 "place": true
 },
 {

@@ -28,7 +28,7 @@ In the heart of Thraysia lies Eltabarr, a city where the sands of time and the g
 ![[18b61091-6670-4168-8cf4-aaba54060847.webp]]
 
 ### Geography
-Eltabarr stands at the [[Delta Iksandrun|Iksandrun Delta]], the confluence of several rivers and waterways, all of which connect to the sea: the Iksandrun coming down from the [[Kaldar Range]], a strait from the western sea, and the channel south to the open sea. It sits on [[Thraysia]]'s north-eastern edge, facing [[Vasir]] across the water and [[Khalgar]], held by the [[Velkhar Dominion]], across the delta. In the desert of [[Thraysia]], that water is what makes the city possible.
+Eltabarr stands at the [[Iksandrun|Iksandrun Delta]], the confluence of several rivers and waterways, all of which connect to the sea: the [[Iksandrun]] and the [[Razan Tributary]] coming down from the [[Kaldar Range]], the [[Sul Vahir]] running north-west to the western sea, and the [[Tang-e Iksandrun]], a cliff-walled gorge running south to the open sea. The city stands on the gorge's rim, right at the fork. It sits on [[Thraysia]]'s north-eastern edge, facing [[Vasir]] across the water and [[Khalgar]], held by the [[Velkhar Dominion]], across the delta. In the desert of [[Thraysia]], that water is what makes the city possible.
 
 ### Architecture: A Symphony of Styles
 

@@ -17,4 +17,4 @@ Vasir is the lush heartland of the continent, a patchwork of farmland, rivers, a
 
 ## Borders
 
-The [[River Muzahir]] divides Vasir from the [[Shazir Coast]]. In the south, Vasir meets [[Thraysia]] and [[Khalgar]] at the [[Delta Iksandrun]].
+The [[Muzahir]] divides Vasir from the [[Shazir Coast]]. In the south, the bay of the [[Sul Vahir]] separates Vasir from [[Thraysia]], and Vasir meets Thraysia and [[Khalgar]] at the [[Iksandrun|Iksandrun Delta]].

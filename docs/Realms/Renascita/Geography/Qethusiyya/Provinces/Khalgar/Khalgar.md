@@ -17,4 +17,4 @@ A low mist-haunted region southeast of the [[Kaldar Range]], Khalgar is plagued 
 
 Khalgar is a province of [[Qethusiyya]] in name and history, but the [[Thraysian Magocracy]] does not hold it. Its sovereign power is the [[Velkhar Dominion]]. The fog and the unstable glyphs keep the region isolated.
 
-In the west, Khalgar meets [[Vasir]] and [[Thraysia]] at the [[Delta Iksandrun]].
+In the north, the [[Nahr-e Sarab]] divides Khalgar from the Dead Sands of [[Al-Ramal]]. In the west, Khalgar meets [[Vasir]] and [[Thraysia]] at the [[Iksandrun|Iksandrun Delta]], and the [[Tang-e Iksandrun]] divides it from Thraysia on the way south to the sea.

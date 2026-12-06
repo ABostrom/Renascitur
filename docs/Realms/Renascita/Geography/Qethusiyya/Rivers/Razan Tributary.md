@@ -1,16 +1,21 @@
 ---
 components: [waterway]
 status: draft
-tags: []
-aliases: []
+tags:
+  - qethusiyya
+  - river
+aliases:
+  - Razan
 continent: "[[Qethusiyya]]"
 kind: river
-source: ''
-mouth: ''
+source: "[[Kaldar Range]]"
+mouth: "[[Iksandrun]]"
 created: '2023-06-18'
 updated: '2026-12-06'
 ---
+# Razan Tributary
 
 ## Course
+The smaller of the two streams that come off the southern tip of the [[Kaldar Range]]. It joins the [[Iksandrun]] just above [[Eltabarr]] and the Iksandrun Delta.
 
 ## Significance

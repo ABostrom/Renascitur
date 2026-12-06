@@ -20,4 +20,4 @@ A great coral reef runs along the Shazir Coast: enormous, beautiful, rich in rar
 
 ## Borders
 
-The [[River Muzahir]] divides the Shazir Coast from [[Vasir]]. In the north, the [[River Talinur]] divides it from the Dead Sands of [[Al-Ramal]].
+The [[Muzahir]] divides the Shazir Coast from [[Vasir]]. In the north, the [[Talinur]] divides it from the Dead Sands of [[Al-Ramal]].

@@ -1,16 +1,22 @@
 ---
 components: [waterway]
 status: draft
-tags: []
-aliases: []
+tags:
+  - qethusiyya
+  - channel
+aliases:
+  - The Sul Vahir
 continent: "[[Qethusiyya]]"
-kind: river
-source: ''
-mouth: ''
+kind: estuary
+source: "[[Iksandrun]]"
+mouth: the western sea
 created: '2023-06-18'
 updated: '2026-12-06'
 ---
+# Sul Vahir
 
 ## Course
+The Sul Vahir is the north-western way out of the [[Iksandrun|Iksandrun Delta]]: a short channel, with an island in it, that opens into the bay between [[Vasir]] and [[Thraysia]] and on to the western sea.
 
 ## Significance
+It is a sea passage more than a river. The Sul Vahir links [[Eltabarr]] to the western sea, and by water to [[Zahirah]] at the mouth of the [[Muzahir]].

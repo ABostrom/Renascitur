@@ -11,4 +11,4 @@ updated: '2026-12-06'
 ---
 The [[Kaldar]] Range is the mountainous spine of [[Qethusiyya]]. These peaks divide east and west, north and south—both physically and ideologically. Strange echoes persist in the valleys, some whispering in glyphs.
 
-The [[Delta Iksandrun|Iksandrun]] rises at the southern tip of the range.
+Rivers run off it on every side. The [[Iksandrun]] and the [[Razan Tributary]] rise at its southern tip. The [[Muzahir]] and the [[Talinur]] come down from the volcanic peaks at its head, and the [[Nahr-e Sarab]] runs east from it to the sea.

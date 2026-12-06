@@ -27,7 +27,7 @@ The city is governed loosely by a council of merchant guilds, with magical regul
 
 ![[zahirah-canal.webp]]
 
-Zahirah is built around the mouth and delta of the [[River Muzahir]], on the coast, where the river meets the sea. That makes it the gateway through which foreign goods, people and ideas enter the Magocracy. The coral reef of the [[Shazir Coast]] lies within reach.
+Zahirah is built around the mouth and delta of the [[Muzahir]], on the coast, where the river meets the sea. That makes it the gateway through which foreign goods, people and ideas enter the Magocracy. The coral reef of the [[Shazir Coast]] lies within reach.
 
 ## Vassalage
 

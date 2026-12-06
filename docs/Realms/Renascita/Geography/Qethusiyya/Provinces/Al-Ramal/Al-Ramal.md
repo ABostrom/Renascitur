@@ -21,4 +21,4 @@ Beneath its sands lies [[Solara]], buried and forgotten. The deep desert is boun
 
 ## Borders
 
-The [[River Talinur]] divides the Dead Sands from the [[Shazir Coast]] in the south-west. The [[Kaldar Range]] and its volcanic peaks close the south, and further east an unnamed river divides the Dead Sands from [[Khalgar]].
+The [[Talinur]] divides the Dead Sands from the [[Shazir Coast]] in the south-west. The [[Kaldar Range]] and its volcanic peaks close the south, and further east the [[Nahr-e Sarab]] divides the Dead Sands from [[Khalgar]].

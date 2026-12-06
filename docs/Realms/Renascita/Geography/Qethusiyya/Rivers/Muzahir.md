@@ -1,15 +1,20 @@
 ---
 components: [waterway]
 status: draft
-tags: []
-aliases: []
+tags:
+  - qethusiyya
+  - river
+aliases:
+  - River Muzahir
+  - Muzahir River
 continent: "[[Qethusiyya]]"
 kind: river
-source: ''
-mouth: ''
+source: "the volcanic peaks at the head of the [[Kaldar Range]]"
+mouth: "[[Zahirah]]"
 created: '2023-06-18'
 updated: '2026-12-06'
 ---
+# Muzahir
 
 ## Course
 The Muzahir is a great river running north to south, forming the boundary between [[Vasir]] and the [[Shazir Coast]]. It rises at the southern foot of the volcanic peaks at the head of the [[Kaldar Range]] and winds south and west to the sea. It reaches the sea at [[Zahirah]], spreading into the delta channels on which the city is built.

@@ -19,4 +19,4 @@ The land is desert, not unlike north-east Africa.
 
 ## Borders
 
-Thraysia lies south of [[Vasir]], across a strait from the western sea. In the north-east, it meets Vasir and [[Khalgar]] at the [[Delta Iksandrun]], where [[Eltabarr]] stands. The channel from the delta to the sea divides it from Khalgar.
+Thraysia lies south of [[Vasir]], across the bay of the [[Sul Vahir]]. In the north-east, it meets Vasir and [[Khalgar]] at the [[Iksandrun|Iksandrun Delta]], where [[Eltabarr]] stands. The [[Tang-e Iksandrun]], the gorge from the delta to the sea, divides it from Khalgar.
