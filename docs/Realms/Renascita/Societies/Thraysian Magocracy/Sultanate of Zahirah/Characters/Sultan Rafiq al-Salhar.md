@@ -3,15 +3,15 @@ components: [character]
 status: draft
 tags:
   - zahirah
-  - khadi
-  - saramun
+  - sultan
+  - politics
 aliases:
-  - Khadi of Saramun
-  - Malik
+  - Sultan of Zahirah
+  - Rafiq al-Salhar
 race: ''
 culture: ''
 affiliation:
-  - "[[Khadiyat-e Saramun]]"
+  - "[[Sultanate of Zahirah]]"
 house: ''
 location: "[[Zahirah]]"
 continent: "[[Qethusiyya]]"
@@ -20,23 +20,25 @@ era_of_birth: ''
 era_of_death: ''
 living_status: living
 nature: mortal
-importance: notable
+importance: major
 alignment: ''
 gender: ''
 role:
-  - Khadi of Saramun
+  - Sultan of Zahirah
 magic: []
 created: '2025-05-17'
-updated: '2026-07-20'
+updated: '2026-12-06'
 ---
-# Malik al-Bashaad
+# Sultan Rafiq al-Salhar
 
 ## ## Role
 
-## ## Infrastructure Oversight
+## ## Appearance
 
-## ## Soulglass Authority
+## ## Personality
 
-## ## Public Works
+## ## Affiliations
 
-## ## Political Entanglements
+## ## Notable Actions
+
+## ## Conflicts

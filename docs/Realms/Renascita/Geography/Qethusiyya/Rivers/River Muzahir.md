@@ -12,5 +12,7 @@ updated: '2026-12-06'
 ---
 
 ## Course
+The Muzahir runs north to south, forming the boundary between [[Vasir]] and the [[Shazir Coast]]. It reaches the sea at [[Zahirah]], spreading into the delta channels on which the city is built.
 
 ## Significance
+The Muzahir is a great trade road as well as a boundary. Goods from the interior come downriver to [[Zahirah]], which makes the city the natural meeting point of river and sea trade.

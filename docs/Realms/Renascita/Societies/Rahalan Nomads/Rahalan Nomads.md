@@ -14,7 +14,7 @@ seats_of_power: []
 allied_factions: []
 rival_factions: []
 created: '2023-06-18'
-updated: '2026-07-20'
+updated: '2026-12-06'
 ---
 In the heart of the vast deserts surrounding the mystical city of Eltabarr lies the nomadic and enigmatic culture of the Rahalans. Governed by the principles of matriarchy and reverence for their elders, the Rahalans have cultivated a society deeply rooted in spiritual connections and a harmonious relationship with nature.
 
@@ -79,3 +79,10 @@ The Rahalan people maintain a series of rituals and traditions that reflect thei
 #### Cultural and Spiritual Significance
 
 For the Rahalans, the Gaia vessels are more than architectural marvels; they are a living symbol of the tribe's identity, resilience, and unity. The ships embody the Rahalan's reverence for their ancestors, the natural world, and the mystical forces that govern their existence. The care and nurturing of these vessels represent a covenant between the Rahalans and the land they traverse, a promise of mutual respect and protection.
+
+# Behind the Screen
+
+- **The Gaia's lineage.** The Gaia vessels come from the seeds of the Eversoul Grove and the World Trees. Because of that lineage they cannot be corrupted.
+- **A science they don't know is one.** The Rahalan are of mixed descent, in part from the [[Solaran|Solarans]], though the trace is faint after so long (see [[Rahalan]]). The Grove Shapers' craft and the rites that sustain the Gaia are ancient Solaran bioscience, practised as spirituality by people who don't know what it is.
+- **Earth Mother.** The title of Earth Mother Soraya, the tribe's healer, echoes [[Irasandra]], the Earth Mother.
+- **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms.

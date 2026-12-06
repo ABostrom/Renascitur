@@ -22,6 +22,3 @@ updated: '2026-12-06'
 - [[The Unbroken Ring]]
 - [[The Celestial Crown]]
 - [[The Chariot of the Gods]]
-
-## Other Bodies
-- [[The Broken Sun]]

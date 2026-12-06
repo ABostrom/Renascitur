@@ -1,0 +1,127 @@
+# Zahirah mini campaign: decisions and open questions
+
+Planning note from a brainstorm with Aaron, 6 December 2026. **Settled** items are Aaron's decisions and
+can go into the wiki as canon. **Proposed** items are Claude's ideas that Aaron hasn't confirmed yet: don't
+write them into notes as fact.
+
+## The campaign
+
+- **Settled:** a merchant in [[Zahirah]] tasks the party with travelling north and establishing the first
+  trade route with the [[Rahalan Nomads|Rahalan]].
+- **Settled:** tone is grimdark and no-win. The world is fully broken (whether it can ever be fixed is
+  undecided), but mortals can have small wins in their own stories.
+- **Settled:** Zahirah's lore (city, Khadiyats, Khadis, Sultan) is to be filled out properly as part of this.
+- **Proposed:** the patron is after Gaia heartwood or heartseeds from the start; a desperate house squeezed by
+  the Majlis, with worse buyers behind them. The route itself is the harm.
+- **Open:** the vault already hints at Rahalan trade (Azdaham's `rahalan` tag, Khadir Zahir's "Rahalan Trade"
+  heading, Miral's alliances with edge city-states). What makes this route the *first*?
+
+## Zahirah and the Majlis
+
+- **Settled:** Zahirah is a vassal state. The [[Majlis of Arcane Sovereignty|Majlis]] is the all-powerful,
+  bureaucratic force in the region, but Zahirah's mercantile groups hold a lot of power. Model: a vassal whose
+  autonomy is being eroded (Aaron's comparison: Ukraine and Russia).
+- **Settled:** don't go deep into ancient history. The [[Solaran]] era was eons ago; these societies formed
+  more recently, with power concentrated in the aftermath of the [[Psychic Schism|Schism]].
+- **Proposed:** Vasir's grain is the vassal's leverage (Eltabarr can't crush the breadbasket); vassal pact of
+  grain tribute in exchange for self-rule plus Majlis glyph inspection; the Sultan holds the Seal but each Sultan
+  must be confirmed by the Majlis; the Khadiyats are the merchant guilds, each holding a glyph licence; Khadi
+  split loyalist (Talvareh, Saramun) / autonomist (Nehrun, Zinnarat) / swing (Azdaham).
+- **Open:** how the "council of merchant guilds" on the Zahirah page relates to the Sultan and Khadi stubs.
+- **Open:** what Brimmed Cap artifacts are.
+
+## The Schism in Qethusiyya
+
+- **Settled:** the Schism hit [[Qethusiyya]] far less badly than the [[Firebrand Empire]], because of the
+  concentration of Solaran ruins deep beneath the sands. It's still not great, but nothing like the Empire,
+  which is authoritarian and confined within its walls.
+
+## Glyphroads
+
+- **Settled:** glyphroads must not be the same as the [[Vialux]]. They are less efficient: not all-protecting.
+- **Settled ("this all sounds good"):** waystones ward pools with gaps between them; glyphs conceal rather than
+  repel; glyphs drift and need re-carving and re-inking (Saramun, Nehrun); long use costs memory.
+
+## The sky: Sol, Umbra and Black Noon
+
+- **Settled:** a binary system. [[Sol]] is the real sun; [[Umbra]] is the Endless Sun, now corrupted. It is
+  in the night sky, not buried.
+- **Settled:** danger is phased to Umbra like a moon, on a **28-day** cycle.
+- **Settled:** **Black Noon** exists: Umbra eclipsing Sol by day.
+- **Proposed:** phases The Absence (new, 3 nights), The Opening Eye (waxing, 10), The Blind Night (full, 3),
+  The Closing Eye (waning, 12); the Majlis keeps time by Sol, the Rahalan by Umbra; caravan contracts priced by
+  phase.
+
+## Solara and the deep desert
+
+- **Settled:** the deep desert is where [[Solara]] is buried and forgotten, with a deep connection to the
+  Endless Sun, which [[Ishna]] corrupted at the end of the First Age.
+- **Proposed:** Solara's solar wells still link to Umbra and act as a lightning rod, so the corruption
+  pours into the Dead Sands instead of across the continent.
+- **Proposed:** the Dreamweavers' spirits are Solara's unreborn dead.
+
+## The Rahalan and the Gaia
+
+- **Settled:** nomads on living sand ships crossing the dunes (similar to the Fremen); the Gaia ships play the
+  role of Dune's worms.
+- **Settled:** Gaia come from the seeds of the Eversoul Grove and the World Trees. They **cannot be corrupted**.
+- **Settled:** [[Irasandra]] and the Solaran World Tree ([[Mokoruuth]]) are essentially the same thing.
+- **Settled:** "Earth Mother" Soraya's title deliberately echoes Irasandra.
+- **Settled:** the Rahalan are of **mixed descent** from Solaran people. So much time has passed that the
+  Solaran trace is faint and they are simply a people now. They practise ancient bioscience through tending
+  their ships without knowing it is a spiritual bioscience.
+  - Needs a wiki fix: `Races/Humans/Terran/Variants/Rahalan.md` says `lineage: "[[Terran]]"`. Ask Aaron
+    how to record the mixed descent.
+- **Settled elsewhere:** the two Eversoul Groves (Mokoweri and Al-Ramal) were resolved in another chat; one
+  will be renamed.
+- **Proposed:** wild Gaia (feral ships whose Grove Shaper died without merging); the Moonblood Ceremony and
+  Grove Shaper merging are degraded Solaran protocol; the leadership blood ritual unknowingly selects the
+  strongest Solaran trace, so only the matriarch line can still wake the Grove; World Tree lineage is
+  incorruptible but mortal (can starve, burn, be cut).
+
+## Written up (6 December)
+
+Zahirah (vassalage, province), Vasir, Qethusiyya (the Schism), Al-Ramal (Solara), Glyphroads (new), Rahalan race and Rahalan Nomads (Behind the Screen). Sol and Umbra: the Endless Sun, the Broken Sun and Umbra are one thing known by different names over time (Aaron, 6 Dec), so The Broken Sun note was merged into Umbra as an alias. 28-day cycle and Black Noon written in; the named phases are still proposed.
+
+- **Settled:** Zahirah needs its own faction within the Magocracy for the city's government. **Open:** its name, and whether the Khadiyats and the Sultan move under it.
+
+## Next
+
+Zahirah's districts (proposed: one quarter per Khadiyat, the Grand Bazaar at the centre, the underground
+market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the patron.
+
+## Zahirah's government and glyph law (6 December, later)
+
+- **Settled:** the government faction is the [[Sultanate of Zahirah]]: the Sultan rules, the five Khadiyats (commercial fiefdoms, each ruled by its Khadi) hold the wealth, and the Majlis holds the magic through a pact that keeps each Sultan ignorant of magic's true nature. Khadiyats and the Sultan and Khadis moved under it.
+- **Settled:** Khadiyat domains from the older Zahirah lore: Nehrun writing, Talvareh food, Saramun stone/glass/ore, Zinnarat port and foreign trade (Draumhavn, Mokoweri, the Shazir reef, magical quarantine), Azdaham desert trade (Rahalan goods, monster parts, relics; feud with Denison and the Athenaeum).
+- **Settled:** all Rahalan trade has so far gone through Azdaham at the desert's edge; the patron's route is the first direct one into Rahalan land, cutting Azdaham out.
+- **Settled:** glyph charters per Khadiyat ("Glyph Authority"); the Inscripted Order is the Majlis's glyph inspectorate, warrant inked on skin; the Redactors are magical secret police who erase the memories of anyone who learns glyph magic.
+- **Open:** how much the Sultan knows; the Four Acts; each Khadiyat's Glyph Authority text; Khadi politics (loyalist/autonomist split still proposed).
+
+## Recovered from the old GPT chats (6 December)
+
+- **Established:** the Sultan is a non-mage, deliberately kept ignorant of the true workings of magic; he provides legitimacy and secular authority, the Majlis the magical power. Exact terms of the pact and the extent of his knowledge: **Open**.
+- **Established:** Khadiyats are hereditary economic domains, sanctioned by the Sultan–Majlis agreement. Whether the Sultan can revoke or redistribute one: **Open**.
+- **Established:** Draumhavn has extensive underwater infrastructure, the Deep Line (3rd Era, 776), and basalt-and-brass Sea Gates. What Draumhavn and Mokoweri trade: **Open** (Zinnarat's note mentions Wakened Trench resources, from the earlier old-lore summary).
+- **Old provisional names (assistant-generated, not canon):** Verdant Grain (food), Indigo Smoke (paper and ink), Mirrorcut Stone (stone, glass, ore), Glimmering Vault (foreign goods), Vulture's Weight (Rahalan monster salvage).
+- **Old direction:** each Khadiyat derives from the principal trade of a province. Khalgar was "not intended to be a province" (conflicts with the vault, which files it as one: **Open**).
+- **Not recovered, need reconstructing:** Shazir reef, Brimmed Cap (organisation name unsettled), the Four Acts, Glyphcasting, Magical Regulation, Magisterial Glyph Codes detail, Redactors' structure, Laylah Qasari, Ishvar Mezni, Rites of Ascension.
+- **Settled:** Nehrun stays unmatched to a province for now (possibly an older regional naming scheme).
+- **Settled:** Khalgar is a province of Qethusiyya but not Magocracy land; the Velkhar Dominion is its sovereign power. **Proposed:** Qethusiyya's powers claim it historically. **Open:** is Calvereth in Khalgar?
+- **Settled:** the old English Khadiyat names are working nicknames (aliases), not official names.
+- **Proposed, not contradicted:** Talvareh–Vasir, Saramun–Kaldar, Zinnarat–Shazir Coast, Azdaham–Al-Ramal.
+
+## Velkhar and Khalgar (recovered, 6 December)
+
+- **Written up:** the Bargain, the vampires as feudal aristocrats (vampiric Rohan), why they exist (undead immune to Ishna's corruption), Vaelira's former life (House Lyrandar, sister of Esravash) and transformation by Vecna, Calvereth's look.
+- **Settled:** Khalgar is held by the Velkhar Dominion, and Calvereth lies in Khalgar. Vaelira's note is renamed "Vaelira" (Lyrandar as alias). The overview's "veiled" and "mists and glyph magic shield from corruption" were trimmed: left loose for now.
+- **Open:** who claims Khalgar; origin of the mists; Vaelira and Vecna's relationship; vampire houses and hierarchy; Thraysian exile mages (proposed).
+- **Not canon (old assistant proposals):** Vaelira can't leave Calvereth, permanently veiled, a Crimson Court, mists destroy corruption.
+- **Note:** the Velkhar overview (older vault text) calls Vaelira "veiled" and says the mists and Glyph Magic shield from corruption, which the old chat lists as not established.
+
+## Geography and handouts (6 December)
+
+- **Written up:** Muzahir (N–S, Vasir/Shazir boundary, mouth at Zahirah), Talinur (E–W, Dead Sands/Shazir), Delta Iksandrun (where Vasir, Thraysia and Khalgar meet), the Shazir reef basics, borders on each province.
+- **Open:** Iksandrun's source. The old lore says the southern tip of the Calderian Mountains, but the vault's Calderian Mountains are in Arcturia (Kaldar Range meant?). Is Zahirah's delta part of the Iksandrun, or separate? Razan Tributary and Sul Vahir are still empty.
+- **New:** a `handout` component (templates/Handout.md); handouts live in docs/Story/<Campaign>/Handouts/. First one: The Khadi's Summons. Razan Sharal is the patron (Aaron, 6 Dec), a former reef pilot (personality in his note). **Proposed:** the Coral Gate.
+- **Written (6 Dec, at Aaron's request, new material):** all five Khadis filled out. Politics: Sariv (Talvareh) and Malik (Saramun) loyal to Eltabarr, Tamirah (Nehrun) and Razan (Zinnarat) autonomist, Khadir (Azdaham) the swing vote. Secrets: Tamirah has been redacted and keeps a book of what she's forgotten; Khadir's monopoly secretly protects the Rahalan from outsiders. Genders set: Tamirah female, Sariv/Malik/Khadir/Razan male.
