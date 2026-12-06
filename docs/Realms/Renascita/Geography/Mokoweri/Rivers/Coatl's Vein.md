@@ -14,3 +14,4 @@ updated: '2026-12-06'
 ## Course
 
 ## Significance
+Named for [[Coatl]], the coiled sage.

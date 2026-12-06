@@ -37,6 +37,8 @@ This constellation depicts a griffin, a mythical creature with the body of a lio
 
 This constellation resembles a snake coiled around itself. In many cultures, the serpent is a symbol of wisdom and knowledge.
 
+**First Age:** [[Coatl]], the coiled sage, a great serpent of wisdom who coiled around the [[Elder Races|Elder Races']] knowledge and kept it safe through the [[Collapse of Solara]].
+
 ## The Starry Sea
 
 This constellation is a patch of stars that appears to be a body of water. In many cultures, the stars have been associated with water, and this constellation is often linked with stories of sailors and seafarers.
