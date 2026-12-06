@@ -1295,6 +1295,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Arrival in Aelora",
+"components": [
+"scene"
+],
+"path": "Story/Mokoweri/Arrival in Aelora.md",
+"place": false
+},
+{
 "name": "Arthur Denison",
 "components": [
 "character"
@@ -4023,6 +4031,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Trial by Steel",
+"components": [
+"scene"
+],
+"path": "Story/Blackiron Collective/Trial by Steel.md",
+"place": false
+},
+{
 "name": "Trials of the Tyrannosaurs",
 "components": [
 "tradition"
@@ -4316,6 +4332,14 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Yoren Silverhand.md",
+"place": false
+},
+{
+"name": "Zahirah",
+"components": [
+"campaign"
+],
+"path": "Story/Zahirah/Zahirah.md",
 "place": false
 },
 {
