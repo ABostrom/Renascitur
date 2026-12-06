@@ -6,9 +6,8 @@ tags:
   - mortal
   - adaptable
 aliases:
-  - Humans
   - Terrans
-lineage: ''
+lineage: "[[Human]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: ''
 spoken-language:

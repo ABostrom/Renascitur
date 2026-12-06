@@ -11,8 +11,6 @@ controlled_by: ''
 created: '2025-02-01'
 updated: '2026-12-06'
 ---
----
----
 
  [[Yōkuro no Ki]] / [[Yunara]]  
 ## The [[Kyojin]] World Tree – The Tree of Spirit  

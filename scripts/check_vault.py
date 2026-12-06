@@ -63,7 +63,7 @@ def read(path):
 
 def split(text):
     if text.startswith("---\n"):
-        end = text.find("\n---", 4)
+        end = text.find("\n---", 3)
         if end > 0:
             return text[4:end], text[end + 4:]
     return None, text
