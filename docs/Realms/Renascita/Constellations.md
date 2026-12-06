@@ -6,6 +6,9 @@ topic: the constellations of the night sky
 created: '2023-06-18'
 updated: '2026-12-06'
 ---
+> [!note] Behind the screen
+> The constellations remember triumphs over evil, such as the slaying of the dragon. [[Ishna]] is not remembered or revered among the stars.
+
 ## The Sword of Ardanus
 
 This constellation resembles a sword held by a warrior. According to legend, the sword belonged to the hero [[Ardanus]], who used it to defeat a powerful dragon.
