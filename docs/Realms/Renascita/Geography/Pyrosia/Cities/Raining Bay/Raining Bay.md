@@ -1,6 +1,26 @@
 ---
-aliases: [The Raining Bay]
+type: settlement
+status: draft
 tags: [city, location]
+aliases: [The Raining Bay]
+continent: "[[Pyrosia]]"
+province: "[[Flame Coast]]"
+size: ''
+climate: ''
+terrain: []
+controlled_by: ''
+populated_by: []
+defenses: ''
+economy: ''
+population: ''
+founded_era: ''
+created: '2025-04-20'
+updated: '2026-12-06'
+leadership:
+  - "[[Caelus Lyrandar]]"
+houses:
+  - "[[House Phiarlan]]"
+  - "[[House Lyrandar]]"
 ---
 ![[Pasted image 20250420165543.png]]
 ## Province

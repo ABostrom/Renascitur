@@ -1,3 +1,16 @@
+---
+type: landmark
+status: draft
+tags: []
+aliases: []
+continent: "[[Mokoweri]]"
+province: ''
+inside: ''
+nature: ''
+controlled_by: ''
+created: '2023-11-12'
+updated: '2026-12-06'
+---
 - **Cultural Influence**: Named by the [[Solaran]]'s, whose pursuit of knowledge and enlightenment shaped their civilization.
 - **Meaning**:
     - _Moko_: Derived from [[Mokoweri]], symbolizing the land it resides in.

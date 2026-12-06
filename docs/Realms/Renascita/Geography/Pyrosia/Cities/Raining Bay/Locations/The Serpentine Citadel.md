@@ -1,6 +1,15 @@
 ---
+type: landmark
+status: draft
 tags: [location, headquarters, House Phiarlan]
 aliases: [The Serpentine Citadel]
+continent: "[[Pyrosia]]"
+province: ''
+inside: "[[Raining Bay]]"
+nature: ''
+controlled_by: "[[House Phiarlan]]"
+created: '2025-04-21'
+updated: '2026-12-06'
 ---
 
 ## Associated House

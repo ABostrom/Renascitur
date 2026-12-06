@@ -1,1 +1,15 @@
+---
+type: region
+status: draft
+tags: []
+aliases: []
+continent: "[[Qethusiyya]]"
+climate: ''
+terrain: []
+dominant_culture: ''
+controlled_by: ''
+settlements: []
+created: '2025-05-17'
+updated: '2026-12-06'
+---
 A low mist-haunted region southeast of the [[Kaldar Range]], Khalgar is plagued by memory-warping fogs and abandoned villages. Glyphs distort here, refusing to hold form. Travelers lose track of time, and sometimes of self.

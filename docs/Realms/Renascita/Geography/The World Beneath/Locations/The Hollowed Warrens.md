@@ -1,12 +1,21 @@
 ---
-aliases:
-  - Hollowed Warrens
-  - Arachnie's Cathedral
-  - Silk Catacombs
+type: landmark
+status: draft
 tags:
   - location
   - cult
   - worldbeneath
+aliases:
+  - Hollowed Warrens
+  - Arachnie's Cathedral
+  - Silk Catacombs
+continent: "[[The World Beneath]]"
+province: ''
+inside: ''
+nature: ''
+controlled_by: ''
+created: '2025-04-13'
+updated: '2026-12-06'
 ---
 # [[The Hollowed Warrens]]
 

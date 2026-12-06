@@ -1,6 +1,15 @@
 ---
+type: landmark
+status: draft
 tags: [location, headquarters, House Tharashk]
 aliases: [The Den]
+continent: "[[Pyrosia]]"
+province: ''
+inside: "[[Lion's Rest]]"
+nature: ''
+controlled_by: "[[House Tharashk]]"
+created: '2025-04-21'
+updated: '2026-12-06'
 ---
 
 ## Associated House

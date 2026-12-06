@@ -1,6 +1,15 @@
 ---
+type: landmark
+status: draft
 tags: [location, headquarters, House Lyrandar]
 aliases: [Stormhome]
+continent: "[[Pyrosia]]"
+province: ''
+inside: "[[Raining Bay]]"
+nature: ''
+controlled_by: "[[House Lyrandar]]"
+created: '2025-04-21'
+updated: '2026-12-06'
 ---
 
 ## Associated House

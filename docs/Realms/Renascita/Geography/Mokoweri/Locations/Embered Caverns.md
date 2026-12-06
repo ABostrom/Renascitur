@@ -1,3 +1,16 @@
+---
+type: landmark
+status: draft
+tags: []
+aliases: []
+continent: "[[Mokoweri]]"
+province: ''
+inside: ''
+nature: ''
+controlled_by: ''
+created: '2023-11-12'
+updated: '2026-12-06'
+---
 
 
 # Entrance Chamber - Luminescent Foyer

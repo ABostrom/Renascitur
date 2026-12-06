@@ -1,5 +1,5 @@
 ---
-type: city
+type: settlement
 status: draft
 tags: []
 aliases: []
@@ -7,6 +7,7 @@ continent: ''
 province: ''
 size: great-city
 climate: ''
+terrain: []
 controlled_by: "[[Stormbound of Thundrakar]]"
 populated_by: []
 defenses: ''
@@ -14,7 +15,7 @@ economy: ''
 population: ''
 founded_era: ''
 created: '2025-04-19'
-updated: '2026-07-20'
+updated: '2026-12-06'
 society: "[[Stormbound of Thundrakar]]"
 leadership:
   - "[[Aundril Voxhammer]]"

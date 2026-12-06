@@ -1,3 +1,22 @@
+---
+type: settlement
+status: draft
+tags: []
+aliases: []
+continent: "[[Arcturia]]"
+province: ''
+size: ''
+climate: ''
+terrain: []
+controlled_by: ''
+populated_by: []
+defenses: ''
+economy: ''
+population: ''
+founded_era: ''
+created: '2025-02-01'
+updated: '2026-12-06'
+---
 ### **Runehart: The Lost Hold of [[Muradin]]**
 
 #### **The [[Founding of Runehart]]**

@@ -1,6 +1,25 @@
 ---
-aliases: [Old Westgate]
+type: settlement
+status: draft
 tags: [city, location]
+aliases: [Old Westgate]
+continent: "[[Pyrosia]]"
+province: "[[Ember Peaks]]"
+size: ''
+climate: ''
+terrain: []
+controlled_by: ''
+populated_by: []
+defenses: ''
+economy: ''
+population: ''
+founded_era: ''
+created: '2025-04-20'
+updated: '2026-12-06'
+leadership:
+  - "[[Tressa Vadalis]]"
+houses:
+  - "[[House Vadalis]]"
 ---
 
 ## Province

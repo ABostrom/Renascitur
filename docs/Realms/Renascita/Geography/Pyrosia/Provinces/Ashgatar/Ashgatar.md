@@ -1,6 +1,16 @@
 ---
-aliases: [Ashgatar]
+type: region
+status: draft
 tags: [city, location]
+aliases: [Ashgatar]
+continent: "[[Pyrosia]]"
+climate: ''
+terrain: []
+dominant_culture: ''
+controlled_by: ''
+settlements: []
+created: '2025-04-25'
+updated: '2026-12-06'
 ---
 
 ## Province

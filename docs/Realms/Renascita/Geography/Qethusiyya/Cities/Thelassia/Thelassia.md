@@ -1,3 +1,22 @@
+---
+type: settlement
+status: draft
+tags: []
+aliases: []
+continent: "[[Qethusiyya]]"
+province: ''
+size: ''
+climate: ''
+terrain: []
+controlled_by: ''
+populated_by: []
+defenses: ''
+economy: ''
+population: ''
+founded_era: ''
+created: '2024-12-29'
+updated: '2026-12-06'
+---
 # Thelassia: The City of the Endless Flame
 
 Nestled deep beneath the Dead Desert, Thelassia is an industrious haven of innovation and survival. Carved into the subterranean rock, this small industrial city is built around its lifeblood: a massive coal-burning generator that provides the energy necessary to sustain the Metal Elves and their coal-punk civilization.

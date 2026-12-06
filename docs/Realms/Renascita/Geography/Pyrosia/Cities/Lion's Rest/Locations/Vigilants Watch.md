@@ -1,6 +1,15 @@
 ---
+type: landmark
+status: draft
 tags: [location, headquarters, House Deneith]
 aliases: [Vigilants Watch]
+continent: "[[Pyrosia]]"
+province: ''
+inside: "[[Lion's Rest]]"
+nature: ''
+controlled_by: "[[House Deneith]]"
+created: '2025-04-21'
+updated: '2026-12-06'
 ---
 
 ## Associated House

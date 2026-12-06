@@ -1,6 +1,26 @@
 ---
-aliases: [Lux Oescus]
+type: settlement
+status: draft
 tags: [city, location]
+aliases: [Lux Oescus]
+continent: "[[Pyrosia]]"
+province: "[[Ashen Plains]]"
+size: ''
+climate: ''
+terrain: []
+controlled_by: ''
+populated_by: []
+defenses: ''
+economy: ''
+population: ''
+founded_era: ''
+created: '2025-04-20'
+updated: '2026-12-06'
+leadership:
+  - "[[Rymelle Sivis]]"
+houses:
+  - "[[House Sivis]]"
+  - "[[House Kundarak]]"
 ---
 
 ## Province

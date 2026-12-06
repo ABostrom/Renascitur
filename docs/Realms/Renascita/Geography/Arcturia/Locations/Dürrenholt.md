@@ -1,6 +1,16 @@
 ---
+type: landmark
+status: draft
+tags: []
 aliases:
   - Wyrmholt
+continent: "[[Arcturia]]"
+province: ''
+inside: ''
+nature: ''
+controlled_by: ''
+created: '2025-02-01'
+updated: '2026-12-06'
 ---
 
 aliases:  [[Dürrenholt]] / [[Dürrenholt|Wyrmholt]]

@@ -1,6 +1,15 @@
 ---
+type: landmark
+status: draft
 tags: [location, headquarters, House Orien]
 aliases: [Journey's Home]
+continent: "[[Pyrosia]]"
+province: ''
+inside: "[[Port Ardere]]"
+nature: ''
+controlled_by: "[[House Orien]]"
+created: '2025-04-21'
+updated: '2026-12-06'
 ---
 
 ## Associated House

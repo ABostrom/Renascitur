@@ -1,6 +1,18 @@
 ---
-aliases: [Ember Peaks]
+type: region
+status: draft
 tags: [province, region]
+aliases: [Ember Peaks]
+continent: "[[Pyrosia]]"
+climate: ''
+terrain: []
+dominant_culture: ''
+controlled_by: ''
+settlements:
+  - "[[Magnus's Rest]]"
+  - "[[Old Westgate]]"
+created: '2025-04-21'
+updated: '2026-12-06'
 ---
 
 ## Overview

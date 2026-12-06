@@ -1,6 +1,15 @@
 ---
+type: landmark
+status: draft
 tags: [location, headquarters, House Silverhand]
 aliases: [Gatherhold]
+continent: "[[Pyrosia]]"
+province: ''
+inside: "[[Lion's Rest]]"
+nature: ''
+controlled_by: "[[House Silverhand]]"
+created: '2025-04-21'
+updated: '2026-12-06'
 ---
 
 ## Associated House

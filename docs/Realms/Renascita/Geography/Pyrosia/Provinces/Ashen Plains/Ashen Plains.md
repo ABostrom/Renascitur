@@ -1,9 +1,23 @@
 ---
-aliases:
-  - Ashen Plains
+type: region
+status: draft
 tags:
   - province
   - region
+aliases:
+  - Ashen Plains
+continent: "[[Pyrosia]]"
+climate: ''
+terrain: []
+dominant_culture: ''
+controlled_by: ''
+settlements:
+  - "[[Lion's Rest]]"
+  - "[[Lux Oescus]]"
+  - "[[Candle Keep]]"
+  - "[[Port Ardere]]"
+created: '2025-04-21'
+updated: '2026-12-06'
 ---
 
 ## Overview

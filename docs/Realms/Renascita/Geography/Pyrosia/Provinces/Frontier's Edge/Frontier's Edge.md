@@ -1,6 +1,17 @@
 ---
-aliases: [Frontier's Edge]
+type: region
+status: draft
 tags: [province, region]
+aliases: [Frontier's Edge]
+continent: "[[Pyrosia]]"
+climate: ''
+terrain: []
+dominant_culture: ''
+controlled_by: ''
+settlements:
+  - "[[Ashgatar]]"
+created: '2025-04-21'
+updated: '2026-12-06'
 ---
 
 ## Overview

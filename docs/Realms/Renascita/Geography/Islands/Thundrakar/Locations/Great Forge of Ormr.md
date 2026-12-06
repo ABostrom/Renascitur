@@ -1,3 +1,16 @@
+---
+type: landmark
+status: draft
+tags: []
+aliases: []
+continent: ''
+province: ''
+inside: "[[Thundrakar]]"
+nature: ''
+controlled_by: ''
+created: '2025-04-19'
+updated: '2026-12-06'
+---
 ## Overview  
 The [[Great Forge of Ormr]] is the sacred heart of [[Thundrakar]], the [[soul]]-ember of the [[Stormbound]] [[Dwarf|dwarves]], and the only known place in the world where **true [[Stormforging]]** can occur.
 

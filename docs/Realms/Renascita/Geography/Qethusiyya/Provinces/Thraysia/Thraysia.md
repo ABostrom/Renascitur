@@ -1,1 +1,15 @@
+---
+type: region
+status: draft
+tags: []
+aliases: []
+continent: "[[Qethusiyya]]"
+climate: ''
+terrain: []
+dominant_culture: ''
+controlled_by: ''
+settlements: []
+created: '2025-05-17'
+updated: '2026-12-06'
+---
 Thraysia is the bureaucratic and arcane seat of the Majlis of Arcane Sovereignty. At its center lies **Eltabarr**, the spired city of laws, memory control, and glyphic order. Thraysia is orderly, regulated, and powerful—and feared for it.

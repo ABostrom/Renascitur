@@ -1,6 +1,15 @@
 ---
+type: landmark
+status: draft
 tags: [location, headquarters, House Vadalis]
 aliases: [Foalswood]
+continent: "[[Pyrosia]]"
+province: ''
+inside: "[[Old Westgate]]"
+nature: ''
+controlled_by: "[[House Vadalis]]"
+created: '2025-04-21'
+updated: '2026-12-06'
 ---
 
 ## Associated House

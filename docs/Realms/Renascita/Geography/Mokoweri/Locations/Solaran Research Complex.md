@@ -1,3 +1,16 @@
+---
+type: landmark
+status: draft
+tags: []
+aliases: []
+continent: "[[Mokoweri]]"
+province: ''
+inside: ''
+nature: ''
+controlled_by: ''
+created: '2023-11-12'
+updated: '2026-12-06'
+---
 ### The Research Complex
 The laboratories in the obsidian causeway are a haunting testament to the ambitious experiments that once took place within their shadowy confines. These chambers are constructed of sleek, polished obsidian stone, a stark contrast to the vibrant, thriving jungle that surrounds them. Each laboratory is a self-contained unit with its own set of controls and equipment.
 

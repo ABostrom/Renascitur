@@ -1,0 +1,19 @@
+---
+type: landmark
+status: draft
+tags: []
+aliases: []
+continent: "[[Pyrosia]]"
+province: "[[Ashen Plains]]"
+inside: ''
+nature: ''
+controlled_by: ''
+created: '2023-06-18'
+updated: '2026-12-06'
+---
+
+## Description
+
+## Significance
+
+## Adventure Hooks

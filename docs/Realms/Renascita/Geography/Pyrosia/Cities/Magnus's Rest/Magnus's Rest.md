@@ -1,3 +1,24 @@
+---
+type: settlement
+status: draft
+tags: []
+aliases: []
+continent: "[[Pyrosia]]"
+province: "[[Ashen Plains]]"
+size: ''
+climate: ''
+terrain: []
+controlled_by: ''
+populated_by: []
+defenses: ''
+economy: ''
+population: ''
+founded_era: ''
+created: '2025-04-19'
+updated: '2026-12-06'
+leadership:
+  - "[[Hallen Cannith]]"
+---
 > *"We held the gates for a thousand nights, and in that furnace, the future was forged."*  
 > — [[Volgrin Flameward]], First [[Pyrethane]] of [[Magnus's Rest]]
 

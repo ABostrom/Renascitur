@@ -1,4 +1,17 @@
 ---
+type: landmark
+status: draft
+tags: []
+aliases: []
+continent: "[[Pyrosia]]"
+province: ''
+inside: ''
+nature: ''
+controlled_by: ''
+created: '2025-02-01'
+updated: '2026-12-06'
+---
+---
 ---
 
  [[Yōkuro no Ki]] / [[Yunara]]  

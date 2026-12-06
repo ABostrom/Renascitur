@@ -1,8 +1,21 @@
 ---
+type: settlement
+status: draft
+tags: []
 aliases: []
-type: city
 continent: "[[Arcturia]]"
 province: "[[Calderian Mountains]]"
+size: ''
+climate: ''
+terrain: []
+controlled_by: ''
+populated_by: []
+defenses: ''
+economy: ''
+population: ''
+founded_era: ''
+created: '2025-04-18'
+updated: '2026-12-06'
 society: "[[Icebound of Uftine]]"
 leadership:
   - "[[Gromdir Stillhand]]"

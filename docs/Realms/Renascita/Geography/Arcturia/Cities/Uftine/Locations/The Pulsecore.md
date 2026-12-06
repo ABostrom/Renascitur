@@ -1,6 +1,16 @@
 ---
+type: landmark
+status: draft
+tags: []
 aliases:
   - Pulsecore
+continent: "[[Arcturia]]"
+province: ''
+inside: "[[Uftine]]"
+nature: ''
+controlled_by: ''
+created: '2025-04-18'
+updated: '2026-12-06'
 ---
 ## Overview
 

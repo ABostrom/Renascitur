@@ -7,6 +7,7 @@ continent: ''
 province: ''
 size: great-city
 climate: ''
+terrain: []
 controlled_by: "[[Tidebound of Draumhavn]]"
 populated_by: []
 defenses: ''
@@ -14,7 +15,7 @@ economy: ''
 population: ''
 founded_era: ''
 created: '2025-04-13'
-updated: '2026-07-20'
+updated: '2026-12-06'
 society: "[[Tidebound of Draumhavn]]"
 leadership:
   - "[[Dagrin Thorne]]"

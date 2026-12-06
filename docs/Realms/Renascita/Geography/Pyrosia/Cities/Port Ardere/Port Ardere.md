@@ -1,6 +1,25 @@
 ---
-aliases: [Port Ardere]
+type: settlement
+status: draft
 tags: [city, location]
+aliases: [Port Ardere]
+continent: "[[Pyrosia]]"
+province: "[[Ashen Plains]]"
+size: ''
+climate: ''
+terrain: []
+controlled_by: ''
+populated_by: []
+defenses: ''
+economy: ''
+population: ''
+founded_era: ''
+created: '2023-06-18'
+updated: '2026-12-06'
+leadership:
+  - "[[Brakka Orien]]"
+houses:
+  - "[[House Orien]]"
 ---
 
 ## Province

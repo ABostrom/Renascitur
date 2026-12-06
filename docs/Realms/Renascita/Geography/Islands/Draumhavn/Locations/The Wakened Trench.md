@@ -1,3 +1,16 @@
+---
+type: landmark
+status: draft
+tags: []
+aliases: []
+continent: ''
+province: ''
+inside: "[[Draumhavn]]"
+nature: ''
+controlled_by: ''
+created: '2025-04-13'
+updated: '2026-12-06'
+---
 ## Overview
 
 To the south of [[Draumhavn]], beyond the edge of the last charted reefs, lies a yawning abyss known only as **The Wakened Trench**. A fault in the world’s crust, it plunges into unknowable darkness—a place where even light forgets to return. It is said that when the trench first opened during the [[end of the First Age]], the tides themselves recoiled, and the water grew still with dread.

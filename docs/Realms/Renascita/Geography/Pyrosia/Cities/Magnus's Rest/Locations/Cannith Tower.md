@@ -1,6 +1,15 @@
 ---
+type: landmark
+status: draft
 tags: [location, headquarters, House Cannith]
 aliases: [Cannith Tower]
+continent: "[[Pyrosia]]"
+province: ''
+inside: "[[Magnus's Rest]]"
+nature: ''
+controlled_by: "[[House Cannith]]"
+created: '2025-04-21'
+updated: '2026-12-06'
 ---
 
 ## Associated House

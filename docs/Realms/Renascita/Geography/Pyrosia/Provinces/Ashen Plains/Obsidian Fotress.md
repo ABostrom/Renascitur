@@ -1,3 +1,16 @@
+---
+type: landmark
+status: draft
+tags: []
+aliases: []
+continent: "[[Pyrosia]]"
+province: "[[Ashen Plains]]"
+inside: ''
+nature: ''
+controlled_by: ''
+created: '2023-11-12'
+updated: '2026-12-06'
+---
 The Obsidian Fortress, the formidable stronghold of General Tau and the central bastion of [[Ishna]]'s forces, is located in a desolate and inhospitable region of [[Pyrosia]] known as the Scorched Wastes. This harsh, barren expanse of land stretches for miles in every direction, with little sign of life or vegetation.
 
 The Scorched Wastes are aptly named, as the very ground seems to radiate heat, creating a shimmering mirage that distorts the horizon. The earth is cracked and parched, and jagged rock formations jut out of the arid landscape like the teeth of some ancient, slumbering beast.

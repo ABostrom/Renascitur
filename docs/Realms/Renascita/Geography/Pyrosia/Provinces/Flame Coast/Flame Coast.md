@@ -1,6 +1,17 @@
 ---
-aliases: [Flame Coast]
+type: region
+status: draft
 tags: [province, region]
+aliases: [Flame Coast]
+continent: "[[Pyrosia]]"
+climate: ''
+terrain: []
+dominant_culture: ''
+controlled_by: ''
+settlements:
+  - "[[Raining Bay]]"
+created: '2025-04-21'
+updated: '2026-12-06'
 ---
 
 ## Overview
