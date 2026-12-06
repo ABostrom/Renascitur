@@ -3,9 +3,9 @@ components: [landmark]
 status: draft
 tags: []
 aliases: []
-continent: ''
+continent: "[[Qethusiyya]]"
 province: ''
-inside: ''
+inside: "[[Thelassia]]"
 nature: ''
 controlled_by: "[[The Blackiron Collective]]"
 created: '2024-12-29'

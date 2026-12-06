@@ -1,5 +1,5 @@
 ---
-components: [settlement]
+components: [settlement, landmark]
 status: draft
 tags: []
 aliases: []
@@ -14,12 +14,17 @@ defenses: ''
 economy: ''
 population: ''
 founded_era: ''
+nature: ruin
+inside: ''
 created: '2024-12-29'
 updated: '2026-12-06'
 ---
 # Thelassia: The City of the Endless Flame
 
 Nestled deep beneath the Dead Desert, Thelassia is an industrious haven of innovation and survival. Carved into the subterranean rock, this small industrial city is built around its lifeblood: a massive coal-burning generator that provides the energy necessary to sustain the Metal Elves and their coal-punk civilization.
+
+## Two Cities
+Thelassia is a city in two parts. The city below is hidden, and connected with the dwarves. The ruins above are thought to be an archaeological site.
 
 ## City Layout
 
