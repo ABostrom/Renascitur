@@ -5,6 +5,9 @@ wiki under `docs/`. The lore lives on `master`. The history engine (`feat/histor
 `ticket/*` branches) is a separate project: never change it from lore work, and never bring engine
 files onto `master`.
 
+On Aaron's PC the lore lives in `Documents\Renascitur-Lore` (a clone on `master`; open this one in
+Obsidian) and the engine in `Documents\Renascitur`. The lore clone's `origin` is that engine folder.
+
 Read this before adding or changing a note. Run the checker before every commit.
 
 ## The golden rule: ask, don't guess
