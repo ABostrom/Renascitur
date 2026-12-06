@@ -170,3 +170,11 @@ Aaron's recap from old chats, separating established from undesigned.
 - **Settled (Aaron, 6 Dec):** arcanometry is the perfect combination of Weave and Soul.
 - **Settled (Aaron, 6 Dec):** "the bareheaded" = only the nafsar. Nafsar magic is super rare in the world; banned in the Firebrand Empire; the dwarves don't practise it.
 - **Settled (Aaron, 6 Dec):** the dwarves practise rune magic, which is close to Nature magic. (Read "super rare" as nafsar soul-magic only, not all magic; confirming.)
+
+## Magical institutions (6 December)
+Aaron posted recommended structures (labelled by him as recommendations, not prior canon). Written into the vault marked **Proposed**, pending his call:
+- The Four Acts as four categories: Stewardship, Care, Making, Understanding. Glyphwardens sign off; refusal suspends advancement, restricts privileges, can suspend a licence; inability is not punished.
+- Magisterial Glyph Codes: Safety, Licensing, Prohibition. Majlis makes the law; Inscripted Order enforces; Glyphwardens inspect locally; Redactors protect the secrets (sirrat, nafsar) outside the Codes.
+- Rites of Ascension: advancement through Apprentice, Journeyman, Magister, Grand Sorcerer. Magical standing only; Majlis seat is a separate, exceptional appointment.
+- New organisation: The Glyphwardens. Open: their relation to Khadiyat-e Saramun's waystone charter in Zahirah.
+- Flag: the source text says "the four most powerful wizards", but Eltabarr has three grand sorcerers.

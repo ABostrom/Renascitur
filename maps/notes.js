@@ -3951,6 +3951,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "The Glyphwardens",
+"components": [
+"organisation"
+],
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Orders/The Glyphwardens.md",
+"place": false
+},
+{
 "name": "The Griffin's Claw",
 "components": [
 "celestial"
