@@ -8,7 +8,8 @@ climate: ''
 terrain: []
 dominant_culture: ''
 controlled_by: ''
-settlements: []
+settlements:
+  - "[[Uftine]]"
 created: '2023-06-18'
 updated: '2026-12-06'
 ---
