@@ -114,6 +114,7 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 ## Velkhar and Khalgar (recovered, 6 December)
 
 - **Written up:** the Bargain, the vampires as feudal aristocrats (vampiric Rohan), why they exist (undead immune to Ishna's corruption), Vaelira's former life (House Lyrandar, sister of Esravash) and transformation by Vecna, Calvereth's look.
-- **Open:** Khalgar's political status (the Velkhar chat calls it unresolved; Khalgar currently has controlled_by Velkhar Dominion — confirm); is Calvereth inside Khalgar; who claims Khalgar; origin of the mists; Vaelira and Vecna's relationship; vampire houses and hierarchy; Thraysian exile mages (proposed).
+- **Settled:** Khalgar is held by the Velkhar Dominion, and Calvereth lies in Khalgar. Vaelira's note is renamed "Vaelira" (Lyrandar as alias). The overview's "veiled" and "mists and glyph magic shield from corruption" were trimmed: left loose for now.
+- **Open:** who claims Khalgar; origin of the mists; Vaelira and Vecna's relationship; vampire houses and hierarchy; Thraysian exile mages (proposed).
 - **Not canon (old assistant proposals):** Vaelira can't leave Calvereth, permanently veiled, a Crimson Court, mists destroy corruption.
 - **Note:** the Velkhar overview (older vault text) calls Vaelira "veiled" and says the mists and Glyph Magic shield from corruption, which the old chat lists as not established.

@@ -8,7 +8,8 @@ climate: ''
 terrain: []
 dominant_culture: ''
 controlled_by: "[[Velkhar Dominion]]"
-settlements: []
+settlements:
+  - "[[Calvereth]]"
 created: '2025-05-17'
 updated: '2026-12-06'
 ---

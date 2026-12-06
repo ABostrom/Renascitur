@@ -3,7 +3,7 @@ components: [character]
 status: stub
 tags: []
 aliases:
-  - Vaelira
+  - Vaelira Lyrandar
 race: ''
 culture: ''
 affiliation:
