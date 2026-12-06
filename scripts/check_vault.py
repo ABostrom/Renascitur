@@ -3,6 +3,8 @@
     python scripts/check_vault.py            # full report
     python scripts/check_vault.py --summary  # counts only
     python scripts/check_vault.py --only "Geography/Pyrosia"   # findings for paths containing this
+    python scripts/check_vault.py --github   # in GitHub Actions: annotations, job summary, and
+                                             # fail only on errors (unwritten body links are warnings)
 
 Stdlib only. Rules live in the tables below: edit them when a template gains a linking field.
 """
@@ -70,6 +72,10 @@ TWO_WAY = [
 ]
 
 LINK = re.compile(r"!?\[\[([^\[\]|#^]*)(?:[#^][^\[\]|]*)?(?:\|[^\[\]]*)?\]\]")
+CURLY = re.compile("[\u2018\u2019\u201c\u201d]")
+# Kinds that fail the GitHub check. Everything else is reported as a warning: a body link to a note
+# that isn't written yet is a to-do, not a mistake.
+WARNINGS = {"broken link (body)"}
 KEY = re.compile(r"^([A-Za-z_][\w -]*?):(.*)$")
 
 
@@ -155,6 +161,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--summary", action="store_true")
     ap.add_argument("--only", default="")
+    ap.add_argument("--github", action="store_true",
+                    help="GitHub Actions output; exit 1 only for errors, not for warnings")
     args = ap.parse_args()
 
     notes = load()
@@ -187,6 +195,8 @@ def main():
                 add("duplicate name", n, "also at " + ", ".join(g.rel for g in group if g is not n))
 
     for n in notes:
+        if CURLY.search(n.stem):
+            add("file name", n, "use straight apostrophes and quotes in note names")
         if not n.components:
             add("no components", n, "no frontmatter" if not n.has_fm else "frontmatter has no components:")
         for c in n.components:
@@ -230,7 +240,7 @@ def main():
                 if ctype in c.components and p not in linked(c, cfield):
                     add("one-way link", p, f"{pfield} lists [[{c.stem}]] but its {cfield} isn't [[{p.stem}]]")
 
-    order = ["no components", "unknown component", "duplicate name", "wrong target", "one-way link",
+    order = ["file name", "no components", "unknown component", "duplicate name", "wrong target", "one-way link",
              "broken link (frontmatter)", "broken link (body)"]
     total = 0
     for kind in order:
@@ -245,7 +255,39 @@ def main():
             print(f"- {rel}: {msg}")
     typed = sum(1 for n in notes if n.components)
     print(f"\n{len(notes)} notes, {typed} with components, {total} findings")
+    if args.github:
+        return github_report(findings, order, len(notes), typed)
     return 1 if total else 0
+
+
+def github_report(findings, order, count, typed):
+    """Annotations on the changed files, a table in the job summary, and the exit code."""
+    def esc(s):
+        return s.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+    errors = warnings = 0
+    for kind in order:
+        level = "warning" if kind in WARNINGS else "error"
+        for rel, msg in sorted(findings.get(kind, [])):
+            print(f"::{level} file=docs/{esc(rel)},title={esc(kind)}::{esc(msg)}")
+            if level == "error":
+                errors += 1
+            else:
+                warnings += 1
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write(f"## Vault check\n\n{count} notes, {typed} with components: "
+                    f"**{errors} errors**, {warnings} warnings.\n\n| Finding | Count | Fails the check |\n|---|---|---|\n")
+            for kind in order:
+                if findings.get(kind):
+                    f.write(f"| {kind} | {len(findings[kind])} | {'no' if kind in WARNINGS else 'yes'} |\n")
+            for kind in order:
+                items = sorted(findings.get(kind, []))
+                if items:
+                    f.write(f"\n<details><summary>{kind} ({len(items)})</summary>\n\n")
+                    f.writelines("- `%s`: %s\n" % (rel, msg.replace("|", "\\|")) for rel, msg in items)
+                    f.write("\n</details>\n")
+    return 1 if errors else 0
 
 
 if __name__ == "__main__":
