@@ -36,7 +36,7 @@ FIELD_TARGETS = {
     "affiliation": {"faction", "house", "organisation"},
     "parent_faction": {"faction", "organisation"},
     "allied_factions": {"faction", "organisation", "house"},
-    "rival_factions": {"faction", "organisation", "house"},
+    "rival_factions": {"faction", "organisation", "house", "cosmic-force", "deity"},
     "race": {"race"},
     "paired_with": {"celestial"},
     "seen_from": {"realm"},

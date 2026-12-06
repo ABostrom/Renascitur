@@ -572,11 +572,11 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
-"name": "Obsidian Fotress",
+"name": "Obsidian Fortress",
 "components": [
 "landmark"
 ],
-"path": "Realms/Renascita/Geography/Pyrosia/Provinces/Ashen Plains/Obsidian Fotress.md",
+"path": "Realms/Renascita/Geography/Pyrosia/Provinces/Ashen Plains/Obsidian Fortress.md",
 "place": true
 },
 {
@@ -1695,11 +1695,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Drak'thar the Obsdian Guardian",
+"name": "Drak'thar the Obsidian Guardian",
 "components": [
 "character"
 ],
-"path": "Realms/Renascita/Legendarium/Characters/Drak'thar the Obsdian Guardian.md",
+"path": "Realms/Renascita/Legendarium/Characters/Drak'thar the Obsidian Guardian.md",
 "place": false
 },
 {
@@ -2084,6 +2084,14 @@ window.VAULT_NOTES = [
 "technology"
 ],
 "path": "Realms/Renascita/Legendarium/Technology/Glyphroads.md",
+"place": false
+},
+{
+"name": "Gnome",
+"components": [
+"race"
+],
+"path": "Races/Gnome.md",
 "place": false
 },
 {
@@ -3879,6 +3887,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Thraysian",
+"components": [
+"culture"
+],
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Thraysian.md",
+"place": false
+},
+{
 "name": "Thraysian Common",
 "components": [
 "language"
@@ -3932,6 +3948,14 @@ window.VAULT_NOTES = [
 "tradition"
 ],
 "path": "Realms/Renascita/Societies/Dwarven Holds/The Tidebound of Draumhavn/Traditions/Tideforging.md",
+"place": false
+},
+{
+"name": "Tiefling",
+"components": [
+"race"
+],
+"path": "Races/Tiefling.md",
 "place": false
 },
 {
@@ -3991,11 +4015,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Trials of the Tyrannorsaurs",
+"name": "Trials of the Tyrannosaurs",
 "components": [
 "tradition"
 ],
-"path": "Realms/Renascita/Societies/People of Mokoweri/Tyrannosaurs of Mokoweri/Trials of the Tyrannorsaurs.md",
+"path": "Realms/Renascita/Societies/People of Mokoweri/Tyrannosaurs of Mokoweri/Trials of the Tyrannosaurs.md",
 "place": false
 },
 {
