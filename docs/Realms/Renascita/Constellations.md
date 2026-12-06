@@ -22,6 +22,8 @@ This constellation depicts the mythical bird, the phoenix, in a nest of flames. 
 
 This constellation resembles the tail of a dragon, snaking across the sky. According to legend, the dragon was slain by a brave hero and its tail was cast into the stars.
 
+**First Age:** The aberrant dragon that [[Ardanus]] slew, born in [[The Fall of the Endless Sun]]. Its tail hangs beside the Sword of Ardanus.
+
 ## The Griffin's Claw
 
 This constellation depicts a griffin, a mythical creature with the body of a lion and the head of an eagle. The constellation shows the creature's talons gripping a celestial sphere.
