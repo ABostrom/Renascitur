@@ -9,6 +9,7 @@ tags:
   - trade
 aliases:
   - Khadiyat-e Zinnarat
+  - The Glimmering Vault
 parent_faction: "[[Sultanate of Zahirah]]"
 realm: "[[Renascita]]"
 era_founded: ''
@@ -40,3 +41,4 @@ Zinnarat holds the charter for **glyph quarantine**: every foreign glyph, relic 
 ## Political Relationships
 
 ## Cultural Notes
+"The Glimmering Vault" is a working nickname, a description of the Khadiyat's trade rather than its official name.

@@ -9,6 +9,7 @@ tags:
   - rahalan
 aliases:
   - Khadiyat-e Azdaham
+  - The Vulture's Weight
 parent_faction: "[[Sultanate of Zahirah]]"
 realm: "[[Renascita]]"
 era_founded: ''
@@ -39,3 +40,4 @@ Azdaham holds the charter for **relic enforcement**: it seizes relics on the nor
 Azdaham is at odds with the [[Athenaeum of Arcane Arts and Sciences]], and with [[Arthur Denison]] and the [[Eclipsed Civilisations Initiative]] in particular. Azdaham wants to sell what comes out of the desert; Denison wants to study it. Some finds are sold before the Athenaeum learns they exist, and others are deliberately kept from its researchers.
 
 ## Cultural Notes
+"The Vulture's Weight" is a working nickname, a description of the Khadiyat's trade rather than its official name.

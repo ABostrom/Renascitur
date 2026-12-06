@@ -9,6 +9,7 @@ tags:
   - writing
 aliases:
   - Khadiyat-e Nehrun
+  - The Indigo Smoke
 parent_faction: "[[Sultanate of Zahirah]]"
 realm: "[[Renascita]]"
 era_founded: ''
@@ -36,3 +37,4 @@ Nehrun holds the charter for glyph-ink: every licensed glyph in Zahirah is writt
 ## Political Relationships
 
 ## Cultural Notes
+"The Indigo Smoke" is a working nickname, a description of the Khadiyat's trade rather than its official name.

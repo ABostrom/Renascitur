@@ -9,6 +9,7 @@ tags:
   - vaults
 aliases:
   - Khadiyat-e Saramun
+  - The Mirrorcut Stone
 parent_faction: "[[Sultanate of Zahirah]]"
 realm: "[[Renascita]]"
 era_founded: ''
@@ -36,3 +37,4 @@ Saramun holds the charter for carving waystones, so it builds and re-carves the 
 ## Political Relationships
 
 ## Cultural Notes
+"The Mirrorcut Stone" is a working nickname, a description of the Khadiyat's trade rather than its official name.

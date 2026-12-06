@@ -9,6 +9,7 @@ tags:
   - food
 aliases:
   - Khadiyat-e Talvareh
+  - The Verdant Grain
 parent_faction: "[[Sultanate of Zahirah]]"
 realm: "[[Renascita]]"
 era_founded: ''
@@ -36,3 +37,4 @@ Talvareh holds the charter for preservation and growth glyphs on the fields and 
 ## Political Relationships
 
 ## Cultural Notes
+"The Verdant Grain" is a working nickname, a description of the Khadiyat's trade rather than its official name.

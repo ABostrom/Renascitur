@@ -106,3 +106,7 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 - **Old provisional names (assistant-generated, not canon):** Verdant Grain (food), Indigo Smoke (paper and ink), Mirrorcut Stone (stone, glass, ore), Glimmering Vault (foreign goods), Vulture's Weight (Rahalan monster salvage).
 - **Old direction:** each Khadiyat derives from the principal trade of a province. Khalgar was "not intended to be a province" (conflicts with the vault, which files it as one: **Open**).
 - **Not recovered, need reconstructing:** Shazir reef, Brimmed Cap (organisation name unsettled), the Four Acts, Glyphcasting, Magical Regulation, Magisterial Glyph Codes detail, Redactors' structure, Laylah Qasari, Ishvar Mezni, Rites of Ascension.
+- **Settled:** Nehrun stays unmatched to a province for now (possibly an older regional naming scheme).
+- **Settled:** Khalgar is a province of Qethusiyya but not Magocracy land; the Velkhar Dominion is its sovereign power. **Proposed:** Qethusiyya's powers claim it historically. **Open:** is Calvereth in Khalgar?
+- **Settled:** the old English Khadiyat names are working nicknames (aliases), not official names.
+- **Proposed, not contradicted:** Talvareh–Vasir, Saramun–Kaldar, Zinnarat–Shazir Coast, Azdaham–Al-Ramal.
