@@ -1,3 +1,14 @@
+---
+components: [technology]
+status: draft
+tags: []
+aliases: []
+era_of_invention: ''
+invented_by: ''
+discipline: ''
+created: '2025-04-13'
+updated: '2026-12-06'
+---
 # Brinevein Ships
 
 ## Overview
