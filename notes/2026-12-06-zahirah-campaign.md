@@ -143,3 +143,5 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 - **Proposed:** the voice in the reader's mind is the program; souls power it but are not its mind; starved, it is slow and literal, can talk but not move; its memory of the march on Solara (routes, bearings, defences) is the clue, which the party must bargain for.
 - **Settled (Aaron, 6 Dec):** Hephaestus was created because arcanometric beings lacked the soul magic Vecna required.
 - **Proposed:** the Eimlaq burns souls as fuel but cannot hold one (nothing is left of them), unlike the Forgeborn, which keep theirs safe from Ishna. That failure is what sent Vecna to Hephaestus.
+- **Settled (Aaron, 6 Dec):** the Eimlaq behaves almost like a sphinx.
+- **Proposed:** its test is questions and riddles from the Last War and its purpose; answering well wins the bearing, failing feeds it; feeding it the dig's dead is the darker way to pay.
