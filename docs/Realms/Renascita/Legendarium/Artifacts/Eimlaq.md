@@ -21,6 +21,8 @@ updated: '2026-12-06'
 *The Arcanomata.*
 
 ## Description
+
+![[eimlaq-dunes.webp]]
 A vast stone golem: a moving citadel of war, built by [[Vecna]] as a prototype before his creation of the [[Forgeborn]]. In the deep desert of [[Al-Ramal]], its shoulders jut out of the sand.
 
 > I met a traveller from an antique land who said: "Two vast and trunkless arms of stone stand in the desert... Near them, on the sand, half sunk a shattered visage lies, whose frown and wrinkled lip, and sneer of cold command, tell that its sculptor well those passions read which yet survive, stamped on these lifeless things, the hand that built them and the soul that fed. In your mind, these words appear: *'My name is Vecna, saviour of worlds. Look on my works, Ishna, and despair!'*

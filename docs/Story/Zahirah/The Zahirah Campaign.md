@@ -33,6 +33,8 @@ The commission, the city's politics, and the road north. Beyond the last pardah-
 Sessions: [[Session 1 - The Coral Gate]].
 
 ### Act 2: the deep desert
+
+![[eimlaq-dunes.webp]]
 The outcast's way home is to do something no Rahalan has done: find a clue to Solara. The trail leads to the [[Eimlaq]], the Arcanomata: [[Vecna]]'s stone war-golem, the prototype before the [[Forgeborn]], buried deep in the sands with its shoulders jutting out of the dunes. In the mind of anyone who reads its plinth: *"My name is Vecna, saviour of worlds. Look on my works, Ishna, and despair!"*
 
 > [!warning] Behind the screen (proposed)
