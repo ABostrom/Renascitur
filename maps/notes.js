@@ -3215,6 +3215,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Session 1 - The Coral Gate",
+"components": [
+"session"
+],
+"path": "Story/Zahirah/Sessions/Session 1 - The Coral Gate.md",
+"place": false
+},
+{
 "name": "Sextus - Sixth Emperor",
 "components": [
 "character"
