@@ -8,7 +8,7 @@ scale: nation
 continent: ''
 realm: "[[Renascita]]"
 era_founded: ''
-era_dissolved: "[[Second Age]]"
+era_dissolved: "[[The Second Age|Second Age]]"
 alignment: ''
 leadership: []
 seats_of_power:

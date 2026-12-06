@@ -50,7 +50,7 @@ The Grundthain are towering beings of elemental power and harmony, intrinsically
 ## Notes
 
 - [[Muradin]], a visionary Grundthain, split from elemental traditions to forge the [[Dwarf|dwarves]].  
-- Related groups include [[Varkuun]], [[Goliaths]], and the dwarven clans.
+- Related groups include [[Varkuun]], [[Goliath|Goliaths]], and the dwarven clans.
 
 ---
 

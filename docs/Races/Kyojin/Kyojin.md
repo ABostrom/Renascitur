@@ -18,7 +18,7 @@ The Kyojin are a primal and spiritual race deeply connected to the cycles of lif
 ## Origins
 
 - Born in [[Woudum]], embodying spirit and harmony.  
-- Divided into clans that would give rise to descendants like [[Orcs]] and [[Leonin]].
+- Divided into clans that would give rise to descendants like [[Orc|Orcs]] and [[Leonin]].
 
 ---
 
@@ -51,7 +51,7 @@ The Kyojin are a primal and spiritual race deeply connected to the cycles of lif
 
 ## Notes
 
-- The noble [[Leonin]] and primal [[Orcs]] trace their lineage to the Kyojin.  
+- The noble [[Leonin]] and primal [[Orc|Orcs]] trace their lineage to the Kyojin.  
 - Dragons and other powerful beasts may share echoes of their primal souls.
 
 ---

@@ -14,7 +14,7 @@ spoken-by:
 
 # Orcish
 
-**Orcish** is the spiritual and ritualistic dialect of [[Natsugen]], spoken by the [[Orcs]]. It is rich in symbolism, chants, and oral tradition, reflecting the deep shamanic roots of the orcish people.
+**Orcish** is the spiritual and ritualistic dialect of [[Natsugen]], spoken by the [[Orc|Orcs]]. It is rich in symbolism, chants, and oral tradition, reflecting the deep shamanic roots of the orcish people.
 
 ---
 

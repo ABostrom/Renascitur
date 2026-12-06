@@ -1,3 +1,15 @@
+---
+type: tradition
+status: draft
+tags: []
+aliases: []
+culture: ''
+realm: "[[Renascita]]"
+era: ''
+society: "[[Flamebound of Magnus' Rest]]"
+created: '2025-04-19'
+updated: '2026-12-06'
+---
 > *"The flame does not shape metal. It shapes the [[soul]]. The steel is just what survives the truth."*  
 > — [[Maerra Vulkess]], High Devout of the [[Watch of the Dying Flame]]
 

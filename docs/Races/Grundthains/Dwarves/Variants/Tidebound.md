@@ -40,7 +40,7 @@ The Tidebound practice [[Tideforging]], crafting with materials born of ocean pr
 These are forged not in flame, but in furnaces that mimic the crushing, freezing depths of the sea. Their steel hums with pressure and remembers the ocean's weight.
 
 ## Beliefs  
-The Creed teaches that survival is sacred, and watchfulness is holy. The sea cannot be mastered — only outlasted. The [[Wakened Trench]] is not sealed. It is sleeping. And the Tidebound must keep it that way.
+The Creed teaches that survival is sacred, and watchfulness is holy. The sea cannot be mastered — only outlasted. The [[The Wakened Trench|Wakened Trench]] is not sealed. It is sleeping. And the Tidebound must keep it that way.
 
 They believe that to let the sea forget its chains is to doom the world to hunger again.
 

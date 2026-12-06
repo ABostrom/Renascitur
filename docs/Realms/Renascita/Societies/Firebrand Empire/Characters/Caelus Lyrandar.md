@@ -28,7 +28,7 @@ created: '2025-04-25'
 updated: '2026-07-20'
 ---
 ## Title
-- Overseer of [[The Raining Bay]]
+- Overseer of [[Raining Bay|The Raining Bay]]
 
 ## House Affiliation
 - [[House Lyrandar]]

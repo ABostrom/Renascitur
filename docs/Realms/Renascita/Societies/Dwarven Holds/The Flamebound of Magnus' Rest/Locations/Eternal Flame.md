@@ -1,3 +1,16 @@
+---
+type: landmark
+status: draft
+tags: []
+aliases: []
+continent: ''
+province: ''
+inside: ''
+nature: ''
+controlled_by: "[[Flamebound of Magnus' Rest]]"
+created: '2025-04-19'
+updated: '2026-12-06'
+---
 > *"It is not a fire. It is a promise made by gods, kept by [[Dwarf|dwarves]]."*  
 > — [[Maerra Vulkess]], High Devout of the [[Watch of the Dying Flame]]
 
@@ -13,7 +26,7 @@ It serves as both the **spiritual heart** and the **arcane engine** of the city�
 
 ## Origins
 
-In the twilight of the [[First Age]], as [[Ishna]]’s entropy began to corrupt the primal elements, [[Muradin]] foresaw that even the great elemental beings would be turned. To prevent this, he enacted a divine rite and **bound the essence of [[Phenos]]**—the Elemental of Flame and Renewal—into a sealed flame deep beneath the volcanic mountains of [[Pyrosia]].
+In the twilight of the [[The First Age|First Age]], as [[Ishna]]’s entropy began to corrupt the primal elements, [[Muradin]] foresaw that even the great elemental beings would be turned. To prevent this, he enacted a divine rite and **bound the essence of [[Phenos]]**—the Elemental of Flame and Renewal—into a sealed flame deep beneath the volcanic mountains of [[Pyrosia]].
 
 There the flame remained hidden and protected, its power untouched by corruption.
 

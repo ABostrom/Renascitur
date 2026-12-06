@@ -20,7 +20,7 @@ She is the great weaver, the spirit of balance and renewal. In her presence, all
 - [[Valtor]] ensured that life would never stagnate, introducing migration, storms, and adaptation.
 
 ## The Flaw of [[Ishna]]
-To [[Sylara]], [[Ishna]] is a wound in the cycle, a rot that prevents [[Soul]]s from moving forward. The corruption of [[souls]] into [[aberrations]] is an abomination that disrupts the natural flow of existence.
+To [[Sylara]], [[Ishna]] is a wound in the cycle, a rot that prevents [[Soul]]s from moving forward. The corruption of [[Soul|souls]] into [[aberrations]] is an abomination that disrupts the natural flow of existence.
 
 ## Worship and Legacy
 Among the [[Kyojin]], [[Sylara]] is revered as the Spirit Weaver and the Keeper of the Cycle. Her teachings are passed down through the [[Verdant Sutras]], written in [[Natsugen]], the whispering language of nature itself.

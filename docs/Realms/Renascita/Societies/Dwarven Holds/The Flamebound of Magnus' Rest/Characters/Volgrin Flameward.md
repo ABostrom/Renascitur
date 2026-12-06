@@ -1,7 +1,29 @@
 ---
+type: character
+status: draft
+tags: []
 aliases:
   - High Pyrethane
   - High Pyrethane Volgrin Flameward
+race: ''
+culture: ''
+affiliation:
+  - "[[Flamebound of Magnus' Rest]]"
+house: ''
+location: ''
+continent: ''
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: ''
+nature: ''
+importance: ''
+alignment: ''
+gender: ''
+role: []
+magic: []
+created: '2025-04-19'
+updated: '2026-12-06'
 ---
 
 > *"I was a child when the night came. [[Magnus]] gave me fire. I have never let it go."*

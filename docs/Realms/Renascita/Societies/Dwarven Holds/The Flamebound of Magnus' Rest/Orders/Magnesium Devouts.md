@@ -1,3 +1,14 @@
+---
+type: organisation
+status: draft
+tags: []
+aliases: []
+parent_faction: "[[Flamebound of Magnus' Rest]]"
+realm: "[[Renascita]]"
+era_founded: ''
+created: '2025-04-19'
+updated: '2026-12-06'
+---
 > *"We do not worship the flame. We serve it. There is a difference."*  
 > — [[Maerra Vulkess]], High Devout of the [[Watch of the Dying Flame]]
 

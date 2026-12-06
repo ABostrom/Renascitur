@@ -1,3 +1,14 @@
+---
+type: organisation
+status: draft
+tags: []
+aliases: []
+parent_faction: "[[Stormbound of Thundrakar]]"
+realm: "[[Renascita]]"
+era_founded: ''
+created: '2025-04-19'
+updated: '2026-12-06'
+---
 ## Overview  
 The [[Windscribes]] are a sacred order among the [[Stormbound]] [[Dwarf|dwarves]] of [[Thundrakar]] — keepers of resonance, loreweavers of thunder, and chroniclers of stormsong.
 

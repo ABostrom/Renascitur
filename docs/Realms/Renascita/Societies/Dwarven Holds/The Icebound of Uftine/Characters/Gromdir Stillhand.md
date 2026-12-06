@@ -1,6 +1,28 @@
 ---
+type: character
+status: draft
+tags: []
 aliases:
   - Icebound Thane
+race: ''
+culture: ''
+affiliation:
+  - "[[Icebound of Uftine]]"
+house: ''
+location: ''
+continent: ''
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: ''
+nature: ''
+importance: ''
+alignment: ''
+gender: ''
+role: []
+magic: []
+created: '2025-04-18'
+updated: '2026-12-06'
 ---
 ## Title: [[Icebound]] Thane of Uftine
 

@@ -28,7 +28,7 @@ created: '2025-04-25'
 updated: '2026-07-20'
 ---
 ## Title
-- Overseer of [[Magnus' Rest]]
+- Overseer of [[Magnus's Rest|Magnus' Rest]]
 
 ## House Affiliation
 - [[House Cannith]]

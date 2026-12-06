@@ -16,7 +16,7 @@ spoken-by:
 
 # Titanic
 
-**Titanic** is the grand ceremonial dialect of [[Karathic]], spoken by the [[Varkuun]] and [[Goliaths]]. It is characterized by heavy, resonant sounds and rhythmic cadence suited for ritual and oral history.
+**Titanic** is the grand ceremonial dialect of [[Karathic]], spoken by the [[Varkuun]] and [[Goliath|Goliaths]]. It is characterized by heavy, resonant sounds and rhythmic cadence suited for ritual and oral history.
 
 ---
 
