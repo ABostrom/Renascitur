@@ -21,6 +21,8 @@ updated: '2026-12-06'
 # Magic in Thraysia
 
 > [!quote] For the players
+> **Magic is rare.** Across the world, magic is shunned or kept very quiet; in the Firebrand Empire it is banned outright. Thraysia is one of the only places where it is practised openly, and even here it is licensed, watched and written down.
+>
 > **Any spellcaster is welcome.** Wizards, sorcerers, warlocks, bards, clerics, druids, paladins and rangers all work as normal. Your class, spell list and slots are unchanged.
 >
 > **In Thraysia, every spell is written.** The Magocracy calls magic **tilsim** and a caster a **tilsimar**. You cast by drawing the spell's glyph with a **qalam**, a cut-reed pen, in tilsim-ink. You trace it on the air, a page, a wall or your own skin, and the magic follows the line. Licensed tilsimar wear the **kolah**, a tall pointed felt cap, so everyone can see who has the right.

@@ -17,4 +17,4 @@ magic: arcane
 ## Description
 The science of magic. Created by [[Vecna]], it blends glyphs, [[soul]] resonance, and [[Solaran]] tech into measurable, repeatable formulae. The backbone of magical innovation, but often criticized for stripping magic of meaning.
 
-Arcanometry is the perfect combination of the [[Weave]] and the [[Soul|soul]], two of the three sources of casting (the third is Nature). [[Glyph Magic|Tilsim]] is the [[Thraysian Magocracy]]'s imperfect copy of it.
+Arcanometry is the perfect combination of the [[Weave]] and the [[Soul|soul]], two of the three sources of casting (the third is Nature). [[Glyph Magic|Tilsim]] is the [[Thraysian Magocracy]]'s imperfect copy of it: the Weave's forms, powered by Corruption instead of the Soul.

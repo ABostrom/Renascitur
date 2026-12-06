@@ -24,7 +24,9 @@ Tilsim is an imitation of [[Arcanometry]], [[Vecna]]'s science of magic, copied 
 
 In the [[Thraysian Magocracy]] glyph magic is called **tilsim**, and someone who practises it is a **tilsimar**. "Glyph" is the scholar's word, linking it to the [[Aetherglyphs]]; tilsim is what it's called in the street, the courts and the caravans.
 
-A licensed tilsimar wears the **kolah**, a tall pointed felt cap. In the Magocracy a pointed cap means sanctioned magic. Every spell is drawn with a **qalam**, a cut-reed pen, in tilsim-ink. For players, see [[Magic in Thraysia]].
+A licensed tilsimar wears the **kolah**, a tall pointed felt cap. In the Magocracy a pointed cap means sanctioned magic. Every spell is drawn with a **qalam**, a cut-reed pen, in tilsim-ink. Keeping the glyphs in repair, from roadway sigils to village wards, is every tilsimar's duty.
+
+Thraysia is one of the only cultures in the world that uses magic in any form. Everywhere else, magic is super rare and generally shunned or kept very quiet; in the [[Firebrand Empire]] it is expressly banned. For players, see [[Magic in Thraysia]].
 
 ### Sirrat
 **Sirrat** (the secret) is the mechanism of tilsim: the way glyph magic is actually performed. It is forbidden. Everyone in the Magocracy sees tilsim at work, in warded awnings, pardah-stones and preserved grain, but how it is done must remain secret. Only those the [[Majlis of Arcane Sovereignty|Majlis]] sanctions are taught the sirrat. Anyone else who learns it is found by [[The Inscripted Order]], and [[The Redactors]] erase it from them. In Zahirah, "she'd learned sirrat" is how people say someone was taken.
@@ -43,5 +45,5 @@ Below the sirrat lies a rumour so deep that even maji treat it as myth: the [[Na
 >
 > **The deepest secret.** The [[Nafsar|nafsar]] are real. Glyphs are not the source of magic, only a way of directing it; magic can be cast straight from the soul. Sirrat threatens *who* may practise magic. The nafsar threaten the whole understanding of *how* magic works, and with it the intellectual and institutional foundation of the Magocracy. The [[The Redactors|Redactors]] suppress both, but most Redactors know only the sirrat. Only the highest know the nafsar are real, so the people enforcing orthodoxy may not know its deepest lie.
 >
-> *Proposed:* this is what tilsim lost. [[Arcanometry]] drew on soul resonance; soul-casting is that same power without Vecna's forms, and without the blood.
+> **Where tilsim sits.** Magic is cast from three sources, the Soul, the [[Weave]] and Nature, and a fourth, forbidden one: Corruption, from [[Ishna]]. [[Arcanometry]] is the perfect combination of the Weave and the Soul. Tilsim keeps the Weave half, the glyph forms copied from arcanometry, but replaces the Soul with aberration blood, so its power comes from Corruption. Every licensed tilsimar secretly draws on the forbidden fourth source, while the Magocracy hunts the [[Nafsar|nafsar]], who cast from the Soul, as heretics.
 

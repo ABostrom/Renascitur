@@ -44,9 +44,8 @@ Sirrat undermines the Majlis's monopoly. The nafsar undermine the whole intellec
 
 ## Behind the Screen
 - **Settled:** the concept, the three layers, and the Redactors as the single order suppressing both secrets. The tilsimar and nafsar contrast was inspired by the pointed caps and brimmed caps of *Witch Hat Atelier*. "Brimmed Cap" is kept as an alias for old references.
-- **Proposed:** this is what tilsim lost. [[Arcanometry]] drew on soul resonance; soul-casting is that same power without [[Vecna]]'s forms and without the blood.
+- **Settled (Aaron, 6 Dec):** tilsim takes its forms from the [[Weave]] (via arcanometry) and its power from Corruption (aberration blood). [[Arcanometry]] combines the Weave and the Soul; the nafsar have the Soul without the forms.
 - **Settled (6 Dec):** ordinary mages are allowed in Thraysia, but every spell must be cast with a qalam and ink: extra Somatic and Material components for the [[The Zahirah Campaign|Zahirah campaign]]. See [[Magic in Thraysia]]. A PC who casts without a qalam is casting as a nafsar.
 - **Settled (Aaron, 6 Dec): the sources of casting.** Magic is cast from three sources: the **Soul**, the [[Weave]] and **Nature**. There is also a fourth, forbidden, hidden or unknown kind, drawn from Corruption and [[Ishna]]. The nafsar cast from the Soul, as Solarans do.
-- **Settled (Aaron, 6 Dec):** "the bareheaded" means only the nafsar, not every caster without a qalam. Nafsar magic is super rare in the world. It is banned in the [[Firebrand Empire]], and the dwarves don't practise it: they practise [[Rune Magic|rune magic]], which is close to Nature magic.
-- **Open:** where tilsim sits among the sources.
+- **Settled (Aaron, 6 Dec):** "the bareheaded" means only the nafsar, not every caster without a qalam. All magic is super rare in the world, and generally shunned or kept very quiet; Thraysia is one of the only cultures that uses it in any form. Magic is expressly banned in the [[Firebrand Empire]], and the dwarves don't practise soul-casting: they practise [[Rune Magic|rune magic]], which is close to Nature magic.
 - **Open:** whether soul-casting is how magic simply works outside Thraysia, and if so how the Magocracy keeps its people from knowing.

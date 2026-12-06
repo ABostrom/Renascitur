@@ -169,7 +169,7 @@ Aaron's recap from old chats, separating established from undesigned.
 - **Open (asked 6 Dec):** does "bareheaded" cover all qalam-less casters or only the nafsar? Where does tilsim sit? Proposed to Aaron: glyph forms from the Weave (via arcanometry, copied from the Aetherglyphs), power from Corruption (aberration blood), so every tilsimar secretly draws on the fourth source.
 - **Settled (Aaron, 6 Dec):** arcanometry is the perfect combination of Weave and Soul.
 - **Settled (Aaron, 6 Dec):** "the bareheaded" = only the nafsar. Nafsar magic is super rare in the world; banned in the Firebrand Empire; the dwarves don't practise it.
-- **Settled (Aaron, 6 Dec):** the dwarves practise rune magic, which is close to Nature magic. (Read "super rare" as nafsar soul-magic only, not all magic; confirming.)
+- **Settled (Aaron, 6 Dec):** the dwarves practise rune magic, which is close to Nature magic. 
 
 ## Magical institutions (6 December)
 Aaron posted recommended structures (labelled by him as recommendations, not prior canon). Written into the vault marked **Proposed**, pending his call:
@@ -178,3 +178,7 @@ Aaron posted recommended structures (labelled by him as recommendations, not pri
 - Rites of Ascension: advancement through Apprentice, Journeyman, Magister, Grand Sorcerer. Magical standing only; Majlis seat is a separate, exceptional appointment.
 - New organisation: The Glyphwardens. Open: their relation to Khadiyat-e Saramun's waystone charter in Zahirah.
 - Flag: the source text says "the four most powerful wizards", but Eltabarr has three grand sorcerers.
+- **Settled (Aaron, 6 Dec):** ALL magic is super rare and generally shunned or kept quiet; Thraysia is one of the only cultures that uses it in any form. (Corrects the earlier nafsar-only reading.) Eltabarr's note already says "a world where magic is feared".
+- **Settled (Aaron, 6 Dec):** magic is expressly banned in the Firebrand Empire; practising it made Cyrus Odorous a heretic.
+- **Settled (Aaron, 6 Dec):** tilsim = Weave forms (via arcanometry) + Corruption power (aberration blood).
+- **Flags for Aaron:** two Great Houses use magic (House Lyrandar weather/navigation magic, House Kundarak dwarven warding magic) despite the Empire's ban; Mages of High Sorcery (seat Eltabarr) aren't placed in the institution table.

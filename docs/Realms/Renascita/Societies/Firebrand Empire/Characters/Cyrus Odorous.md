@@ -28,6 +28,8 @@ updated: '2026-12-06'
 ## Description
 A mage revolutionary who works for the [[VPVD]] and wants to free the world from the chains of tyranny.
 
+Magic is expressly banned in the [[Firebrand Empire]], and practising it is what made Cyrus a heretic there. As he puts it: "I was born a mage. The Empire made me a criminal."
+
 ## Quotes
 - "They work their fingers to the bone serving an Emperor they'll never meet! I must show them there is more to life!"
 - "Conflict brings truth... eventually."
