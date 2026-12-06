@@ -5,10 +5,13 @@ tags: []
 aliases: []
 continent: ""
 province: ""
-size: village    # hamlet | village | town | city | great-city | hold
+size: ""    # hamlet | village | town | city | great-city | hold
 climate: ""
 terrain: ""
-controlled_by: ""
+controlled_by: ""    # the faction that rules it
+society: ""          # the society it belongs to, if different
+leadership: []       # characters: overseer, mayor, thane
+houses: []           # great houses with a seat here
 populated_by: []
 defenses: ""
 economy: ""

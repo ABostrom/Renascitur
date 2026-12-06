@@ -9,6 +9,7 @@ provinces: []
 cities: []
 mountains: []
 rivers: []
+features: []
 created: <% tp.date.now("YYYY-MM-DD") %>
 updated: <% tp.date.now("YYYY-MM-DD") %>
 ---

@@ -3,7 +3,7 @@ type: faction
 status: draft
 tags: []
 aliases: []
-scale: nation    # nation | order | cult | guild | tribe | religion
+scale: ""    # nation | order | cult | guild | tribe | religion
 continent: ""
 realm: ""
 era_founded: ""
