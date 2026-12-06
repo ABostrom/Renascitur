@@ -41,3 +41,7 @@ The proud capital of the Firebrand Empire, seat of the Emperor and the great cou
 - [[House Jorasco]]
 - [[House Silverhand]]
 - [[House Deneith]]
+
+## Other Landmarks
+- [[The Honour Grounds]]: the Lion's Rest chapter of the [[Vinculum Juris]].
+- [[The King's Pin]]: a tavern in the rougher part of the city, run by [[Vincento d'Noffrio]].
