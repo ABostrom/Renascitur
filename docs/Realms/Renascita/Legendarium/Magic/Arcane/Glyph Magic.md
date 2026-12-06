@@ -7,6 +7,7 @@ tags:
   - glyph
 aliases:
   - Tilsim
+  - Tilsimar
 culture: ''
 society: ''
 realm: "[[Renascita]]"
@@ -23,11 +24,13 @@ Tilsim is an imitation of [[Arcanometry]], [[Vecna]]'s science of magic, copied 
 
 In the [[Thraysian Magocracy]] glyph magic is called **tilsim**, and someone who practises it is a **tilsimar**. "Glyph" is the scholar's word, linking it to the [[Aetherglyphs]]; tilsim is what it's called in the street, the courts and the caravans.
 
+A licensed tilsimar wears the **kolah**, a tall pointed felt cap. In the Magocracy a pointed cap means sanctioned magic. Every spell is drawn with a **qalam**, a cut-reed pen, in tilsim-ink. For players, see [[Magic in Thraysia]].
+
 ### Sirrat
 **Sirrat** (the secret) is the mechanism of tilsim: the way glyph magic is actually performed. It is forbidden. Everyone in the Magocracy sees tilsim at work, in warded awnings, pardah-stones and preserved grain, but how it is done must remain secret. Only those the [[Majlis of Arcane Sovereignty|Majlis]] sanctions are taught the sirrat. Anyone else who learns it is found by [[The Inscripted Order]], and [[The Redactors]] erase it from them. In Zahirah, "she'd learned sirrat" is how people say someone was taken.
 
-### The Brimmed Cap
-Below the sirrat lies a rumour so deep that even maji treat it as myth: the **Brimmed Cap**, magic cast directly from the soul, with no glyph at all. Those who stumble on it are found and erased like anyone who learns the sirrat.
+### The Bareheaded
+Below the sirrat lies a rumour so deep that even maji treat it as myth: the [[Nafsar|bareheaded]], who cast magic directly from the soul with no glyph at all, and no kolah. Those who stumble on it are found and erased like anyone who learns the sirrat.
 
 > [!warning] Behind the screen: the great secret
 > The great secret of the sirrat is that **anyone can be a tilsimar**. Tilsim needs no gift and no bloodline. All it takes is the ink, a hand that can draw or inscribe, and the knowledge of how it is done. That is why the sirrat is forbidden and why the Redactors exist: the Majlis's power rests on the people of the Magocracy never learning that the magic ruling them is something they could do themselves. It is also why the Sultan of Zahirah, kept ignorant of the true workings of magic, is "no mage".
@@ -38,7 +41,7 @@ Below the sirrat lies a rumour so deep that even maji treat it as myth: the **Br
 >
 > **A land soaked in blood.** Centuries of tilsim have soaked the Magocracy in aberration blood: its waystones, its fields, its walls and its people. The natives are changing, very slightly, and so the [[Aberrations|aberrants]] notice them less. That is why the region is, for all its horrors, not quite as dangerous as it ought to be. It is safer because it is corrupted.
 >
-> **The deepest secret.** The Brimmed Cap is true. Glyphs are not the source of magic, only a way of directing it; magic can be cast straight from the soul. Sirrat threatens *who* may practise magic. The Brimmed Cap threatens the whole understanding of *how* magic works, and with it the intellectual and institutional foundation of the Magocracy. The [[The Redactors|Redactors]] suppress both, but most Redactors know only the sirrat. Only the highest know the Brimmed Cap is real, so the people enforcing orthodoxy may not know its deepest lie.
+> **The deepest secret.** The [[Nafsar|nafsar]] are real. Glyphs are not the source of magic, only a way of directing it; magic can be cast straight from the soul. Sirrat threatens *who* may practise magic. The nafsar threaten the whole understanding of *how* magic works, and with it the intellectual and institutional foundation of the Magocracy. The [[The Redactors|Redactors]] suppress both, but most Redactors know only the sirrat. Only the highest know the nafsar are real, so the people enforcing orthodoxy may not know its deepest lie.
 >
-> *Proposed:* this is what tilsim lost. [[Arcanometry]] drew on soul resonance; the Brimmed Cap is that same power without Vecna's forms, and without the blood.
+> *Proposed:* this is what tilsim lost. [[Arcanometry]] drew on soul resonance; soul-casting is that same power without Vecna's forms, and without the blood.
 

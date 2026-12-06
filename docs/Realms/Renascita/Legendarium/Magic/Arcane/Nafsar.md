@@ -1,0 +1,49 @@
+---
+components: [tradition]
+status: draft
+tags:
+  - magic
+  - arcane
+  - soul
+  - forbidden
+aliases:
+  - Nafsar
+  - Brimmed Cap
+  - Brimmed Caps
+  - The Bareheaded
+  - Bareheaded
+  - Soul-casting
+culture: "[[Thraysian]]"
+society: ''
+realm: "[[Renascita]]"
+era: ''
+created: '2026-12-06'
+updated: '2026-12-06'
+---
+# Nafsar
+
+*Called "the bareheaded" in the street.*
+
+## Description
+A **nafsar** casts magic directly from the [[Soul|soul]], with no glyph, no ink and no [[Glyph Magic|tilsim]]. In play, a nafsar is simply an ordinary D&D mage: someone who casts the way a wizard or sorcerer normally does.
+
+The name comes from *nafs*, the soul or self. It mirrors **tilsimar**, the name for a glyph-caster. It also has a sting: in the Magocracy's orthodox teaching, *nafs* is the base self, the ego, so the orthodox can call soul-casting vanity and heresy rather than just a crime.
+
+The [[Glyph Magic|tilsimar]] of the [[Thraysian Magocracy]] wear the **kolah**, a tall pointed felt cap, as the mark of licensed magic. Someone who casts without it is *bareheaded*. Most Thraysians know the nafsar only as a whispered rumour, the bareheaded, and even maji treat them as close to myth.
+
+## Significance
+The nafsar are the deepest of the three layers of forbidden knowledge in the Magocracy:
+
+| Layer | The secret | What it threatens |
+|---|---|---|
+| Tilsim (see [[Glyph Magic]]) | The technique of casting magic through glyphs | (sanctioned and licensed) |
+| Sirrat (see [[Glyph Magic]]) | Anyone with the ink can cast tilsim | Who may practise magic |
+| Nafsar | Glyphs aren't needed at all: magic can be cast from the soul | How magic works |
+
+Sirrat undermines the Majlis's monopoly. The nafsar undermine the whole intellectual and institutional foundation of glyph magic, because they show that glyphs only direct magic and are not its source. [[The Redactors]] suppress both. Most Redactors know the sirrat, but only the highest know the nafsar are real.
+
+## Behind the Screen
+- **Settled:** the concept, the three layers, and the Redactors as the single order suppressing both secrets. The tilsimar and nafsar contrast was inspired by the pointed caps and brimmed caps of *Witch Hat Atelier*. "Brimmed Cap" is kept as an alias for old references.
+- **Proposed:** this is what tilsim lost. [[Arcanometry]] drew on soul resonance; soul-casting is that same power without [[Vecna]]'s forms and without the blood.
+- **Settled (6 Dec):** ordinary mages are allowed in Thraysia, but every spell must be cast with a qalam and ink: extra Somatic and Material components for the [[The Zahirah Campaign|Zahirah campaign]]. See [[Magic in Thraysia]]. A PC who casts without a qalam is casting as a nafsar.
+- **Open:** whether soul-casting is how magic simply works outside Thraysia, and if so how the Magocracy keeps its people from knowing.

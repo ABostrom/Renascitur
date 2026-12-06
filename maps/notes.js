@@ -669,6 +669,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Regal Port",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Cities/Raining Bay/Locations/Regal Port.md",
+"place": true
+},
+{
 "name": "Renascita",
 "components": [
 "realm"
@@ -861,6 +869,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "The Black Pearl Tavern",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Cities/Raining Bay/Locations/The Black Pearl Tavern.md",
+"place": true
+},
+{
 "name": "The Bright Tavern",
 "components": [
 "landmark"
@@ -901,11 +917,35 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "The Grand Bazaar",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Cities/Raining Bay/Locations/The Grand Bazaar.md",
+"place": true
+},
+{
 "name": "The Hollowed Warrens",
 "components": [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/The World Beneath/Locations/The Hollowed Warrens.md",
+"place": true
+},
+{
+"name": "The Honour Grounds",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Cities/Lion's Rest/Locations/The Honour Grounds.md",
+"place": true
+},
+{
+"name": "The King's Pin",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Cities/Lion's Rest/Locations/The King's Pin.md",
 "place": true
 },
 {
@@ -922,6 +962,14 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Arcturia/Cities/Uftine/Locations/The Pulsecore.md",
+"place": true
+},
+{
+"name": "The Raining Square",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Cities/Raining Bay/Locations/The Raining Square.md",
 "place": true
 },
 {
@@ -946,6 +994,14 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Cities/Raining Bay/Locations/The Serpentine Citadel.md",
+"place": true
+},
+{
+"name": "The Smuggler's Den",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Cities/Raining Bay/Locations/The Smuggler's Den.md",
 "place": true
 },
 {
@@ -1231,6 +1287,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Al-Rahalat al-Sahraa",
+"components": [
+"tradition"
+],
+"path": "Realms/Renascita/Societies/Rahalan Nomads/Traditions/Al-Rahalat al-Sahraa.md",
+"place": false
+},
+{
 "name": "Animus",
 "components": [
 "faction"
@@ -1335,6 +1399,22 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Aubrek's Coin Purse",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Aubrek's Coin Purse.md",
+"place": false
+},
+{
+"name": "Aubrek's Ledger",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Aubrek's Ledger.md",
+"place": false
+},
+{
 "name": "Aundril Voxhammer",
 "components": [
 "character"
@@ -1359,11 +1439,27 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Battle of Eternal Night",
+"components": [
+"event"
+],
+"path": "History/Battle of Eternal Night.md",
+"place": false
+},
+{
 "name": "Betrayal of Vecna",
 "components": [
 "event"
 ],
 "path": "History/Second Age/Betrayal of Vecna.md",
+"place": false
+},
+{
+"name": "Bix",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Bix.md",
 "place": false
 },
 {
@@ -1380,6 +1476,14 @@ window.VAULT_NOTES = [
 "artifact"
 ],
 "path": "Realms/Renascita/Legendarium/Artifacts/Blood Kriss.md",
+"place": false
+},
+{
+"name": "Bloodbane",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Bloodbane.md",
 "place": false
 },
 {
@@ -1460,6 +1564,14 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Caelus Lyrandar.md",
+"place": false
+},
+{
+"name": "Captain Silas Blackwood",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Captain Silas Blackwood.md",
 "place": false
 },
 {
@@ -1959,11 +2071,27 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Fateweaver's Staff",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Fateweaver's Staff.md",
+"place": false
+},
+{
 "name": "Fernando",
 "components": [
 "deity"
 ],
 "path": "Cosmology/Gods/Third Age/Luxar Gods/Fernando.md",
+"place": false
+},
+{
+"name": "Fernando's Lucky Charm",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Fernando's Lucky Charm.md",
 "place": false
 },
 {
@@ -1980,6 +2108,14 @@ window.VAULT_NOTES = [
 "race"
 ],
 "path": "Races/Solarans/Variants/Ferrun.md",
+"place": false
+},
+{
+"name": "Finn the Fiddler",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Finn the Fiddler.md",
 "place": false
 },
 {
@@ -2148,6 +2284,14 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Hallen Cannith.md",
+"place": false
+},
+{
+"name": "Heartsworn",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Heartsworn.md",
 "place": false
 },
 {
@@ -2399,6 +2543,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Infernal Battlegear",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Infernal Battlegear.md",
+"place": false
+},
+{
 "name": "Infernum Pylon",
 "components": [
 "artifact"
@@ -2631,6 +2783,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Lightbringer",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Lightbringer.md",
+"place": false
+},
+{
 "name": "Lillith",
 "components": [
 "deity"
@@ -2727,6 +2887,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Magic in Thraysia",
+"components": [
+"handout"
+],
+"path": "Story/Zahirah/Handouts/Magic in Thraysia.md",
+"place": false
+},
+{
 "name": "Magical Regulation",
 "components": [
 "tradition"
@@ -2775,6 +2943,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Mara",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Mara.md",
+"place": false
+},
+{
 "name": "Mechanum Ab Solara",
 "components": [
 "artifact"
@@ -2788,6 +2964,14 @@ window.VAULT_NOTES = [
 "artifact"
 ],
 "path": "Realms/Renascita/Legendarium/Artifacts/Hexweave Pylons/Mechanum Pylon.md",
+"place": false
+},
+{
+"name": "Menthiv",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Menthiv.md",
 "place": false
 },
 {
@@ -2839,6 +3023,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Morgath the Soulweaver",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Morgath the Soulweaver.md",
+"place": false
+},
+{
 "name": "Morrikan Kundarak",
 "components": [
 "character"
@@ -2876,6 +3068,14 @@ window.VAULT_NOTES = [
 "event"
 ],
 "path": "History/First Age/Muradin's Pilgrimage Begins.md",
+"place": false
+},
+{
+"name": "Nafsar",
+"components": [
+"tradition"
+],
+"path": "Realms/Renascita/Legendarium/Magic/Arcane/Nafsar.md",
 "place": false
 },
 {
@@ -2991,6 +3191,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Orrery of the Wanderer",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Orrery of the Wanderer.md",
+"place": false
+},
+{
 "name": "Pantheon Of Luxar",
 "components": [
 "index"
@@ -3020,6 +3228,14 @@ window.VAULT_NOTES = [
 "cosmic-force"
 ],
 "path": "Cosmology/Elementals/Phenos.md",
+"place": false
+},
+{
+"name": "Plaguebringer's Scythe",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Plaguebringer's Scythe.md",
 "place": false
 },
 {
@@ -3111,6 +3327,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Ravenna the Shadowblade",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Ravenna the Shadowblade.md",
+"place": false
+},
+{
 "name": "Razan Sharal",
 "components": [
 "character"
@@ -3188,6 +3412,30 @@ window.VAULT_NOTES = [
 "race"
 ],
 "path": "Races/Engineered/Saurian.md",
+"place": false
+},
+{
+"name": "Saurids",
+"components": [
+"tradition"
+],
+"path": "Realms/Renascita/Societies/People of Mokoweri/Traditions/Saurids.md",
+"place": false
+},
+{
+"name": "Scalemail of the Divine Dragon",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Scalemail of the Divine Dragon.md",
+"place": false
+},
+{
+"name": "Scales of the Dragon Queen",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Scales of the Dragon Queen.md",
 "place": false
 },
 {
@@ -3428,6 +3676,14 @@ window.VAULT_NOTES = [
 "faction"
 ],
 "path": "Realms/Renascita/Societies/Dwarven Holds/The Stormbound of Thundrakar/Stormbound of Thundrakar.md",
+"place": false
+},
+{
+"name": "Stormbringer",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Stormbringer.md",
 "place": false
 },
 {
@@ -4103,6 +4359,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Uftine Throne",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Uftine Throne.md",
+"place": false
+},
+{
 "name": "Ulara Jorasco",
 "components": [
 "character"
@@ -4124,6 +4388,14 @@ window.VAULT_NOTES = [
 "celestial"
 ],
 "path": "Realms/Renascita/Sky/Umbra.md",
+"place": false
+},
+{
+"name": "Umbrast",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Umbrast.md",
 "place": false
 },
 {
@@ -4231,6 +4503,22 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Vecna's War Council",
+"components": [
+"faction"
+],
+"path": "Realms/Renascita/Factions/Orders/Vecna's War Council.md",
+"place": false
+},
+{
+"name": "Veil of Shadows",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Veil of Shadows.md",
+"place": false
+},
+{
 "name": "Velastri",
 "components": [
 "race"
@@ -4268,6 +4556,30 @@ window.VAULT_NOTES = [
 "technology"
 ],
 "path": "Realms/Renascita/Legendarium/Technology/Vialux.md",
+"place": false
+},
+{
+"name": "Vincento d'Noffrio",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Vincento d'Noffrio.md",
+"place": false
+},
+{
+"name": "Vinculum Juris",
+"components": [
+"organisation"
+],
+"path": "Realms/Renascita/Societies/Firebrand Empire/Orders/Vinculum Juris.md",
+"place": false
+},
+{
+"name": "Vladimir Goryevsky",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Vladimir Goryevsky.md",
 "place": false
 },
 {
@@ -4343,6 +4655,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Xarion the Pyromancer",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Xarion the Pyromancer.md",
+"place": false
+},
+{
 "name": "Yoren Silverhand",
 "components": [
 "character"
@@ -4364,6 +4684,14 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Thraysian Magocracy/Characters/Zariel Mephista.md",
+"place": false
+},
+{
+"name": "Zeltharis the Dreadblade",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Zeltharis the Dreadblade.md",
 "place": false
 },
 {
