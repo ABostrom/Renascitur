@@ -35,7 +35,7 @@ updated: '2026-12-06'
 Sariv al-Ruhana is the Khadi of [[Khadiyat-e Talvareh|Talvareh]]. He holds Zahirah's grain and the farms of [[Vasir]], the breadbasket of [[Qethusiyya]].
 
 ## Trade Domain
-Talvareh's charter covers the preservation and growth glyphs on Vasir's fields and granaries. Its barges fill the floating canal markets.
+Talvareh's charter covers the preservation and growth tilsim on Vasir's fields and granaries. Its barges fill the floating canal markets.
 
 ## Background
 Sariv's grandfather lived through a famine year, when Zahirah rioted and the Khadiyat's granaries burned. The family has never forgotten it. Sariv was raised on one lesson: a fed city doesn't riot.

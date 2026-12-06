@@ -32,7 +32,7 @@ It deals in what comes out of the deep desert: the goods of the [[Rahalan Nomads
 - Possibly live monsters
 
 ## Glyph Authority
-Azdaham holds the charter for **relic enforcement**: it seizes relics on the north road and decides who gets them, which is exactly what the [[The Inscripted Order|Inscripted Order]] wants to watch. Each Khadiyat holds a glyph charter from the [[Majlis of Arcane Sovereignty|Majlis]], audited by [[The Inscripted Order]]. Losing it would ruin the Khadiyat.
+Azdaham holds the charter for **relic enforcement**: it seizes relics on the north road and decides who gets them, which is exactly what the [[The Inscripted Order|Inscripted Order]] wants to watch. Each Khadiyat holds a tilsim charter from the [[Majlis of Arcane Sovereignty|Majlis]], audited by [[The Inscripted Order]]. Losing it would ruin the Khadiyat.
 
 ## Key Figures
 - [[Khadir Zahir]], Khadi of Azdaham

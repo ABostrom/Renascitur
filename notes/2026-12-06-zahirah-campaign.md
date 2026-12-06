@@ -125,3 +125,9 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 - **Open:** Iksandrun's source. The old lore says the southern tip of the Calderian Mountains, but the vault's Calderian Mountains are in Arcturia (Kaldar Range meant?). Is Zahirah's delta part of the Iksandrun, or separate? Razan Tributary and Sul Vahir are still empty.
 - **New:** a `handout` component (templates/Handout.md); handouts live in docs/Story/<Campaign>/Handouts/. First one: The Khadi's Summons. Razan Sharal is the patron (Aaron, 6 Dec), a former reef pilot (personality in his note). **Proposed:** the Coral Gate.
 - **Written (6 Dec, at Aaron's request, new material):** all five Khadis filled out. Politics: Sariv (Talvareh) and Malik (Saramun) loyal to Eltabarr, Tamirah (Nehrun) and Razan (Zinnarat) autonomist, Khadir (Azdaham) the swing vote. Secrets: Tamirah has been redacted and keeps a book of what she's forgotten; Khadir's monopoly secretly protects the Rahalan from outsiders. Genders set: Tamirah female, Sariv/Malik/Khadir/Razan male.
+
+## Thraysian terms (6 December)
+
+- **Settled:** Thraysian naming is Persian-based, blended with Arabic, so it reads as fantasy. No "house" for trading powers.
+- **Settled:** tilsim = the Thraysian word for glyph magic (tilsimar = practitioner); "glyph" stays the scholarly/cosmic word (Aetherglyphs). The roads are the Pardah ("under the pardah", pardah-stones); Glyphroads is now an alias.
+- **Liked, role open:** Sirrat (from sirr, secret).

@@ -2087,14 +2087,6 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Glyphroads",
-"components": [
-"technology"
-],
-"path": "Realms/Renascita/Legendarium/Technology/Glyphroads.md",
-"place": false
-},
-{
 "name": "Gnome",
 "components": [
 "race"
@@ -3740,6 +3732,14 @@ window.VAULT_NOTES = [
 "faction"
 ],
 "path": "Realms/Renascita/Factions/Religions/Devouts of Muradin/The Order of Magnus.md",
+"place": false
+},
+{
+"name": "The Pardah",
+"components": [
+"technology"
+],
+"path": "Realms/Renascita/Legendarium/Technology/The Pardah.md",
 "place": false
 },
 {

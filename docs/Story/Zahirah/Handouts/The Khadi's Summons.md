@@ -15,7 +15,7 @@ reveals:
   - "[[Khadiyat-e Zinnarat]]"
   - "[[Khadiyat-e Azdaham]]"
   - "[[Rahalan Nomads]]"
-  - "[[Glyphroads]]"
+  - "[[The Pardah]]"
   - "[[Umbra]]"
 created: '2026-12-06'
 updated: '2026-12-06'
@@ -35,7 +35,7 @@ updated: '2026-12-06'
 >
 > For as long as anyone remembers, the goods of the Rahalans have reached Zahirah through one door: the Khadiyat-e Azdaham. I have no quarrel with my honoured colleague Khadir Zahir. But I was a reef pilot before I was a Khadi, and a pilot doesn't trust a harbour with one channel. One storm and it closes.
 >
-> So: go north along the glyphroad, past the last waystone. Find the Rahalan where they live, not where they trade, and bring me back an agreement in their own words, under their own seal. No one in Zahirah has ever held one.
+> So: go north under the pardah, past the last waystone. Find the Rahalan where they live, not where they trade, and bring me back an agreement in their own words, under their own seal. No one in Zahirah has ever held one.
 >
 > Half your fee when you sail, if you'll forgive a sailor's word for it, and half when you return. My gratitude after that is worth more than both.
 >
