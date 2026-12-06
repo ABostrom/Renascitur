@@ -10,18 +10,33 @@ Read this before adding or changing a note. Run the checker before every commit.
 ## The golden rule: ask, don't guess
 
 When the text doesn't clearly say something (who leads a faction, which province a city is in,
-whether two similar pages are one thing, which type a borderline note is), ask Aaron. A blank field
+whether two similar pages are one thing, which components a borderline note has), ask Aaron. A blank field
 is fine. A plausible but invented fact is not, because it looks like canon once committed.
 
 Mechanical things need no asking: dates from git, links implied by the folder a note sits in, a
 template's empty headings, the same name spelled two ways.
 
-## Types and where they live
+## Components and where notes live
 
-Every note has `type:` in its frontmatter and starts from `templates/<Type>.md`.
+A note is built from components. `components:` in its frontmatter lists them, and each component
+is a template in `templates/` that brings its own fields. Most notes have one component. A note can
+have several when it is several things at once:
+
+```yaml
+components: [region, feature]   # Aurora Forest: a province that is also a forest
+```
+
+The first component decides which folder the note is filed in. Fields are the union of the
+components' fields. Where two components both use `kind`, give it a list (`kind: [peak, volcano]`).
+To add a component in Obsidian, insert its template into the note: Obsidian merges the properties.
+Afterwards, check that `components:` lists both.
+
+Never make two notes with the same name for one thing that plays two roles. Give the one note both
+components instead.
+
 `Realms/Renascita/` is shortened to `R/` below.
 
-| Type | What it is | Folder |
+| Component | What it is | Folder, when it comes first |
 |---|---|---|
 | continent | a landmass | `R/Geography/<Continent>/<Continent>.md` |
 | region | a province or region of a continent | `R/Geography/<Continent>/Provinces/<Region>.md` (or `Provinces/<Region>/<Region>.md` when it has sites of its own) |
@@ -38,7 +53,7 @@ Every note has `type:` in its frontmatter and starts from `templates/<Type>.md`.
 | culture | a people as a culture | beside the faction it describes |
 | race, language, deity, cosmic-force, era, event, myth, prophecy, chronicle, artifact, item, resource, technology, essay | see the template | `Races/`, `Languages/`, `Cosmology/`, `History/`, `R/Legendarium/` |
 
-A country is its society note: the Firebrand Empire is `type: faction`, `scale: nation`. Land
+A country is its society note: the Firebrand Empire is `components: [faction]`, `scale: nation`. Land
 belongs to it through `controlled_by` on regions and settlements.
 A sovereign state inside another, like Monaco or Andorra, keeps its own `controlled_by` and names the
 state around it in `enclave_of`. Magnus's Rest is the Flamebound's, in Ember Peaks, inside the Empire.
@@ -50,7 +65,7 @@ Islands sit in `R/Geography/Islands/<Island>/` and have no continent.
 Hierarchy is held in frontmatter links. When you set the field on the child, add the child to the
 parent's list in the same change. `scripts/check_vault.py` flags any pair that only goes one way.
 
-| Child field | Parent list |
+| Child component and field | Parent component and list |
 |---|---|
 | settlement `province:` | region `settlements:` |
 | region `continent:` | continent `provinces:` |
@@ -68,7 +83,8 @@ These links are one-way by design, but always set them:
 - **Tradition:** `society:`.
 - **Faction:** `leadership:`, `seats_of_power:`, `allied_factions:`, `rival_factions:`.
 
-The checker also confirms each field points at the right type, for example `province:` must be a region.
+The checker also confirms each field points at the right kind of note: `province:` must point at a note
+with the region component, for example. Connection rules apply to each component a note has.
 
 ## Writing frontmatter
 
@@ -96,7 +112,7 @@ The checker also confirms each field points at the right type, for example `prov
 ## Adding something: the routine
 
 1. Check it doesn't already exist. Search names and aliases.
-2. Copy the template into the right folder and fill only what the text, or Aaron, actually says.
+2. Copy the template for its first component into the right folder, insert any others, and fill only what the text, or Aaron, actually says.
 3. Link it upward (continent, province, inside, affiliation...) and add it to each parent's list.
 4. Link it sideways in the body, where it's mentioned.
 5. Run `python scripts/check_vault.py --only "<its folder>"` and fix what it reports.
@@ -114,7 +130,7 @@ python scripts/check_vault.py --summary    # counts only
 python scripts/check_vault.py --only Geography/Pyrosia
 ```
 
-It reports untyped notes, unknown types, duplicate names, links to the wrong type of note, one-way
-connections and broken links. Most broken body links are lore that hasn't been written yet: those are
+It reports notes without components, unknown components, duplicate names, links to the wrong kind of
+note, one-way connections and broken links. Most broken body links are lore that hasn't been written yet: those are
 a to-do list, not errors to delete. Its rules are the tables at the top of the script: update them
 when a template gains a linking field.

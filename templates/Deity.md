@@ -1,5 +1,5 @@
 ---
-type: deity
+components: [deity]
 status: draft
 tags: []
 aliases: []

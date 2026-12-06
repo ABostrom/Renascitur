@@ -1,5 +1,5 @@
 ---
-type: technology
+components: [technology]
 status: draft
 tags:
   - majlis

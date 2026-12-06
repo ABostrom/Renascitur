@@ -1,5 +1,5 @@
 ---
-type: house
+components: [house]
 status: draft
 tags: []
 aliases:

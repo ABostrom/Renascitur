@@ -1,5 +1,5 @@
 ---
-type: event
+components: [event]
 status: draft
 tags: []
 aliases: []

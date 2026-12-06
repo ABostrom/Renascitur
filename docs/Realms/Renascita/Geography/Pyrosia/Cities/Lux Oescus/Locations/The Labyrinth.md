@@ -1,5 +1,5 @@
 ---
-type: landmark
+components: [landmark]
 status: draft
 tags: [location, headquarters, House Sivis]
 aliases: [The Labyrinth]

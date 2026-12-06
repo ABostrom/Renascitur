@@ -1,5 +1,5 @@
 ---
-type: faction
+components: [faction]
 status: stub
 tags: []
 aliases: []

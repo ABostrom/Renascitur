@@ -1,5 +1,5 @@
 ---
-type: language
+components: [language]
 status: draft
 tags: [language, human, ancient]
 aliases: [Valeshi, Proto-Human Tongue]

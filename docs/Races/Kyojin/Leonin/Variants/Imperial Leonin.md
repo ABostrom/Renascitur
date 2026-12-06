@@ -1,5 +1,5 @@
 ---
-type: race
+components: [race]
 status: draft
 tags: [race, cultural-variant, leonin, imperial]
 aliases: [Imperial Leonin]

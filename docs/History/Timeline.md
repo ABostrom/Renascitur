@@ -1,5 +1,5 @@
 ---
-type: index
+components: [index]
 status: draft
 tags: []
 aliases: []

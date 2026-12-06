@@ -1,5 +1,5 @@
 ---
-type: essay
+components: [essay]
 status: stub
 tags: []
 topic: Solaran technology overview

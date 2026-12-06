@@ -1,5 +1,5 @@
 ---
-type: language
+components: [language]
 status: draft
 tags: [language, solaran, root, ancient]
 aliases: [Elyssan]

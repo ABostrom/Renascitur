@@ -1,5 +1,5 @@
 ---
-type: era
+components: [era]
 status: draft
 tags: []
 aliases: []

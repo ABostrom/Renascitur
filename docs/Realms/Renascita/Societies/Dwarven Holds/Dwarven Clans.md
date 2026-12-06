@@ -1,5 +1,5 @@
 ---
-type: culture
+components: [culture]
 status: draft
 tags: []
 aliases: []

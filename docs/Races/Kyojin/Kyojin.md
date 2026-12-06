@@ -1,5 +1,5 @@
 ---
-type: race
+components: [race]
 status: draft
 tags: [race, elder, primal]
 aliases: [Kyojin]

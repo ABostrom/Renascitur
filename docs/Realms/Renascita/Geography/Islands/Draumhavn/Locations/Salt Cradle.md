@@ -1,5 +1,5 @@
 ---
-type: landmark
+components: [landmark]
 status: draft
 tags: []
 aliases: []

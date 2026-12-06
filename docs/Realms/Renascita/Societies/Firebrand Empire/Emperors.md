@@ -1,5 +1,5 @@
 ---
-type: essay
+components: [essay]
 status: draft
 tags: []
 topic: Firebrand Emperors gallery

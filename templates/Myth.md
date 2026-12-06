@@ -1,5 +1,5 @@
 ---
-type: myth
+components: [myth]
 status: draft
 tags: []
 aliases: []

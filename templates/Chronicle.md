@@ -1,5 +1,5 @@
 ---
-type: chronicle
+components: [chronicle]
 status: draft
 tags: []
 aliases: []

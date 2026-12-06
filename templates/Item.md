@@ -1,5 +1,5 @@
 ---
-type: item
+components: [item]
 status: draft
 tags: []
 aliases: []

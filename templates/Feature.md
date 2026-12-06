@@ -1,5 +1,5 @@
 ---
-type: feature
+components: [feature]
 status: draft
 tags: []
 aliases: []

@@ -1,5 +1,5 @@
 ---
-type: race
+components: [race]
 status: draft
 tags: [race, variant, dwarves, elemental]
 aliases: [Tidebound Dwarves]

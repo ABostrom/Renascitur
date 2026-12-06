@@ -1,5 +1,5 @@
 ---
-type: race
+components: [race]
 status: draft
 tags: [race, cultural-variant, orcs, imperial]
 aliases: [Imperial Orcs]

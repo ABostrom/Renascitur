@@ -1,5 +1,5 @@
 ---
-type: character
+components: [character]
 status: draft
 tags:
   - youngest-elder

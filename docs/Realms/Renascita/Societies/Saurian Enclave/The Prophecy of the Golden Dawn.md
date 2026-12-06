@@ -1,5 +1,5 @@
 ---
-type: prophecy
+components: [prophecy]
 status: draft
 tags: []
 aliases:

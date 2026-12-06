@@ -1,5 +1,5 @@
 ---
-type: essay
+components: [essay]
 status: draft
 tags: []
 topic: Catalog of artifacts held in the Archive of the Ancients

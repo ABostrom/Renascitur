@@ -1,5 +1,5 @@
 ---
-type: organisation
+components: [organisation]
 status: draft
 tags:
   - athenaeum

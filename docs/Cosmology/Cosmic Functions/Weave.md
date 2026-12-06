@@ -1,5 +1,5 @@
 ---
-type: cosmic-force
+components: [cosmic-force]
 status: draft
 tags: []
 aliases:

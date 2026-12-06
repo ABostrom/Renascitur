@@ -1,5 +1,5 @@
 ---
-type: tradition
+components: [tradition]
 status: draft
 tags: []
 aliases: []

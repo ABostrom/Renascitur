@@ -1,5 +1,5 @@
 ---
-type: character
+components: [character]
 status: stub
 tags: []
 aliases:

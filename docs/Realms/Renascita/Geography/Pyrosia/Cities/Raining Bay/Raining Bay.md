@@ -1,5 +1,5 @@
 ---
-type: settlement
+components: [settlement]
 status: draft
 tags: [city, location]
 aliases: [The Raining Bay]

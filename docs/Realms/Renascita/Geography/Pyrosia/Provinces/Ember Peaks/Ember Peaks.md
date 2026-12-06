@@ -1,5 +1,5 @@
 ---
-type: region
+components: [region]
 status: draft
 tags: [province, region]
 aliases: [Ember Peaks]

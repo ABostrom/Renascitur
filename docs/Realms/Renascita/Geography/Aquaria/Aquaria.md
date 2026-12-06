@@ -1,5 +1,5 @@
 ---
-type: continent
+components: [continent]
 status: stub
 tags: []
 aliases: []

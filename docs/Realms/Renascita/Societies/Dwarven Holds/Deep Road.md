@@ -1,5 +1,5 @@
 ---
-type: landmark
+components: [landmark]
 status: stub
 tags: []
 aliases: []

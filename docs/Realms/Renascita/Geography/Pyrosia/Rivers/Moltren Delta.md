@@ -1,5 +1,5 @@
 ---
-type: waterway
+components: [waterway]
 status: draft
 tags: []
 aliases: []

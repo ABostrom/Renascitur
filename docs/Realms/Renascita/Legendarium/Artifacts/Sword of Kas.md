@@ -1,5 +1,5 @@
 ---
-type: artifact
+components: [artifact]
 status: draft
 tags: []
 aliases:

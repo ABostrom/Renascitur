@@ -1,5 +1,5 @@
 ---
-type: race
+components: [race]
 status: draft
 tags: [race, elemental, grundthain, nomadic]
 aliases: [Goliaths]

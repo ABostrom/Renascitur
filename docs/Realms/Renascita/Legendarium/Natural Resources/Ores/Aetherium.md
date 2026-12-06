@@ -1,5 +1,5 @@
 ---
-type: resource
+components: [resource]
 status: draft
 tags: []
 aliases: []

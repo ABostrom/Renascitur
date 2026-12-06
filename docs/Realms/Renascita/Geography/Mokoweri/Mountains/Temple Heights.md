@@ -1,5 +1,5 @@
 ---
-type: range
+components: [range]
 status: draft
 tags: []
 aliases: []
