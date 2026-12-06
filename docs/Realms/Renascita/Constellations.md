@@ -28,6 +28,8 @@ This constellation resembles the tail of a dragon, snaking across the sky. Accor
 
 This constellation depicts a griffin, a mythical creature with the body of a lion and the head of an eagle. The constellation shows the creature's talons gripping a celestial sphere.
 
+**First Age:** The lion of the [[Kyojin]], blessed by [[Sylara]], and the eagle of the [[Solaran|Solarans]], blessed by [[Aelion]], joined in one beast: the blessing of two Elder Races ([[The Elder Races Are Blessed]]).
+
 ## The Serpent's Coil
 
 This constellation resembles a snake coiled around itself. In many cultures, the serpent is a symbol of wisdom and knowledge.
