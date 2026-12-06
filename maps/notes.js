@@ -2079,6 +2079,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Glyphroads",
+"components": [
+"technology"
+],
+"path": "Realms/Renascita/Legendarium/Technology/Glyphroads.md",
+"place": false
+},
+{
 "name": "Golden Age of Harmony",
 "components": [
 "event"
@@ -2475,7 +2483,7 @@ window.VAULT_NOTES = [
 "components": [
 "character"
 ],
-"path": "Realms/Renascita/Societies/Thraysian Magocracy/Characters/Khadir Zahir.md",
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Sultanate of Zahirah/Characters/Khadir Zahir.md",
 "place": false
 },
 {
@@ -2483,7 +2491,7 @@ window.VAULT_NOTES = [
 "components": [
 "organisation"
 ],
-"path": "Realms/Renascita/Societies/Thraysian Magocracy/Orders/Khadiyats/Khadiyat-e Azdaham.md",
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Sultanate of Zahirah/Khadiyats/Khadiyat-e Azdaham.md",
 "place": false
 },
 {
@@ -2491,7 +2499,7 @@ window.VAULT_NOTES = [
 "components": [
 "organisation"
 ],
-"path": "Realms/Renascita/Societies/Thraysian Magocracy/Orders/Khadiyats/Khadiyat-e Nehrun.md",
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Sultanate of Zahirah/Khadiyats/Khadiyat-e Nehrun.md",
 "place": false
 },
 {
@@ -2499,7 +2507,7 @@ window.VAULT_NOTES = [
 "components": [
 "organisation"
 ],
-"path": "Realms/Renascita/Societies/Thraysian Magocracy/Orders/Khadiyats/Khadiyat-e Saramun.md",
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Sultanate of Zahirah/Khadiyats/Khadiyat-e Saramun.md",
 "place": false
 },
 {
@@ -2507,7 +2515,7 @@ window.VAULT_NOTES = [
 "components": [
 "organisation"
 ],
-"path": "Realms/Renascita/Societies/Thraysian Magocracy/Orders/Khadiyats/Khadiyat-e Talvareh.md",
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Sultanate of Zahirah/Khadiyats/Khadiyat-e Talvareh.md",
 "place": false
 },
 {
@@ -2515,7 +2523,7 @@ window.VAULT_NOTES = [
 "components": [
 "organisation"
 ],
-"path": "Realms/Renascita/Societies/Thraysian Magocracy/Orders/Khadiyats/Khadiyat-e Zinnarat.md",
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Sultanate of Zahirah/Khadiyats/Khadiyat-e Zinnarat.md",
 "place": false
 },
 {
@@ -2569,17 +2577,17 @@ window.VAULT_NOTES = [
 {
 "name": "Leonin",
 "components": [
-"race"
+"language"
 ],
-"path": "Races/Kyojin/Leonin/Leonin.md",
+"path": "Languages/Modern/Leonin.md",
 "place": false
 },
 {
 "name": "Leonin",
 "components": [
-"language"
+"race"
 ],
-"path": "Languages/Modern/Leonin.md",
+"path": "Races/Kyojin/Leonin/Leonin.md",
 "place": false
 },
 {
@@ -2747,7 +2755,7 @@ window.VAULT_NOTES = [
 "components": [
 "character"
 ],
-"path": "Realms/Renascita/Societies/Thraysian Magocracy/Characters/Malik al-Bashaad.md",
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Sultanate of Zahirah/Characters/Malik al-Bashaad.md",
 "place": false
 },
 {
@@ -3091,7 +3099,7 @@ window.VAULT_NOTES = [
 "components": [
 "character"
 ],
-"path": "Realms/Renascita/Societies/Thraysian Magocracy/Characters/Razan Sharal.md",
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Sultanate of Zahirah/Characters/Razan Sharal.md",
 "place": false
 },
 {
@@ -3147,7 +3155,7 @@ window.VAULT_NOTES = [
 "components": [
 "character"
 ],
-"path": "Realms/Renascita/Societies/Thraysian Magocracy/Characters/Sariv al-Ruhana.md",
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Sultanate of Zahirah/Characters/Sariv al-Ruhana.md",
 "place": false
 },
 {
@@ -3411,7 +3419,15 @@ window.VAULT_NOTES = [
 "components": [
 "character"
 ],
-"path": "Realms/Renascita/Societies/Thraysian Magocracy/Characters/Sultan Rafiq al-Salhar.md",
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Sultanate of Zahirah/Characters/Sultan Rafiq al-Salhar.md",
+"place": false
+},
+{
+"name": "Sultanate of Zahirah",
+"components": [
+"faction"
+],
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Sultanate of Zahirah/Sultanate of Zahirah.md",
 "place": false
 },
 {
@@ -3467,7 +3483,7 @@ window.VAULT_NOTES = [
 "components": [
 "character"
 ],
-"path": "Realms/Renascita/Societies/Thraysian Magocracy/Characters/Tamirah Qadat.md",
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Sultanate of Zahirah/Characters/Tamirah Qadat.md",
 "place": false
 },
 {
@@ -3540,14 +3556,6 @@ window.VAULT_NOTES = [
 "faction"
 ],
 "path": "Realms/Renascita/Societies/The Blackiron Collective/The Blackiron Collective.md",
-"place": false
-},
-{
-"name": "The Broken Sun",
-"components": [
-"celestial"
-],
-"path": "Realms/Renascita/Sky/Constellations/The Broken Sun.md",
 "place": false
 },
 {
@@ -4071,11 +4079,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Vaelira Lyrandar",
+"name": "Vaelira",
 "components": [
 "character"
 ],
-"path": "Realms/Renascita/Societies/Velkhar Dominion/Characters/Vaelira Lyrandar.md",
+"path": "Realms/Renascita/Societies/Velkhar Dominion/Characters/Vaelira.md",
 "place": false
 },
 {
