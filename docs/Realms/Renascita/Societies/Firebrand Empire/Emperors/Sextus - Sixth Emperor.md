@@ -20,9 +20,11 @@ alignment: ''
 gender: ''
 role:
   - emperor
+titles:
+  - "[[Emperors]]"
 magic: []
 created: '2024-12-29'
-updated: '2026-07-20'
+updated: '2026-12-06'
 ---
 - **Appearance**: Sextus is depicted as a wise and contemplative [[Races/Kyojin/Leonin/Leonin|Leonin]] with a mane of dark gold, streaked with hints of white. His eyes are a thoughtful brown, and he is shown wearing the robes of a scholar, with a simple circlet of gold upon his head.
 - **Quote**: "Knowledge is the shield of the empire; with it, we defend against the darkness of ignorance."

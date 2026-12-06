@@ -18,6 +18,7 @@ importance: ""            # minor | notable | major
 alignment: ""
 gender: ""
 role: []
+titles: []           # titles held, e.g. Forgeborn Prime
 magic: []
 created: <% tp.date.now("YYYY-MM-DD") %>
 updated: <% tp.date.now("YYYY-MM-DD") %>

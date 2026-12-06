@@ -38,6 +38,10 @@ FIELD_TARGETS = {
     "allied_factions": {"faction", "organisation", "house"},
     "rival_factions": {"faction", "organisation", "house"},
     "race": {"race"},
+    "titles": {"title"},
+    "holders": {"character"},
+    "current_holder": {"character"},
+    "held_within": {"faction", "race", "organisation", "house"},
     "part_of": {"cosmic-force"},
     "members": {"cosmic-force"},
     "realm": {"realm"},
@@ -59,6 +63,7 @@ TWO_WAY = [
     ("feature", "continent", "continent", "features"),
     ("feature", "province", "region", "features"),
     ("cosmic-force", "part_of", "cosmic-force", "members"),
+    ("character", "titles", "title", "holders"),
 ]
 
 LINK = re.compile(r"!?\[\[([^\[\]|#^]*)(?:[#^][^\[\]|]*)?(?:\|[^\[\]]*)?\]\]")

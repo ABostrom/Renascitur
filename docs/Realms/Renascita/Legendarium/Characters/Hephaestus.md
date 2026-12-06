@@ -12,12 +12,14 @@ continent: ''
 era: ''
 era_of_birth: ''
 era_of_death: ''
-living_status: ''
+living_status: deceased
 nature: ''
 importance: ''
 alignment: ''
 gender: ''
 role: []
+titles:
+  - "[[Forgeborn Prime]]"
 magic: []
 created: '2023-06-18'
 updated: '2026-12-06'

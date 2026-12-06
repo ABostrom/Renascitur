@@ -20,9 +20,11 @@ alignment: ''
 gender: ''
 role:
   - emperor
+titles:
+  - "[[Emperors]]"
 magic: []
 created: '2024-12-29'
-updated: '2026-07-20'
+updated: '2026-12-06'
 ---
 - **Appearance**: Duo is portrayed as a powerful [[Races/Kyojin/Leonin/Leonin|Leonin]] warrior with a mane of deep crimson, symbolizing his fierce spirit and passion for expanding the empire. His eyes are a fiery orange, and his armor is decorated with motifs of flames and swords, representing his conquests.
 - **Quote**: "An empire is not built on peace alone; it must be forged in the fires of battle."

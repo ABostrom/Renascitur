@@ -20,9 +20,11 @@ alignment: ''
 gender: ''
 role:
   - emperor
+titles:
+  - "[[Emperors]]"
 magic: []
 created: '2024-12-29'
-updated: '2026-07-20'
+updated: '2026-12-06'
 ---
 - **Appearance**: Quintavius is portrayed as a vibrant and charismatic [[Races/Kyojin/Leonin/Leonin|Leonin]] with a mane of golden-brown that shines with vitality. His eyes are a warm green, and he is depicted wearing elegant robes and a crown adorned with precious gems, symbolizing his love for culture and the arts.
 - **Quote**: "An empire's heart beats in the rhythm of its culture and the voices of its people."

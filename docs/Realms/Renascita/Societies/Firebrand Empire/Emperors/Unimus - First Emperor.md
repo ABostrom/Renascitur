@@ -20,9 +20,11 @@ alignment: ''
 gender: ''
 role:
   - emperor
+titles:
+  - "[[Emperors]]"
 magic: []
 created: '2024-12-29'
-updated: '2026-07-20'
+updated: '2026-12-06'
 ---
 - **Appearance**: [[Unimus]] is depicted as a towering [[Races/Kyojin/Leonin/Leonin|Leonin]], his mane a brilliant gold that seems to shimmer with an inner light. His piercing amber eyes reflect both wisdom and the fierce determination that led him to ascend to godhood. He wears ornate armor adorned with celestial symbols, a cloak of lion's fur draped over his broad shoulders.
 - **Quote**: "In the darkness of the [[Night War]], I found the light within myself and led my people to a new dawn."
