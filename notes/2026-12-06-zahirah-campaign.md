@@ -167,3 +167,4 @@ Aaron's recap from old chats, separating established from undesigned.
 - **Open:** is soul-casting how magic works outside Thraysia, and how is that hidden?
 - **Settled (Aaron, 6 Dec):** three sources of casting: Soul, Weave, Nature, plus a fourth forbidden/hidden/unknown kind from Corruption/Ishna. Nafsar is closer to Solaran casting (from the Soul), not ordinary D&D mages. This corrects the earlier "nafsar = ordinary D&D mages".
 - **Open (asked 6 Dec):** does "bareheaded" cover all qalam-less casters or only the nafsar? Where does tilsim sit? Proposed to Aaron: glyph forms from the Weave (via arcanometry, copied from the Aetherglyphs), power from Corruption (aberration blood), so every tilsimar secretly draws on the fourth source.
+- **Settled (Aaron, 6 Dec):** arcanometry is the perfect combination of Weave and Soul.
