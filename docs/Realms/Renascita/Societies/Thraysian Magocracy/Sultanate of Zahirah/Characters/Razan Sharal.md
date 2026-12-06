@@ -40,7 +40,7 @@ Razan inherited Zinnarat, but his father would not hand it over to a son who had
 - **Dry and impatient with ceremony.** He gives the Sultan and his fellow Khadis every courtesy they're owed, delivered a little too fast.
 - **A taker of calculated risks.** He thinks in odds and tides, and trusts people with nothing to lose more than people with a great deal to protect.
 - **Writes his own letters.** Nehrun's scribes copy everything, and copies travel. His hand is a sailor's: plain, firm, and blunt.
-- **Publicly loyal, privately counting.** He never says a word against Eltabarr, and he knows to the coin what its guidance costs his house.
+- **Publicly loyal, privately counting.** He never says a word against Eltabarr, and he knows to the coin what its guidance costs Zinnarat.
 
 ## Port Authority
 

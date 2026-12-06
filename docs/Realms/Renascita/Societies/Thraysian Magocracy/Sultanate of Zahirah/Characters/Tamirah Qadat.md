@@ -35,7 +35,7 @@ updated: '2026-12-06'
 Tamirah Qadat is the Khadi of [[Khadiyat-e Nehrun|Nehrun]], mistress of Zahirah's paper, ink and scribes. Every contract, licence and ledger in the city is written on her paper, and most are copied by her scribes. She knows more of Zahirah's business than anyone, the Sultan included.
 
 ## Trade Domain
-Nehrun's glyph-ink charter makes her the most closely watched Khadi in the city. Every licensed glyph is written in her ink, so the [[The Inscripted Order|Inscripted Order]] audits her house more often than any other.
+Nehrun's glyph-ink charter makes her the most closely watched Khadi in the city. Every licensed glyph is written in her ink, so the [[The Inscripted Order|Inscripted Order]] audits Nehrun more often than any other.
 
 ## Political Position
 Outwardly the most correct of the Khadis: punctual with her tithes and spotless at inspection. Privately she wants Zahirah free of Eltabarr more than any of them, and she plays the longest game. She never acts herself. She lets things be known to the right people at the right time.
