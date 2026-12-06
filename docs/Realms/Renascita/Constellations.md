@@ -10,6 +10,8 @@ updated: '2026-12-06'
 
 This constellation resembles a sword held by a warrior. According to legend, the sword belonged to the hero [[Ardanus]], who used it to defeat a powerful dragon.
 
+**First Age:** [[Ardanus]], a [[Solaran]] champion, fought [[Ishna]]'s corruption. With this sword he slew a dragon, an aberration born in [[The Fall of the Endless Sun]].
+
 ## The Phoenix's Nest
 
 This constellation depicts the mythical bird, the phoenix, in a nest of flames. In many cultures, the phoenix is associated with rebirth and renewal.
