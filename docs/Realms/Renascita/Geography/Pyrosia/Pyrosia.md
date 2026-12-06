@@ -20,7 +20,6 @@ inhabited_by:
   - "[[Imperial Human]]"
 provinces:
   - "[[Ashen Plains]]"
-  - "[[Ashgatar]]"
   - "[[Ember Peaks]]"
   - "[[Flame Coast]]"
   - "[[Frontier's Edge]]"
@@ -32,6 +31,7 @@ cities:
   - "[[Raining Bay]]"
   - "[[Lion's Rest]]"
   - "[[Magnus's Rest]]"
+  - "[[Ashgatar]]"
 mountains:
   - "[[Mount Earthspur]]"
   - "[[Ashen Range]]"
@@ -42,7 +42,7 @@ rivers:
   - "[[Glowtongue Stream]]"
   - "[[Moltren Delta]]"
 created: '2023-06-18'
-updated: '2026-07-20'
+updated: '2026-12-06'
 ---
 
 

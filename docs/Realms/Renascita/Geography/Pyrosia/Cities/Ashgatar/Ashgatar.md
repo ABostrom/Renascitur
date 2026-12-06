@@ -1,14 +1,23 @@
 ---
-type: region
+type: settlement
 status: draft
 tags: [city, location]
 aliases: [Ashgatar]
 continent: "[[Pyrosia]]"
+province: "[[Frontier's Edge]]"
+size: ''
 climate: ''
-terrain: []
-dominant_culture: ''
+terrain: ''
 controlled_by: ''
-settlements: []
+society: ''
+leadership:
+  - "[[Gherra Tharashk]]"
+houses: []
+populated_by: []
+defenses: ''
+economy: ''
+population: ''
+founded_era: ''
 created: '2025-04-25'
 updated: '2026-12-06'
 ---
