@@ -73,7 +73,7 @@ Read or paraphrase through Bahram, so the players learn the rules in-world:
 - **Inside the ward: no fire, no noise, no blood.** The things of the night pass by if they don't notice you. Loud noise, open flame, bloodshed or panic can thin the ward.
 - Bahram will not say why old caravaners forget things. *"The road takes a little. Everyone pays."*
 
-**The journey:** four days from Zahirah to the last stone. The first two are on the edge of Vasir's farms, the last two are scrub and stone with the dunes of [[Al-Ramal]] rising ahead.
+**The journey:** four days from Zahirah to the last stone. The road runs north up the [[Muzahir]]: the first two days are on the edge of [[Vasir]]'s farms, the last two are scrub and stone towards the volcanic peaks, with the dunes of [[Al-Ramal]] rising ahead. To reach the dunes the caravan must cross the [[Talinur]] by ferry. (The other way in is over the mountains: quicker, unwarded and volcanic. The Rahalan use it; caravans don't.)
 
 ### 5. Night one: the test (25 min)
 The first stone, at the edge of the farmland. After midnight, something passes down the road: an aberration, close enough to hear it breathing. Run a **group Stealth check** (or Wisdom, to stay calm). On a failure, someone's noise or panic thins the ward and it turns towards them. Let it come right to the edge of the circle before it decides they aren't interesting.
@@ -149,7 +149,9 @@ Roll or choose one beat by day and one by night:
 ### 9. The last stone (20 min)
 
 ![[last-stone-outcast.webp]]
-Dusk on the fourth day. The last pardah-stone stands at the edge of the dunes, older and more worn than the others. Beyond it there is nothing marked: no road, no wards, only the [[Al-Ramal|Dead Sands]].
+**The ferry.** Late on the fourth day the road reaches the [[Talinur]]. A rope ferry crosses it: a flat barge hauled along a cable between two stone landings, worked by a ferryman who takes the toll in water, coin or news. The pardah runs to the south landing and starts again on the north bank, but **the ward ends at the water's edge**. For the few minutes of the crossing, everyone is unwarded. Make them feel it: the ferryman hauls faster, nobody speaks, and something moves in the dusk on the far shore. Only then does it turn out to be the last stone's light.
+
+Dusk on the fourth day, on the north bank. The last pardah-stone stands at the edge of the dunes, older and more worn than the others. Beyond it there is nothing marked: no road, no wards, only the [[Al-Ramal|Dead Sands]].
 
 Someone is already inside the ward: **the outcast**, a young Rahalan, alone, with a small fire they put out the moment they see the party. They have been waiting. They saw the Zinnarat seal on the road two days ago, and they know what it means: someone in Zahirah wants to go around Azdaham.
 
