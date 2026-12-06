@@ -83,6 +83,8 @@ At dawn, a few hundred yards past the ward, they find an Azdaham caravan that di
 Bahram won't touch the jars and won't say why. Whatever the party does with them (leave them, take them, break one open), someone in Zahirah will want to know.
 
 ### 7. Day two: the dusk run (30 min, a fight)
+
+![[nakhun-dusk-run.webp]]
 Something slows them on day two: the drifted stone (below), a broken axle, or the time they spent at the wreck. The sun is going down and the next pardah-stone is still half a mile off. Bahram stops talking and starts walking fast.
 
 They're caught on the open road by a pack: **three Nakhuns** at first, and a **Gurzan** that arrives at the start of round 3. **The goal is the ward, not the kill.** Anyone who reaches the circle and goes quiet drops out of the pack's senses, and once the whole party is inside, the survivors circle once and leave. That gives the players a choice: run for the stone, or stand and fight in the open as it gets dark.
@@ -142,6 +144,8 @@ Roll or choose one beat by day and one by night:
 **The drifted stone (beat 3) is worth forcing,** either here or as the cause of the dusk run. It shows the pardah is failing and needs upkeep, and nobody in the party knows how to fix it. Only the licensed do.
 
 ### 9. The last stone (20 min)
+
+![[last-stone-outcast.webp]]
 Dusk on the fourth day. The last pardah-stone stands at the edge of the dunes, older and more worn than the others. Beyond it there is nothing marked: no road, no wards, only the [[Al-Ramal|Dead Sands]].
 
 Someone is already inside the ward: **the outcast**, a young Rahalan, alone, with a small fire they put out the moment they see the party. They have been waiting. They saw the Zinnarat seal on the road two days ago, and they know what it means: someone in Zahirah wants to go around Azdaham.
@@ -151,6 +155,8 @@ End the session on the outcast's offer, or their first question:
 > *"You want to find my people. I can take you to them. But they won't speak to you, and they won't speak to me. Not unless we bring them something no one has ever brought them."*
 
 ## The Night-One Aberration: the Shabgard
+
+![[shabgard-ward.webp]]
 *Shabgard* means "night-walker". Caravaners don't say it inside the ward. Built for a party of **four level 1** characters: a Deadly encounter if they fight it, and survivable if they hide.
 
 > **Shabgard**
