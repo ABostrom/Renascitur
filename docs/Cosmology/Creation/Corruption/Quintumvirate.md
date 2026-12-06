@@ -1,6 +1,21 @@
 ---
+components: [faction]
+status: draft
+tags: []
 aliases:
   - God Hand
+scale: order
+continent: ''
+realm: ''
+era_founded: ''
+era_dissolved: ''
+alignment: ''
+leadership: []
+seats_of_power: []
+allied_factions: []
+rival_factions: []
+created: '2025-02-01'
+updated: '2026-12-06'
 ---
 The god hand is a quintumvirate of aberration sovereigns who act as executors of the [[Ishna|Ishna's]] will.
 After [[Tau, Sin Manifest]] was slain by [[Unimus]]

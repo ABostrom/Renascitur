@@ -1,6 +1,28 @@
 ---
+components: [character]
+status: draft
+tags: []
 aliases:
   - Lord Syuul
+race: ''
+culture: ''
+affiliation:
+  - "[[Quintumvirate]]"
+house: ''
+location: ''
+continent: ''
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: ''
+nature: aberrant
+importance: ''
+alignment: ''
+gender: ''
+role: []
+magic: []
+created: '2024-12-29'
+updated: '2026-12-06'
 ---
 ## Syuul, The Devourer
 ## The First [[Ilithid]]
