@@ -1,5 +1,16 @@
-
-
+---
+components: [scene]
+status: draft
+tags: []
+aliases: []
+campaign: ''
+location: "[[Thelassia]]"
+npcs: []
+factions:
+  - "[[The Blackiron Collective]]"
+created: '2024-12-29'
+updated: '2026-12-06'
+---
 1. **Capture and Enslavement**:
     
     - Upon entering [[Thelassia]], the players are captured by the city’s guards, accused of trespassing or being spies from the surface.

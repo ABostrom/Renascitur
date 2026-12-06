@@ -53,4 +53,7 @@ The [[Kaldar Range]] and [[Ravenspine Cliffs]] shape the continent’s arid inte
 
 The [[Psychic Schism|Schism]] fell far more lightly on Qethusiyya than on the [[Firebrand Empire]]. The reason lies deep beneath the sands of [[Al-Ramal]], where the ruins of the [[Solaran]] civilisation are most concentrated. Qethusiyya did not escape unscathed, but its people were never driven behind walls the way the Empire's were, and the Empire survives as an authoritarian state confined within them.
 
+> [!warning] Behind the screen
+> There is a second reason, and the Magocracy will never admit it. Centuries of tilsim have soaked the land in aberration blood, and its people are changing very slightly, enough that the aberrants notice them less. Qethusiyya is safer because it is corrupted. See [[Glyph Magic]].
+
 The societies of Qethusiyya are young by comparison with its ruins. They formed in the Schism's aftermath, as power was concentrated in the hands of those able to hold it.

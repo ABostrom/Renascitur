@@ -21,7 +21,7 @@ updated: '2026-12-06'
 ## Overview
 The Khadiyat-e Saramun is the commercial fiefdom of stone, glass and ore in [[Zahirah]], ruled by its Khadi, [[Malik al-Bashaad]]. It controls the extraction and distribution of the materials used in building and industry.
 
-Those materials matter for magic as much as for masonry: the towers, glyph installations and vaults of [[Eltabarr]] all need specialised stone, glass and minerals in great quantity. The [[Kaldar Range]] is central to its trade.
+Those materials matter for magic as much as for masonry: the towers, tilsim installations and vaults of [[Eltabarr]] all need specialised stone, glass and minerals in great quantity. The [[Kaldar Range]] is central to its trade.
 
 ## Trade Domain
 - Stone and sand
@@ -30,7 +30,7 @@ Those materials matter for magic as much as for masonry: the towers, glyph insta
 - Magical minerals
 
 ## Glyph Authority
-Saramun holds the charter for carving waystones, so it builds and re-carves the [[Glyphroads]] with [[Khadiyat-e Nehrun|Nehrun]]. It also holds the city's soulglass licence. Each Khadiyat holds a glyph charter from the [[Majlis of Arcane Sovereignty|Majlis]], audited by [[The Inscripted Order]]. Losing it would ruin the house.
+Saramun holds the charter for carving waystones, so it builds and re-carves the [[The Pardah|Pardah]] with [[Khadiyat-e Nehrun|Nehrun]]. It also holds the city's soulglass licence. Each Khadiyat holds a tilsim charter from the [[Majlis of Arcane Sovereignty|Majlis]], audited by [[The Inscripted Order]]. Losing it would ruin the Khadiyat.
 
 ## Key Figures
 - [[Malik al-Bashaad]], Khadi of Saramun

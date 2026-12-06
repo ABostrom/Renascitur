@@ -32,7 +32,7 @@ It deals in what comes out of the deep desert: the goods of the [[Rahalan Nomads
 - Possibly live monsters
 
 ## Glyph Authority
-Azdaham holds the charter for **relic enforcement**: it seizes relics on the north road and decides who gets them, which is exactly what the [[The Inscripted Order|Inscripted Order]] wants to watch. Each Khadiyat holds a glyph charter from the [[Majlis of Arcane Sovereignty|Majlis]], audited by [[The Inscripted Order]]. Losing it would ruin the house.
+Azdaham holds the charter for **relic enforcement**: it seizes relics on the north road and decides who gets them, which is exactly what the [[The Inscripted Order|Inscripted Order]] wants to watch. Each Khadiyat holds a tilsim charter from the [[Majlis of Arcane Sovereignty|Majlis]], audited by [[The Inscripted Order]]. Losing it would ruin the Khadiyat.
 
 ## Key Figures
 - [[Khadir Zahir]], Khadi of Azdaham
@@ -42,3 +42,9 @@ Azdaham is at odds with the [[Athenaeum of Arcane Arts and Sciences]], and with 
 
 ## Cultural Notes
 "The Vulture's Weight" is a working nickname, a description of the Khadiyat's trade rather than its official name.
+
+## Behind the Screen
+
+Azdaham is the raw-material end of the Majlis's power. Among the monster parts it brings out of the desert is aberration blood, which goes to the [[Khadiyat-e Nehrun]] to become tilsim-ink (see [[Glyph Magic]]). Azdaham isn't the odd one out among the Khadiyats: it is the supply line.
+
+That is why Eltabarr cares about [[Razan Sharal]]'s route. A second door into the desert is a second source of blood, and a second source of blood is a way for someone outside the Majlis's control to make ink.

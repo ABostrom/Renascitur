@@ -11,11 +11,11 @@ updated: '2026-12-06'
 ---
 # The Inscripted Order
 
-The Inscripted Order is the glyph inspectorate of the [[Majlis of Arcane Sovereignty|Majlis]]. Its members carry their warrant inked into their own skin.
+The Inscripted Order is the tilsim inspectorate of the [[Majlis of Arcane Sovereignty|Majlis]]. Its members carry their warrant inked into their own skin.
 
 ## Purpose
 
-The Order enforces the [[Magisterial Glyph Codes]]. In [[Zahirah]] it is the everyday face of the city's vassalage: it audits the Khadiyats' glyph charters, inspects caravans and cargoes, and suspends licences. Neither the Sultan nor the Khadis have any power over it.
+The Order enforces the [[Magisterial Glyph Codes]]. In [[Zahirah]] it is the everyday face of the city's vassalage: it audits the Khadiyats' tilsim charters, inspects caravans and cargoes, and suspends licences. Neither the Sultan nor the Khadis have any power over it.
 
 ## Structure
 
