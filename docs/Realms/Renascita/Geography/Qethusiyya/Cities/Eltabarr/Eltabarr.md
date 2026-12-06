@@ -17,6 +17,12 @@ founded_era: ''
 created: '2023-06-18'
 updated: '2026-12-06'
 ---
+# Eltabarr
+
+Eltabarr is the great magical capital of [[Thraysia]]: a vast, ancient city and the political, cultural and intellectual heart of the [[Thraysian Magocracy]]. It is a city built around the practice of magic, where [[Glyph Magic|tilsim]] is not merely an academic discipline but a foundation of government, commerce and everyday life.
+
+It is home to the country's greatest concentration of magical knowledge and authority. The city is ruled by the [[Majlis of Arcane Sovereignty]], whose three Grand Sorcerers represent the dominant peoples of the Magocracy.
+
 In the heart of Thraysia lies Eltabarr, a city where the sands of time and the gears of progress turn in unison, weaving a tapestry of culture and innovation unrivaled in the known world. Governed by the esteemed Majlis of Arcane Sovereignty, this magocracy stands as a testament to the power of unity and the pursuit of knowledge.
 
 ![[18b61091-6670-4168-8cf4-aaba54060847.webp]]
