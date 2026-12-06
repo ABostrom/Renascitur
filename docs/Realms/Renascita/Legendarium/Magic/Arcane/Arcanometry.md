@@ -1,10 +1,17 @@
 ---
-aliases:
-  - arcanometric
+components: [technology]
+status: draft
 tags:
   - magic
   - arcane
   - arcanometry
+aliases:
+  - arcanometric
+era_of_invention: ''
+invented_by: "[[Vecna]]"
+discipline: magic
+created: '2025-05-17'
+updated: '2026-12-06'
 magic: arcane
 ---
 ## Description
