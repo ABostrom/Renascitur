@@ -4,7 +4,7 @@ status: draft
 tags: []
 aliases: []
 continent: "[[Qethusiyya]]"
-province: ''
+province: "[[Al-Ramal]]"
 size: ''
 climate: ''
 terrain: []

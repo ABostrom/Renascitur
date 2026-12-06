@@ -20,7 +20,7 @@ minZoom: -2
 maxZoom: 3
 defaultZoom: -1
 draw: false
-marker: default, 43.40, 109.52, [[Al-Ramal]]
+marker: default, 43.58, 108.94, [[Al-Ramal]]
 marker: default, 16.38, 106.76, [[Eltabarr]]
 marker: default, 17.13, 111.31, [[Iksandrun]]
 marker: default, 28.09, 109.78, [[Kaldar Range]]
@@ -32,6 +32,7 @@ marker: default, 29.72, 95.19, [[Shazir Coast]]
 marker: default, 17.46, 108.08, [[Sul Vahir]]
 marker: default, 34.46, 98.44, [[Talinur]]
 marker: default, 13.07, 108.26, [[Tang-e Iksandrun]]
+marker: default, 49.22, 90.49, [[Thelassia]]
 marker: default, 14.81, 100.00, [[Thraysia]]
 marker: default, 24.70, 104.76, [[Vasir]]
 marker: default, 26.10, 94.93, [[Zahirah]]
