@@ -15,7 +15,7 @@ The Redactors are the Magocracy's magical secret police. Anyone who learns about
 
 ## Purpose
 
-Tilsim is not for the unlicensed, and the [[Glyph Magic|sirrat]], the knowledge of how tilsim works, is for almost no one. When the [[The Inscripted Order|Inscripted Order]] finds someone who has learned sirrat, the Order takes the tilsim and the Redactors take the memory. People in Zahirah do not say the word "redacted" aloud.
+The way tilsim is performed, the [[Glyph Magic|sirrat]], must remain secret. When the [[The Inscripted Order|Inscripted Order]] finds someone who has learned sirrat, the Order takes the tilsim and the Redactors take the memory. People in Zahirah do not say the word "redacted" aloud.
 
 ## Structure
 
