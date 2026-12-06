@@ -13,6 +13,7 @@ dominant_culture: ''
 controlled_by: ''
 settlements:
   - "[[Thelassia]]"
+  - "[[Sang-e Akhar]]"
 created: '2025-05-17'
 updated: '2026-12-06'
 ---

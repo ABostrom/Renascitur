@@ -23,7 +23,7 @@ The Talinur runs east to west along the southern edge of the arid north, dividin
 An important waterway through otherwise inhospitable desert. The Talinur is associated with the older, more mysterious parts of the continent.
 
 ## Crossings
-The [[The Pardah|pardah]] road north from [[Zahirah]] crosses the Talinur by a rope ferry: a flat barge hauled along a cable between two stone landings. The ward ends at the water's edge and starts again on the north bank, where the last pardah-stone stands at the edge of the Dead Sands. For the few minutes of the crossing, travellers are unwarded.
+The [[The Pardah|pardah]] road north from [[Zahirah]] crosses the Talinur by a rope ferry at [[Gozar-e Talinur]]: a flat barge hauled along a cable between two stone landings. The ward ends at the water's edge and starts again on the north bank, where the last pardah-stone stands in the village of [[Sang-e Akhar]] at the edge of the Dead Sands. For the few minutes of the crossing, travellers are unwarded.
 
 ## Behind the Screen
 - **Possibilities, not established:** earlier descriptions had the river used by smugglers, ritual dredgers and barges carrying relics.

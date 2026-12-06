@@ -1,0 +1,40 @@
+---
+components: [settlement]
+status: draft
+tags:
+  - qethusiyya
+  - proposed
+aliases: []
+continent: "[[Qethusiyya]]"
+province: "[[Vasir]]"
+size: village
+climate: dry river valley
+terrain: the last farmland below the peaks
+controlled_by: "[[Khadiyat-e Talvareh]]"
+enclave_of: ''
+society: "[[Thraysian Magocracy]]"
+leadership: []
+overseer: ''
+houses: []
+populated_by: []
+defenses: a pardah-stone ward
+economy: Hard wheat, goats; water and fodder sold to caravans
+population: ''
+founded_era: ''
+created: '2026-12-06'
+updated: '2026-12-06'
+---
+# Sangabad
+
+## Overview
+*"Stone town".* The last farming village on the north road, two days from [[Zahirah]], where the fields of [[Vasir]] run out against the foothills below the volcanic peaks and the source of the [[Muzahir]]. North of here the road turns west, into scrub.
+
+## Inhabitants
+Hill farmers who know exactly how far the wards reach and never set foot beyond them after dark.
+
+## Notable Locations
+
+## History
+
+## Behind the Screen
+- Proposed (6 Dec 2026), created at Aaron's request for villages along the routes of Vasir and northern Shazir.

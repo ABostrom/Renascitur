@@ -82,6 +82,22 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Bandar-e Marjan",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Cities/Bandar-e Marjan.md",
+"place": true
+},
+{
+"name": "Bandar-e Sul",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Cities/Bandar-e Sul.md",
+"place": true
+},
+{
 "name": "Bronzegate",
 "components": [
 "settlement"
@@ -185,6 +201,14 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Arcturia/Cities/Uftine/Locations/Crystalward Gate.md",
+"place": true
+},
+{
+"name": "Dahaneh",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Cities/Dahaneh.md",
 "place": true
 },
 {
@@ -348,6 +372,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Gandomzar",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Cities/Gandomzar.md",
+"place": true
+},
+{
 "name": "Gatherhold",
 "components": [
 "landmark"
@@ -369,6 +401,22 @@ window.VAULT_NOTES = [
 "waterway"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Rivers/Glowtongue Stream.md",
+"place": true
+},
+{
+"name": "Golrud",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Cities/Golrud.md",
+"place": true
+},
+{
+"name": "Gozar-e Talinur",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Cities/Gozar-e Talinur.md",
 "place": true
 },
 {
@@ -473,6 +521,14 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Cities/Lux Oescus/Locations/Korunda Gate.md",
+"place": true
+},
+{
+"name": "Kuhpayeh",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Cities/Kuhpayeh.md",
 "place": true
 },
 {
@@ -746,6 +802,22 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Islands/Draumhavn/Locations/Salt Cradle.md",
+"place": true
+},
+{
+"name": "Sang-e Akhar",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Cities/Sang-e Akhar.md",
+"place": true
+},
+{
+"name": "Sangabad",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Cities/Sangabad.md",
 "place": true
 },
 {

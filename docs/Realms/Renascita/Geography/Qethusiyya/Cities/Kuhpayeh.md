@@ -1,0 +1,40 @@
+---
+components: [settlement]
+status: draft
+tags:
+  - qethusiyya
+  - proposed
+aliases: []
+continent: "[[Qethusiyya]]"
+province: "[[Shazir Coast]]"
+size: hamlet
+climate: arid foothills
+terrain: scrub and stone under the volcanic peaks
+controlled_by: ''
+enclave_of: ''
+society: "[[Thraysian Magocracy]]"
+leadership: []
+overseer: ''
+houses: []
+populated_by: []
+defenses: a pardah-stone ward
+economy: Goat-herding; guides for hire
+population: ''
+founded_era: ''
+created: '2026-12-06'
+updated: '2026-12-06'
+---
+# Kuhpayeh
+
+## Overview
+*"Foothill".* A herders' hamlet in the foothills of northern [[Shazir Coast|Shazir]], on the north road a day short of the [[Talinur]]. Its pardah-stone stands a little apart from the houses, and the herders bring their flocks inside its ward each evening.
+
+## Inhabitants
+Goat-herders, few and hard, who sell milk and directions and ask no questions.
+
+## Notable Locations
+
+## History
+
+## Behind the Screen
+- Proposed (6 Dec 2026), created at Aaron's request for villages along the routes of Vasir and northern Shazir.
