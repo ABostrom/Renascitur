@@ -32,9 +32,9 @@ The Sultanate of Zahirah is the government of [[Zahirah]], a vassal state of the
 
 Zahirah is not ruled by a mage. Three kinds of authority share the city, and none of them fully trusts the others:
 
-- **The Sultan** governs. He runs the city's administration and its politics, and holds real political and economic authority.
-- **The Khadiyats** hold the wealth. They are five commercial fiefdoms, each ruled by its Khadi, and each controls a domain of the economy that whole regions depend on: [[Khadiyat-e Nehrun]] (writing), [[Khadiyat-e Talvareh]] (food), [[Khadiyat-e Saramun]] (stone, glass and ore), [[Khadiyat-e Zinnarat]] (the port and foreign trade) and [[Khadiyat-e Azdaham]] (desert trade).
-- **The [[Majlis of Arcane Sovereignty|Majlis]]** in [[Eltabarr]] holds the magic. A pact binds each Sultan to Eltabarr: the Sultan governs, and the Majlis keeps control of what matters to it. The Sultan is kept ignorant of the true nature of magic.
+- **The Sultan** governs. He is no mage. He gives the arrangement its legitimacy and holds the secular authority: the city's administration, its politics, and real economic power.
+- **The Khadiyats** hold the wealth. They are five commercial fiefdoms, each ruled by its Khadi. They are hereditary domains, sanctioned by the pact between the Sultan and the Majlis, and each controls a domain of the economy that whole regions depend on: [[Khadiyat-e Nehrun]] (writing), [[Khadiyat-e Talvareh]] (food), [[Khadiyat-e Saramun]] (stone, glass and ore), [[Khadiyat-e Zinnarat]] (the port and foreign trade) and [[Khadiyat-e Azdaham]] (desert trade).
+- **The [[Majlis of Arcane Sovereignty|Majlis]]** in [[Eltabarr]] holds the magic. A pact binds each Sultan to Eltabarr: the Sultan governs, and the Majlis keeps control of what matters to it. The Sultan is deliberately kept ignorant of the true workings of magic. The exact terms of the pact, and how much he really knows, are not settled.
 
 ## Notable Figures
 
