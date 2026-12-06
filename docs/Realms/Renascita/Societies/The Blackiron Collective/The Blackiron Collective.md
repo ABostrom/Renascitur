@@ -3,7 +3,7 @@ components: [faction]
 status: draft
 tags: []
 aliases: []
-scale: ''
+scale: order
 continent: ''
 realm: "[[Renascita]]"
 era_founded: ''
