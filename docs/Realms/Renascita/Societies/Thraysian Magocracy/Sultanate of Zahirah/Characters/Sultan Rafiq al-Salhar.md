@@ -11,7 +11,7 @@ aliases:
 race: ''
 culture: ''
 affiliation:
-  - "[[Thraysian Magocracy]]"
+  - "[[Sultanate of Zahirah]]"
 house: ''
 location: "[[Zahirah]]"
 continent: "[[Qethusiyya]]"
@@ -27,7 +27,7 @@ role:
   - Sultan of Zahirah
 magic: []
 created: '2025-05-17'
-updated: '2026-07-20'
+updated: '2026-12-06'
 ---
 # Sultan Rafiq al-Salhar
 

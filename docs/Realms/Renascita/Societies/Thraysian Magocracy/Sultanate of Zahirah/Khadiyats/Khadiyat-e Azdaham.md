@@ -1,0 +1,40 @@
+---
+components: [organisation]
+status: draft
+tags:
+  - zahirah
+  - khadiyat
+  - monsters
+  - relics
+  - rahalan
+aliases:
+  - Khadiyat-e Azdaham
+parent_faction: "[[Sultanate of Zahirah]]"
+realm: "[[Renascita]]"
+era_founded: ''
+created: '2025-05-17'
+updated: '2026-12-06'
+---
+# Khadiyat-e Azdaham
+
+## Overview
+The Khadiyat-e Azdaham is the commercial fiefdom of desert trade in [[Zahirah]], ruled by its Khadi, [[Khadir Zahir]]. It is the most unusual and the most controversial of the five.
+
+It deals in what comes out of the deep desert: the goods of the [[Rahalan Nomads|Rahalan]], who know the desert's creatures better than anyone and make their weapons and armour from the monsters they hunt, and the relics and salvage dug from the sands.
+
+## Trade Domain
+- Monster hides, bones, teeth and claws
+- Venoms and toxins
+- Weapons and armour made from monster parts
+- Exotic desert minerals
+- Salvaged relics
+- Possibly live monsters
+
+## Glyph Authority
+
+## Key Figures
+
+## Political Relationships
+Azdaham is at odds with the [[Athenaeum of Arcane Arts and Sciences]], and with [[Arthur Denison]] and the [[Eclipsed Civilisations Initiative]] in particular. Azdaham wants to sell what comes out of the desert; Denison wants to study it. Some finds are sold before the Athenaeum learns they exist, and others are deliberately kept from its researchers.
+
+## Cultural Notes

@@ -89,3 +89,11 @@ Zahirah (vassalage, province), Vasir, Qethusiyya (the Schism), Al-Ramal (Solara)
 
 Zahirah's districts (proposed: one quarter per Khadiyat, the Grand Bazaar at the centre, the underground
 market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the patron.
+
+## Zahirah's government and glyph law (6 December, later)
+
+- **Settled:** the government faction is the [[Sultanate of Zahirah]]: the Sultan rules, the five Khadiyats (commercial fiefdoms, each ruled by its Khadi) hold the wealth, and the Majlis holds the magic through a pact that keeps each Sultan ignorant of magic's true nature. Khadiyats and the Sultan and Khadis moved under it.
+- **Settled:** Khadiyat domains from the older Zahirah lore: Nehrun writing, Talvareh food, Saramun stone/glass/ore, Zinnarat port and foreign trade (Draumhavn, Mokoweri, the Shazir reef, magical quarantine), Azdaham desert trade (Rahalan goods, monster parts, relics; feud with Denison and the Athenaeum).
+- **Settled:** all Rahalan trade has so far gone through Azdaham at the desert's edge; the patron's route is the first direct one into Rahalan land, cutting Azdaham out.
+- **Settled:** glyph charters per Khadiyat ("Glyph Authority"); the Inscripted Order is the Majlis's glyph inspectorate, warrant inked on skin; the Redactors are magical secret police who erase the memories of anyone who learns glyph magic.
+- **Open:** how much the Sultan knows; the Four Acts; each Khadiyat's Glyph Authority text; Khadi politics (loyalist/autonomist split still proposed).
