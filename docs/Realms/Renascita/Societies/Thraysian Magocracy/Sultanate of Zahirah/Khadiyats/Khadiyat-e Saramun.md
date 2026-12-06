@@ -29,6 +29,7 @@ Those materials matter for magic as much as for masonry: the towers, glyph insta
 - Magical minerals
 
 ## Glyph Authority
+Saramun holds the charter for carving waystones, so it builds and re-carves the [[Glyphroads]] with [[Khadiyat-e Nehrun|Nehrun]]. It also holds the city's soulglass licence. Each Khadiyat holds a glyph charter from the [[Majlis of Arcane Sovereignty|Majlis]], audited by [[The Inscripted Order]]. Losing it would ruin the house.
 
 ## Key Figures
 

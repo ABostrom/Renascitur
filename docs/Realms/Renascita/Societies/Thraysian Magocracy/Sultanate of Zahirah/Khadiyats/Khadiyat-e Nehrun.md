@@ -29,6 +29,7 @@ Writing underpins both commerce and magic in the Magocracy, and glyph magic depe
 - Enchanted writing materials
 
 ## Glyph Authority
+Nehrun holds the charter for glyph-ink: every licensed glyph in Zahirah is written in Nehrun ink, and every contract and licence passes through its scribes. With [[Khadiyat-e Saramun|Saramun]], it keeps the [[Glyphroads]] inked. Each Khadiyat holds a glyph charter from the [[Majlis of Arcane Sovereignty|Majlis]], audited by [[The Inscripted Order]]. Losing it would ruin the house.
 
 ## Key Figures
 
