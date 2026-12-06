@@ -15,11 +15,12 @@ This constellation resembles a sword held by a warrior. According to legend, the
 
 **First Age:** [[Ardanus]], a [[Solaran]] champion, fought [[Ishna]]'s corruption. With this sword he slew a dragon, an aberration born in [[The Fall of the Endless Sun]].
 
-## The Phoenix's Nest
+## The Broken Sun
 
-This constellation depicts the mythical bird, the phoenix, in a nest of flames. In many cultures, the phoenix is associated with rebirth and renewal.
+A broken, burning celestial body far away. People call it the Broken Sun, but they don't know what it is.
 
-**First Age:** The [[Endless Sun]], the artificial star the [[Solaran|Solarans]] built to renew the failing cosmic order ([[The Endless Sun Is Constructed]]). The nest of flames is its burning core.
+> [!note] Behind the screen
+> The Broken Sun is the remnant of the [[Endless Sun]], broken and corrupted, still hanging in the sky ([[The Endless Sun Is Constructed]], [[The Fall of the Endless Sun]]).
 
 ## The Dragon's Tail
 
