@@ -23,7 +23,7 @@ updated: '2026-12-06'
 
 # Natsugen
 
-**Natsugen** is the primal tongue of the [[Kyojin]], marked by breathy intonations and spiritual resonance. It is the linguistic root of [[Orcish]], [[Leonin]], and [[Mokoweran]].
+**Natsugen** is the primal tongue of the [[Kyojin]], marked by breathy intonations and spiritual resonance. It is the linguistic root of [[Orcish]], [[Vahlun]], and [[Mokoweran]].
 
 ---
 

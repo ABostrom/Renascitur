@@ -8,7 +8,7 @@ origin-plane: "[[Renascita]]"
 aat-race-tier: variant
 spoken-language:
 - "[[Imperial Common]]"
-- "[[Languages/Modern/Leonin|Leonin]]"
+- "[[Vahlun]]"
 related-cultures: []
 created: '2025-05-24'
 updated: '2026-12-06'

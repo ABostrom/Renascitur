@@ -4,19 +4,20 @@ status: draft
 tags: [race, elemental, mortal-descendant]
 aliases: [Elasi]
 lineage: Mortal Race
-origin-plane: [[Elemental Plane]]
+origin-plane: "[[Elementis]]"
 aat-race-tier: mortal-descendant
-spoken-language: [[Elemental Tongue]]
+spoken-language:
+  - "[[Elemental Tongue]]"
 related-cultures: []
 created: '2025-05-24'
 updated: '2026-12-06'
-written-language: [[Elemental Script]]
+written-language: ''
 ---
 
 # Elasi
 
 **Summary:**  
-The Elasi are descendants of humans who migrated and adapted to the [[Elemental Plane]]. They are attuned to elemental forces and have developed unique elemental cultures.
+The Elasi are descendants of humans who migrated and adapted to the [[Elementis|Elemental Plane]]. They are attuned to elemental forces and have developed unique elemental cultures.
 
 ---
 

@@ -12,7 +12,7 @@ lineage: "[[Races/Kyojin/Leonin/Leonin|Leonin]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: distinct
 spoken-language:
-- "[[Languages/Modern/Leonin|Leonin]]"
+- "[[Vahlun]]"
 related-cultures: []
 created: '2025-05-24'
 updated: '2026-12-06'
@@ -54,7 +54,7 @@ The Leonin are a noble and proud race descended from the [[Kyojin]], known for t
 
 ## Notes
 
-- Speak [[Leonin]], a tactical derivative of [[Natsugen]].  
+- Speak [[Vahlun]], a tactical derivative of [[Natsugen]].  
 - Hold high positions in the [[Firebrand Empire]].
 
 ---

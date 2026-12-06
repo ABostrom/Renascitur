@@ -1823,6 +1823,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Elemental Tongue",
+"components": [
+"language"
+],
+"path": "Languages/Modern/Elemental Tongue.md",
+"place": false
+},
+{
 "name": "Elementis Aqua Ab Solara",
 "components": [
 "artifact"
@@ -2580,14 +2588,6 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Legendarium/Characters/Larendrammagar.md",
-"place": false
-},
-{
-"name": "Leonin",
-"components": [
-"language"
-],
-"path": "Languages/Modern/Leonin.md",
 "place": false
 },
 {
@@ -4124,6 +4124,14 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Societies/The Blackiron Collective/Characters/Vaelis Strondheim.md",
+"place": false
+},
+{
+"name": "Vahlun",
+"components": [
+"language"
+],
+"path": "Languages/Modern/Vahlun.md",
 "place": false
 },
 {
