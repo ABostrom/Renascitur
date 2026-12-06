@@ -55,7 +55,7 @@ This constellation depicts a bow and arrow held by a hunter. The constellation i
 
 This constellation is a perfect circle of stars: harmony that held.
 
-**First Age:** The song of the [[Golden Age of Harmony]], when the [[Elder Races]] flourished under the Primal Forces in peace, creation and discovery.
+**First Age:** The [[Golden Age of Harmony]], when the [[Elder Races]] flourished under the Primal Forces in peace, creation and discovery.
 
 ## The Celestial Crown
 
