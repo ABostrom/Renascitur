@@ -1,14 +1,17 @@
 ---
-components: [region]
+components: [region, range]
 status: draft
 tags: []
-aliases: []
+aliases:
+  - Obsidian Spine
 continent: "[[Mokoweri]]"
 climate: ''
 terrain: []
 dominant_culture: ''
 controlled_by: ''
 settlements: []
+kind: range
+inhabited_by: []
 created: '2025-05-18'
 updated: '2026-12-06'
 ---
