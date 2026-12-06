@@ -27,7 +27,7 @@ updated: '2026-12-06'
 # Kuhpayeh
 
 ## Overview
-*"Foothill".* A herders' hamlet in the foothills of northern [[Shazir Coast|Shazir]], on the north road a day short of the [[Talinur]]. Its pardah-stone stands a little apart from the houses, and the herders bring their flocks inside its ward each evening.
+*"Foothill".* A herders' hamlet in the foothills of northern [[Shazir Coast|Shazir]], a day short of the [[Talinur]], where the river road from [[Golrud]] and [[Sangabad]] meets the direct road from [[Zahirah]]. The direct road is quicker but dry, so caravans with animals keep to the river. Its pardah-stone stands a little apart from the houses, and the herders bring their flocks inside its ward each evening.
 
 ## Inhabitants
 Goat-herders, few and hard, who sell milk and directions and ask no questions.

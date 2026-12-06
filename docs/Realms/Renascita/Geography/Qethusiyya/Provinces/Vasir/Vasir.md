@@ -10,8 +10,6 @@ dominant_culture: ''
 controlled_by: ''
 settlements:
   - "[[Zahirah]]"
-  - "[[Golrud]]"
-  - "[[Sangabad]]"
   - "[[Gandomzar]]"
   - "[[Bandar-e Sul]]"
 created: '2025-05-17'

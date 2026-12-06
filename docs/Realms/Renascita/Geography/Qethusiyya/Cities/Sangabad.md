@@ -6,7 +6,7 @@ tags:
   - proposed
 aliases: []
 continent: "[[Qethusiyya]]"
-province: "[[Vasir]]"
+province: "[[Shazir Coast]]"
 size: village
 climate: dry river valley
 terrain: the last farmland below the peaks
@@ -27,7 +27,7 @@ updated: '2026-12-06'
 # Sangabad
 
 ## Overview
-*"Stone town".* The last farming village on the north road, two days from [[Zahirah]], where the fields of [[Vasir]] run out against the foothills below the volcanic peaks and the source of the [[Muzahir]]. North of here the road turns west, into scrub.
+*"Stone town".* The last farming village on the river road, on the west bank of the [[Muzahir]], two days from [[Zahirah]], where the river fields run out against the foothills below the volcanic peaks and the source of the [[Muzahir]]. North of here the road turns west, into scrub.
 
 ## Inhabitants
 Hill farmers who know exactly how far the wards reach and never set foot beyond them after dark.

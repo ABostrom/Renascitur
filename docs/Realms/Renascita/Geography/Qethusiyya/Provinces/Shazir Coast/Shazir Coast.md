@@ -9,6 +9,8 @@ terrain: []
 dominant_culture: ''
 controlled_by: ''
 settlements:
+  - "[[Golrud]]"
+  - "[[Sangabad]]"
   - "[[Kuhpayeh]]"
   - "[[Gozar-e Talinur]]"
   - "[[Dahaneh]]"

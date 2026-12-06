@@ -6,7 +6,7 @@ tags:
   - proposed
 aliases: []
 continent: "[[Qethusiyya]]"
-province: "[[Vasir]]"
+province: "[[Shazir Coast]]"
 size: village
 climate: temperate river valley
 terrain: farmland on the Muzahir
@@ -27,7 +27,7 @@ updated: '2026-12-06'
 # Golrud
 
 ## Overview
-*"Flower river".* A market village on the east bank of the [[Muzahir]], a day's ride north of [[Zahirah]] on the [[The Pardah|pardah]] north road. Its pardah-stone is the first one caravans reach outside the city, and the place where most of them spend their first night.
+*"Flower river".* A market village on the west bank of the [[Muzahir]], a day's ride up the river from [[Zahirah]] on the [[The Pardah|pardah]] river road. Its pardah-stone is the first one caravans reach outside the city, and the place where most of them spend their first night.
 
 ## Inhabitants
 Farmers and boatmen, most of them working land leased from the [[Khadiyat-e Talvareh]]. They are used to caravans and charge them for everything.
