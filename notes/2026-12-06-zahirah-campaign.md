@@ -144,4 +144,5 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 - **Settled (Aaron, 6 Dec):** Hephaestus was created because arcanometric beings lacked the soul magic Vecna required.
 - **Proposed:** the Eimlaq burns souls as fuel but cannot hold one (nothing is left of them), unlike the Forgeborn, which keep theirs safe from Ishna. That failure is what sent Vecna to Hephaestus.
 - **Settled (Aaron, 6 Dec):** the Eimlaq behaves almost like a sphinx.
-- **Proposed:** its test is questions and riddles from the Last War and its purpose; answering well wins the bearing, failing feeds it; feeding it the dig's dead is the darker way to pay.
+- **Settled (Aaron, 6 Dec):** its test is questions and riddles from the Last War and its purpose; answering well wins the bearing, failing feeds it; feeding it the dig's dead is the darker way to pay.
+- **Settled (Aaron, 6 Dec):** the campaign has a real doom component: fail the Eimlaq's test and someone is consumed. The clues to its riddles lie nearby with the other dead it consumed.
