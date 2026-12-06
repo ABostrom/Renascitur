@@ -58,6 +58,7 @@ components instead.
 | tradition | a craft, rite or custom | `R/Societies/<Faction>/Traditions/` |
 | handout | something the players are given in play: a letter, notice, map or contract (`campaign`, `from`, `reveals`) | `Story/<Campaign>/Handouts/` |
 | session | a plan for one session of a campaign, and notes after play (`campaign`, `session`, `played_on`) | `Story/<Campaign>/Sessions/` |
+| scene | a standalone piece of play a session can use: an arrival, encounter or trial (`location`, `npcs`, `factions`) | `Story/<Campaign or setting>/` |
 | culture | a people as a culture | beside the faction it describes |
 | race, language, deity, cosmic-force, era, event, myth, prophecy, chronicle, artifact, item, resource, technology, essay | see the template | `Races/`, `Languages/`, `Cosmology/`, `History/`, `R/Legendarium/` |
 
