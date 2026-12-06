@@ -18,3 +18,7 @@ Al-Ramal is a vast, arid wasteland to the north of [[Qethusiyya]]. Once the hear
 
 Beneath its sands lies [[Solara]], buried and forgotten. The deep desert is bound to the [[Endless Sun]], which [[Ishna]] corrupted at the end of [[The First Age|the First Age]].
 
+
+## Borders
+
+The [[River Talinur]] divides the Dead Sands from the [[Shazir Coast]].

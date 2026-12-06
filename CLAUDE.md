@@ -56,6 +56,7 @@ components instead.
 | celestial | a sun, black sun, moon, star, constellation or remnant in the sky (`kind`, `remembers`) | `R/Sky/` (constellations in `R/Sky/Constellations/`) |
 | title | a title that passes between holders: Forgeborn Prime, Emperor (`holders` in order) | beside what it belongs to |
 | tradition | a craft, rite or custom | `R/Societies/<Faction>/Traditions/` |
+| handout | something the players are given in play: a letter, notice, map or contract (`campaign`, `from`, `reveals`) | `Story/<Campaign>/Handouts/` |
 | culture | a people as a culture | beside the faction it describes |
 | race, language, deity, cosmic-force, era, event, myth, prophecy, chronicle, artifact, item, resource, technology, essay | see the template | `Races/`, `Languages/`, `Cosmology/`, `History/`, `R/Legendarium/` |
 

@@ -3695,6 +3695,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "The Khadi's Summons",
+"components": [
+"handout"
+],
+"path": "Story/Zahirah/Handouts/The Khadi's Summons.md",
+"place": false
+},
+{
 "name": "The Kyojin Schism",
 "components": [
 "event"

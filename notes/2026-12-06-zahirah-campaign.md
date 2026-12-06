@@ -118,3 +118,9 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 - **Open:** who claims Khalgar; origin of the mists; Vaelira and Vecna's relationship; vampire houses and hierarchy; Thraysian exile mages (proposed).
 - **Not canon (old assistant proposals):** Vaelira can't leave Calvereth, permanently veiled, a Crimson Court, mists destroy corruption.
 - **Note:** the Velkhar overview (older vault text) calls Vaelira "veiled" and says the mists and Glyph Magic shield from corruption, which the old chat lists as not established.
+
+## Geography and handouts (6 December)
+
+- **Written up:** Muzahir (N–S, Vasir/Shazir boundary, mouth at Zahirah), Talinur (E–W, Dead Sands/Shazir), Delta Iksandrun (where Vasir, Thraysia and Khalgar meet), the Shazir reef basics, borders on each province.
+- **Open:** Iksandrun's source. The old lore says the southern tip of the Calderian Mountains, but the vault's Calderian Mountains are in Arcturia (Kaldar Range meant?). Is Zahirah's delta part of the Iksandrun, or separate? Razan Tributary and Sul Vahir are still empty.
+- **New:** a `handout` component (templates/Handout.md); handouts live in docs/Story/<Campaign>/Handouts/. First one: The Khadi's Summons. **Proposed:** Razan Sharal as patron; the Coral Gate.
