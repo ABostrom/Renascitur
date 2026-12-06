@@ -169,3 +169,4 @@ Aaron's recap from old chats, separating established from undesigned.
 - **Open (asked 6 Dec):** does "bareheaded" cover all qalam-less casters or only the nafsar? Where does tilsim sit? Proposed to Aaron: glyph forms from the Weave (via arcanometry, copied from the Aetherglyphs), power from Corruption (aberration blood), so every tilsimar secretly draws on the fourth source.
 - **Settled (Aaron, 6 Dec):** arcanometry is the perfect combination of Weave and Soul.
 - **Settled (Aaron, 6 Dec):** "the bareheaded" = only the nafsar. Nafsar magic is super rare in the world; banned in the Firebrand Empire; the dwarves don't practise it.
+- **Settled (Aaron, 6 Dec):** the dwarves practise rune magic, which is close to Nature magic. (Read "super rare" as nafsar soul-magic only, not all magic; confirming.)

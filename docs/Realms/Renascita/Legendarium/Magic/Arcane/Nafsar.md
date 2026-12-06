@@ -47,6 +47,6 @@ Sirrat undermines the Majlis's monopoly. The nafsar undermine the whole intellec
 - **Proposed:** this is what tilsim lost. [[Arcanometry]] drew on soul resonance; soul-casting is that same power without [[Vecna]]'s forms and without the blood.
 - **Settled (6 Dec):** ordinary mages are allowed in Thraysia, but every spell must be cast with a qalam and ink: extra Somatic and Material components for the [[The Zahirah Campaign|Zahirah campaign]]. See [[Magic in Thraysia]]. A PC who casts without a qalam is casting as a nafsar.
 - **Settled (Aaron, 6 Dec): the sources of casting.** Magic is cast from three sources: the **Soul**, the [[Weave]] and **Nature**. There is also a fourth, forbidden, hidden or unknown kind, drawn from Corruption and [[Ishna]]. The nafsar cast from the Soul, as Solarans do.
-- **Settled (Aaron, 6 Dec):** "the bareheaded" means only the nafsar, not every caster without a qalam. Nafsar magic is super rare in the world. It is banned in the [[Firebrand Empire]], and the dwarves don't practise it.
+- **Settled (Aaron, 6 Dec):** "the bareheaded" means only the nafsar, not every caster without a qalam. Nafsar magic is super rare in the world. It is banned in the [[Firebrand Empire]], and the dwarves don't practise it: they practise [[Rune Magic|rune magic]], which is close to Nature magic.
 - **Open:** where tilsim sits among the sources.
 - **Open:** whether soul-casting is how magic simply works outside Thraysia, and if so how the Magocracy keeps its people from knowing.
