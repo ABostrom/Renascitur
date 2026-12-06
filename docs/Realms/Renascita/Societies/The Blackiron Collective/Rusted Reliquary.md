@@ -1,3 +1,16 @@
+---
+components: [landmark]
+status: draft
+tags: []
+aliases: []
+continent: ''
+province: ''
+inside: ''
+nature: ''
+controlled_by: "[[The Blackiron Collective]]"
+created: '2024-12-29'
+updated: '2026-12-06'
+---
 
 
 The obsidian tablet, standing nearly ten feet tall and polished to a mirror-like finish, is an artifact of immense historical and cultural significance to the [[Ferrun]] of Thelassia. Its surface is inscribed with glowing [[Solaran]] runes and intricate carvings, illuminated faintly by the energy that flows through the relic. The tablet tells a fragmented story of the [[Solaran|Solarans]]’ rise and fall, their descent into the world beneath, and the emergence of the Metal Elves.

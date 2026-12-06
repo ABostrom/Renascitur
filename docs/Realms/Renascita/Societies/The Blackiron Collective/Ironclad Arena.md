@@ -1,3 +1,16 @@
+---
+components: [landmark]
+status: draft
+tags: []
+aliases: []
+continent: ''
+province: ''
+inside: ''
+nature: ''
+controlled_by: "[[The Blackiron Collective]]"
+created: '2024-12-29'
+updated: '2026-12-06'
+---
 #### **Purpose and Function**
 
 1. **Entertainment**: The pit hosts regular matches to entertain the populace, showcasing the skill and resourcefulness of its combatants.
