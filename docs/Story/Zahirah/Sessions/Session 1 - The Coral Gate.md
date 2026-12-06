@@ -8,6 +8,7 @@ campaign: Zahirah
 session: 1
 played_on: '2026-12-06'
 handouts:
+  - "[[Magic in Thraysia]]"
   - "[[The Khadi's Summons]]"
 npcs:
   - "[[Razan Sharal]]"
@@ -24,6 +25,8 @@ Introduce [[Zahirah]] and its politics through the party's eyes, put the commiss
 The players should leave knowing: who Razan is and what he wants; that the Khadiyats compete and Azdaham won't like this; that the [[The Inscripted Order|Inscripted Order]] is everywhere; and that the road is only safe inside the wards. They should **not** learn the great secret (see [[Glyph Magic]]).
 
 **Umbra:** the session starts with [[Umbra]] waning. By the time they leave the city it is beginning to wax, and each night on the road is a little worse than the last.
+
+**Before play:** give casters [[Magic in Thraysia]] at character creation. Every spell needs a qalam and ink this campaign, so check each caster has them.
 
 **Running time:** about 3½ to 4 hours. The city is roughly the first half and the road the second. If time is short, cut Scene 3 down to one beat, drop Day three, and keep the dusk run: it's the session's one real fight.
 

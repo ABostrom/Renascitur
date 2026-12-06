@@ -43,6 +43,10 @@ The outcast's way home is to do something no Rahalan has done: find a clue to So
 ### Act 3: the deal
 The outcast brings the clue to the matriarchs and wins back their place, and the Rahalan grant the trade agreement. The small win: the outcast goes home, and the Rahalan hold the first real knowledge of Solara in ages. The cost: the route now exists, and the Athenaeum, Azdaham and the Majlis all have a door.
 
+## Player Handouts
+- [[Magic in Thraysia]]: casting rules for this campaign, given at character creation.
+- [[The Khadi's Summons]]: Razan's letter, which opens session 1.
+
 ## Story Beats
 A five-session shape (eight at most). The party starts at **level 1** and finishes at **level 3**, levelling at story milestones rather than every session: **level 2** on reaching the [[Eimlaq]] (end of session 2) and **level 3** once the deal is struck (end of session 4), so Black Noon is played at level 3. If the campaign stretches past five sessions, keep the same two milestones; there's room up to eight. Each session ends on a turn. Umbra's cycle runs underneath: the party leaves Zahirah as [[Umbra]] begins to wax, and the deep desert is reached as it nears full.
 
