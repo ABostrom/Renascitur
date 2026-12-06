@@ -25,25 +25,25 @@ updated: '2026-12-06'
 *Sealed in sea-green wax, pressed with the coral sigil of the Khadiyat-e Zinnarat, on heavy Nehrun paper.*
 
 > [!quote] For the players
-> To the bearers of this letter, greetings and good fortune.
+> To whoever holds this letter,
 >
-> I am Razan Sharal, Khadi of Zinnarat, keeper of the quays and the sea gate of Zahirah, by right of my house and by the grace of the Sultan Rafiq al-Salhar, may his reign be long.
+> I am Razan Sharal, Khadi of Zinnarat. I keep the quays and the sea gate of Zahirah, by right of my house and the grace of the Sultan, may his reign be long. I write this in my own hand. Scribes copy, and copies travel.
 >
-> You will know Zahirah by reputation, if not yet by its streets. Everything the river brings and everything the sea delivers passes through our city. Talvareh feeds it, Nehrun writes it down, Saramun builds it, and my own house sees that the world beyond our harbour keeps sailing in. We are prosperous, and we are watched. Eltabarr is generous with its guidance, and its inspectors are thorough. I trust you will be discreet, as I am.
+> You will know Zahirah by reputation. We are prosperous, and we are watched. Eltabarr is generous with its guidance, and its inspectors are thorough. I trust you will be as discreet as I am.
 >
-> I write because I have need of people who are not of Zahirah. They should owe nothing to any house, and they should be able to walk where caravans will not.
+> I need people who are not of this city, who owe no house anything, and who can walk where caravans won't.
 >
-> For longer than anyone remembers, the goods of the Rahalan, the desert people who sail living ships across the dunes, have reached this city through a single door: the Khadiyat-e Azdaham, at the desert's edge. I do not quarrel with my honoured colleague Khadir Zahir. I only believe that a city as great as Zahirah deserves more than one door.
+> For as long as anyone remembers, the goods of the Rahalan, the desert people who sail living ships across the dunes, have reached Zahirah through one door: the Khadiyat-e Azdaham. I have no quarrel with my honoured colleague Khadir Zahir. But I was a reef pilot before I was a Khadi, and a pilot doesn't trust a harbour with one channel. One storm and it closes.
 >
-> I offer you this commission. Travel north along the glyphroad, past the last waystone. Find the Rahalan where they live, not where they trade. Bring back what no one in Zahirah has ever held: an agreement made directly with them, in their own words, under their own seal.
+> So: go north along the glyphroad, past the last waystone. Find the Rahalan where they live, not where they trade, and bring me back an agreement in their own words, under their own seal. No one in Zahirah has ever held one.
 >
-> The pay will be worthy of the road: half when you set out, half when you return, and the gratitude of my house after that, which is worth more than either.
+> Half your fee when you sail, if you'll forgive a sailor's word for it, and half when you return. My gratitude after that is worth more than both.
 >
-> Present this letter at the Coral Gate before Umbra next wanes. Come by daylight. Tell no one at the Azdaham gate where you are going.
+> Come to the Coral Gate by daylight, before Umbra next wanes. Say nothing at the Azdaham gate about where you're bound.
 >
 > *Razan Sharal*
 > *Khadi of Zinnarat*
 
 ## Behind the Screen
 
-The letter is guarded because anyone in Zahirah assumes the [[The Inscripted Order|Inscripted Order]] reads the post. Razan Sharal as the patron is a proposal, not yet settled. The Coral Gate is named here for the first time.
+The letter is guarded because anyone in Zahirah assumes the [[The Inscripted Order|Inscripted Order]] reads the post. Razan writes his own letters because Nehrun's scribes copy everything (see [[Razan Sharal]]). The Coral Gate is named here for the first time.

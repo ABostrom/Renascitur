@@ -123,4 +123,4 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 
 - **Written up:** Muzahir (N–S, Vasir/Shazir boundary, mouth at Zahirah), Talinur (E–W, Dead Sands/Shazir), Delta Iksandrun (where Vasir, Thraysia and Khalgar meet), the Shazir reef basics, borders on each province.
 - **Open:** Iksandrun's source. The old lore says the southern tip of the Calderian Mountains, but the vault's Calderian Mountains are in Arcturia (Kaldar Range meant?). Is Zahirah's delta part of the Iksandrun, or separate? Razan Tributary and Sul Vahir are still empty.
-- **New:** a `handout` component (templates/Handout.md); handouts live in docs/Story/<Campaign>/Handouts/. First one: The Khadi's Summons. **Proposed:** Razan Sharal as patron; the Coral Gate.
+- **New:** a `handout` component (templates/Handout.md); handouts live in docs/Story/<Campaign>/Handouts/. First one: The Khadi's Summons. Razan Sharal is the patron (Aaron, 6 Dec), a former reef pilot (personality in his note). **Proposed:** the Coral Gate.
