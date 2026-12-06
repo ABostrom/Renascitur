@@ -162,6 +162,10 @@ python scripts/check_vault.py --summary    # counts only
 python scripts/check_vault.py --only Geography/Pyrosia
 ```
 
+On GitHub, `.github/workflows/vault-check.yml` runs `check_vault.py --github` on every push to
+`master` and every pull request. Errors fail the check and are marked on the file; body links to
+unwritten notes are only warnings. Keep the vault green before pushing.
+
 It reports notes without components, unknown components, duplicate names, links to the wrong kind of
 note, one-way connections and broken links. Most broken body links are lore that hasn't been written yet: those are
 a to-do list, not errors to delete. Its rules are the tables at the top of the script: update them
