@@ -31,6 +31,8 @@ updated: '2026-12-06'
 ---
 # Razan Sharal
 
+![[razan-sharal.webp]]
+
 ## Role
 Razan Sharal is the Khadi of Zinnarat, keeper of Zahirah's quays and sea gate, and the patron of the Zahirah campaign (see [[The Khadi's Summons]]).
 
