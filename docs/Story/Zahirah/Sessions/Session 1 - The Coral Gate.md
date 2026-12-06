@@ -100,8 +100,38 @@ End the session on the outcast's offer, or their first question:
 
 > *"You want to find my people. I can take you to them. But they won't speak to you, and they won't speak to me. Not unless we bring them something no one has ever brought them."*
 
-## Scaling
-- **The night-one aberration** should be a creature the party can't comfortably beat: roughly a Deadly encounter for their level. The point is to hide, not fight.
-- **If they fight anyway,** the ward thins and a second one arrives from the dark.
+## The Night-One Aberration: the Shabgard
+*Shabgard* means "night-walker". Caravaners don't say it inside the ward. Built for a party of **four level 1** characters: a Deadly encounter if they fight it, and survivable if they hide.
+
+> **Shabgard**
+> *Medium aberration, unaligned*
+>
+> **AC** 13 (ridged hide) · **HP** 45 (6d8 + 18) · **Speed** 40 ft.
+>
+> | STR | DEX | CON | INT | WIS | CHA |
+> |---|---|---|---|---|---|
+> | 16 (+3) | 14 (+2) | 16 (+3) | 3 (−4) | 14 (+2) | 5 (−3) |
+>
+> **Skills** Perception +4 · **Senses** blindsight 60 ft. (blind beyond this radius), passive Perception 14 · **Challenge** 2 (450 XP)
+>
+> ***Eyeless.*** The Shabgard hunts by sound, heat and the smell of blood.
+>
+> ***Under the Pardah.*** It can't perceive creatures inside an intact pardah ward unless one of them makes a loud noise, lights a flame, bleeds, or fails a Panic save. Then it hears them as if the ward weren't there, until the next dawn.
+>
+> ***Breath at the Edge (Panic).*** When the Shabgard first comes within 30 feet of the ward, each creature inside who can hear it must succeed on a DC 11 Wisdom save or panic: it gasps, moves or cries out, and the group Stealth check is made at disadvantage.
+>
+> ***Blood Frenzy.*** It has advantage on attack rolls against any creature that doesn't have all its hit points.
+>
+> **Actions**
+>
+> ***Multiattack.*** One bite and one claw.
+>
+> ***Bite.*** *Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (1d10 + 3) piercing damage.
+>
+> ***Claw.*** *Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) slashing damage.
+
+**Running it.** It doesn't charge. It comes to the edge of the circle and stands there breathing, head turning. Give the players time to be afraid. If nobody fails, it loses interest after a minute and walks on into the dark. If they fight, the first blood spilled inside the ward lets a second Shabgard hear them. Hint at that, and let them choose whether to stay or run.
+
+**For three players,** halve its hit points. **For five or more,** keep it as written, and the second one is a real threat.
 
 ## Notes After Play
