@@ -1,11 +1,13 @@
 ---
-aliases:
-  - Mokoweri
+type: race
+status: draft
 tags:
   - race
   - cultural-variant
   - solarans
   - nature
+aliases:
+  - Mokoweri
 lineage: "[[Solaran]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: variant
@@ -13,6 +15,9 @@ spoken-language:
   - "[[Mokoweran]]"
   - "[[Imperial Common]]"
   - "[[Thraysian Common]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Mokuun

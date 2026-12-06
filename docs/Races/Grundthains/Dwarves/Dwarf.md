@@ -1,10 +1,15 @@
 ---
-aliases: [Dwarves]
+type: race
+status: draft
 tags: [race, elemental, grundthain, crafts]
+aliases: [Dwarves]
 lineage: "[[Dwarf|Dwarves]]"
 origin-plane: "[[Thargrun]]"
 aat-race-tier: distinct
 spoken-language: "[[Dwarven]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Dwarves

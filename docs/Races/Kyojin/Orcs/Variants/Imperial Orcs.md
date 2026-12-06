@@ -1,12 +1,17 @@
 ---
-aliases: [Imperial Orcs]
+type: race
+status: draft
 tags: [race, cultural-variant, orcs, imperial]
+aliases: [Imperial Orcs]
 lineage: "[[Orc]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: variant
-spoken-language: 
+spoken-language:
 - "[[Imperial Common]]"
 - "[[Orcish]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Imperial [[Orc|Orcs]]

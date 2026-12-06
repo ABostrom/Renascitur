@@ -1,15 +1,21 @@
 ---
-aliases:
-  - Orcish
-  - Spiritual Natsugen
+type: language
+status: draft
 tags:
   - language
   - orcish
   - derived
+aliases:
+  - Orcish
+  - Spiritual Natsugen
 language-family: "[[Natsugen]]"
 language-tier: derived
 spoken-by:
   - "[[Orc]]"
+script: ''
+still_spoken: ''
+created: '2023-06-18'
+updated: '2026-12-06'
 ---
 
 # Orcish

@@ -1,6 +1,13 @@
 ---
+type: cosmic-force
+status: draft
+tags: []
 aliases:
   - The Weave
+opposed_by: ''
+related_forces: []
+created: '2023-06-18'
+updated: '2026-12-06'
 ---
 
 **Nature**: The foundational structure of reality—like the fabric of spacetime  

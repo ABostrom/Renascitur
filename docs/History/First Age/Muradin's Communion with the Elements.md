@@ -1,9 +1,21 @@
 ---
+type: event
+status: draft
+tags: []
+aliases: []
 aat-event-start-date: 4200
 aat-render-enabled: true
 timelines:
   - first-age
   - dwarf
+era: "[[The First Age]]"
+location: ''
+participants: []
+caused_by: []
+caused: []
+chronicled_in: []
+created: '2025-04-20'
+updated: '2026-12-06'
 ---
 
 [[Muradin]] communes with the elemental forces deep within the world. Through fire, stone, wind, and tide, he transcends mortality and becomes one with the foundation of creation.

@@ -1,3 +1,15 @@
+---
+type: resource
+status: draft
+tags: []
+aliases: []
+category: ''
+realm: ''
+sources: []
+uses: []
+created: '2025-04-19'
+updated: '2026-12-06'
+---
 ## Location  
 Found only in exposed cliff veins near the [[Stormspire]], [[Skyshatter Ore]] is formed where raw lightning has struck the same high-altitude rock repeatedly over centuries. These veins run deep beneath storm-tempered peaks and require dangerous mining expeditions during lulls in the weather.
 

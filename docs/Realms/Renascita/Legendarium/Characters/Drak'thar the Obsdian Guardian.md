@@ -1,3 +1,27 @@
+---
+type: character
+status: draft
+tags: []
+aliases: []
+race: ''
+culture: ''
+affiliation: []
+house: ''
+location: ''
+continent: ''
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: ''
+nature: ''
+importance: ''
+alignment: ''
+gender: ''
+role: []
+magic: []
+created: '2024-03-19'
+updated: '2026-12-06'
+---
 _Species_: Ancient Obsidian Dragon
 
 _Age_: Millennia-old

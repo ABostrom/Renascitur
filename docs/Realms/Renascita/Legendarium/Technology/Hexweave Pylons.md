@@ -1,3 +1,14 @@
+---
+type: technology
+status: draft
+tags: []
+aliases: []
+era_of_invention: ''
+invented_by: ''
+discipline: ''
+created: '2023-06-18'
+updated: '2026-12-06'
+---
 These were originally built by [[Vecna]] by consuming the souls of the inhabitants of the planes to bind them to the pylon. Once the 6 Pylons were constructed - the binding pylon on the material plane was used to channel and force the [[Ishna]] into it’s eternal prison.
 
 ## Hexweave Pylons

@@ -1,16 +1,22 @@
 ---
-aliases:
-  - Serethi
-  - Aerlai Tongue
+type: language
+status: draft
 tags:
   - language
   - solaran
   - dialect
   - celestial
+aliases:
+  - Serethi
+  - Aerlai Tongue
 language-family: "[[Elyssan]]"
 language-tier: dialect
 spoken-by:
   - "[[Celestar]]"
+script: ''
+still_spoken: ''
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Serethi

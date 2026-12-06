@@ -1,7 +1,17 @@
 ---
+type: artifact
+status: draft
+tags: []
 aliases:
   - The Iron Codex
   - Iron Codex
+era_of_creation: ''
+created_by: ''
+current_location: ''
+material: []
+historical_bearers: []
+created: '2025-04-18'
+updated: '2026-12-06'
 ---
 ### **The Codex of Iron**
 

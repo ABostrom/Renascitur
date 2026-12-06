@@ -1,11 +1,16 @@
 ---
-aliases: [Kyojin]
+type: race
+status: draft
 tags: [race, elder, primal]
+aliases: [Kyojin]
 lineage: "[[Elder Races]]"
 origin-plane: "[[Veltharyn]]"
 aat-race-tier: elder
-spoken-language: 
+spoken-language:
 - "[[Natsugen]]"
+related-cultures: []
+created: '2023-06-18'
+updated: '2026-12-06'
 ---
 
 # Kyojin

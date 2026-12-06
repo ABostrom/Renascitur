@@ -1,3 +1,16 @@
+---
+type: deity
+status: draft
+tags: []
+aliases: []
+pantheon: ''
+domain: []
+residence: ''
+era_of_emergence: ''
+worshipped_by: []
+created: '2025-02-01'
+updated: '2026-12-06'
+---
 ### **The Life of Muradin: The Visionary, the Smith, the God**
 
 #### **The Era of the [[Grundthain]]**

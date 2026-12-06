@@ -1,13 +1,18 @@
 ---
-aliases: [Goliaths]
+type: race
+status: draft
 tags: [race, elemental, grundthain, nomadic]
+aliases: [Goliaths]
 lineage: "[[Dwarf|Dwarves]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: distinct
-spoken-language: 
+spoken-language:
 - "[[Karathic]]"
 - "[[Titanic]]"
 - "[[Imperial Common]]"
+related-cultures: []
+created: '2023-06-18'
+updated: '2026-12-06'
 ---
 
 # Goliaths

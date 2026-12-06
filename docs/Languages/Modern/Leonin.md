@@ -1,15 +1,21 @@
 ---
-aliases:
-  - Leonin
-  - Tactical Natsugen
+type: language
+status: draft
 tags:
   - language
   - leonin
   - derived
+aliases:
+  - Leonin
+  - Tactical Natsugen
 language-family: "[[Natsugen]]"
 language-tier: derived
 spoken-by:
   - "[[Leonin]]"
+script: ''
+still_spoken: ''
+created: '2023-06-18'
+updated: '2026-12-06'
 ---
 
 # [[Races/Kyojin/Leonin/Leonin|Leonin]]

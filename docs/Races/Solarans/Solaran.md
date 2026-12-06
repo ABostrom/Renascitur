@@ -1,10 +1,15 @@
 ---
-aliases: [Solarans]
+type: race
+status: draft
 tags: [race, elder, celestial]
+aliases: [Solarans]
 lineage: "[[Elder Races]]"
 origin-plane: "[[Solirion]]"
 aat-race-tier: elder
 spoken-language: "[[Elyssan]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Solaran

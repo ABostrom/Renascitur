@@ -1,14 +1,21 @@
 ---
-aliases:
-  - Humans
-  - Terrans
+type: race
+status: draft
 tags:
   - race
   - mortal
   - adaptable
+aliases:
+  - Humans
+  - Terrans
+lineage: ''
 origin-plane: "[[Renascita]]"
-spoken-language: 
+aat-race-tier: ''
+spoken-language:
 - "[[Imperial Common|Imperial]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Terran Humans

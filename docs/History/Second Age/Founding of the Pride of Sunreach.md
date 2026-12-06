@@ -1,7 +1,19 @@
 ---
+type: event
+status: draft
+tags: []
+aliases: []
 aat-event-start-date: 10150
 aat-render-enabled: true
 timelines: [second-age, leonin]
+era: "[[The Second Age]]"
+location: ''
+participants: []
+caused_by: []
+caused: []
+chronicled_in: []
+created: '2025-04-20'
+updated: '2026-12-06'
 ---
 
 

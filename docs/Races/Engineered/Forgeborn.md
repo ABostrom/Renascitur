@@ -1,11 +1,16 @@
 ---
-aliases: [Forgeborn]
+type: race
+status: draft
 tags: [race, engineered, undead, constructs]
+aliases: [Forgeborn]
 lineage: Engineered Race
 origin-plane: "[[Renascita]]"
 aat-race-tier: engineered
-spoken-language: 
+spoken-language:
 - "[[Valeshi]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Forgeborn

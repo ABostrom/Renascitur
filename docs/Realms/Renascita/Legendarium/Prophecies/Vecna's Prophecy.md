@@ -1,3 +1,16 @@
+---
+type: prophecy
+status: draft
+tags: []
+aliases: []
+kind: ''
+attributed_to: ''
+era: ''
+foretold_in: ''
+fulfilled_by: []
+created: '2023-06-18'
+updated: '2026-12-06'
+---
 
 [[Vecna]] wrote a single prophecy in the [[Book of Vile Darkness]] before he was destroyed. 
 

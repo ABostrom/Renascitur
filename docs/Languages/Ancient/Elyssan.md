@@ -1,14 +1,20 @@
 ---
-aliases: [Elyssan]
+type: language
+status: draft
 tags: [language, solaran, root, ancient]
+aliases: [Elyssan]
 language-family: "[[Solaran]]"
 language-tier: root
-spoken-by: 
+spoken-by:
 - "[[Solaran]]"
 - "[[Arcanii]]"
 - "[[Ferrun]]"
 - "[[Celestar]]"
 - "[[Velastri]]"
+script: ''
+still_spoken: ''
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 

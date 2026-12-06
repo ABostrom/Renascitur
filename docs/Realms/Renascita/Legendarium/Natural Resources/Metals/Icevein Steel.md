@@ -1,3 +1,15 @@
+---
+type: resource
+status: draft
+tags: []
+aliases: []
+category: ''
+realm: ''
+sources: []
+uses: []
+created: '2025-04-19'
+updated: '2026-12-06'
+---
 ## Location  
 Forged deep beneath the [[The Pulsecore|Pulsecore]] by the [[Icebound]], [[Icevein Steel]] is smelted from refined iron mixed with threads of [[Stillstone Ore]], drawn from veins laced with pale blue minerals that resonate with silence and dormancy.
 

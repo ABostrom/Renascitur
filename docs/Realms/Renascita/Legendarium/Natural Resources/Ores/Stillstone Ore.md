@@ -1,3 +1,15 @@
+---
+type: resource
+status: draft
+tags: []
+aliases: []
+category: ''
+realm: ''
+sources: []
+uses: []
+created: '2025-04-19'
+updated: '2026-12-06'
+---
 ## Location  
 Mined from beneath the ancient glacial veins surrounding [[The Pulsecore]], [[Stillstone Ore]] is buried deep within bedrock frozen since [[the First Age]]. It is found only in the coldest vaults of the north, where silence is thick enough to press against the skin and the ice never melts.
 

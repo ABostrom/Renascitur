@@ -1,15 +1,21 @@
 ---
-aliases:
-  - Denisovan
-  - Saurian Tongue
+type: language
+status: draft
 tags:
   - language
   - saurian
   - ancient
+aliases:
+  - Denisovan
+  - Saurian Tongue
 language-family: "[[Saurian]]"
 language-tier: root
 spoken-by:
   - "[[Saurian]]"
+script: ''
+still_spoken: ''
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Denisovan

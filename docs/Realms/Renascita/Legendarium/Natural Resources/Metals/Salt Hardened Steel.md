@@ -1,3 +1,15 @@
+---
+type: resource
+status: draft
+tags: []
+aliases: []
+category: ''
+realm: ''
+sources: []
+uses: []
+created: '2025-04-19'
+updated: '2026-12-06'
+---
 # [[Salt Hardened Steel]]
 
 ## Location  

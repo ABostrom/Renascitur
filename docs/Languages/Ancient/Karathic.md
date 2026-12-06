@@ -1,17 +1,23 @@
 ---
-aliases:
-  - Karathic
-  - Grundthain Tongue
+type: language
+status: draft
 tags:
   - language
   - grundthain
   - ancient
+aliases:
+  - Karathic
+  - Grundthain Tongue
 language-family: "[[Grundthain]]"
 language-tier: root
 spoken-by:
   - "[[Grundthain]]"
   - "[[Varkuun]]"
   - "[[Dwarf|Dwarves]]"
+script: ''
+still_spoken: ''
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Karathic

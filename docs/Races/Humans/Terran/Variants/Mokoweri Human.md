@@ -1,11 +1,13 @@
 ---
-aliases:
-  - Mokoweri Humans
+type: race
+status: draft
 tags:
   - race
   - cultural-variant
   - humans
   - tribal
+aliases:
+  - Mokoweri Humans
 lineage:
   - "[[Terran]]"
 origin-plane:
@@ -15,6 +17,9 @@ spoken-language:
   - "[[Imperial Common]]"
   - "[[Thraysian Common]]"
   - "[[Mokoweran]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # [[Mokoweri]] Humans

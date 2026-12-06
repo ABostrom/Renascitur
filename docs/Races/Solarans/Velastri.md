@@ -1,11 +1,16 @@
 ---
-aliases: [Velastri]
+type: race
+status: draft
 tags: [race, distinct, solarans, infernal]
+aliases: [Velastri]
 lineage: "[[Solaran]]"
 origin-plane: "[[Infernum]]"
 aat-race-tier: distinct
-spoken-language: 
+spoken-language:
 - "[[Zytherin]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Velastri

@@ -1,3 +1,16 @@
+---
+type: deity
+status: draft
+tags: []
+aliases: []
+pantheon: ''
+domain: []
+residence: ''
+era_of_emergence: ''
+worshipped_by: []
+created: '2023-06-18'
+updated: '2026-12-06'
+---
 # God of Death, The Anima Mea
 
 Vecna is a mysterious and enigmatic deity, worshipped by those who seek to understand the secrets of life and death. He is said to hold the power of the [[soul]], able to manipulate and control the very essence of life itself.

@@ -1,15 +1,20 @@
 ---
-aliases:
-  - Varkuun
+type: race
+status: draft
 tags:
   - race
   - elemental
   - grundthain
+aliases:
+  - Varkuun
 lineage: "[[Dwarf|Dwarves]]"
 origin-plane: "[[Thargrun]]"
 aat-race-tier: distinct
-spoken-language: 
+spoken-language:
 - "[[Titanic]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Varkuun

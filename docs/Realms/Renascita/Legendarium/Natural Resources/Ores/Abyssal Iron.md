@@ -1,3 +1,15 @@
+---
+type: resource
+status: draft
+tags: []
+aliases: []
+category: ''
+realm: ''
+sources: []
+uses: []
+created: '2025-04-19'
+updated: '2026-12-06'
+---
 ## Location  
 Harvested from the deep veins beneath [[The Wakened Trench]], where the pressure of the ocean and the proximity to the ancient wound of [[Leviathan]] has twisted the ore into something alien and half-living.
 

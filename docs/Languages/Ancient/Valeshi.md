@@ -1,11 +1,17 @@
 ---
-aliases: [Valeshi, Proto-Human Tongue]
+type: language
+status: draft
 tags: [language, human, ancient]
+aliases: [Valeshi, Proto-Human Tongue]
 language-family: "[[Human]]"
 language-tier: root
-spoken-by: 
+spoken-by:
 - "[[Human]]"
 - "[[Elasi]]"
+script: ''
+still_spoken: ''
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Valeshi

@@ -1,8 +1,19 @@
 ---
+type: era
+status: draft
+tags: []
+aliases: []
+code: ''
 aat-event-start-date: 10001
 aat-event-end-date: 12000
 aat-render-enabled: true
 timelines: [second-age]
+preceded_by: ''
+followed_by: ''
+defining_events: []
+defining_chronicles: []
+created: '2025-04-20'
+updated: '2026-12-06'
 ---
 
 ## Age of Twilight’s Convergence

@@ -1,3 +1,16 @@
+---
+type: deity
+status: draft
+tags: []
+aliases: []
+pantheon: ''
+domain: []
+residence: ''
+era_of_emergence: ''
+worshipped_by: []
+created: '2023-06-18'
+updated: '2026-12-06'
+---
 # God of Storms and Destruction, The Maelstrom
 
 Saul is a god of chaos and destruction, unleashing the fury of the elements upon the world. He is revered by sailors and those who make their living on the sea, as well as those who seek to harness the power of storms for their own gain.

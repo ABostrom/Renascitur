@@ -1,15 +1,20 @@
 ---
-aliases:
-  - Saurians
+type: race
+status: draft
 tags:
   - race
   - engineered
   - reptilian
   - spiritual
+aliases:
+  - Saurians
 lineage: Engineered Race
 origin-plane: "[[Renascita]]"
 aat-race-tier: engineered
 spoken-language: "[[Denisovan]]"
+related-cultures: []
+created: '2023-06-18'
+updated: '2026-12-06'
 ---
 
 # Saurians

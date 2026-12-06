@@ -1,8 +1,15 @@
 ---
+type: cosmic-force
+status: draft
+tags: []
 aliases:
   - Aberrant
   - Aberrant Energy
   - Aberrant Corruption
+opposed_by: ''
+related_forces: []
+created: '2025-04-19'
+updated: '2026-12-06'
 ---
 **Aspect**: Unmaking, Dissolution, Void  
 **Opposes**: [[Weave]] itself  

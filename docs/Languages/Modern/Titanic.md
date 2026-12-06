@@ -1,17 +1,23 @@
 ---
-aliases:
-  - Titanic
-  - Ceremonial
-  - Karathic
+type: language
+status: draft
 tags:
   - language
   - titanic
   - derived
+aliases:
+  - Titanic
+  - Ceremonial
+  - Karathic
 language-family: "[[Karathic]]"
 language-tier: derived
 spoken-by:
   - "[[Varkuun]]"
   - "[[Goliath]]"
+script: ''
+still_spoken: ''
+created: '2025-02-01'
+updated: '2026-12-06'
 ---
 
 # Titanic

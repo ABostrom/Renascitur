@@ -1,9 +1,20 @@
 ---
+type: era
+status: draft
+tags: []
+aliases: []
+code: ''
 aat-event-start-date: 1
 aat-event-end-date: 10000
 aat-render-enabled: true
 timelines:
   - first-age
+preceded_by: ''
+followed_by: ''
+defining_events: []
+defining_chronicles: []
+created: '2025-04-20'
+updated: '2026-12-06'
 ---
 
 

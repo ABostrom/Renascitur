@@ -1,10 +1,15 @@
 ---
-aliases: [Icebound Dwarves]
+type: race
+status: draft
 tags: [race, variant, dwarves, elemental]
+aliases: [Icebound Dwarves]
 lineage: "[[Dwarf|Dwarves]]"
 origin-plane: "[[Thargrun]]"
 aat-race-tier: variant
 spoken-language: "[[Dwarven]]"
+related-cultures: []
+created: '2025-04-19'
+updated: '2026-12-06'
 ---
 
 # Icebound [[Dwarf|Dwarves]]

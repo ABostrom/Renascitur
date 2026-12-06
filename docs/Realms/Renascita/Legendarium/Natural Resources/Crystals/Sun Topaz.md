@@ -1,3 +1,15 @@
+---
+type: resource
+status: draft
+tags: []
+aliases: []
+category: ''
+realm: ''
+sources: []
+uses: []
+created: '2023-06-18'
+updated: '2026-12-06'
+---
 ## Location  
 [[Sun Topaz]] occurs **naturally in the land surrounding [[Eternal Flame|the Eternal Flame]]**, crystallized from molten stone infused with divine radiance. These raw stones are embedded in the obsidian veins and golden faults of the region, glowing faintly even underground.
 

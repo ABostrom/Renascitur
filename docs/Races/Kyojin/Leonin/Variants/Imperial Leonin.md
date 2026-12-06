@@ -1,12 +1,17 @@
 ---
-aliases: [Imperial Leonin]
+type: race
+status: draft
 tags: [race, cultural-variant, leonin, imperial]
+aliases: [Imperial Leonin]
 lineage: "[[Races/Kyojin/Leonin/Leonin|Leonin]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: variant
-spoken-language: 
+spoken-language:
 - "[[Imperial Common]]"
 - "[[Languages/Modern/Leonin|Leonin]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Imperial [[Races/Kyojin/Leonin/Leonin|Leonin]]

@@ -1,3 +1,13 @@
+---
+type: cosmic-force
+status: draft
+tags: []
+aliases: []
+opposed_by: ''
+related_forces: []
+created: '2023-06-18'
+updated: '2026-12-06'
+---
 **Aspect**: Freedom, Instinct, Motion, Change  
 **Opposes**: [[Ordar]]  
 **Domain**: Rebellion, creativity, adaptation  

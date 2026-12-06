@@ -1,11 +1,13 @@
 ---
-aliases:
-  - Natsugen
-  - Kyojin Tongue
+type: language
+status: draft
 tags:
   - language
   - kyojin
   - ancient
+aliases:
+  - Natsugen
+  - Kyojin Tongue
 language-family: "[[Kyojin]]"
 language-tier: root
 spoken-by:
@@ -13,6 +15,10 @@ spoken-by:
   - "[[Orc]]"
   - "[[Leonin]]"
   - "[[Mokoweri Human|Mokoweri Humans]]"
+script: ''
+still_spoken: ''
+created: '2025-02-01'
+updated: '2026-12-06'
 ---
 
 # Natsugen

@@ -1,16 +1,22 @@
 ---
-aliases:
-  - Thraysian
-  - Magocratic Dialect
+type: language
+status: draft
 tags:
   - language
   - thraysian
   - dialect
   - magic
+aliases:
+  - Thraysian
+  - Magocratic Dialect
 language-family: "[[Valeshi]]"
 language-tier: dialect
 spoken-by:
   - "[[Thraysian Common]]"
+script: ''
+still_spoken: ''
+created: '2025-05-25'
+updated: '2026-12-06'
 ---
 
 # Thraysian

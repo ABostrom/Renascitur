@@ -1,12 +1,32 @@
 ---
-aliases:
-  - Varkhaal, the Broken-Jawed
-  - First Fang
-  - Prophet of Arachnie
+type: character
+status: draft
 tags:
   - npc
   - cult
   - hobgoblin
+aliases:
+  - Varkhaal, the Broken-Jawed
+  - First Fang
+  - Prophet of Arachnie
+race: ''
+culture: ''
+affiliation: []
+house: ''
+location: ''
+continent: ''
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: ''
+nature: ''
+importance: ''
+alignment: ''
+gender: ''
+role: []
+magic: []
+created: '2025-04-13'
+updated: '2026-12-06'
 ---
 ## [[Varkhaal Bloodlash|Varkhaal, the Broken-Jawed]]
 

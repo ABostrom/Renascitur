@@ -1,11 +1,13 @@
 ---
-aliases:
-  - Imperial
-  - Common Trade Tongue
+type: language
+status: draft
 tags:
   - language
   - trade
   - common
+aliases:
+  - Imperial
+  - Common Trade Tongue
 language-family: "[[Valeshi]]"
 language-tier: derived
 spoken-by:
@@ -13,6 +15,10 @@ spoken-by:
   - "[[Goliath]]"
   - "[[Imperial Orcs]]"
   - "[[Imperial Leonin]]"
+script: ''
+still_spoken: ''
+created: '2025-02-01'
+updated: '2026-12-06'
 ---
 
 # Imperial

@@ -1,15 +1,21 @@
 ---
-aliases:
-  - Dwarven
-  - Modern Karathic
+type: language
+status: draft
 tags:
   - language
   - dwarven
   - derived
+aliases:
+  - Dwarven
+  - Modern Karathic
 language-family: "[[Karathic]]"
 language-tier: derived
 spoken-by:
   - "[[Dwarf|Dwarves]]"
+script: ''
+still_spoken: ''
+created: '2023-06-18'
+updated: '2026-12-06'
 ---
 
 # Dwarven

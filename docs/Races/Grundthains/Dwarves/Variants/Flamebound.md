@@ -1,10 +1,15 @@
 ---
-aliases: [Flamebound Dwarves]
+type: race
+status: draft
 tags: [race, variant, dwarves, elemental]
+aliases: [Flamebound Dwarves]
 lineage: "[[Dwarf|Dwarves]]"
 origin-plane: "[[Thargrun]]"
 aat-race-tier: variant
 spoken-language: "[[Dwarven]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Flamebound [[Dwarf|Dwarves]]

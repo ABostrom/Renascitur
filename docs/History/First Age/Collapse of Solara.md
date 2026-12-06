@@ -1,8 +1,20 @@
 ---
+type: event
+status: draft
+tags: []
+aliases: []
 aat-event-start-date: 9000
 aat-render-enabled: true
 timelines:
   - first-age
   - solaran
+era: "[[The First Age]]"
+location: ''
+participants: []
+caused_by: []
+caused: []
+chronicled_in: []
+created: '2025-04-20'
+updated: '2026-12-06'
 ---
 As [[Endless Sun]] breaks down, the [[Solaran]] empire fractures and burns. Cities vanish, stars go dark, and remnants of the empire are scattered across the cosmos. The Age of Wonder ends in silence and ruin.

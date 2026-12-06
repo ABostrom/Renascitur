@@ -1,6 +1,15 @@
 ---
+type: resource
+status: draft
+tags: []
 aliases:
   - Obsidian
+category: ''
+realm: ''
+sources: []
+uses: []
+created: '2023-11-12'
+updated: '2026-12-06'
 ---
 
 

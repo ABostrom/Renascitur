@@ -1,16 +1,21 @@
 ---
-aliases:
-  - Rahalan Humans
+type: race
+status: draft
 tags:
   - race
   - cultural-variant
   - humans
   - tribal
+aliases:
+  - Rahalan Humans
 lineage: "[[Terran]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: variant
 spoken-language:
   - "[[Thraysian Common]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Rahalan Humans

@@ -1,15 +1,20 @@
 ---
-aliases:
-  - Slaads
+type: race
+status: draft
 tags:
   - race
   - aberrant
   - corrupted
+aliases:
+  - Slaads
 lineage: "[[Saurian]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: aberrant
 spoken-language:
   - "[[Denisovan]]"
+related-cultures: []
+created: '2024-01-07'
+updated: '2026-12-06'
 ---
 
 # Slaads

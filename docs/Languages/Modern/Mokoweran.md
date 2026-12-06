@@ -1,15 +1,21 @@
 ---
-aliases:
-  - Mokoweran
-  - Hybrid Solaran-Saurian
+type: language
+status: draft
 tags:
   - language
   - mokoweran
   - derived
+aliases:
+  - Mokoweran
+  - Hybrid Solaran-Saurian
 language-family: "[[Elyssan]]"
 language-tier: derived
 spoken-by:
   - "[[Mokuun]]"
+script: ''
+still_spoken: ''
+created: '2023-06-18'
+updated: '2026-12-06'
 ---
 
 # Mokoweran

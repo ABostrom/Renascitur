@@ -1,11 +1,13 @@
 ---
-aliases:
-  - Arcanii
+type: race
+status: draft
 tags:
   - race
   - cultural-variant
   - solarans
   - arcane
+aliases:
+  - Arcanii
 lineage: "[[Solarans]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: variant
@@ -13,6 +15,9 @@ spoken-language:
   - "[[Thraysian Common]]"
   - "[[Elyssan]]"
   - "[[Zytherin]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Arcanii

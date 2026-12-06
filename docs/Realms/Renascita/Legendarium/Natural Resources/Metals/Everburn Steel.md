@@ -1,3 +1,15 @@
+---
+type: resource
+status: draft
+tags: []
+aliases: []
+category: ''
+realm: ''
+sources: []
+uses: []
+created: '2025-04-19'
+updated: '2026-12-06'
+---
 ## Location  
 [[Everburn Steel]] cannot be mined — it must be **forged** through sacred [[Flameforging]] rituals within the heart of the Eternal Flame. The process combines shards of [[Radiant Obsidian]], infused with molten [[Sun Topaz]], and sacred dwarven steel inscribed with the oldest [[Muradin|Muradinic]] runes of containment and devotion.
 

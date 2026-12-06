@@ -1,7 +1,16 @@
 ---
+type: resource
+status: draft
+tags: []
 aliases:
   - Echo Diamond
   - Frostglass
+category: ''
+realm: ''
+sources: []
+uses: []
+created: '2025-04-19'
+updated: '2026-12-06'
 ---
 ## Location  
 Mined from glacial pockets and resonant chambers beneath the [[Pulsecore]], deep within the ice-wrought tunnels of the [[Icebound]] holds. It is found where the glacier itself pulses with faint, rhythmic vibrations.

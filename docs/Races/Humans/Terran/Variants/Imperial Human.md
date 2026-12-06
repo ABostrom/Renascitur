@@ -1,16 +1,21 @@
 ---
-aliases:
-  - Imperial Humans
+type: race
+status: draft
 tags:
   - race
   - cultural-variant
   - humans
   - imperial
+aliases:
+  - Imperial Humans
 lineage: "[[Terran]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: variant
 spoken-language:
   - "[[Imperial Common]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Imperial Humans

@@ -1,16 +1,22 @@
 ---
-aliases:
-  - Zytherin
-  - Velastri Tongue
+type: language
+status: draft
 tags:
   - language
   - solaran
   - dialect
   - infernal
+aliases:
+  - Zytherin
+  - Velastri Tongue
 language-family: "[[Elyssan]]"
 language-tier: dialect
 spoken-by:
   - "[[Velastri]]"
+script: ''
+still_spoken: ''
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Zytherin

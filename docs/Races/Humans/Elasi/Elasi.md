@@ -1,10 +1,15 @@
 ---
-aliases: [Elasi]
+type: race
+status: draft
 tags: [race, elemental, mortal-descendant]
+aliases: [Elasi]
 lineage: Mortal Race
 origin-plane: [[Elemental Plane]]
 aat-race-tier: mortal-descendant
 spoken-language: [[Elemental Tongue]]
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 written-language: [[Elemental Script]]
 ---
 

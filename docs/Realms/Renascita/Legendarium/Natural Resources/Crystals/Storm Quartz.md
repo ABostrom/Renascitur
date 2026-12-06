@@ -1,7 +1,16 @@
 ---
+type: resource
+status: draft
+tags: []
 aliases:
   - Storm Quartz
   - Madness Quartz
+category: ''
+realm: ''
+sources: []
+uses: []
+created: '2025-04-19'
+updated: '2026-12-06'
 ---
 
   

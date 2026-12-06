@@ -1,16 +1,21 @@
 ---
-aliases:
-  - Leonin
+type: race
+status: draft
 tags:
   - race
   - cultural-variant
   - kyojin
   - primal
+aliases:
+  - Leonin
 lineage: "[[Races/Kyojin/Leonin/Leonin|Leonin]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: distinct
-spoken-language: 
+spoken-language:
 - "[[Languages/Modern/Leonin|Leonin]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Leonin

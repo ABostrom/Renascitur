@@ -1,11 +1,16 @@
 ---
-aliases: [Orcs]
+type: race
+status: draft
 tags: [race, cultural-variant, kyojin, primal]
+aliases: [Orcs]
 lineage: "[[Races/Kyojin/Leonin/Leonin|Leonin]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: distinct
-spoken-language: 
+spoken-language:
 - "[[Orcish]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Orcs

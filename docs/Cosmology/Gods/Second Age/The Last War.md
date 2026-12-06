@@ -1,3 +1,16 @@
+---
+type: deity
+status: draft
+tags: []
+aliases: []
+pantheon: ''
+domain: []
+residence: ''
+era_of_emergence: ''
+worshipped_by: []
+created: '2023-06-18'
+updated: '2026-12-06'
+---
 [[Ishna|The god unborn]] could twist and contort the souls of mortals into unnatural [[aberrations]].
 
 These creations took on a twisted, cruel imitation of life. Devoid of emotion, and the Lux that gives mortals their essence.

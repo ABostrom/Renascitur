@@ -1,11 +1,13 @@
 ---
-aliases:
-  - Ferrun
+type: race
+status: draft
 tags:
   - race
   - cultural-variant
   - solarans
   - industrial
+aliases:
+  - Ferrun
 lineage: "[[Solaran]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: variant
@@ -13,6 +15,9 @@ spoken-language:
   - "[[Thraysian Common]]"
   - "[[Elyssan]]"
   - "[[Dwarven]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Ferrun

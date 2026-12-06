@@ -1,9 +1,15 @@
 ---
-aliases: [Grundthain]
+type: race
+status: draft
 tags: [race, elder, elemental]
+aliases: [Grundthain]
+lineage: ''
 origin-plane: "[[Thargrun]]"
 aat-race-tier: "[[Elder Races]]"
 spoken-language: "[[Karathic]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Grundthain

@@ -1,17 +1,22 @@
 ---
-aliases:
-  - Uftine Humans
+type: race
+status: draft
 tags:
   - race
   - cultural-variant
   - humans
   - hardy
+aliases:
+  - Uftine Humans
 lineage: "[[Terran]]"
 origin-plane: "[[Renascita]]"
 aat-race-tier: variant
 spoken-language:
   - "[[Imperial Common]]"
   - "[[Dwarven]]"
+related-cultures: []
+created: '2025-05-24'
+updated: '2026-12-06'
 ---
 
 # Uftine Humans
