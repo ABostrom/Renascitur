@@ -34,8 +34,16 @@ The words are Vecna's challenge to [[Ishna]], not to whoever reads them.
 ## History
 Built during [[The Last War]], when Vecna's arcanometric war machines held back [[Aberrations|the aberrations]] but could not stop the loss of souls. The Eimlaq marks the turn from those machines towards the necromancy that produced the Forgeborn.
 
+## Mind
+The Eimlaq is not just a body. It is an [[Arcanometry|arcanometric]] program: a mind written in arcanometry, which thinks, remembers and answers, a little like an artificial intelligence. The stone is only what it runs on.
+
 ## Powers / Properties
 It needs a vast amount of [[Arcanometry|arcanometric]] power to fuel and maintain it. In war it feeds itself on the souls of everyone slain around it, friend and foe alike.
 
 ## Behind the Screen
 Inspired by Shelley's *Ozymandias*. Proposed for [[The Zahirah Campaign]]: it fell in the [[The Forge Wars|Forge Wars]] while marching on [[Solara]] against the aberrant Solaran remnants, and its fallen face still glares the way it was going. It lies in a desert full of Solara's unreborn dead.
+
+**Proposed: the program and the campaign.**
+- The voice in the reader's mind is the program itself, still running. The inscription is the first thing it says to anyone who comes close.
+- The souls are its power, not its mind. It has been running on almost nothing for an age, so it is slow, literal and patient. It can't move, but it can talk.
+- It still holds its last orders: the march on Solara, with routes, bearings and what it saw of the city's defences. That memory is the clue to Solara. The party doesn't dig the clue up; they have to get it out of the Eimlaq, and it wants something in return, most likely power, meaning deaths.

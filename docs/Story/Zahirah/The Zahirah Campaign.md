@@ -58,7 +58,7 @@ A five-session shape (eight at most). The party starts at **level 1** and finish
 The data about Solara the party brings back to the Rahalan is the seed of the main campaign: finding the way to Solara and opening the city.
 
 ## Open Questions
-- How awake the Eimlaq is, and what waking it would mean.
+- How awake the Eimlaq is, and what waking it would mean. It is an arcanometric program (settled); proposed that it can talk but not move, and that its memory of the march on Solara is the clue.
 - Later beat: Vecna's remnants in Khalgar (the Velkhar Dominion as Vecna's war still being fought).
 - The Rahalan trial the outcast failed. Proposed: bonding with a Gaia heartseed that never woke.
 - The outcast's name and who they were.

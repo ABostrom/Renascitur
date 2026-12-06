@@ -139,4 +139,5 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 - **Settled (Aaron's old doc):** the Eimlaq (Arcanomata), Vecna's stone war-golem prototype before the Forgeborn, soul-fuelled, feeds on the slain; its shoulders jut out of the desert; Ozymandias-style inscription addressed to Ishna by name ("god unborn" is an old name for Ishna that Aaron is retconning out). It replaces the "Dominator" in the campaign arc.
 - **Proposed:** it fell marching on Solara against aberrant Solaran remnants; its face gives the bearing.
 - **Later beat:** Vecna's remnants in Khalgar (Velkhar as Vecna's war continuing).
-
+- **Settled (Aaron, 6 Dec):** the Eimlaq is an arcanometric program, a thinking mind "almost like" Claude. The golem is its body.
+- **Proposed:** the voice in the reader's mind is the program; souls power it but are not its mind; starved, it is slow and literal, can talk but not move; its memory of the march on Solara (routes, bearings, defences) is the clue, which the party must bargain for.
