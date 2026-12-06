@@ -81,13 +81,83 @@ The coral-stone halls of the [[Khadiyat-e Zinnarat]] above the sea gate.
 - **His warning:** leave before Umbra is high, keep your voices down under the pardah, and don't trust anyone at the Azdaham gate.
 
 ### 3. The city notices (30 to 45 min; run two or three)
-- **The phase price.** Supplies cost more because Umbra is waxing. A merchant explains the "Blind Night clause" in every caravan contract.
-- **The hollow guide.** They can hire **Bahram** (name proposed), an old pardah veteran who knows the north road. Kind, capable, and a little hollow: he forgets names, sometimes mid-sentence, and once calls a player by his dead daughter's name. He is the pardah's cost, walking.
-- **Tea at the caravan gate.** [[Khadir Zahir]] invites them, without threat, to the [[Khadiyat-e Azdaham]]'s gate-house. He already knows. He doesn't forbid it. He asks what they think the Rahalan will want in return, and who else will use the road once it exists. *"Whatever Razan is paying you, the desert costs more."* He should feel like a villain who might be right.
-- **A note on Nehrun paper.** [[Tamirah Qadat]] sends a blank contract sheet with her compliments. She'd be honoured to supply the paper for any agreement made in the north, and asks only for a copy of whatever they bring back.
+The city has noticed them before they've packed a bag. Let the players choose where they go to provision (bazaar, caravanserai, Nehrun's scriptorium, the caravan gate) and let the notices find them there. Each gives the party something for the road, and each shows them a different face of Zahirah.
 
-### 4. The north gate (10 min)
-Leaving by the north road means passing the Azdaham gate, where an Inscripted inspector checks outgoing caravans. Packs are searched: Razan's seal-token, Tamirah's blank contract. What do they show, and what do they hide?
+#### The phase price (bazaar, 10 min)
+> *The provisioner's stall smells of dried apricot and lamp oil. Prices are chalked on a slate, and as you watch, the stallholder licks his thumb, rubs one out, and writes it higher. He nods up at the sky without looking. "Umbra's turning. Everything that keeps you alive in the dark costs more when the dark gets hungrier."*
+
+- **Dariush the provisioner** (name proposed): fat, cheerful, honest by his own lights. He doesn't haggle on lamp oil or water-skins, and he says so.
+- **The Blind Night clause.** Every caravan contract in Zahirah has one: if Umbra is full while a caravan is between stones, the drivers are released from the contract and may abandon the goods and run for the nearest ward. *"No one's paid to die. That's the only law of the north road everyone keeps."*
+- **What they can buy:** dark-lanterns with hooded shutters (a lit lantern under the pardah is a beacon), felt hoof-wraps, water for four days, and **ward-chalk**: cheap and useless, though every first-timer buys it. A DC 12 Insight or Wisdom (Survival) check tells them it's a tourist's trinket. Dariush sells it anyway, with a wink.
+- **Prices:** standard PHB prices +25% for anything for the road, rising each day Umbra waxes. Razan's 500 gp covers it easily, but let them feel the city taking its cut.
+- **What it gives them:** the rule that silence and darkness are what keep you alive, and a sense of the clock: Umbra is waxing, and every day they wait makes the road worse.
+
+#### The hollow guide (caravanserai, 10 to 15 min)
+> *The caravanserai yard is all dust, camels and shouting, except for one corner. There an old man in a faded pardah-cloak sits on an upturned water jar, mending a harness with slow, careful hands. Drivers walk around him the way you'd walk around a shrine. When you ask who knows the north road best, three different people point at him without a word.*
+
+- **Bahram** (name proposed): twenty-six years under the pardah, more crossings than anyone alive in Zahirah. He asks 2 gp a day, or 5 sp if they'll let him walk at the back where it's quiet.
+- **Play him gently.** He is kind, capable and a little hollow. He forgets names, sometimes mid-sentence, and covers it with a joke. Once, early, he calls one of the players by his dead daughter's name, **Shirin** (name proposed), and doesn't notice. If they ask, he has no idea he had a daughter. The other drivers do.
+- **What he knows:** the stones by name and temperament (the first stone hums, the Kuhpayeh stone stands apart from the houses, the last stone is the oldest), where the water is, and that Rahalan come to the last stone to trade but never stay the night in the village.
+- **What he doesn't:** anything past the last stone. *"There's nothing past it. I'd remember."* He laughs at that, a beat too late.
+- **If they don't hire him:** he still finds them at the gate and walks with the caravan anyway. He was going that way. He's always going that way.
+- **What it gives them:** a guide who teaches them the road's rules in-world (see How the road works), and the pardah's cost, walking beside them. If they ask what's wrong with him, a driver says only: *"Too long under the veil. Happens to all of us, if we're lucky enough to get old."*
+
+#### Tea at the caravan gate (Azdaham gate-house, 15 min)
+> *The invitation comes by a boy with a scarred cheek, who won't leave until you follow him. The Azdaham gate-house is built into the north wall itself: thick, cool, and plain, the only Khadiyat hall in Zahirah without a single mosaic. Tea is already poured. The man behind it is hard and sun-dark, with old scars and very still hands, and he waits for you to sit before he speaks.*
+>
+> *"Razan Sharal sent you to the Rahalan." It isn't a question. "Drink. It's only tea."*
+
+- [[Khadir Zahir]] already knows everything: who they are, what Razan offered, the 500 gp. He doesn't threaten and he doesn't forbid. He asks questions, and listens to the answers longer than is comfortable.
+- **His questions, in order:** *What do you think the Rahalan will want in return?* *Who else will use this road once it exists?* *Did Razan tell you why now?* Then, finally: *"Whatever Razan is paying you, the desert costs more."*
+- **If pressed on why he holds the monopoly:** *"Because I'm the only man in Zahirah who's sat at a Rahalan fire and asked nothing of them. Ask yourself whether your employer can say the same."* He won't explain further.
+- **He offers nothing, except a warning:** if they find relics out there, they bring them to Azdaham. Relic enforcement on the north road is his charter, and the gate is his.
+- **Play him as a villain who might be right.** The players should leave unsure whether he's protecting a monopoly or protecting the Rahalan. (He is protecting the Rahalan. Don't let them learn that yet.)
+- **What it gives them:** the moral weight of the job, and a sense that the gate in the morning won't be a formality.
+
+#### A note on Nehrun paper (anywhere, 5 min)
+> *A scribe with ink to the elbows catches you in the street, bows, and hands over a slim leather folder with a cream ribbon. Inside is a single sheet of heavy paper, blank but for a watermark you only see when it catches the light: a reed pen crossed with a key. A card in a precise, unhurried hand reads: "With the compliments of the Khadiyat-e Nehrun. Any agreement made in the north deserves good paper. I ask only for a copy of whatever you bring back. T.Q."*
+
+- [[Tamirah Qadat]] never appears in person. The scribe knows nothing and says so cheerfully.
+- **The paper is real Nehrun contract stock**, the only paper a Zahirah court will accept for a binding seal. Razan didn't think of that. Tamirah did.
+- **The copy is the price.** She wants to know what the Rahalan agree to, and who with. A DC 13 Insight check on the card suggests she wants the copy more than she wants to be thanked.
+- **Behind the Screen:** Tamirah reads documents the way others read faces. A copy of the agreement tells her who in Zahirah is moving against Eltabarr's interests, and she files everyone.
+- **What it gives them:** the paper they'll need for the deal in the last session, and a second patron who has quietly bought a stake in their job.
+
+#### Running the notices
+- If the party splits up, run the notices in parallel and cut between them.
+- If they skip the tea, Khadir's boy finds them at dawn instead, and the tea becomes a two-line exchange at the gate in Scene 4.
+- If time is short, keep **the hollow guide** (it teaches the road) and **the tea** (it sets up the gate), and hand over Tamirah's paper by messenger in a single sentence.
+
+### 4. The north gate (10 to 15 min)
+> *You leave at first light. The north gate is a deep, double arch in the city wall with the Azdaham gate-house built into its side, and it is already loud with camels, drivers and argument. Caravans queue in the half-dark between the arches. At the outer arch, under a lamp that hasn't been put out yet, a narrow table blocks half the road. Behind it sits an inspector of the Inscripted Order, warrant-lines inked up both forearms, working through the queue one pack at a time.*
+>
+> *Beside her, arms folded, stands an Azdaham gate-captain who hasn't taken his eyes off you since you joined the line.*
+
+**Who's on the gate**
+- **Inspector Parvin Asl** (name proposed), of the [[The Inscripted Order|Inscripted Order]]. Precise, courteous and thorough, and bored, which makes her dangerous: anything interesting is a gift. She is checking for **unlicensed tilsim and ink leaving the city**, and for anyone casting without a qalam.
+- **Gate-captain Yazdan** (name proposed), of the [[Khadiyat-e Azdaham]]. He is checking for **relic smugglers and freelancers**, on Khadir's orders, and he knows exactly who the party is.
+
+**The search.** Each character's pack is searched in turn. Ask each player, one at a time: *what are you carrying that you'd rather she didn't see?* Then let her find it, or not.
+
+| What they carry | What happens if it's found |
+|---|---|
+| **A qalam and inkwell** (any caster) | Parvin checks the licence and the ink's Nehrun seal. The patron's seal-token covers it (see [[Magic in Thraysia]]). Without the token, it's a fine and a name in her book. |
+| **Razan's Zinnarat seal-token** | Parvin notes it and waves it through. Yazdan sees it and says, loudly, *"Zinnarat business. North. How interesting."* By noon, everyone at the gate knows. |
+| **Tamirah's blank contract** | Parvin holds it to the lamp, sees the watermark, and goes very still. A blank Nehrun contract leaving the city is unusual. She asks who it's for. A good lie (DC 13 Deception) or the truth both work, but the truth goes in her book. |
+| **Anything that could be a relic** | Yazdan confiscates it *"for assessment by the Khadiyat"*. It will not be returned. |
+| **A spell cast in the queue without a qalam** | Everything stops. See below. |
+
+**Ways through**
+- **Honesty.** Show everything. They're through in minutes, and Razan's business is public by noon.
+- **Hiding something.** A DC 13 Dexterity (Sleight of Hand) or Charisma (Deception) check against Parvin's passive Perception of 14. On a failure she finds it, smiles, and asks them to explain.
+- **Bribery.** Yazdan can't be bribed: he's Khadir's man. Parvin can't be bribed either, but she can be *interested*: a bit of real gossip about the Khadiyats buys her inattention. Bribing her with coin is a crime, and she'll write it down.
+- **Bahram.** If he's with them, he greets Parvin by name (the right name, for once). She softens and the search is quicker, with advantage on any check to hide something.
+
+**If someone casts without a qalam.** Parvin stands up. The gate goes silent. She asks, very politely, to see the caster's qalam. If they can't produce one, she doesn't arrest them. She writes their name and face in a separate book, a small black one, and lets them through. That is far worse, and Bahram, if he's there, won't look at them for the rest of the morning. (Behind the Screen: that name goes to [[The Redactors]]. It pays off later in the campaign.)
+
+**If they had tea with Khadir.** Yazdan waves them through without a search and says only: *"The Khadi says safe road. He also says remember the gate is his on the way back, too."*
+
+**What it gives them:** the last moment of the city's law before the road, and the sense that they are watched, catalogued, and talked about. Whatever they hid or showed here, someone will remember it when they come back.
 
 ## Part Two: Under the Pardah
 
