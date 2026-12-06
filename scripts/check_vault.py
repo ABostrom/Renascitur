@@ -38,6 +38,10 @@ FIELD_TARGETS = {
     "allied_factions": {"faction", "organisation", "house"},
     "rival_factions": {"faction", "organisation", "house"},
     "race": {"race"},
+    "realm": {"realm"},
+    "parent_realm": {"realm"},
+    "connected_to": {"realm"},
+    "origin-plane": {"realm"},
     "inhabited_by": {"race", "culture", "faction"},
     "populated_by": {"race", "culture"},
 }

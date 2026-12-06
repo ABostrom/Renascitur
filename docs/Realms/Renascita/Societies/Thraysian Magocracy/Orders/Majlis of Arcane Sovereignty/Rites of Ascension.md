@@ -8,7 +8,8 @@ tags:
 aliases:
   - Ascension Rites
 culture: "[[Thraysian]]"
-realm: "[[Thraysian Magocracy]]"
+realm: "[[Renascita]]"
+society: "[[Thraysian Magocracy]]"
 era: ''
 created: '2025-05-17'
 updated: '2026-07-20'

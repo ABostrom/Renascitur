@@ -38,6 +38,7 @@ components instead.
 
 | Component | What it is | Folder, when it comes first |
 |---|---|---|
+| realm | a plane of existence: Renascita, Elementis, Infernum... (`parent_realm` for Elementis Aqua and the like) | `Realms/<Realm>/<Realm>.md` |
 | continent | a landmass | `R/Geography/<Continent>/<Continent>.md` |
 | region | a province or region of a continent | `R/Geography/<Continent>/Provinces/<Region>.md` (or `Provinces/<Region>/<Region>.md` when it has sites of its own) |
 | settlement | hamlet to great city, or a hold | `R/Geography/<Continent>/Cities/<Name>.md` (or `Cities/<Name>/<Name>.md` with a `Locations/` folder) |
