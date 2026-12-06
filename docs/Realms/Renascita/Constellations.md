@@ -16,6 +16,8 @@ This constellation resembles a sword held by a warrior. According to legend, the
 
 This constellation depicts the mythical bird, the phoenix, in a nest of flames. In many cultures, the phoenix is associated with rebirth and renewal.
 
+**First Age:** The [[Endless Sun]], the artificial star the [[Solaran|Solarans]] built to renew the failing cosmic order ([[The Endless Sun Is Constructed]]). The nest of flames is its burning core.
+
 ## The Dragon's Tail
 
 This constellation resembles the tail of a dragon, snaking across the sky. According to legend, the dragon was slain by a brave hero and its tail was cast into the stars.
