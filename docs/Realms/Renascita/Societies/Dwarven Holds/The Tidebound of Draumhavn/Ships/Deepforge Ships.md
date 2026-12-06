@@ -4,7 +4,7 @@ status: draft
 tags: []
 aliases: []
 era_of_invention: ''
-invented_by: ''
+invented_by: "[[Clan Deepforge]]"
 discipline: ''
 created: '2025-04-13'
 updated: '2026-12-06'
