@@ -1,5 +1,5 @@
 ---
-components: [region]
+components: [region, feature]
 status: draft
 tags: []
 aliases: []
@@ -9,6 +9,8 @@ terrain: []
 dominant_culture: ''
 controlled_by: ''
 settlements: []
+kind: jungle
+inhabited_by: []
 created: '2025-05-18'
 updated: '2026-12-06'
 ---
