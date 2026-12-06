@@ -102,17 +102,49 @@ The city has noticed them before they've packed a bag. Let the players choose wh
 - **If they don't hire him:** he still finds them at the gate and walks with the caravan anyway. He was going that way. He's always going that way.
 - **What it gives them:** a guide who teaches them the road's rules in-world (see How the road works), and the pardah's cost, walking beside them. If they ask what's wrong with him, a driver says only: *"Too long under the veil. Happens to all of us, if we're lucky enough to get old."*
 
-#### Tea at the caravan gate (Azdaham gate-house, 15 min)
-> *The invitation comes by a boy with a scarred cheek, who won't leave until you follow him. The Azdaham gate-house is built into the north wall itself: thick, cool, and plain, the only Khadiyat hall in Zahirah without a single mosaic. Tea is already poured. The man behind it is hard and sun-dark, with old scars and very still hands, and he waits for you to sit before he speaks.*
+#### Tea at the caravan gate (Azdaham gate-house, 15 to 20 min)
+
+**The boy.** The invitation comes by **Kamran** (name proposed): about ten, barefoot, quick, with a pale crescent scar across one cheek that pulls his smile a little sideways. He finds the party wherever they are, which is the first sign that Khadir knows where they are.
+
+> *A boy drops off a wall in front of you, lands like a cat, and holds out a hand. Not for coin: he wants you to take it, like you're the ones who might get lost. "The Khadi's tea is getting cold," he says. "He hates cold tea. Come on." A pale scar curves across one cheek, from the corner of his eye almost to his mouth, and it pulls his grin a little crooked.*
+
+- **He won't leave without them.** If they refuse, he sits down where he is and waits, humming. If they try to lose him, he's waiting at the next corner. He isn't worried. He's done this before.
+- **The walk** (5 min) runs north through the city, from the bazaar to the wall. Kamran talks the whole way, and this is where the players learn about the gate-house through someone who loves it:
+  - *"Everybody's scared of the Khadi. That's good. That's how he wants it."*
+  - *"He doesn't drink wine, he doesn't gamble, and he doesn't hit. He just looks at you till you tell the truth."*
+  - Ask about the scar and he touches it, proud: *"Nakhun. Out past the third stone. I don't remember it."* A beat. *"The Khadi does."*
+- **What he carries.** Around his neck, on a cord, is a small carved bone bead with a spiral cut into it. Anyone who has seen Rahalan work (or makes a DC 14 Intelligence (History) check) recognises Rahalan bone-carving. Ask where he got it and he shrugs: *"I've always had it."*
+- **If they're kind to him** (a coin, a sweet, a real answer to one of his questions), he remembers. At the north gate in the morning, he's on the wall to wave them off. On the way back, he's the first one to see them coming.
+
+**The gate-house.**
+> *The Azdaham gate-house is built into the north wall itself: thick, cool and plain, the only Khadiyat hall in Zahirah without a single mosaic. Kamran leads you past guards who don't stop him, up a stair worn smooth, into a room with one window that looks straight out at the desert. Tea is already poured: four cups, or five, or however many of you there are. He knew. The man behind it is hard and sun-dark, with old scars and very still hands, and he waits for you to sit before he speaks.*
+>
+> *Kamran doesn't leave. He sits down on the floor by the Khadi's chair, takes a date from the bowl, and nobody tells him to go.*
 >
 > *"Razan Sharal sent you to the Rahalan." It isn't a question. "Drink. It's only tea."*
 
-- [[Khadir Zahir]] already knows everything: who they are, what Razan offered, the 500 gp. He doesn't threaten and he doesn't forbid. He asks questions, and listens to the answers longer than is comfortable.
-- **His questions, in order:** *What do you think the Rahalan will want in return?* *Who else will use this road once it exists?* *Did Razan tell you why now?* Then, finally: *"Whatever Razan is paying you, the desert costs more."*
-- **If pressed on why he holds the monopoly:** *"Because I'm the only man in Zahirah who's sat at a Rahalan fire and asked nothing of them. Ask yourself whether your employer can say the same."* He won't explain further.
-- **He offers nothing, except a warning:** if they find relics out there, they bring them to Azdaham. Relic enforcement on the north road is his charter, and the gate is his.
-- **Play him as a villain who might be right.** The players should leave unsure whether he's protecting a monopoly or protecting the Rahalan. (He is protecting the Rahalan. Don't let them learn that yet.)
-- **What it gives them:** the moral weight of the job, and a sense that the gate in the morning won't be a formality.
+**Running the tea.** [[Khadir Zahir]] already knows everything: who they are, what Razan offered, the 500 gp. He doesn't threaten and he doesn't forbid. He asks his questions in order, lets the silence after each answer run a little too long, and only moves on once he's satisfied, or certain they don't know.
+1. *"What do you think the Rahalan will want in return?"* Whatever they answer, he looks at them and says nothing for a long moment. If someone says *"I don't know"*, he nods slowly: the first honest answer he's heard about this job.
+2. *"Who else will use this road once it exists?"* Let them think it through: Razan, then every Khadiyat, then Eltabarr, then the [[Eclipsed Civilisations Initiative]]. If they get as far as the Athenaeum, his jaw tightens.
+3. *"Did Razan tell you why now?"* He already knows. He wants to see whether they do.
+4. Then, finally, setting down his cup: *"Whatever Razan is paying you, the desert costs more."*
+
+**The boy in the room.** Kamran is the scene's quiet tell. Use him once or twice; don't explain him.
+- When Khadir talks about the desert, his hand rests on the boy's head for a moment, without thinking.
+- If a player asks about Kamran, Khadir answers shortly: *"He was found. I collected him."* He won't say who found him. (Kamran, cheerfully: *"The Khadi rode out on his own. Everyone says so."*)
+- If a player says anything dismissive about the Rahalan, Kamran stops eating and looks up at Khadir, and Khadir lets the remark sit in the air until it's uncomfortable.
+
+**If pressed on why he holds the monopoly:** *"Because I'm the only man in Zahirah who has sat at a Rahalan fire and asked nothing of them. Ask yourself whether your employer can say the same."* He won't explain further.
+
+**His one demand.** Any relics they find out there come to Azdaham. Relic enforcement on the north road is his charter, and the gate is his.
+
+**Leaving.** Kamran walks them out. At the door he says, quite seriously: *"If you see the people with the bone beads, tell them Kamran says hello."* Then he's gone up the stairs.
+
+**Play Khadir as a villain who might be right.** The players should leave unsure whether he's protecting a monopoly or protecting the Rahalan. He is protecting the Rahalan. Don't let them learn that yet.
+
+**Behind the Screen (proposed):** Kamran is the only survivor of a freelancer salvage caravan that left without a guide and was caught between stones on a waxing Umbra. The Rahalan found him in the morning, half-dead, and carried him to the last stone, where they gave him to the only man in Zahirah they trust. Khadir rode out alone to fetch him, and has kept him ever since. The bead is the Rahalan's mark of a child they've claimed as theirs. **Payoff:** if the party carries Kamran's hello to the Rahalan, it opens a door. The outcast, or the elders in Act 4, know exactly who he is, and the greeting proves the party has sat in Khadir's room and been trusted enough to leave it.
+
+**What it gives them:** the moral weight of the job, a sense that the gate in the morning won't be a formality, and a password they don't know they're carrying.
 
 #### A note on Nehrun paper (anywhere, 5 min)
 > *A scribe with ink to the elbows catches you in the street, bows, and hands over a slim leather folder with a cream ribbon. Inside is a single sheet of heavy paper, blank but for a watermark you only see when it catches the light: a reed pen crossed with a key. A card in a precise, unhurried hand reads: "With the compliments of the Khadiyat-e Nehrun. Any agreement made in the north deserves good paper. I ask only for a copy of whatever you bring back. T.Q."*
@@ -125,7 +157,7 @@ The city has noticed them before they've packed a bag. Let the players choose wh
 
 #### Running the notices
 - If the party splits up, run the notices in parallel and cut between them.
-- If they skip the tea, Khadir's boy finds them at dawn instead, and the tea becomes a two-line exchange at the gate in Scene 4.
+- If they skip the tea, Kamran finds them at dawn instead, and the tea becomes a two-line exchange at the gate in Scene 4.
 - If time is short, keep **the hollow guide** (it teaches the road) and **the tea** (it sets up the gate), and hand over Tamirah's paper by messenger in a single sentence.
 
 ### 4. The north gate (10 to 15 min)
