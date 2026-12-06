@@ -25,7 +25,7 @@ The Thraysian Magocracy is a society ruled by magic at its core. A person's stan
 
 That hierarchy is protected. Magic is taught only to those the Majlis sanctions, licensed through the [[Magisterial Glyph Codes]] and marked by the [[Rites of Ascension]], and the [[Glyph Magic#Sirrat|sirrat]], the truth that anyone with the ink could cast, is kept secret by [[The Redactors]]. If everyone could be a mage, the order of society would fall.
 
-This is true of [[Eltabarr]], the Magocracy proper. [[Zahirah]] is different: it is a vassal state, ruled by its non-mage Sultan and its merchant Khadis under the [[Sultanate of Zahirah|Sultanate]], with the Majlis holding the magic. Wealth, not magic, sets a person's standing there.
+This is true of [[Eltabarr]], the Magocracy proper. [[Zahirah]] is different: it is a vassal state, ruled by its non-mage Sultan and its merchant Khadis under the [[Sultanate of Zahirah|Sultanate]], with the Majlis holding the magic. Wealth, not magic, sets a person's standing there. In Eltabarr's eyes, the people of Zahirah are borderline servants.
 
 ### The Majlis of Arcane Sovereignty
 

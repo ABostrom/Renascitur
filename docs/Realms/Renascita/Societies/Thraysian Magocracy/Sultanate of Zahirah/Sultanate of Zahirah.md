@@ -25,7 +25,7 @@ updated: '2026-12-06'
 The Sultanate of Zahirah is the government of [[Zahirah]], a vassal state of the [[Thraysian Magocracy]].
 
 
-Zahirah is a vassal state, not part of the Magocracy proper. In [[Eltabarr]], standing follows magic; in Zahirah, it follows wealth and lineage, which is why a Sultan who is no mage and Khadis who are merchants can rule here at all.
+Zahirah is a vassal state, not part of the Magocracy proper. In [[Eltabarr]], standing follows magic; in Zahirah, it follows wealth and lineage, which is why a Sultan who is no mage and Khadis who are merchants can rule here at all. In Eltabarr's eyes, that makes the whole city borderline servants: useful, rich, and beneath them.
 
 ## Origins
 

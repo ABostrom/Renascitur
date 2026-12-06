@@ -187,3 +187,4 @@ Aaron posted recommended structures (labelled by him as recommendations, not pri
 - **Settled (Aaron, 6 Dec):** the Magocracy is ruled by magic at its core: the better the mage, the better they are treated, and the reverse. (Written as the reason the sirrat must stay secret.)
 - **Settled (Aaron, 6 Dec):** the Mages of High Sorcery are retired: they were renamed the Majlis. The note was deleted; "Mages of High Sorcery" is an alias of the Majlis note.
 - **Settled (Aaron, 6 Dec):** the mage hierarchy is Eltabarr's (Eltabarr is the magocracy). Zahirah is a vassal state, so its non-mage Sultan and merchant Khadis are not a contradiction. Proposed wording: in Zahirah standing follows wealth and lineage.
+- **Settled (Aaron, 6 Dec):** in Eltabarr's eyes, Zahirah are borderline servants.
