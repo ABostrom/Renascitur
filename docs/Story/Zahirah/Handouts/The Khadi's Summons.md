@@ -37,7 +37,7 @@ updated: '2026-12-06'
 >
 > So: go north under the pardah, past the last waystone. Find the Rahalan where they live, not where they trade, and bring me back an agreement in their own words, under their own seal. No one in Zahirah has ever held one.
 >
-> Half your fee when you sail, if you'll forgive a sailor's word for it, and half when you return. My gratitude after that is worth more than both.
+> Five hundred gold when you sail, if you'll forgive a sailor's word for it, and five hundred more when you return. My gratitude after that is worth more than both.
 >
 > Come to the Coral Gate by daylight, before Umbra next wanes. Say nothing at the Azdaham gate about where you're bound.
 >

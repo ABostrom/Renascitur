@@ -75,7 +75,7 @@ The coral-stone halls of the [[Khadiyat-e Zinnarat]] above the sea gate.
 >
 > *"You came," he says. "Good. I hate a channel I've only half sounded."* Razan meets them on a balcony over the harbour, not in a hall of state. Play his voice: dry, quick, pilot's metaphors, courtesy delivered a little too fast (see [[Razan Sharal]]).
 
-- **He offers:** half the fee now, half on return; a Zinnarat seal-token, so they can prove whose agents they are; a copied map of the north road to the last pardah-stone, and nothing beyond it.
+- **He offers:** 1,000 gp: 500 gp now and 500 gp on return; a Zinnarat seal-token, so they can prove whose agents they are; a copied map of the north road to the last pardah-stone, and nothing beyond it.
 - **He wants:** a written agreement made directly with the Rahalan, under their own seal. Not goods, not relics: the agreement.
 - **He won't say why now.** Pressed: *"Because a harbour with one channel closes in the first storm, and I can smell weather."* Pressed harder: Azdaham has grown expensive, and Eltabarr has started asking him about desert goods.
 - **His warning:** leave before Umbra is high, keep your voices down under the pardah, and don't trust anyone at the Azdaham gate.
