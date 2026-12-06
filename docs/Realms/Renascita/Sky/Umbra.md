@@ -15,6 +15,9 @@ updated: '2026-12-06'
 ---
 # Umbra
 
+![[pardah-stone-umbra.webp]]
+
+
 Umbra is a black sun, paired with [[Sol]], that behaves like a moon. Renascita lies in a binary system: Sol is the true sun, and Umbra is the other.
 
 ## Appearance

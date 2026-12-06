@@ -61,6 +61,9 @@ Leaving by the north road means passing the Azdaham gate, where an Inscripted in
 ## Part Two: Under the Pardah
 
 ### How the road works
+
+![[pardah-stone-umbra.webp]]
+
 Read or paraphrase through Bahram, so the players learn the rules in-world:
 - The north road is a chain of **pardah-stones**, one a day's travel apart. Each wards a circle around itself. The road between is open.
 - **Be inside a ward before dark.** Between the stones after sunset, you are on your own.
