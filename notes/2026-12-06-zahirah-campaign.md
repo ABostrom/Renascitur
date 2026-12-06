@@ -146,3 +146,4 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 - **Settled (Aaron, 6 Dec):** the Eimlaq behaves almost like a sphinx.
 - **Settled (Aaron, 6 Dec):** its test is questions and riddles from the Last War and its purpose; answering well wins the bearing, failing feeds it; feeding it the dig's dead is the darker way to pay.
 - **Settled (Aaron, 6 Dec):** the campaign has a real doom component: fail the Eimlaq's test and someone is consumed. The clues to its riddles lie nearby with the other dead it consumed.
+- **Settled (Aaron, 6 Dec):** the doom must be spelled out so the consequences are super obvious. Campaign note has a "The Doom: make it obvious" table (outcast's story, the dead around it, the dig's rule, an NPC demonstration, the Eimlaq's fixed words, an out-of-character warning). The table's details are proposed.

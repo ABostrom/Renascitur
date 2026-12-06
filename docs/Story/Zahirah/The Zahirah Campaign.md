@@ -54,6 +54,22 @@ A five-session shape (eight at most). The party starts at **level 1** and finish
 | 4 | The Matriarchs | The outcast leads them to the Rahalan. The outcast stands before the matriarchs with the bearing towards Solara. The trade agreement, and what the Rahalan ask in return. Khadir's agents, or the Athenaeum, close in | Black Noon: Umbra crosses Sol, and the desert goes dark at midday |
 | 5 | The Second Door | Surviving Black Noon in the open. The road home. What the party tells Razan, what they hand Tamirah, what they keep from Eltabarr | The deal is done. Small win: the outcast is home. The cost: the door is open |
 
+### The Doom: make it obvious
+Failing the [[Eimlaq]]'s test costs a character, permanently. That only feels fair if every player sees it coming, so the campaign says it plainly, at least five times, before anyone answers a riddle.
+
+| When | How the players learn it |
+|---|---|
+| Session 2, the outcast's story | The outcast says it straight: "My mother's brother went to the stone giant. It asked him something. He answered wrong, and it kept him." |
+| Session 2, first sight | Around the jutting shoulders, the sand is scattered with the dead: old bones, salvagers' kit, a Rahalan scarf. No scavengers touch them. |
+| Session 3, at the dig | The diggers have a rule, chalked on a board: *Don't answer it.* One of their crew is missing. |
+| Session 3, a demonstration | Before the party's turn, an NPC answers the Eimlaq (a salvager after a reward, or a dig foreman under orders) and fails. The players watch them consumed: no save, no body, nothing left. |
+| Session 3, the Eimlaq's own terms | Before the test it states its rules aloud, the same words every time: *"Answer, and I will give. Fail, and I will keep the one who answered. Walk away, and I will wait."* |
+| Out of character | Before the test, the DM says it at the table too: "If you fail this, the character who answered dies and is gone for good. You can walk away." Then ask who answers. |
+
+**Rules of the test.** One character answers each riddle and stakes themself on it. The party may confer, but the Eimlaq takes only the one who speaks. They can always walk away, and the Eimlaq will wait for them, or for whoever comes next.
+
+**Searching the dead.** The answers are written in the remains of those it consumed before: journals, scratched marks, an ECI surveyor's notes, a Rahalan's last carving. Each clue found from the dead should point clearly at one answer. Searching is the safe path; guessing is the doom.
+
 ### What it sets up
 The data about Solara the party brings back to the Rahalan is the seed of the main campaign: finding the way to Solara and opening the city.
 
