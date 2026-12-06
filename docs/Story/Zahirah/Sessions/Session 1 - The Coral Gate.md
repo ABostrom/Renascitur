@@ -19,51 +19,89 @@ updated: '2026-12-06'
 # Session 1: The Coral Gate
 
 ## Goal
-Introduce [[Zahirah]] and its politics through the party's eyes, put the commission in their hands, give them a taste of what the city is hiding, and end with their first night under [[The Pardah|the pardah]].
+Introduce [[Zahirah]] and its politics through the party's eyes, put the commission in their hands, show them what the city is hiding without explaining it, and take them north under [[The Pardah|the pardah]] to the last stone, where the outcast is waiting.
 
-The players should leave knowing: who Razan is and what he wants; that the Khadiyats compete and Azdaham won't like this; that the [[The Inscripted Order|Inscripted Order]] is everywhere; and that the desert road is only safe inside the wards. They should **not** learn the great secret (see [[Glyph Magic]]).
+The players should leave knowing: who Razan is and what he wants; that the Khadiyats compete and Azdaham won't like this; that the [[The Inscripted Order|Inscripted Order]] is everywhere; and that the road is only safe inside the wards. They should **not** learn the great secret (see [[Glyph Magic]]).
 
-**Umbra:** the session starts with [[Umbra]] waning. By the time they leave, it is beginning to wax. Every night from now on is a little worse.
+**Umbra:** the session starts with [[Umbra]] waning. By the time they leave the city it is beginning to wax, and each night on the road is a little worse than the last.
 
-## Scenes
+**Running time:** about 3½ hours. The city is roughly the first half and the road the second. If time is short, cut Scene 3 down to one beat and run the road as a single night plus the arrival.
+
+## Part One: The City
 
 ### 0. Cold open: the letter (5 min)
-Hand out [[The Khadi's Summons]]. Ask each player one question: *why are you in Zahirah with nothing tying you to any Khadiyat?* Their answers are why Razan chose them.
+Hand out [[The Khadi's Summons]]. Ask each player one question: *why are you in Zahirah, with nothing tying you to any Khadiyat?* Their answers are why Razan chose them.
 
-### 1. Through the city to the Coral Gate (20 min)
-Morning, by daylight as instructed. Narrate the walk down the Muzahir's channels: domes, bridges, barges of Talvareh grain, the bazaar's rune-awnings shimmering.
+### 1. Through the city to the Coral Gate (15 min)
+Morning, by daylight as instructed. Narrate the walk down the Muzahir's channels: domes, bridges, barges of Talvareh grain, the bazaar's tilsim-awnings shimmering.
 
-**Show the Order.** At a bazaar stall, two members of the Inscripted Order, warrants inked up their forearms, inspect a street-scribe's awning charms. One charm isn't on the licence. They take it, politely, and take the scribe with them. Nobody in the crowd looks up.
+**Show the Order.** At a bazaar stall, two members of the Inscripted Order, warrants inked up their forearms, inspect a street scribe's awning charms. One charm isn't on the licence. They take it, politely, and take the scribe with them. Nobody in the crowd looks up.
 
-*If the party intervenes:* the inspectors are courteous, unhurried and completely untouchable. They note the party's faces. *If the party comes back later:* the scribe is back at the stall, cheerful, and has no idea what they're talking about. That is the Redactors, though nobody says so.
+*If the party intervenes:* the inspectors are courteous, unhurried and untouchable. They note the party's faces. *If the party comes back later:* the scribe is back at the stall, cheerful, and has no idea what they're talking about.
 
-### 2. Razan Sharal (30 min)
-The coral-stone halls of the [[Khadiyat-e Zinnarat]] above the sea gate. Razan meets them himself, on a balcony over the harbour, not in a hall of state. Play his voice: dry, quick, pilot's metaphors, courtesy delivered a little too fast. (See [[Razan Sharal]].)
+### 2. Razan Sharal (25 min)
+The coral-stone halls of the [[Khadiyat-e Zinnarat]] above the sea gate. Razan meets them on a balcony over the harbour, not in a hall of state. Play his voice: dry, quick, pilot's metaphors, courtesy delivered a little too fast (see [[Razan Sharal]]).
 
-**What he offers:** half the fee now, half on return. A Zinnarat seal-token, so the party can prove whose agents they are. A copied map of the north road to the last pardah-stone, and nothing beyond it.
+- **He offers:** half the fee now, half on return; a Zinnarat seal-token, so they can prove whose agents they are; a copied map of the north road to the last pardah-stone, and nothing beyond it.
+- **He wants:** a written agreement made directly with the Rahalan, under their own seal. Not goods, not relics: the agreement.
+- **He won't say why now.** Pressed: *"Because a harbour with one channel closes in the first storm, and I can smell weather."* Pressed harder: Azdaham has grown expensive, and Eltabarr has started asking him about desert goods.
+- **His warning:** leave before Umbra is high, keep your voices down under the pardah, and don't trust anyone at the Azdaham gate.
 
-**What he wants:** a written agreement made directly with the Rahalan, under their own seal. Not goods, not relics: the agreement.
+### 3. The city notices (30 to 45 min; run two or three)
+- **The phase price.** Supplies cost more because Umbra is waxing. A merchant explains the "Blind Night clause" in every caravan contract.
+- **The hollow guide.** They can hire **Bahram** (name proposed), an old pardah veteran who knows the north road. Kind, capable, and a little hollow: he forgets names, sometimes mid-sentence, and once calls a player by his dead daughter's name. He is the pardah's cost, walking.
+- **Tea at the caravan gate.** [[Khadir Zahir]] invites them, without threat, to the [[Khadiyat-e Azdaham]]'s gate-house. He already knows. He doesn't forbid it. He asks what they think the Rahalan will want in return, and who else will use the road once it exists. *"Whatever Razan is paying you, the desert costs more."* He should feel like a villain who might be right.
+- **A note on Nehrun paper.** [[Tamirah Qadat]] sends a blank contract sheet with her compliments. She'd be honoured to supply the paper for any agreement made in the north, and asks only for a copy of whatever they bring back.
 
-**What he won't say:** why now. If pressed: *"Because one channel is a harbour that closes in a storm, and I can smell weather."* If pressed harder, he admits that Azdaham has grown expensive, and that Eltabarr has started asking him about desert goods coming in by sea.
+### 4. The north gate (10 min)
+Leaving by the north road means passing the Azdaham gate, where an Inscripted inspector checks outgoing caravans. Packs are searched: Razan's seal-token, Tamirah's blank contract. What do they show, and what do they hide?
 
-**Warning he gives:** leave before Umbra is high, and keep your voices down under the pardah.
+## Part Two: Under the Pardah
 
-### 3. The city notices (45 to 60 min; run two or three)
-The party has a day or two to outfit. Run whichever of these fit:
+### How the road works
+Read or paraphrase through Bahram, so the players learn the rules in-world:
+- The north road is a chain of **pardah-stones**, one a day's travel apart. Each wards a circle around itself. The road between is open.
+- **Be inside a ward before dark.** Between the stones after sunset, you are on your own.
+- **Inside the ward: no fire, no noise, no blood.** The things of the night pass by if they don't notice you. Loud noise, open flame, bloodshed or panic can thin the ward.
+- Bahram will not say why old caravaners forget things. *"The road takes a little. Everyone pays."*
 
-- **The bazaar and the phase price.** Supplies cost more because Umbra is waxing. A merchant explains a contract with a "Blind Night clause". Shows how the whole city lives by Umbra.
-- **The hollow caravaner.** They can hire a guide: an old pardah veteran who knows the north road. He is kind, capable and a little hollow, and he forgets names, sometimes mid-sentence. Shows the pardah's cost without explaining it.
-- **Tea at the caravan gate.** [[Khadir Zahir]] invites them, without threat, to the [[Khadiyat-e Azdaham]]'s gate-house. He already knows. He doesn't forbid it. He asks what they think the Rahalan will want in return, and whether they've thought about who else will use the road once it exists. *"Whatever Razan is paying you, the desert costs more."* He should feel like a villain who might be right.
-- **A note on Nehrun paper.** [[Tamirah Qadat]] sends a courteous note: she understands they'll be drawing up a contract in the north, and she would be honoured to supply the paper. A blank contract sheet, Nehrun-made, comes with it. She asks only for a copy of whatever they bring back. (It is a way to keep a hand in. Whether anything more is going on is up to you.)
+**The journey:** four days from Zahirah to the last stone. The first two are on the edge of Vasir's farms, the last two are scrub and stone with the dunes of [[Al-Ramal]] rising ahead.
 
-### 4. The north gate (15 min)
-Leaving by the north road means passing the Azdaham gate, where an Inscripted inspector checks outgoing caravans. Razan told them to say nothing about where they're bound. A tense social check: searched packs, Razan's seal-token, Tamirah's blank contract. What do they show, and what do they hide?
+### 5. Night one: the test (25 min)
+The first stone, at the edge of the farmland. After midnight, something passes down the road: an aberration, close enough to hear it breathing. Run a **group Stealth check** (or Wisdom, to stay calm). On a failure, someone's noise or panic thins the ward and it turns towards them. Let it come right to the edge of the circle before it decides they aren't interesting.
 
-### 5. First night under the pardah (40 min)
-A day's travel north brings them to the first pardah-stone before dark. Explain the rules through the guide: stay inside the ward; no fire, no noise, no blood; the things of the night will pass by if they don't notice you.
+It shouldn't be a fight unless they make one, and if they do, it should be terrifying. Any blood spilled inside the ward thins it for the rest of the night.
 
-**The test.** After midnight, something passes: an aberration moving down the road, close enough to hear it breathing. Group Stealth check (or a check to stay calm). On a failure, someone's noise or panic thins the ward and it turns towards them. Let it get close before it decides it isn't interested. It shouldn't be a fight unless they make it one, and if they do, it should be terrifying.
+### 6. Morning: the wreck (15 min)
+At dawn, a few hundred yards past the ward, they find an Azdaham caravan that didn't make it to the stone in time. It's torn apart. Among the wreckage, unbroken, is a crate of sealed clay jars full of something dark and thick that isn't wine.
 
-**Cliffhanger.** At dawn, a few hundred yards beyond the ward, they find a caravan that didn't make it to the stone. It's an Azdaham train, torn apart in the night. Among the wreckage, unbroken, is a crate of sealed clay jars full of something dark and thick that isn't wine. Whatever they do with it, someone in Zahirah will want to know.
+Bahram won't touch the jars and won't say why. Whatever the party does with them (leave them, take them, break one open), someone in Zahirah will want to know.
+
+### 7. Days two and three (20 min, montage)
+Roll or choose one beat each day, and one each night:
+
+| d6 | By day | By night |
+|---|---|---|
+| 1 | A caravan heading south, its drivers hollow-eyed, trading news for water | A light out on the road beyond the ward, moving slowly closer, then gone |
+| 2 | An Azdaham patrol checks their papers and notes the Zinnarat seal | Bahram talks in his sleep, giving directions to a place none of them know |
+| 3 | A pardah-stone whose carving has **drifted**: half the tilsim worn away. The ward is half the size tonight | Something tests the ward all night, circling, never crossing |
+| 4 | A sandstorm forces a choice: push on to the stone or shelter in the open | A player wakes and can't remember the day before, just for a moment |
+| 5 | A sail on the horizon, too far to see clearly, moving fast across the dunes with no wind: a Gaia ship | Total silence; even the insects stop. Then the sound of something enormous passing far away |
+| 6 | A shrine at the roadside, scratched with Rahalan marks, with offerings of bone and blood | A Rahalan voice singing, far off, in a language none of them speak |
+
+**The drifted stone (beat 3) is worth forcing** if you can. It shows the pardah is failing and needs upkeep, and nobody in the party knows how to fix it. Only the licensed do.
+
+### 8. The last stone (20 min)
+Dusk on the fourth day. The last pardah-stone stands at the edge of the dunes, older and more worn than the others. Beyond it there is nothing marked: no road, no wards, only the [[Al-Ramal|Dead Sands]].
+
+Someone is already inside the ward: **the outcast**, a young Rahalan, alone, with a small fire they put out the moment they see the party. They have been waiting. They saw the Zinnarat seal on the road two days ago, and they know what it means: someone in Zahirah wants to go around Azdaham.
+
+End the session on the outcast's offer, or their first question:
+
+> *"You want to find my people. I can take you to them. But they won't speak to you, and they won't speak to me. Not unless we bring them something no one has ever brought them."*
+
+## Scaling
+- **The night-one aberration** should be a creature the party can't comfortably beat: roughly a Deadly encounter for their level. The point is to hide, not fight.
+- **If they fight anyway,** the ward thins and a second one arrives from the dark.
 
 ## Notes After Play

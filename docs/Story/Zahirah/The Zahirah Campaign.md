@@ -41,6 +41,17 @@ The outcast's way home is to do something no Rahalan has done: find a clue to So
 ### Act 3: the deal
 The outcast brings the clue to the matriarchs and wins back their place, and the Rahalan grant the trade agreement. The small win: the outcast goes home, and the Rahalan hold the first real knowledge of Solara in ages. The cost: the route now exists, and the Athenaeum, Azdaham and the Majlis all have a door.
 
+## Story Beats
+A five-session shape. Each session ends on a turn. Umbra's cycle runs underneath: the party leaves Zahirah as [[Umbra]] begins to wax, and the deep desert is reached as it nears full.
+
+| # | Session | Beats | Ends on |
+|---|---|---|---|
+| 1 | [[Session 1 - The Coral Gate]] | Razan's commission; the Inscripted Order at work; Khadir and Tamirah take notice; the north gate; the road north under the pardah, stone to stone | The last pardah-stone, and someone waiting beyond it: the outcast |
+| 2 | Beyond the last stone | The outcast's bargain (guide them in, and they'll find you the Rahalan, if you help them do what no Rahalan has done). Open desert with no wards. First sight of a Gaia ship on the horizon. The outcast's story | The shoulders of the [[Eimlaq]] jutting out of the dunes |
+| 3 | The Arcanomata | Someone is already digging: an [[Eclipsed Civilisations Initiative]] dig, or Azdaham's salvagers, or both. The inscription in their minds. Every death at the dig feeds it. The fallen face and its bearing | The party has the bearing, and something under the sand is awake enough to notice |
+| 4 | The Matriarchs | The outcast leads them to the Rahalan. The outcast stands before the matriarchs with the bearing towards Solara. The trade agreement, and what the Rahalan ask in return. Khadir's agents, or the Athenaeum, close in | Black Noon: Umbra crosses Sol, and the desert goes dark at midday |
+| 5 | The Second Door | Surviving Black Noon in the open. The road home. What the party tells Razan, what they hand Tamirah, what they keep from Eltabarr | The deal is done. Small win: the outcast is home. The cost: the door is open |
+
 ### What it sets up
 The data about Solara the party brings back to the Rahalan is the seed of the main campaign: finding the way to Solara and opening the city.
 
