@@ -12,7 +12,7 @@ updated: '2026-12-06'
 ---
 
 ## Course
-The Talinur runs east to west, connecting the Dead Sands of [[Al-Ramal]] with the [[Shazir Coast]].
+The Talinur runs east to west, bisecting the Dead Sands of [[Al-Ramal]] and connecting them with the [[Shazir Coast]].
 
 ## Significance
 
