@@ -47,7 +47,9 @@ This constellation is a patch of stars that appears to be a body of water. In ma
 
 ## The Hunter's Bow
 
-This constellation depicts a bow and arrow held by a hunter. The constellation is often associated with the Greek myth of Orion, a skilled hunter who was transformed into a constellation.
+This constellation depicts a bow and arrow held by a hunter. The constellation is associated with [[Sylara]], the Primal Force of nature and the hunt, who blessed the [[Kyojin]] and the World Trees.
+
+**First Age:** [[Sylara]], the Primal Force of nature and the hunt, whose World Trees took root across the world ([[The World Trees Take Root]]).
 
 ## The Siren's Song
 
@@ -57,6 +59,10 @@ This constellation resembles a harp or lyre. In many cultures, the harp is assoc
 
 This constellation depicts a crown or tiara, often associated with royalty or divinity. In many cultures, the crown is a symbol of power and authority.
 
+**First Age:** [[Tharamos]], the Unyielding Stone, crowned by the peaks he forged ([[Creation of the World]]).
+
 ## The Chariot of the Gods
 
 This constellation resembles a chariot or carriage being pulled across the sky. In many cultures, the chariot is a symbol of travel and movement, and this constellation is often linked to stories of gods or heroes who would travel across the heavens.
+
+**First Age:** [[Aelion]], the Primal Force who blessed the [[Solaran|Solarans]], driving the sun across the heavens ([[The Elder Races Are Blessed]]).
