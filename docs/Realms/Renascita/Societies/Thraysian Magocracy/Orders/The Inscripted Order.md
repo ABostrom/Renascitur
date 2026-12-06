@@ -11,6 +11,8 @@ updated: '2026-12-06'
 ---
 # The Inscripted Order
 
+![[inscripted-order.webp]]
+
 The Inscripted Order is the tilsim inspectorate of the [[Majlis of Arcane Sovereignty|Majlis]]. Its members carry their warrant inked into their own skin.
 
 ## Purpose

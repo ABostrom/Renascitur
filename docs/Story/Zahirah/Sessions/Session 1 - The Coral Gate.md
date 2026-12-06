@@ -35,6 +35,8 @@ Hand out [[The Khadi's Summons]]. Ask each player one question: *why are you in 
 ### 1. Through the city to the Coral Gate (15 min)
 Morning, by daylight as instructed. Narrate the walk down the Muzahir's channels: domes, bridges, barges of Talvareh grain, the bazaar's tilsim-awnings shimmering.
 
+![[inscripted-order.webp]]
+
 **Show the Order.** At a bazaar stall, two members of the Inscripted Order, warrants inked up their forearms, inspect a street scribe's awning charms. One charm isn't on the licence. They take it, politely, and take the scribe with them. Nobody in the crowd looks up.
 
 *If the party intervenes:* the inspectors are courteous, unhurried and untouchable. They note the party's faces. *If the party comes back later:* the scribe is back at the stall, cheerful, and has no idea what they're talking about.
