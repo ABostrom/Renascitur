@@ -6,13 +6,13 @@ aliases: []
 continent: "[[Qethusiyya]]"
 kind: river
 source: ''
-mouth: ''
+mouth: the west coast, north of the Shazir Coast
 created: '2023-06-18'
 updated: '2026-12-06'
 ---
 
 ## Course
-The Talinur runs east to west across the arid regions of the continent, bisecting both the Dead Sands of [[Al-Ramal]] and the [[Shazir Coast]].
+The Talinur runs east to west along the southern edge of the arid north, dividing the Dead Sands of [[Al-Ramal]] from the [[Shazir Coast]]. It comes down from the foot of the volcanic peaks at the head of the [[Kaldar Range]] and flows west to the sea on the continent's west coast, north of the Shazir lobe.
 
 ## Significance
 An important waterway through otherwise inhospitable desert. The Talinur is associated with the older, more mysterious parts of the continent.
