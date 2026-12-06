@@ -40,6 +40,8 @@ Every note has `type:` in its frontmatter and starts from `templates/<Type>.md`.
 
 A country is its society note: the Firebrand Empire is `type: faction`, `scale: nation`. Land
 belongs to it through `controlled_by` on regions and settlements.
+A sovereign state inside another, like Monaco or Andorra, keeps its own `controlled_by` and names the
+state around it in `enclave_of`. Magnus's Rest is the Flamebound's, in Ember Peaks, inside the Empire.
 
 Islands sit in `R/Geography/Islands/<Island>/` and have no continent.
 

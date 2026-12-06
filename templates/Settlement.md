@@ -9,8 +9,10 @@ size: ""    # hamlet | village | town | city | great-city | hold
 climate: ""
 terrain: ""
 controlled_by: ""    # the faction that rules it
+enclave_of: ""       # a sovereign state inside another, like Monaco: the state around it
 society: ""          # the society it belongs to, if different
-leadership: []       # characters: overseer, mayor, thane
+leadership: []       # characters who rule it: mayor, thane, governor
+overseer: ""         # the Empire's overseer, where it has one
 houses: []           # great houses with a seat here
 populated_by: []
 defenses: ""

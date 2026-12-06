@@ -28,6 +28,8 @@ FIELD_TARGETS = {
     "features": {"feature"},
     "controlled_by": {"faction", "house", "organisation", "character"},
     "leadership": {"character"},
+    "overseer": {"character"},
+    "enclave_of": {"faction"},
     "houses": {"house"},
     "seats_of_power": {"settlement", "landmark"},
     "society": {"faction", "culture"},

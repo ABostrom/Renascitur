@@ -4,11 +4,12 @@ status: draft
 tags: []
 aliases: []
 continent: "[[Pyrosia]]"
-province: "[[Ashen Plains]]"
+province: "[[Ember Peaks]]"
 size: ''
 climate: ''
 terrain: []
-controlled_by: ''
+controlled_by: "[[Flamebound of Magnus' Rest]]"
+enclave_of: "[[Firebrand Empire]]"
 populated_by: []
 defenses: ''
 economy: ''
@@ -16,15 +17,15 @@ population: ''
 founded_era: ''
 created: '2025-04-19'
 updated: '2026-12-06'
-leadership:
-  - "[[Hallen Cannith]]"
+leadership: []
+overseer: "[[Hallen Cannith]]"
 ---
 > *"We held the gates for a thousand nights, and in that furnace, the future was forged."*  
 > — [[Volgrin Flameward]], First [[Pyrethane]] of [[Magnus's Rest]]
 
 
 ## Province
-- [[Ashen Plains]]
+- [[Ember Peaks]]
 
 ---
 
