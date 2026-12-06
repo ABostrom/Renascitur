@@ -33,10 +33,10 @@ The commission, the city's politics, and the road north. Beyond the last pardah-
 Sessions: [[Session 1 - The Coral Gate]].
 
 ### Act 2: the deep desert
-The outcast's way home is to do something no Rahalan has done: find a clue to Solara. The trail leads to **the Dominator**, a [[Forgeborn]] titan of the [[The Second Age|Second Age]], buried deep in the sands. (Aaron has an inscription about it, to be added.)
+The outcast's way home is to do something no Rahalan has done: find a clue to Solara. The trail leads to the [[Eimlaq]], the Arcanomata: [[Vecna]]'s stone war-golem, the prototype before the [[Forgeborn]], buried deep in the sands with its shoulders jutting out of the dunes. In the mind of anyone who reads its plinth: *"My name is Vecna, saviour of worlds. Look on my works, god unborn, and despair!"*
 
 > [!warning] Behind the screen (proposed)
-> The Dominator was sent into the Dead Sands in the Forge Wars to burn out the corruption, and fell short of Solara. Forgeborn are immune to corruption and built to eradicate aberrations. The Magocracy is soaked in aberration blood and its people are changing, very slightly (see [[Glyph Magic]]). If it wakes, every Thraysian may look like a target. The best clue in the desert is also the most dangerous thing in it.
+> The Eimlaq fell in the Forge Wars while marching on Solara against the aberrant Solaran remnants, and its fallen face still glares the way it was going: the bearing the outcast carries home. It feeds on the souls of the slain, and it lies in a desert full of Solara's unreborn dead. It is dormant for want of power. Every death near it, at the dig or in a fight, feeds it.
 
 ### Act 3: the deal
 The outcast brings the clue to the matriarchs and wins back their place, and the Rahalan grant the trade agreement. The small win: the outcast goes home, and the Rahalan hold the first real knowledge of Solara in ages. The cost: the route now exists, and the Athenaeum, Azdaham and the Majlis all have a door.
@@ -45,7 +45,7 @@ The outcast brings the clue to the matriarchs and wins back their place, and the
 The data about Solara the party brings back to the Rahalan is the seed of the main campaign: finding the way to Solara and opening the city.
 
 ## Open Questions
-- The Dominator inscription (Aaron to add).
-- What a Dominator is: a Forgeborn class (titan-sized) or a unique machine? Dead, dormant or half-aware?
+- How awake the Eimlaq is, and what waking it would mean.
+- Later beat: Vecna's remnants in Khalgar (the Velkhar Dominion as Vecna's war still being fought).
 - The Rahalan trial the outcast failed. Proposed: bonding with a Gaia heartseed that never woke.
 - The outcast's name and who they were.

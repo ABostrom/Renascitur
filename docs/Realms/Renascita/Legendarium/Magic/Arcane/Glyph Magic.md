@@ -19,6 +19,8 @@ updated: '2026-12-06'
 Magic as structured language. Casters draw glyphs to encode and release spells through precision, logic, and form. Dominant in Thraysia and enforced by the Magocracy. Powerful, stable, but creatively rigid.
 
 ## In Thraysia
+Tilsim is an imitation of [[Arcanometry]], [[Vecna]]'s science of magic, copied from what survived of it and never fully understood.
+
 In the [[Thraysian Magocracy]] glyph magic is called **tilsim**, and someone who practises it is a **tilsimar**. "Glyph" is the scholar's word, linking it to the [[Aetherglyphs]]; tilsim is what it's called in the street, the courts and the caravans.
 
 ### Sirrat

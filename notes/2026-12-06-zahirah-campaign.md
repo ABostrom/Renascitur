@@ -132,3 +132,11 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 - **Settled:** tilsim = the Thraysian word for glyph magic (tilsimar = practitioner); "glyph" stays the scholarly/cosmic word (Aetherglyphs). The roads are the Pardah; "glyphroads" is what outsiders call them ("under the pardah", pardah-stones); Glyphroads is now an alias.
 - **Settled:** sirrat = the mechanism of tilsim, how glyph magic is performed. It is forbidden and must remain secret; only those the Majlis sanctions are taught it. The Redactors erase it from anyone else; "she'd learned sirrat" = she was taken.
 - **Settled:** the great secret of the sirrat is that anyone can be a tilsimar: all it takes is the ink and the ability to draw or inscribe. Tilsim-ink is special: harvested aberration blood (secret). The sirrat is corrupting and evil in practice. **Settled (written up):** Azdaham's monster trade is the ink's supply line, so Razan's route threatens the secret; the Rahalan, as the best aberration hunters, are a potential ink source; the pardah conceals and costs memory because of the blood; Tamirah was redacted for working out the ink; the region is soaked in blood, so natives are changing minutely and aberrants notice them less (a second reason Qethusiyya came off lightly in the Schism). **Proposed:** the public believes tilsim is a rare gift.
+
+## Vecna, the Eimlaq and tilsim (6 December)
+
+- **Settled:** tilsim is an imitation of Vecna's Arcanometry.
+- **Settled (Aaron's old doc):** the Eimlaq (Arcanomata), Vecna's stone war-golem prototype before the Forgeborn, soul-fuelled, feeds on the slain; its shoulders jut out of the desert; Ozymandias-style inscription addressed to Ishna ("god unborn"). It replaces the "Dominator" in the campaign arc.
+- **Proposed:** it fell marching on Solara against aberrant Solaran remnants; its face gives the bearing.
+- **Later beat:** Vecna's remnants in Khalgar (Velkhar as Vecna's war continuing).
+

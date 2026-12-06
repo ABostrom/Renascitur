@@ -1767,6 +1767,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Eimlaq",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Eimlaq.md",
+"place": false
+},
+{
 "name": "Elar Phiarlan",
 "components": [
 "character"
@@ -3895,6 +3903,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "The Zahirah Campaign",
+"components": [
+"campaign"
+],
+"path": "Story/Zahirah/The Zahirah Campaign.md",
+"place": false
+},
+{
 "name": "Thelassia Ab Solara",
 "components": [
 "artifact"
@@ -4332,14 +4348,6 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Yoren Silverhand.md",
-"place": false
-},
-{
-"name": "Zahirah",
-"components": [
-"campaign"
-],
-"path": "Story/Zahirah/Zahirah.md",
 "place": false
 },
 {
