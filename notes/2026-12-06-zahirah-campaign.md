@@ -191,3 +191,4 @@ Aaron posted recommended structures (labelled by him as recommendations, not pri
 
 ## Thraysia Q&A (6 December, one question at a time)
 - **Settled:** Thraysia Proper is a desert region, not unlike north-east Africa.
+- **Settled:** Eltabarr is the city dot at the bottom right of Qethusiyya on the world map, at the confluence of several rivers and waterways that all connect to the sea. Province set to Thraysia (the Thraysia note puts Eltabarr at its centre).

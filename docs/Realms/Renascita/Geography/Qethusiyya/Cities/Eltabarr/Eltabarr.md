@@ -4,7 +4,7 @@ status: draft
 tags: []
 aliases: []
 continent: "[[Qethusiyya]]"
-province: ''
+province: "[[Thraysia]]"
 size: ''
 climate: ''
 terrain: []
@@ -20,6 +20,9 @@ updated: '2026-12-06'
 In the heart of Thraysia lies Eltabarr, a city where the sands of time and the gears of progress turn in unison, weaving a tapestry of culture and innovation unrivaled in the known world. Governed by the esteemed Majlis of Arcane Sovereignty, this magocracy stands as a testament to the power of unity and the pursuit of knowledge.
 
 ![[18b61091-6670-4168-8cf4-aaba54060847.webp]]
+
+### Geography
+Eltabarr stands at the confluence of several rivers and waterways, all of which connect to the sea. In the desert of [[Thraysia]], that water is what makes the city possible.
 
 ### Architecture: A Symphony of Styles
 
