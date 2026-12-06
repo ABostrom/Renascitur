@@ -21,7 +21,7 @@ updated: '2026-12-06'
 
 #### **The [[Founding of Runehart]]**
 
-Carved deep into the [[Calderian Peaks]] on the continent of **Arcturia**, **Runehart** was the heart of [[Muradin]]’s vision—a sanctuary for his people and a forge of unparalleled innovation. Built by [[Muradin]] and his followers after their departure from the elemental clans of the **[[Grundthain]]**, Runehart represented a bold new path: the mastery of **Metal** as a force of creation, defiance, and resilience.
+Carved deep into the [[Calderian Mountains|Calderian Peaks]] on the continent of **Arcturia**, **Runehart** was the heart of [[Muradin]]’s vision—a sanctuary for his people and a forge of unparalleled innovation. Built by [[Muradin]] and his followers after their departure from the elemental clans of the **[[Grundthain]]**, Runehart represented a bold new path: the mastery of **Metal** as a force of creation, defiance, and resilience.
 
 Runehart was more than a fortress—it was a testament to [[Muradin]]’s ingenuity and his people’s tireless labor. The hold’s towering halls were hewn from solid rock, reinforced with veins of starsteel and adorned with glowing runes of protection and power. Its vast forges, fueled by the mountain’s volcanic heart, burned endlessly, producing weapons, tools, and artifacts imbued with divine strength. Every chamber of Runehart echoed with the hum of creation, and its walls shimmered with the faint blue glow of runes, channeling the essence of Metal.
 
@@ -49,7 +49,7 @@ This act came at a great cost. The surge of divine energy released by the Anvil 
 
 The [[collapse of Runehart]] marked the end of its glory but not its influence. The [[Dwarf|Dwarves]], now scattered across the land, carried [[Muradin]]’s teachings and innovations with them. They built new holds, smaller but no less resilient, and continued to honour their god through their craft and steadfast resolve.
 
-Runehart itself became the stuff of legend—a lost city buried beneath the [[Calderian Peaks]], its halls still echoing with the whispers of rune magic and the faint hum of its divine forges. Adventurers who seek the ruins are drawn by the promise of the **Anvil of Eternity** and the cursed weapon of **[[Typhon, The Archon of Death|Typhon]]**, but none return unchanged.
+Runehart itself became the stuff of legend—a lost city buried beneath the [[Calderian Mountains|Calderian Peaks]], its halls still echoing with the whispers of rune magic and the faint hum of its divine forges. Adventurers who seek the ruins are drawn by the promise of the **Anvil of Eternity** and the cursed weapon of **[[Typhon, The Archon of Death|Typhon]]**, but none return unchanged.
 
 ---
 

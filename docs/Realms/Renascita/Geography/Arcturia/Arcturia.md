@@ -20,7 +20,7 @@ cities:
   - "[[Uftine]]"
   - "[[Runehart]]"
 mountains:
-  - "[[Calderian Peaks]]"
+  - "[[Calderian Mountains]]"
   - "[[Thornback Ridge]]"
   - "[[Wyrmspine Mountains]]"
 rivers:
@@ -41,4 +41,4 @@ The [[Icebound|Icebound Dwarves]] guard their ancient vaults beneath the [[Calde
 ![[Frosthold Glacier]]
 ![[Misty Shores]]
 ![[Aurora Forest]]
-![[Calderian Peaks]]
+![[Calderian Mountains|Calderian Peaks]]

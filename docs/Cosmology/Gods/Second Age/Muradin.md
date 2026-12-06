@@ -29,7 +29,7 @@ Muradin’s foresight proved prophetic when **[[Ishna]]**, [[Ishna|the God Unbor
 
 #### **The Path of Metal**
 
-Unable to sway the elemental clans, Muradin made a fateful decision. He gathered a faction of [[Grundthain]] who shared his vision, those willing to break from the old ways and embrace the power of Metal. Together, they journeyed deep into the [[Calderian Peaks]] of **Arcturia**, carving out a new sanctuary: **Runehart**.
+Unable to sway the elemental clans, Muradin made a fateful decision. He gathered a faction of [[Grundthain]] who shared his vision, those willing to break from the old ways and embrace the power of Metal. Together, they journeyed deep into the [[Calderian Mountains|Calderian Peaks]] of **Arcturia**, carving out a new sanctuary: **Runehart**.
 
 In Runehart, Muradin and his followers perfected their craft. They forged mighty tools, weapons, and artifacts infused with runes of protection and power, preparing for the inevitable clash with [[Ishna]]’s forces. Muradin’s mastery of Metal and rune magic elevated him to a status beyond mere leadership—his people began to revere him as a divine figure, the embodiment of strength and innovation.
 
