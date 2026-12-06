@@ -16,7 +16,7 @@ updated: '2026-12-06'
 # Sul Vahir
 
 ## Course
-The Sul Vahir is the north-western way out of the [[Iksandrun|Iksandrun Delta]]: a short channel, with an island in it, that opens into the bay between [[Vasir]] and [[Thraysia]] and on to the western sea.
+The Sul Vahir is the north-western way out of the [[Iksandrun|Iksandrun Delta]]: a short channel, with an island in it, running from the delta to the bay between [[Vasir]] and [[Thraysia]]. It ends where it opens into the bay; the bay itself leads on to the western sea.
 
 ## Significance
 It is a sea passage more than a river. The Sul Vahir links [[Eltabarr]] to the western sea, and by water to [[Zahirah]] at the mouth of the [[Muzahir]].
