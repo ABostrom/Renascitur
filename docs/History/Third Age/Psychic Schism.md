@@ -1,6 +1,26 @@
 ---
+components: [event, era]
+status: draft
+tags: []
 aliases:
   - Schism
+aat-event-start-date: ''
+aat-event-end-date: ''
+aat-render-enabled: ''
+timelines: []
+era: ''
+location: ''
+participants: []
+caused_by: []
+caused: []
+chronicled_in: []
+code: ''
+preceded_by: ''
+followed_by: ''
+defining_events: []
+defining_chronicles: []
+created: '2023-06-18'
+updated: '2026-12-06'
 ---
 After the psychic schism, great swathes of the population were killed. The world reacted in utter terror at the devastation and destruction of civilization as they knew it. 
 

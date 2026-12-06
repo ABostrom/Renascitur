@@ -1,3 +1,21 @@
+---
+components: [event]
+status: draft
+tags: []
+aliases: []
+aat-event-start-date: ''
+aat-event-end-date: ''
+aat-render-enabled: ''
+timelines: []
+era: ''
+location: ''
+participants: []
+caused_by: []
+caused: []
+chronicled_in: []
+created: '2025-07-26'
+updated: '2026-12-06'
+---
 
 
 
