@@ -51,9 +51,9 @@ This constellation depicts a bow and arrow held by a hunter. The constellation i
 
 **First Age:** [[Sylara]], the Primal Force of nature and the hunt, whose World Trees took root across the world ([[The World Trees Take Root]]).
 
-## The Siren's Song
+## The Unbroken Ring
 
-This constellation resembles a harp or lyre. In many cultures, the harp is associated with music, and this constellation is often linked to stories of sirens, who would use their enchanting music to lure sailors to their doom.
+This constellation is a perfect circle of stars: harmony that held.
 
 **First Age:** The song of the [[Golden Age of Harmony]], when the [[Elder Races]] flourished under the Primal Forces in peace, creation and discovery.
 
