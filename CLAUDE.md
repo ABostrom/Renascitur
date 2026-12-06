@@ -128,6 +128,25 @@ Example, a new town in Pyrosia: create `R/Geography/Pyrosia/Cities/<Town>.md` fr
 `templates/Settlement.md`. Set `continent: "[[Pyrosia]]"`, plus `province:` and `controlled_by:` if
 known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on its region.
 
+## The map
+
+`maps/renascita.json` holds where every place is on the world map (`images/maps/renascita-map.jpg`):
+a point for a settlement or landmark, a line for a river or range, an area for a region, continent or
+feature. Coordinates are fractions of the image, x from the left and y from the top. Keys are note names.
+
+- **Placing things:** Aaron opens `maps/editor.html` in Chrome or Edge, opens `maps/renascita.json`,
+  picks a note and clicks the map: once for a point, corner by corner for a line or area. Then he saves.
+  "New place" puts a name on the map that has no note yet. Run `python scripts/map_index.py` after
+  adding notes so the editor lists them.
+- **Reading it:** `python scripts/map_sync.py` reports what's placed, which region each place sits in,
+  which regions each river crosses, and where the map and the notes disagree. `--near "<note>"` lists
+  the nearest places. `--render out.jpg` draws the map with every feature labelled: look at it before
+  saying where anything is. `--write` fills an empty `province:` or `continent:` from the map.
+- **In Obsidian:** `python scripts/map_sync.py --obsidian` rewrites `docs/World Map.md`, a Leaflet
+  plugin map with a pin for every placed note.
+- Where the map and a note disagree, ask Aaron. Never move a place on the map to match a guess.
+- Every name `map_sync.py` reports as having no note yet needs a note: make it from the right template.
+
 ## The checker
 
 ```

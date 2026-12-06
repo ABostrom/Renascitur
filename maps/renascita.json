@@ -1,0 +1,5 @@
+{
+  "image": "../images/maps/renascita-map.jpg",
+  "note": "Coordinates are fractions of the map image: x from the left edge, y from the top, both 0 to 1.",
+  "features": {}
+}
