@@ -23,7 +23,7 @@ Among the [[Grundthain]] stood **Muradin**, a being of immense vision and unmatc
 
 #### **The Rise of [[Ishna]]**
 
-Muradin’s foresight proved prophetic when **[[Ishna]]**, [[Ishna|the God Unborn]], rose from the void. [[Ishna]]’s corruption twisted the natural order, spawning aberrant horrors and shattering the cycle of life and death. Muradin, perceiving the existential threat posed by [[Ishna]], called upon the [[Grundthain]] to unite under a single banner. He urged them to embrace innovation, to forge weapons and tools capable of resisting the aberrant tide. Yet his kin, bound by tradition and loyalty to the elemental gods, dismissed his warnings. They believed their ancient ways would endure, even against this cosmic threat.
+Muradin’s foresight proved prophetic when **[[Ishna]]**, rose from the void. [[Ishna]]’s corruption twisted the natural order, spawning aberrant horrors and shattering the cycle of life and death. Muradin, perceiving the existential threat posed by [[Ishna]], called upon the [[Grundthain]] to unite under a single banner. He urged them to embrace innovation, to forge weapons and tools capable of resisting the aberrant tide. Yet his kin, bound by tradition and loyalty to the elemental gods, dismissed his warnings. They believed their ancient ways would endure, even against this cosmic threat.
 
 ---
 

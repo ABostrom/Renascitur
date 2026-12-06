@@ -136,7 +136,7 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 ## Vecna, the Eimlaq and tilsim (6 December)
 
 - **Settled:** tilsim is an imitation of Vecna's Arcanometry, inherently corrupted because its power source (aberration blood) is wrong.
-- **Settled (Aaron's old doc):** the Eimlaq (Arcanomata), Vecna's stone war-golem prototype before the Forgeborn, soul-fuelled, feeds on the slain; its shoulders jut out of the desert; Ozymandias-style inscription addressed to Ishna ("god unborn"). It replaces the "Dominator" in the campaign arc.
+- **Settled (Aaron's old doc):** the Eimlaq (Arcanomata), Vecna's stone war-golem prototype before the Forgeborn, soul-fuelled, feeds on the slain; its shoulders jut out of the desert; Ozymandias-style inscription addressed to Ishna by name ("god unborn" is an old name for Ishna that Aaron is retconning out). It replaces the "Dominator" in the campaign arc.
 - **Proposed:** it fell marching on Solara against aberrant Solaran remnants; its face gives the bearing.
 - **Later beat:** Vecna's remnants in Khalgar (Velkhar as Vecna's war continuing).
 
