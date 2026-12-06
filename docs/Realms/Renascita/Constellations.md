@@ -55,6 +55,8 @@ This constellation depicts a bow and arrow held by a hunter. The constellation i
 
 This constellation resembles a harp or lyre. In many cultures, the harp is associated with music, and this constellation is often linked to stories of sirens, who would use their enchanting music to lure sailors to their doom.
 
+**First Age:** The song of the [[Golden Age of Harmony]], when the [[Elder Races]] flourished under the Primal Forces in peace, creation and discovery.
+
 ## The Celestial Crown
 
 This constellation depicts a crown or tiara, often associated with royalty or divinity. In many cultures, the crown is a symbol of power and authority.
