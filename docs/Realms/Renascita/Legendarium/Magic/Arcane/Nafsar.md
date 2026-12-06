@@ -25,7 +25,7 @@ updated: '2026-12-06'
 *Called "the bareheaded" in the street.*
 
 ## Description
-A **nafsar** casts magic directly from the [[Soul|soul]], with no glyph, no ink and no [[Glyph Magic|tilsim]]. In play, a nafsar is simply an ordinary D&D mage: someone who casts the way a wizard or sorcerer normally does.
+A **nafsar** casts magic directly from the [[Soul|soul]], with no glyph, no ink and no [[Glyph Magic|tilsim]]. It is closer to the way the [[Solaran|Solarans]] cast than to an ordinary mage.
 
 The name comes from *nafs*, the soul or self. It mirrors **tilsimar**, the name for a glyph-caster. It also has a sting: in the Magocracy's orthodox teaching, *nafs* is the base self, the ego, so the orthodox can call soul-casting vanity and heresy rather than just a crime.
 
@@ -46,4 +46,6 @@ Sirrat undermines the Majlis's monopoly. The nafsar undermine the whole intellec
 - **Settled:** the concept, the three layers, and the Redactors as the single order suppressing both secrets. The tilsimar and nafsar contrast was inspired by the pointed caps and brimmed caps of *Witch Hat Atelier*. "Brimmed Cap" is kept as an alias for old references.
 - **Proposed:** this is what tilsim lost. [[Arcanometry]] drew on soul resonance; soul-casting is that same power without [[Vecna]]'s forms and without the blood.
 - **Settled (6 Dec):** ordinary mages are allowed in Thraysia, but every spell must be cast with a qalam and ink: extra Somatic and Material components for the [[The Zahirah Campaign|Zahirah campaign]]. See [[Magic in Thraysia]]. A PC who casts without a qalam is casting as a nafsar.
+- **Settled (Aaron, 6 Dec): the sources of casting.** Magic is cast from three sources: the **Soul**, the [[Weave]] and **Nature**. There is also a fourth, forbidden, hidden or unknown kind, drawn from Corruption and [[Ishna]]. The nafsar cast from the Soul, as Solarans do.
+- **Open:** whether "the bareheaded" covers every caster who casts without a qalam (Weave and Nature casters too) or only the nafsar; and where tilsim sits among the sources.
 - **Open:** whether soul-casting is how magic simply works outside Thraysia, and if so how the Magocracy keeps its people from knowing.

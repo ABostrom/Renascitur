@@ -165,3 +165,5 @@ Aaron's recap from old chats, separating established from undesigned.
 - **Settled (Aaron, 6 Dec):** normal mages are allowed in Thraysia, but every spell must use a quill and ink: extra Somatic and Material components for this campaign. Player handout: Story/Zahirah/Handouts/Magic in Thraysia.md.
 - **Proposed:** the quill is a **qalam** (cut-reed pen); the qalam is the spellcasting focus; an inkwell lasts a long rest; start with a qalam and three inkwells; the patron's seal covers the party.
 - **Open:** is soul-casting how magic works outside Thraysia, and how is that hidden?
+- **Settled (Aaron, 6 Dec):** three sources of casting: Soul, Weave, Nature, plus a fourth forbidden/hidden/unknown kind from Corruption/Ishna. Nafsar is closer to Solaran casting (from the Soul), not ordinary D&D mages. This corrects the earlier "nafsar = ordinary D&D mages".
+- **Open (asked 6 Dec):** does "bareheaded" cover all qalam-less casters or only the nafsar? Where does tilsim sit? Proposed to Aaron: glyph forms from the Weave (via arcanometry, copied from the Aetherglyphs), power from Corruption (aberration blood), so every tilsimar secretly draws on the fourth source.

@@ -36,6 +36,6 @@ updated: '2026-12-06'
 > **A rumour you may have heard.** Bazaar gossip tells of **the bareheaded**: casters who need no qalam at all. Most people think they're a children's story. Saying you believe in them is a good way to meet the Order.
 
 ## Behind the Screen
-- Players learn only what any licensed tilsimar knows. They are not told that the ink is aberration blood, that anyone could learn tilsim ([[Glyph Magic#Sirrat|sirrat]]), or that the [[Nafsar|bareheaded]] are real. In truth, every PC caster is a natural soul-caster forced into the qalam.
-- A PC who casts without a qalam is casting as a nafsar. It works. Being seen doing it should bring [[The Redactors]].
+- Players learn only what any licensed tilsimar knows. They are not told that the ink is aberration blood, that anyone could learn tilsim ([[Glyph Magic#Sirrat|sirrat]]), or that the [[Nafsar|bareheaded]] are real. In truth, no PC caster needs the qalam: their magic comes from the Soul, the [[Weave]] or Nature, and the glyph only directs it.
+- A PC who casts without a qalam is casting bareheaded. It works. Being seen doing it should bring [[The Redactors]].
 - Proposed: the starting kit, the long-rest inkwell and the patron's seal covering the party are table rules for this campaign. Adjust them freely.
