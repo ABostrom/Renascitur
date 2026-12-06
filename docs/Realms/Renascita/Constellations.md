@@ -43,6 +43,8 @@ This constellation resembles a snake coiled around itself. In many cultures, the
 
 This constellation is a patch of stars that appears to be a body of water. In many cultures, the stars have been associated with water, and this constellation is often linked with stories of sailors and seafarers.
 
+**First Age:** [[Valtor]], the Endless Tide, the Primal Force of change and motion, whose tide shaped the seas ([[Creation of the World]]).
+
 ## The Hunter's Bow
 
 This constellation depicts a bow and arrow held by a hunter. The constellation is often associated with the Greek myth of Orion, a skilled hunter who was transformed into a constellation.
