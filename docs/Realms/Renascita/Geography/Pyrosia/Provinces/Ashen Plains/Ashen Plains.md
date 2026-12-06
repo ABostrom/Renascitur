@@ -14,7 +14,6 @@ controlled_by: ''
 settlements:
   - "[[Lion's Rest]]"
   - "[[Lux Oescus]]"
-  - "[[Candle Keep]]"
   - "[[Port Ardere]]"
 created: '2025-04-21'
 updated: '2026-12-06'
@@ -26,8 +25,10 @@ The political and cultural heartland of the Empire. Fertile, stable, and heavily
 ## Major Cities
 - [[Lion's Rest]]
 - [[Lux Oescus]]
-- [[Candle Keep]]
 - [[Port Ardere]]
+
+## Notable Locations
+- [[Candle Keep]]
 
 ## Notes
 Home to the capital and central bureaucracy. The seat of the High Imperator.
