@@ -50,7 +50,7 @@ The Velastri are a distinct and fearsome race descended from [[Solaran|Solarans]
 
 ## Notes
 
-- Governed by powerful mage-rulers; one such ruler is [[Zariel]].
+- Governed by powerful mage-rulers; one such ruler is [[Zariel Mephista|Zariel]].
 
 ---
 
