@@ -5,7 +5,6 @@ tags:
   - zahirah
 aliases:
   - Zahirah Campaign
-  - The Zahirah Campaign
 setting:
   - "[[Zahirah]]"
   - "[[Al-Ramal]]"
