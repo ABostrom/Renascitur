@@ -122,7 +122,7 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 ## Geography and handouts (6 December)
 
 - **Written up:** Muzahir (N–S, Vasir/Shazir boundary, mouth at Zahirah), Talinur (E–W, Dead Sands/Shazir), Delta Iksandrun (where Vasir, Thraysia and Khalgar meet), the Shazir reef basics, borders on each province.
-- **Open:** Iksandrun's source. The old lore says the southern tip of the Calderian Mountains, but the vault's Calderian Mountains are in Arcturia (Kaldar Range meant?). Is Zahirah's delta part of the Iksandrun, or separate? Razan Tributary and Sul Vahir are still empty.
+- **Settled (recovered, 6 Dec):** the Iksandrun rises at the southern tip of the Kaldar Range and flows south; its delta is the boundary of Vasir (N), Thraysia Proper (W) and Khalgar (E). Zahirah's delta is the Muzahir's and is separate.
 - **New:** a `handout` component (templates/Handout.md); handouts live in docs/Story/<Campaign>/Handouts/. First one: The Khadi's Summons. Razan Sharal is the patron (Aaron, 6 Dec), a former reef pilot (personality in his note). **Proposed:** the Coral Gate.
 - **Written (6 Dec, at Aaron's request, new material):** all five Khadis filled out. Politics: Sariv (Talvareh) and Malik (Saramun) loyal to Eltabarr, Tamirah (Nehrun) and Razan (Zinnarat) autonomist, Khadir (Azdaham) the swing vote. Secrets: Tamirah has been redacted and keeps a book of what she's forgotten; Khadir's monopoly secretly protects the Rahalan from outsiders. Genders set: Tamirah female, Sariv/Malik/Khadir/Razan male.
 
@@ -147,3 +147,15 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 - **Settled (Aaron, 6 Dec):** its test is questions and riddles from the Last War and its purpose; answering well wins the bearing, failing feeds it; feeding it the dig's dead is the darker way to pay.
 - **Settled (Aaron, 6 Dec):** the campaign has a real doom component: fail the Eimlaq's test and someone is consumed. The clues to its riddles lie nearby with the other dead it consumed.
 - **Settled (Aaron, 6 Dec):** the doom must be spelled out so the consequences are super obvious. Campaign note has a "The Doom: make it obvious" table (outcast's story, the dead around it, the dig's rule, an NPC demonstration, the Eimlaq's fixed words, an out-of-character warning). The table's details are proposed.
+
+## Recovered lore, second pass (6 December)
+Aaron's recap from old chats, separating established from undesigned.
+- **Settled:** Muzahir N–S dividing Vasir and Shazir; Talinur E–W connecting the Dead Sands and Shazir; Iksandrun as above.
+- **Settled:** Shazir's coast has a great coral reef, beautiful but dangerous to navigate. Its inhabitants, ecology and navigators are **open** (Razan's past as a reef pilot is a character detail, not a people).
+- **Settled:** Draumhavn dwarves sail to Zahirah with resources from the Wakened Trench; Mokoweri islanders may trade there too; both under Zinnarat. Draumhavn has underwater infrastructure, the Deep Line (3rd Era 776) and Sea Gates. **Open:** cargo lists, Mokoweri exports.
+- **Settled:** Khadiyat-e Nehrun covers paper, ink, wood, reeds and writing materials; its name doesn't say which province they come from. **Open:** Nehrun as a province (Thraysia or Zakhmir?). Zakhmir is associated with the Wound, uninhabitable, not counted as a province.
+- **Settled:** the Four Acts. Every witch from the second stage of apprenticeship upward must complete four acts of community service (examples: repairing roadway sigils that deter beasts, village protective infrastructure, repairs and care). **Open:** categories, who approves, how recorded, what happens on refusal.
+- **Settled (concept):** the Brimmed Cap is tied to glyphless casting: magic cast directly from the soul, suppressed by mage inquisitors who erase the memories of those who discover it; near-mythical even among maji. Not to be conflated with the Redactors. **Open:** its name, whether it's an organisation, tradition or group, what it trades, and how it fits with tilsim, sirrat and the Redactors (asked 6 Dec).
+- **Open:** Magisterial Glyph Codes content (who enforces, what they regulate). Keep distinct from Glyph Magic as a system.
+- **Open:** Rites of Ascension, whether joining the Majlis or advancing through the wider hierarchy. Eltabarr's three grand sorcerers: Aelar Amakiir (Verdant Sage), Zariel Mephista (Infernal Diplomat), Farid al-Hakim (Arcane Architect). Spelling clash: the Eltabarr note says "Mephistar".
+- **Not canon:** Laylah Qasari and Ishvar Mezni were assistant-proposed names with no biography; develop or drop.
