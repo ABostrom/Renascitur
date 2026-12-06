@@ -32,7 +32,7 @@ A vast stone golem: a moving citadel of war, built by [[Vecna]] as a prototype b
 The words are Vecna's challenge to [[Ishna]], not to whoever reads them.
 
 ## History
-Built during [[The Last War]], when Vecna's arcanometric war machines held back [[Aberrations|the aberrations]] but could not stop the loss of souls. The Eimlaq marks the turn from those machines towards the necromancy that produced the Forgeborn.
+Built during [[The Last War]], when Vecna's arcanometric war machines held back [[Aberrations|the aberrations]] but could not stop the loss of souls. The Eimlaq marks the turn from those machines towards the necromancy that produced the Forgeborn. Arcanometric beings like it could think, but they lacked the [[Soul|soul]] magic Vecna needed, and that failure is why he went on to create [[Hephaestus]] by binding a soul into [[Nox Lapis]].
 
 ## Mind
 The Eimlaq is not just a body. It is an [[Arcanometry|arcanometric]] program: a mind written in arcanometry, which thinks, remembers and answers, a little like an artificial intelligence. The stone is only what it runs on.
@@ -46,4 +46,5 @@ Inspired by Shelley's *Ozymandias*. Proposed for [[The Zahirah Campaign]]: it fe
 **Proposed: the program and the campaign.**
 - The voice in the reader's mind is the program itself, still running. The inscription is the first thing it says to anyone who comes close.
 - The souls are its power, not its mind. It has been running on almost nothing for an age, so it is slow, literal and patient. It can't move, but it can talk.
+- It eats souls but cannot hold one. It burns the souls of the slain as fuel and nothing is left of them, where a Forgeborn keeps its soul safe from [[Ishna]]. That is the failure that sent Vecna to Hephaestus, and it makes the Eimlaq a hungrier and worse thing than the Forgeborn that followed.
 - It still holds its last orders: the march on Solara, with routes, bearings and what it saw of the city's defences. That memory is the clue to Solara. The party doesn't dig the clue up; they have to get it out of the Eimlaq, and it wants something in return, most likely power, meaning deaths.

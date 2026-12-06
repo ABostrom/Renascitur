@@ -141,3 +141,5 @@ market in Saramun's tunnels), then each Khadiyat and Khadi in turn, then the pat
 - **Later beat:** Vecna's remnants in Khalgar (Velkhar as Vecna's war continuing).
 - **Settled (Aaron, 6 Dec):** the Eimlaq is an arcanometric program, a thinking mind "almost like" Claude. The golem is its body.
 - **Proposed:** the voice in the reader's mind is the program; souls power it but are not its mind; starved, it is slow and literal, can talk but not move; its memory of the march on Solara (routes, bearings, defences) is the clue, which the party must bargain for.
+- **Settled (Aaron, 6 Dec):** Hephaestus was created because arcanometric beings lacked the soul magic Vecna required.
+- **Proposed:** the Eimlaq burns souls as fuel but cannot hold one (nothing is left of them), unlike the Forgeborn, which keep theirs safe from Ishna. That failure is what sent Vecna to Hephaestus.
