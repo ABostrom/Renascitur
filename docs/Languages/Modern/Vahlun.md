@@ -6,7 +6,7 @@ tags:
   - leonin
   - derived
 aliases:
-  - Leonin
+  - Leonin tongue
   - Tactical Natsugen
 language-family: "[[Natsugen]]"
 language-tier: derived
@@ -18,9 +18,9 @@ created: '2023-06-18'
 updated: '2026-12-06'
 ---
 
-# [[Races/Kyojin/Leonin/Leonin|Leonin]]
+# Vahlun
 
-**[[Races/Kyojin/Leonin/Leonin|Leonin]]** is the tactical and precise dialect of [[Natsugen]], used by the [[Leonin]] for leadership, strategy, and martial communication. It is known for its clarity and directness, emphasizing effective communication on and off the battlefield.
+**Vahlun** is the tactical and precise dialect of [[Natsugen]], used by the [[Leonin]] for leadership, strategy, and martial communication. It is known for its clarity and directness, emphasizing effective communication on and off the battlefield.
 
 ---
 
