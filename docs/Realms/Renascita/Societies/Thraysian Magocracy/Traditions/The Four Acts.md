@@ -15,14 +15,11 @@ updated: '2026-12-06'
 Every [[Glyph Magic|tilsimar]], from the second stage of apprenticeship to the highest ranks, must complete **four acts of community service**. Magic carries a responsibility to the communities around it; this is not an academic requirement. The tradition grew from the small villages and ateliers across the continent, where mages are part of everyday life.
 
 ## Description
-> [!note] Proposed
-> This structure is proposed (6 Dec 2026), not yet agreed canon. See the decisions log.
-
 The four acts are four distinct kinds of service, not four arbitrary good deeds. The requirement starts at the second stage of apprenticeship and continues through every later stage of training.
 
 | Act | Responsibility | Examples |
 |---|---|---|
-| **The Act of Stewardship** | Keep the wider community safe | Repairing roadway sigils that deter dangerous beasts, maintaining protective wards around villages, clearing magical hazards |
+| **The Act of Stewardship** | Keep the wider community safe. This is an apprentice's first formal share of a duty every tilsimar carries for life: keeping the glyphs in repair | Repairing roadway sigils that deter dangerous beasts, maintaining protective wards around villages, clearing magical hazards |
 | **The Act of Care** | Help ordinary people directly | Healing, tending the sick and the elderly, helping in hardship |
 | **The Act of Making** | Put practical skill to the community's use | Repairing infrastructure, restoring buildings, making useful enchanted objects |
 | **The Act of Understanding** | Learn about others' lives and give back to them | Teaching, recording local knowledge, settling disputes, preserving traditions |
@@ -43,4 +40,4 @@ The Four Acts set a mage's social responsibilities. The [[Magisterial Glyph Code
 
 ## Behind the Screen
 - **Settled:** the core principle: four acts of community service, from the second stage of apprenticeship upwards, rooted in villages and ateliers; examples include repairing roadway sigils and village wards.
-- **Proposed:** the four categories, the Glyphwardens' role, and the consequences of refusal.
+- **Settled (Aaron, 6 Dec):** the four categories, the Glyphwardens' role, and the consequences of refusal. Upkeep of the glyphs is the responsibility of **every** tilsimar, not only the Glyphwardens.

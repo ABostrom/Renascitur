@@ -17,9 +17,6 @@ updated: '2026-12-06'
 
 The Magisterial Glyph Codes are the body of law governing the practice of [[Glyph Magic|tilsim]] in the [[Thraysian Magocracy]]. They are distinct from glyph magic itself: tilsim is the magical system, and the Codes are the legal framework that regulates it.
 
-> [!note] Proposed
-> This structure is proposed (6 Dec 2026), not yet agreed canon. See the decisions log.
-
 ## Legal Code Structure
 The Codes cover three areas:
 1. **Safety:** how glyphs may be constructed, combined and deployed without causing harm.
@@ -45,4 +42,4 @@ The Codes forbid certain glyph constructions because of what they do. They say n
 
 ## Behind the Screen
 - **Settled:** the Codes are a legal or regulatory framework, distinct from Glyph Magic as a system; the Inscripted Order enforces them.
-- **Proposed:** the three areas, the split between the Majlis, the Order, the Glyphwardens and the Redactors, and the Codes' silence on sirrat and the nafsar.
+- **Settled (Aaron, 6 Dec):** the three areas, the split between the Majlis, the Order, the Glyphwardens and the Redactors, and the Codes' silence on sirrat and the nafsar.

@@ -22,10 +22,10 @@ The Majlis of Arcane Sovereignty is the supreme magical authority of the [[Thray
 ## Structure & Roles
 Eltabarr is governed by three grand sorcerers: [[Aelar Amakiir]], the Verdant Sage; [[Zariel Mephista]], the Infernal Diplomat; and [[Farid al-Hakim]], the Arcane Architect.
 
-*Proposed:* a seat on the Majlis is not won by power alone. Becoming a Grand Sorcerer through the [[Rites of Ascension]] makes a mage eligible; appointment needs the sitting members, political negotiation and perhaps a final rite.
+A seat on the Majlis is not won by power alone. Becoming a Grand Sorcerer through the [[Rites of Ascension]] makes a mage eligible; appointment needs the sitting members, political negotiation and perhaps a final rite.
 
 ## Law & Governance
-*Proposed* division of the Magocracy's magical institutions:
+The Magocracy's magical institutions:
 
 | Institution | Responsibility |
 |---|---|
