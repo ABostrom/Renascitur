@@ -6,7 +6,7 @@ aliases: []
 scale: nation
 continent: "[[Qethusiyya]]"
 realm: "[[Renascita]]"
-era_founded: "[[Third Age]]"
+era_founded: "[[The Third Age|Third Age]]"
 era_dissolved: ''
 alignment: lawful neutral (feudal, oath-bound)
 leadership:

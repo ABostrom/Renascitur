@@ -1,21 +1,16 @@
 ---
-components: [event, era]
+components: [event]
 status: draft
 tags: []
 aliases:
   - Schism
 timelines: []
-era: ''
+era: "[[The Fourth Age]]"
 location: ''
 participants: []
 caused_by: []
 caused: []
 chronicled_in: []
-code: ''
-preceded_by: ''
-followed_by: ''
-defining_events: []
-defining_chronicles: []
 created: '2023-06-18'
 updated: '2026-12-06'
 ---

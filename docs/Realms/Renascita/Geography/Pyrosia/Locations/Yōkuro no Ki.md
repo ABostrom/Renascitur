@@ -16,7 +16,7 @@ updated: '2026-12-06'
 ## The [[Kyojin]] World Tree – The Tree of Spirit  
 
 ### [[The First Age|First Age]] Name: [[Yōkuro no Ki]] (*The Veilroot Tree*)  
-### [[Third Age]] Name: [[Yunara]] (*The Verdant [[Soul]]*)  
+### [[The Third Age|Third Age]] Name: [[Yunara]] (*The Verdant [[Soul]]*)  
 
 ### Overview  
 [[Yōkuro no Ki]], the **Veilroot Tree**, was a sacred site of the [[Kyojin]], believed to be a **gateway to the Umbra Terra**. It stood on the **northern border of [[Pyrosia]]**, where the land shifted between **light and shadow**. Its **ethereal blossoms** pulsed with the energy of the **[[soul]] cycle**, and shamans believed its **roots anchored spirits before rebirth**.

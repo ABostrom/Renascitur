@@ -4,7 +4,7 @@ status: draft
 tags: []
 aliases: []
 timelines: []
-era: ''
+era: "[[The Fourth Age]]"
 location: ''
 participants: []
 caused_by: []

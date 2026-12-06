@@ -10,7 +10,7 @@ aat-render-enabled: true
 timelines:
   - first-age
 preceded_by: ''
-followed_by: ''
+followed_by: "[[The Second Age]]"
 defining_events: []
 defining_chronicles: []
 created: '2025-04-20'

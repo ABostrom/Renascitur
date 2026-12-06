@@ -8,8 +8,8 @@ aat-event-start-date: 10001
 aat-event-end-date: 12000
 aat-render-enabled: true
 timelines: [second-age]
-preceded_by: ''
-followed_by: ''
+preceded_by: "[[The First Age]]"
+followed_by: "[[The Third Age]]"
 defining_events: []
 defining_chronicles: []
 created: '2025-04-20'
