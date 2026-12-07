@@ -1907,7 +1907,7 @@ window.VAULT_NOTES = [
 "components": [
 "faction"
 ],
-"path": "Realms/Renascita/Factions/Organisations/Animus.md",
+"path": "Realms/Renascita/Societies/Animus/Animus.md",
 "place": false
 },
 {
@@ -3851,7 +3851,7 @@ window.VAULT_NOTES = [
 "components": [
 "faction"
 ],
-"path": "Realms/Renascita/Factions/Orders/Prima Machine.md",
+"path": "Realms/Renascita/Societies/Prima Machine/Prima Machine.md",
 "place": false
 },
 {
@@ -4227,7 +4227,7 @@ window.VAULT_NOTES = [
 "components": [
 "faction"
 ],
-"path": "Realms/Renascita/Factions/Cults/Souls of the Devourer.md",
+"path": "Realms/Renascita/Societies/Souls of the Devourer/Souls of the Devourer.md",
 "place": false
 },
 {
@@ -4619,7 +4619,7 @@ window.VAULT_NOTES = [
 "components": [
 "faction"
 ],
-"path": "Realms/Renascita/Factions/Religions/Devouts of Muradin/The Order of Magnus.md",
+"path": "Realms/Renascita/Societies/The Order of Magnus/The Order of Magnus.md",
 "place": false
 },
 {
@@ -4635,7 +4635,7 @@ window.VAULT_NOTES = [
 "components": [
 "faction"
 ],
-"path": "Realms/Renascita/Factions/Orders/The Promethium Order.md",
+"path": "Realms/Renascita/Societies/The Promethium Order/The Promethium Order.md",
 "place": false
 },
 {
@@ -4987,7 +4987,7 @@ window.VAULT_NOTES = [
 "components": [
 "faction"
 ],
-"path": "Realms/Renascita/Factions/Orders/Ulmist Inquisition.md",
+"path": "Realms/Renascita/Societies/Ulmist Inquisition/Ulmist Inquisition.md",
 "place": false
 },
 {
@@ -5115,7 +5115,7 @@ window.VAULT_NOTES = [
 "components": [
 "faction"
 ],
-"path": "Realms/Renascita/Factions/Orders/Vecna's War Council.md",
+"path": "Realms/Renascita/Societies/Vecna's War Council/Vecna's War Council.md",
 "place": false
 },
 {
@@ -5211,7 +5211,7 @@ window.VAULT_NOTES = [
 "components": [
 "faction"
 ],
-"path": "Realms/Renascita/Factions/Organisations/VPVD.md",
+"path": "Realms/Renascita/Societies/VPVD/VPVD.md",
 "place": false
 },
 {
@@ -5235,7 +5235,7 @@ window.VAULT_NOTES = [
 "components": [
 "faction"
 ],
-"path": "Realms/Renascita/Factions/Cults/Weavers of Agony.md",
+"path": "Realms/Renascita/Societies/Weavers of Agony/Weavers of Agony.md",
 "place": false
 },
 {

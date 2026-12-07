@@ -49,7 +49,7 @@ components instead.
 | range | mountains, ridge, single peak (`kind`) | `R/Geography/<Continent>/Mountains/` |
 | waterway | river, lake, sea, coast, estuary (`kind`) | `R/Geography/<Continent>/Rivers/` |
 | feature | forest, jungle, desert, swamp, plains, tundra, glacier, cavern, reef, volcano (`kind`) | `R/Geography/<Continent>/Features/` |
-| faction | a nation, order, cult, guild, tribe or religion (`scale`) | `R/Societies/<Faction>/<Faction>.md`, or `R/Factions/<Cults\|Orders\|Organisations\|Religions>/` |
+| faction | a nation, order, cult, guild, tribe or religion (`scale` says which) | `R/Societies/<Faction>/<Faction>.md`, whatever its scale |
 | house | a great house, noble family or clan | `R/Societies/<Faction>/Great Houses/` (or `Clans/`) |
 | organisation | a body inside a faction | `R/Societies/<Faction>/Orders/` (or `Guilds/`) |
 | character | a person | `R/Societies/<Faction>/Characters/`, or `R/Legendarium/Characters/` if they belong to no society |
