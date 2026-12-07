@@ -20,6 +20,7 @@ minZoom: -2
 maxZoom: 3
 defaultZoom: -1
 draw: false
+marker: default, 21.67, 60.23, [[Aeloria]]
 marker: default, 43.58, 108.94, [[Al-Ramal]]
 marker: default, 63.20, 26.53, [[Ashgatar]]
 marker: default, 30.60, 87.33, [[Bandar-e Marjan]]
@@ -57,5 +58,6 @@ marker: default, 77.20, 118.52, [[Thundrakar]]
 marker: default, 86.96, 34.72, [[Uftine]]
 marker: default, 24.70, 104.76, [[Vasir]]
 marker: default, 47.74, 41.79, [[Vialux]]
+marker: default, 24.17, 64.48, [[Waterfall City]]
 marker: default, 26.10, 94.93, [[Zahirah]]
 ```
