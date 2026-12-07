@@ -57,7 +57,7 @@ The city was divided into concentric circles:
 
 1. **Outer Districts** – Residential zones, artistic enclaves, and ecological gardens.
 2. **Crafting and Research Wards** – Centers of invention, hybridization, and arcane innovation.
-3. **Spiritual Ring** – Home to the temples of [[Sun Speakers]], the chambers of memory, and the vaults of [[soul]] resonance.
+3. **Spiritual Ring** – Home to the temples of [[Sun Speaker|Sun Speakers]], the chambers of memory, and the vaults of [[soul]] resonance.
 4. **The Luminous Core** – The Harmonic Spire, government circles, and access to the Endless Sun calibration chamber.
 
 ---

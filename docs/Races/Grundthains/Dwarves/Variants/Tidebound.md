@@ -38,7 +38,7 @@ Their leader is known as the **Harbormaster of the Deepwatch**, a singular voice
 ## Elemental Materials  
 The Tidebound practice [[Tideforging]], crafting with materials born of ocean pressure and abyssal corruption. Their hallmarks include:
 
-- [[Salt-Hardened Steel]]  
+- [[Salt Hardened Steel|Salt-Hardened Steel]]  
 - [[Abyssal Iron]]  
 - [[Hungering Coral]]
 

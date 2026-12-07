@@ -31,7 +31,7 @@ By the Third Age, it became known as [[Dürrenholt|Wyrmholt]], named after the l
 - **Location:** Hidden in a frozen valley in northern [[Arcturia]].  
 
 ### Legacy  
-- **The First Runewrights** learned from its bark, carving the first [[Aetherglyph]].  
+- **The First Runewrights** learned from its bark, carving the first [[Aetherglyphs|Aetherglyph]].  
 - The [[Dwarf#Uftine Icebreakers Uftine Dwarves|Uftine Dwarves]] believe it holds the last remnant of **[[Muradin]]'s Voice**.  
 - **The Skybound Giants** conduct rituals beneath it, believing it holds the spirits of their ancestors.  
 

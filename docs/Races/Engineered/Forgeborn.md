@@ -23,7 +23,7 @@ The Forgeborn are souldbound constructs created by [[Vecna]] in [[the Second Age
 ## Origins
 
 - Created by [[Vecna]] from his son [[Hephaestus]]’s [[soul]], becoming the Forgeborn Prime.  
-- Mass-produced during the [[Forge Wars]] as unstoppable legions.
+- Mass-produced during the [[The Forge Wars|Forge Wars]] as unstoppable legions.
 
 ---
 

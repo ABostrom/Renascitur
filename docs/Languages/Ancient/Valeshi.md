@@ -16,7 +16,7 @@ updated: '2026-12-06'
 
 # Valeshi
 
-**Valeshi** is the proto-language of the [[Humans]], largely lost but preserved in ancient scrolls and the roots of modern tongues.
+**Valeshi** is the proto-language of the [[Human|Humans]], largely lost but preserved in ancient scrolls and the roots of modern tongues.
 
 ---
 

@@ -36,7 +36,7 @@ updated: '2026-12-06'
 
 That stranger was [[Magnus]].
 
-In the centuries since, Volgrin has become a **grizzled, enduring legend**—a master [[Radiant Forger]], living bulwark, and the only [[dwarf]] alive who remembers the founding of the city firsthand. He is **the [[soul]] of the [[Flamebound]]**, shaped not by birthright, but by fire, loss, and an unbreakable promise.
+In the centuries since, Volgrin has become a **grizzled, enduring legend**—a master [[Radiant Forging|Radiant Forger]], living bulwark, and the only [[dwarf]] alive who remembers the founding of the city firsthand. He is **the [[soul]] of the [[Flamebound]]**, shaped not by birthright, but by fire, loss, and an unbreakable promise.
 
 ---
 
