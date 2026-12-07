@@ -9,7 +9,7 @@ inside: ''
 nature: ''
 controlled_by: "[[Flamebound of Magnus' Rest]]"
 created: '2025-04-19'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 > *"It is not a fire. It is a promise made by gods, kept by [[Dwarf|dwarves]]."*  
 > — [[Maerra Vulkess]], High Devout of the [[Watch of the Dying Flame]]
@@ -18,7 +18,7 @@ updated: '2026-12-06'
 
 ## Overview
 
-The **Eternal Flame** is a divine, radiant fire that burns at the heart of [[Magnus's Rest]], housed within the volcanic summit known as [[The Ember Crown]]. It is the bound essence of the [[Great Elemental]] [[Phenos]], sealed long ago by [[Muradin]] to protect the world from corruption and to preserve one untainted element of flame.
+The **Eternal Flame** is a divine, radiant fire that burns at the heart of [[Magnus's Rest]], housed within the volcanic summit known as [[The Ember Crown]]. It is the bound essence of the [[Great Elementals|Great Elemental]] [[Phenos]], sealed long ago by [[Muradin]] to protect the world from corruption and to preserve one untainted element of flame.
 
 It serves as both the **spiritual heart** and the **arcane engine** of the city—a source of divine light, purifying heat, and sacred authority.
 

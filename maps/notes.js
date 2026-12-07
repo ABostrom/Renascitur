@@ -1991,6 +1991,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Ashmantle",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Ashmantle.md",
+"place": false
+},
+{
 "name": "Astral Weaving",
 "components": [
 "tradition"
@@ -2679,6 +2687,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Eron Coalmark",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/Dwarven Holds/The Flamebound of Magnus' Rest/Characters/Eron Coalmark.md",
+"place": false
+},
+{
 "name": "Esravash Lyrandar",
 "components": [
 "character"
@@ -2847,6 +2863,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Fracturecast",
+"components": [
+"organisation"
+],
+"path": "Realms/Renascita/Societies/Dwarven Holds/The Icebound of Uftine/Orders/Fracturecast.md",
+"place": false
+},
+{
 "name": "Frost Diamond",
 "components": [
 "resource"
@@ -2908,6 +2932,14 @@ window.VAULT_NOTES = [
 "race"
 ],
 "path": "Races/Grundthains/Goliath.md",
+"place": false
+},
+{
+"name": "Great Elementals",
+"components": [
+"index"
+],
+"path": "Cosmology/Elementals/Great Elementals.md",
 "place": false
 },
 {
@@ -3783,6 +3815,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Noxarian",
+"components": [
+"language"
+],
+"path": "Languages/Ancient/Noxarian.md",
+"place": false
+},
+{
 "name": "Nyxthorn",
 "components": [
 "resource"
@@ -4007,6 +4047,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Rexaris",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/People of Mokoweri/Tyrannosaurs of Mokoweri/Characters/Rexaris.md",
+"place": false
+},
+{
 "name": "Rite of Ascension",
 "components": [
 "tradition"
@@ -4116,6 +4164,14 @@ window.VAULT_NOTES = [
 "event"
 ],
 "path": "History/Second Age/Sealing of Ishna.md",
+"place": false
+},
+{
+"name": "Sentinel Orders",
+"components": [
+"organisation"
+],
+"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Orders/Sentinel Orders.md",
 "place": false
 },
 {

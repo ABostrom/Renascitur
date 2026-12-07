@@ -50,7 +50,7 @@ To the Devouts, magnesium is not just a material—it is a metaphor. Like their 
 ## Roles & Responsibilities
 
 - Tend the [[Eternal Flame]] and interpret its fluctuations  
-- Oversee the [[Rite of Emberbinding]]  
+- Oversee the [[Radiant Forging#The Rite of Emberbinding|Rite of Emberbinding]]  
 - Bless Radiant Forged creations and maintain the [[Sunforged Anvil]]  
 - Maintain flame-warded defenses against [[aberrations]] and [[Ishna]]’s corruptions  
 - Lead [[soul]]-cleansing rites for trauma-scarred warriors  

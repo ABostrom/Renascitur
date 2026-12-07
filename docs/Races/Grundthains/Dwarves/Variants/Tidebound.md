@@ -9,7 +9,7 @@ aat-race-tier: variant
 spoken-language: "[[Dwarven]]"
 related-cultures: []
 created: '2025-04-19'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 
 # Tidebound [[Dwarf|Dwarves]]
@@ -40,7 +40,7 @@ The Tidebound practice [[Tideforging]], crafting with materials born of ocean pr
 
 - [[Salt Hardened Steel|Salt-Hardened Steel]]  
 - [[Abyssal Iron]]  
-- [[Hungering Coral]]
+- [[Deepsea Coral|Hungering Coral]]
 
 These are forged not in flame, but in furnaces that mimic the crushing, freezing depths of the sea. Their steel hums with pressure and remembers the ocean's weight.
 

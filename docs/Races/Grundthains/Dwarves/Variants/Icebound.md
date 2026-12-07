@@ -9,7 +9,7 @@ aat-race-tier: variant
 spoken-language: "[[Dwarven]]"
 related-cultures: []
 created: '2025-04-19'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 
 # Icebound [[Dwarf|Dwarves]]
@@ -42,7 +42,7 @@ Their smithing, known as [[Iceforging]], uses the **cold to shape**, rather than
 
 - [[Icevein Steel]]  
 - [[Stillstone Ore]]  
-- [[Echo Diamond]]
+- [[Frost Diamond|Echo Diamond]]
 
 These materials are **infused with memory and cold**, retaining the essence of glaciers, stalactites, and the silence of the deep.
 

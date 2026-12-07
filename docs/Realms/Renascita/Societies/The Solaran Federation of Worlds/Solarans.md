@@ -16,7 +16,7 @@ seats_of_power:
 allied_factions: []
 rival_factions: []
 created: '2025-04-20'
-updated: '2026-07-20'
+updated: '2026-12-07'
 ---
 *Ancient Architects of Light, Harmony, and [[Weave|the Weave]]*
 
@@ -109,7 +109,7 @@ Each retained fragments of [[Solaran]] culture, but none could recreate the harm
 - [[Endless Sun]] – The [[soul]]-cycle stabilizer turned corrupted engine of entropy.  
 - [[Iris Andras]] and [[Irasandra]] – The scientist and Grove Warden who became one with [[Weave|the Weave]] to protect [[Mokoweri]].
 
-![[Life's Work – Irasandra]]
+See [[Solaran Research Complex]] for Iris Andras's life's work on [[Irasandra]].
 
 ---
 

@@ -14,7 +14,7 @@ spoken-language:
 - "[[Imperial Common|Imperial]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 
 # Terran Humans
@@ -26,7 +26,7 @@ Terran Humans are the widespread and adaptable peoples inhabiting the material w
 
 ## Origins
 
-- Originating on the [[Material Plane]], humans have diversified into many cultures and societies.
+- Originating on the [[Renascita|Material Plane]], humans have diversified into many cultures and societies.
 
 ---
 

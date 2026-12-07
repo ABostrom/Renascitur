@@ -9,7 +9,7 @@ aat-race-tier: elder
 spoken-language: "[[Elyssan]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 
 # Solaran
@@ -21,7 +21,7 @@ The Solarans are an ancient and advanced civilization deeply connected to celest
 
 ## Origins
 
-- Born in the plane of [[Libertum]], the Solarans embody cosmic balance and enlightenment.  
+- Born in the plane of [[Solirion|Libertum]], the Solarans embody cosmic balance and enlightenment.  
 - Once rulers of the star city of [[Solara]], their civilization fell after catastrophic events tied to aberrant corruption and entropy.
 
 ---

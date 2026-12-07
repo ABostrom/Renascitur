@@ -15,7 +15,7 @@ updated: '2026-12-07'
 # Luxan
 
 ## Overview
-A celestial dialect: the ancient language of the [[Solaran|Solarans]], in which the [[Lex Solara]] is written. [[Imperial Common]] draws on it.
+A celestial dialect: the language of the gods of the [[Pantheon Of Luxar]] and the ancient language of the [[Solaran|Solarans]], in which the [[Lex Solara]] is written. [[Imperial Common]] draws on it.
 
 ## Sample Phrase
 
