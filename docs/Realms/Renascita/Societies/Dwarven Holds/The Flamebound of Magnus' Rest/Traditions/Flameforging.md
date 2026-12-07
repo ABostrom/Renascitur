@@ -13,6 +13,6 @@ updated: '2026-12-07'
 # Flameforging
 
 ## Description
-A lesser form of [[Radiant Forging]].
+A lesser form of [[Radiant Forging]], the forging art the [[Solarans]] created.
 
 ## Significance

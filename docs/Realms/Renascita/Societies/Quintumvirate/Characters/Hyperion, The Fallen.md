@@ -25,7 +25,7 @@ updated: '2026-12-07'
 ---
 # Hyperion, The Fallen
 
-Hyperion is the corpse of [[Unimus]], claimed by [[Ishna]] and raised as one of the [[Quintumvirate]]. Unimus himself did not fall: only his body was taken.
+Hyperion is the corpse of [[Unimus]], claimed by [[Ishna]] and raised as one of the [[Quintumvirate]], taking the place of [[Tau, Sin Manifest]]. Unimus himself did not fall: only his body was taken.
 
 > [!question] To confirm
 > Aaron thinks Hyperion is the name of the resurrected Unimus, but isn't certain.

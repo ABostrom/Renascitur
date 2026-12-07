@@ -2447,6 +2447,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Dragonborn",
+"components": [
+"race"
+],
+"path": "Races/Dragonborn.md",
+"place": false
+},
+{
 "name": "Drak'thar the Obsidian Guardian",
 "components": [
 "character"
