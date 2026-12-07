@@ -324,6 +324,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Evergloam Wood",
+"components": [
+"feature"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Features/Evergloam Wood.md",
+"place": true
+},
+{
 "name": "Eversoul Grove",
 "components": [
 "landmark"
@@ -572,6 +580,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Mistveil Wood",
+"components": [
+"feature"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Features/Mistveil Wood.md",
+"place": true
+},
+{
 "name": "Misty Shores",
 "components": [
 "region"
@@ -714,6 +730,14 @@ window.VAULT_NOTES = [
 "settlement"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Cities/Raining Bay/Raining Bay.md",
+"place": true
+},
+{
+"name": "Rainwood",
+"components": [
+"feature"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Features/Rainwood.md",
 "place": true
 },
 {
@@ -1013,6 +1037,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "The Highwold",
+"components": [
+"feature"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Features/The Highwold.md",
+"place": true
+},
+{
 "name": "The Hollowed Warrens",
 "components": [
 "landmark"
@@ -1077,6 +1109,54 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "The Ruins of Greyharrow",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Provinces/The Sundered Coast/The Ruins of Greyharrow.md",
+"place": true
+},
+{
+"name": "The Ruins of Hearthwater",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Provinces/The Sundered Coast/The Ruins of Hearthwater.md",
+"place": true
+},
+{
+"name": "The Ruins of Marrowmouth",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Provinces/The Sundered Coast/The Ruins of Marrowmouth.md",
+"place": true
+},
+{
+"name": "The Ruins of Saltspire",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Provinces/The Sundered Coast/The Ruins of Saltspire.md",
+"place": true
+},
+{
+"name": "The Ruins of Thornford",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Provinces/The Sundered Coast/The Ruins of Thornford.md",
+"place": true
+},
+{
+"name": "The Ruins of Vaelhaven",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Provinces/The Sundered Coast/The Ruins of Vaelhaven.md",
+"place": true
+},
+{
 "name": "The Serpentine Citadel",
 "components": [
 "landmark"
@@ -1090,6 +1170,22 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Cities/Raining Bay/Locations/The Smuggler's Den.md",
+"place": true
+},
+{
+"name": "The Sodden Fen",
+"components": [
+"feature"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Features/The Sodden Fen.md",
+"place": true
+},
+{
+"name": "The Sundered Coast",
+"components": [
+"region"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Provinces/The Sundered Coast/The Sundered Coast.md",
 "place": true
 },
 {
@@ -1259,7 +1355,7 @@ window.VAULT_NOTES = [
 "components": [
 "range"
 ],
-"path": "Realms/Renascita/Geography/Arcturia/Mountains/Wyrmspine Mountains.md",
+"path": "Realms/Renascita/Geography/Islands/Thundrakar/Wyrmspine Mountains.md",
 "place": true
 },
 {

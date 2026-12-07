@@ -24,6 +24,7 @@ provinces:
   - "[[Flame Coast]]"
   - "[[Frontier's Edge]]"
   - "[[Burnt Reach]]"
+  - "[[The Sundered Coast]]"
 cities:
   - "[[Lux Oescus]]"
   - "[[Old Westgate]]"
@@ -41,8 +42,24 @@ rivers:
   - "[[Redwash River]]"
   - "[[Glowtongue Stream]]"
   - "[[Moltren Delta]]"
+  - "[[Cinderbeck]]"
+  - "[[Fenwater]]"
+  - "[[Hollowbrook]]"
+  - "[[Reedmere Run]]"
+  - "[[Lionsrun]]"
+  - "[[Greywater]]"
+  - "[[Soot Beck]]"
+  - "[[Forgewater]]"
+  - "[[Slagrun]]"
+  - "[[Dustwash]]"
+features:
+  - "[[Evergloam Wood]]"
+  - "[[Mistveil Wood]]"
+  - "[[The Highwold]]"
+  - "[[Rainwood]]"
+  - "[[The Sodden Fen]]"
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 
 
