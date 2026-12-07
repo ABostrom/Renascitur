@@ -1805,6 +1805,62 @@
           ]
         ]
       ]
+    },
+    "Leonford": {
+      "kind": "point",
+      "at": [
+        0.2559,
+        0.434
+      ]
+    },
+    "Greycastra": {
+      "kind": "point",
+      "at": [
+        0.2252,
+        0.3882
+      ]
+    },
+    "Ferrowick": {
+      "kind": "point",
+      "at": [
+        0.4,
+        0.5224
+      ]
+    },
+    "Port Favilla": {
+      "kind": "point",
+      "at": [
+        0.4287,
+        0.5704
+      ]
+    },
+    "Lumenmere": {
+      "kind": "point",
+      "at": [
+        0.2601,
+        0.5606
+      ]
+    },
+    "Cinder Lantern": {
+      "kind": "point",
+      "at": [
+        0.318,
+        0.5346
+      ]
+    },
+    "Westgate Lantern": {
+      "kind": "point",
+      "at": [
+        0.44,
+        0.5277
+      ]
+    },
+    "Fenward Lantern": {
+      "kind": "point",
+      "at": [
+        0.256,
+        0.657
+      ]
     }
   }
 }

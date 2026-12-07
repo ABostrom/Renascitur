@@ -164,6 +164,22 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Cinder Lantern",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/Cinder Lantern.md",
+"place": true
+},
+{
+"name": "Cinderbeck",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Cinderbeck.md",
+"place": true
+},
+{
 "name": "Coatl's Vein",
 "components": [
 "waterway"
@@ -233,6 +249,14 @@ window.VAULT_NOTES = [
 "settlement"
 ],
 "path": "Realms/Renascita/Geography/Islands/Draumhavn/Draumhavn.md",
+"place": true
+},
+{
+"name": "Dustwash",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Dustwash.md",
 "place": true
 },
 {
@@ -340,6 +364,30 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Fenward Lantern",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/Fenward Lantern.md",
+"place": true
+},
+{
+"name": "Fenwater",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Fenwater.md",
+"place": true
+},
+{
+"name": "Ferrowick",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Cities/Ferrowick.md",
+"place": true
+},
+{
 "name": "Flame Coast",
 "components": [
 "region"
@@ -353,6 +401,14 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Cities/Old Westgate/Locations/Foalswood.md",
+"place": true
+},
+{
+"name": "Forgewater",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Forgewater.md",
 "place": true
 },
 {
@@ -433,6 +489,30 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Islands/Thundrakar/Locations/Great Forge of Ormr.md",
+"place": true
+},
+{
+"name": "Greycastra",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Cities/Greycastra.md",
+"place": true
+},
+{
+"name": "Greywater",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Greywater.md",
+"place": true
+},
+{
+"name": "Hollowbrook",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Hollowbrook.md",
 "place": true
 },
 {
@@ -540,6 +620,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Leonford",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Cities/Leonford.md",
+"place": true
+},
+{
 "name": "Leviathan's Trench",
 "components": [
 "region"
@@ -553,6 +641,22 @@ window.VAULT_NOTES = [
 "settlement"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Cities/Lion's Rest/Lion's Rest.md",
+"place": true
+},
+{
+"name": "Lionsrun",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Lionsrun.md",
+"place": true
+},
+{
+"name": "Lumenmere",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Cities/Lumenmere.md",
 "place": true
 },
 {
@@ -701,6 +805,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Port Favilla",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Cities/Port Favilla.md",
+"place": true
+},
+{
 "name": "Port Zyranzaru",
 "components": [
 "settlement"
@@ -762,6 +874,14 @@ window.VAULT_NOTES = [
 "waterway"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Rivers/Redwash River.md",
+"place": true
+},
+{
+"name": "Reedmere Run",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Reedmere Run.md",
 "place": true
 },
 {
@@ -877,6 +997,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Slagrun",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Slagrun.md",
+"place": true
+},
+{
 "name": "Solara",
 "components": [
 "settlement"
@@ -898,6 +1026,14 @@ window.VAULT_NOTES = [
 "realm"
 ],
 "path": "Realms/Solirion/Solirion.md",
+"place": true
+},
+{
+"name": "Soot Beck",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Soot Beck.md",
 "place": true
 },
 {
@@ -1340,6 +1476,14 @@ window.VAULT_NOTES = [
 "settlement"
 ],
 "path": "Realms/Renascita/Geography/Mokoweri/Cities/Waterfall City.md",
+"place": true
+},
+{
+"name": "Westgate Lantern",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Provinces/Ember Peaks/Westgate Lantern.md",
 "place": true
 },
 {

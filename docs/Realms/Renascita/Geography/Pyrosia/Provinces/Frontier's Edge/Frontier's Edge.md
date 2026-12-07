@@ -10,8 +10,9 @@ dominant_culture: ''
 controlled_by: ''
 settlements:
   - "[[Ashgatar]]"
+  - "[[Greycastra]]"
 created: '2025-04-21'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 
 ## Overview

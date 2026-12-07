@@ -33,6 +33,11 @@ cities:
   - "[[Lion's Rest]]"
   - "[[Magnus's Rest]]"
   - "[[Ashgatar]]"
+  - "[[Leonford]]"
+  - "[[Greycastra]]"
+  - "[[Ferrowick]]"
+  - "[[Port Favilla]]"
+  - "[[Lumenmere]]"
 mountains:
   - "[[Mount Earthspur]]"
   - "[[Ashen Range]]"

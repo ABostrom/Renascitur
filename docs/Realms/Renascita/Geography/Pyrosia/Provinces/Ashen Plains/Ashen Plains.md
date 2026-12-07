@@ -15,6 +15,8 @@ settlements:
   - "[[Lion's Rest]]"
   - "[[Lux Oescus]]"
   - "[[Port Ardere]]"
+  - "[[Leonford]]"
+  - "[[Lumenmere]]"
 created: '2025-04-21'
 updated: '2026-12-07'
 ---

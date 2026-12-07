@@ -11,6 +11,8 @@ controlled_by: ''
 settlements:
   - "[[Magnus's Rest]]"
   - "[[Old Westgate]]"
+  - "[[Ferrowick]]"
+  - "[[Port Favilla]]"
 created: '2025-04-21'
 updated: '2026-12-07'
 ---
