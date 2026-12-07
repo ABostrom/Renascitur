@@ -18,6 +18,11 @@ settlements:
 created: '2025-05-17'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Shazir Coast map.jpg]]
+%% map: end %%
+
 The western coastline of [[Qethusiyya]], the Shazir Coast is a region of spell-sailed trade vessels, glowing reef glyphs. Its cliffside ports shimmer like glass in the sun—and whisper at night.
 
 ## The Reef

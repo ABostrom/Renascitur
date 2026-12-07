@@ -21,6 +21,10 @@ leadership:
   - "[[Gromdir Stillhand]]"
 ---
 
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Uftine map.jpg]]
+%% map: end %%
+
 ![[2a6dc07c-2481-498a-96e7-b1cbae589bb1.png]]
 ## Overview
 

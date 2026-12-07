@@ -24,6 +24,11 @@ founded_era: ''
 created: '2026-12-06'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Bandar-e Sul map.jpg]]
+%% map: end %%
+
 # Bandar-e Sul
 
 ## Overview

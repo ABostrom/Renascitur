@@ -17,6 +17,11 @@ founded_era: ''
 created: '2023-06-18'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Eltabarr map.jpg]]
+%% map: end %%
+
 # Eltabarr
 
 Eltabarr is the great magical capital of [[Thraysia]]: a vast, ancient city and the political, cultural and intellectual heart of the [[Thraysian Magocracy]]. It is a city built around the practice of magic, where [[Glyph Magic|tilsim]] is not merely an academic discipline but a foundation of government, commerce and everyday life.

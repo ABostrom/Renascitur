@@ -20,6 +20,11 @@ society: "[[Tidebound of Draumhavn]]"
 leadership:
   - "[[Dagrin Thorne]]"
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Draumhavn map.jpg]]
+%% map: end %%
+
 ![[f1e5b90b-25db-47d1-ab4a-f5ab53ee54af.png]]
 ## Overview
 

@@ -14,6 +14,11 @@ mouth: the west coast, north of the Shazir Coast
 created: '2023-06-18'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Talinur map.jpg]]
+%% map: end %%
+
 # Talinur
 
 ## Course

@@ -17,6 +17,11 @@ founded_era: ''
 created: '2024-04-07'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Aeloria map.jpg]]
+%% map: end %%
+
 ![[9b7d3d1b-9f8f-4f19-9593-54b7a1666a19-1.webp]]Nestled within the heart of the [[Mokoweri]] jungle, the [[Saurian]] treetop city of Aeloria is a testament to the harmony between nature and civilization. Built among the colossal trees that have stood for millennia, Aeloria is an architectural wonder, blending organic design with the innate [[Saurian]] reverence for the natural world. Its structures are crafted from the jungle's bounty—vines, leaves, and woods—engineered to leave no scar on the environment. The city is illuminated by bioluminescent plants and crystals, casting a serene glow on walkways and dwellings during the night.
 
 # City Structure and Notable Locations

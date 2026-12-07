@@ -20,6 +20,11 @@ society: "[[Stormbound of Thundrakar]]"
 leadership:
   - "[[Aundril Voxhammer]]"
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Thundrakar map.jpg]]
+%% map: end %%
+
 ![[Pasted image 20250419175154.png]]
 ## Overview  
 [[Thundrakar]] is the mountain city of the [[Stormbound]], carved into and around the base of the colossal [[Stormspire]] — the tallest peak in the world, and the crown of the [[Wyrmspine Mountains]]. Here, the [[Dwarf|dwarves]] live suspended between earth and sky — their towers crowned with lightning rods and their halls echoing with the voice of the storm.

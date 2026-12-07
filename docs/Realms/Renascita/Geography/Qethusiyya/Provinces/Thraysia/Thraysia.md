@@ -13,6 +13,11 @@ settlements:
 created: '2025-05-17'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Thraysia map.jpg]]
+%% map: end %%
+
 Thraysia is the bureaucratic and arcane seat of the Majlis of Arcane Sovereignty. At its center lies **Eltabarr**, the spired city of laws, memory control, and glyphic order. Thraysia is orderly, regulated, and powerful—and feared for it.
 
 The land is desert, not unlike north-east Africa.

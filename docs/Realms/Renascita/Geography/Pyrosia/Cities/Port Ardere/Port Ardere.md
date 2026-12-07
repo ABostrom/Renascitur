@@ -22,6 +22,10 @@ houses:
   - "[[House Orien]]"
 ---
 
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Port Ardere map.jpg]]
+%% map: end %%
+
 ## Province
 - [[Ashen Plains]]
 

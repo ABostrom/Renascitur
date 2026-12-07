@@ -19,6 +19,11 @@ inside: ''
 created: '2024-12-29'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Thelassia map.jpg]]
+%% map: end %%
+
 # Thelassia: The City of the Endless Flame
 
 Nestled deep beneath the Dead Desert, Thelassia is an industrious haven of innovation and survival. Carved into the subterranean rock, this small industrial city is built around its lifeblood: a massive coal-burning generator that provides the energy necessary to sustain the Metal Elves and their coal-punk civilization.

@@ -22,6 +22,11 @@ houses:
   - "[[House Phiarlan]]"
   - "[[House Lyrandar]]"
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Raining Bay map.jpg]]
+%% map: end %%
+
 ![[Pasted image 20250420165543.png]]
 ## Province
 - [[Flame Coast]]

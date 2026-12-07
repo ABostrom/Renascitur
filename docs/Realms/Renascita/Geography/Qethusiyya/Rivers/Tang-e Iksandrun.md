@@ -14,6 +14,11 @@ mouth: the southern sea
 created: '2026-12-06'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Tang-e Iksandrun map.jpg]]
+%% map: end %%
+
 # Tang-e Iksandrun
 
 *The Iksandrun Gorge.* *Tang* is the Thraysian word for a narrow gorge.

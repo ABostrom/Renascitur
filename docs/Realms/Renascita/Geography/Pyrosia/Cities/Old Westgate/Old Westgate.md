@@ -22,6 +22,10 @@ houses:
   - "[[House Vadalis]]"
 ---
 
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Old Westgate map.jpg]]
+%% map: end %%
+
 ## Province
 - [[Ember Peaks]]
 

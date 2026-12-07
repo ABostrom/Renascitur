@@ -13,6 +13,11 @@ mouth: the western sea
 created: '2023-06-18'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Sul Vahir map.jpg]]
+%% map: end %%
+
 # Sul Vahir
 
 ## Course

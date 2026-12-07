@@ -14,6 +14,11 @@ mouth: the eastern sea
 created: '2026-12-06'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Nahr-e Sarab map.jpg]]
+%% map: end %%
+
 # Nahr-e Sarab
 
 *The River of Mirages.*

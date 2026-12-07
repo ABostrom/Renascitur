@@ -17,6 +17,11 @@ founded_era: ''
 created: '2023-06-18'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Waterfall City map.jpg]]
+%% map: end %%
+
 Waterfall City, nestled within the lush and vibrant [[Mokoweri#The Riverland's|riverland's]] of [[Mokoweri]], stands as a testament to the resilience and ingenuity of the [[People of Mokoweri|Mokoweran]] people. It is a place where the natural beauty of the surrounding landscape intertwines with human craftsmanship, creating a harmonious blend of architecture and nature.
 
 The city gets its name from the magnificent waterfall that cascades down the nearby cliffs, its thundering waters providing a constant symphony that resonates throughout the settlement. The sound of rushing water and the gentle mist that rises from the falls lend a serene and tranquil atmosphere to the city.

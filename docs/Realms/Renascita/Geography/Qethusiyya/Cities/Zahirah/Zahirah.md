@@ -17,6 +17,11 @@ founded_era: ''
 created: '2025-05-17'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Zahirah map.jpg]]
+%% map: end %%
+
 ![[zahirah-bazaar-canal.webp]]
 
 Zahirah is the thriving heart of commerce in the [[Vasir]], nestled among fertile deltas and intersecting roads of the [[The Pardah|Pardah]]. Known for its sprawling bazaar, floating canal markets, and colorful canvas awnings enchanted with protective runes, it is a melting pot of culture, trade, and low-tier enchantment.

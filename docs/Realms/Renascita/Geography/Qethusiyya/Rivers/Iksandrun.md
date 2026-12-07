@@ -16,6 +16,11 @@ mouth: the western sea (by the [[Sul Vahir]]) and the southern sea (by the [[Tan
 created: '2023-06-18'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Iksandrun map.jpg]]
+%% map: end %%
+
 # Iksandrun
 
 ## Course

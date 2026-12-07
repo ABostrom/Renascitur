@@ -13,6 +13,11 @@ settlements:
 created: '2025-05-17'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Khalgar map.jpg]]
+%% map: end %%
+
 A low mist-haunted region southeast of the [[Kaldar Range]], Khalgar is plagued by memory-warping fogs and abandoned villages. Glyphs distort here, refusing to hold form. Travelers lose track of time, and sometimes of self.
 
 Khalgar is a province of [[Qethusiyya]] in name and history, but the [[Thraysian Magocracy]] does not hold it. Its sovereign power is the [[Velkhar Dominion]]. The fog and the unstable glyphs keep the region isolated.

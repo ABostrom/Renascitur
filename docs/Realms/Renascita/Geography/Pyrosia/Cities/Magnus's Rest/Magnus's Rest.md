@@ -20,6 +20,11 @@ updated: '2026-12-06'
 leadership: []
 overseer: "[[Hallen Cannith]]"
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Magnus's Rest map.jpg]]
+%% map: end %%
+
 > *"We held the gates for a thousand nights, and in that furnace, the future was forged."*  
 > — [[Volgrin Flameward]], First [[Pyrethane]] of [[Magnus's Rest]]
 
