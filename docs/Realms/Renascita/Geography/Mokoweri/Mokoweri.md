@@ -25,7 +25,7 @@ cities:
   - "[[Port Zyranzaru]]"
   - "[[Waterfall City]]"
 mountains:
-- "[[Jal'korran Ridge]]"
+  - "[[Jal'korran Ridge]]"
   - "[[Temple Heights]]"
   - "[[Obsidian Peaks]]"
 rivers:
