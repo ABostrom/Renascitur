@@ -57,7 +57,7 @@ marker: default, 14.81, 100.00, [[Thraysia]]
 marker: default, 77.20, 118.52, [[Thundrakar]]
 marker: default, 86.96, 34.72, [[Uftine]]
 marker: default, 24.70, 104.76, [[Vasir]]
-marker: default, 47.74, 41.79, [[Vialux]]
+marker: default, 46.64, 40.02, [[Vialux]]
 marker: default, 24.17, 64.48, [[Waterfall City]]
 marker: default, 26.10, 94.93, [[Zahirah]]
 ```
