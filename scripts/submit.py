@@ -1,91 +1,155 @@
-"""Run the vault tools in order, then commit (and optionally push) the result.
+"""The submit tool: run every vault step in order, then commit (and push).
 
-    python scripts/submit.py -m "feat(pyrosia): add Ashgatar"          # tools, check, commit
-    python scripts/submit.py -m "..." --push                            # ...and push master to origin
-    python scripts/submit.py --no-commit                                # tools and check only
+    python scripts/submit.py -m "feat(pyrosia): add Ashgatar"     # every step, then commit
+    python scripts/submit.py -m "..." --push                       # ...and push master to origin
+    python scripts/submit.py --no-commit                           # every step up to the check, commit nothing
+    python scripts/submit.py --list                                # the steps, in order
+    python scripts/submit.py --only place_maps vault_check         # just these steps
+    python scripts/submit.py -m "..." --skip map_report            # all but these
 
-Steps, in order (add new tools to STEPS):
-  1. map_index.py           the map editor's note list (maps/notes.js)
-  2. map_sync.py --obsidian docs/World Map.md
-  3. map_sync.py --pages    the map at the top of every placed note
-  4. map_sync.py            report where the map and the notes disagree (shown, never blocks)
-  5. check_vault.py         errors stop the submit; warnings (unwritten notes) don't
-  6. git commit             everything changed in the vault
-  7. git push               only with --push
+Steps are plug-ins: one file each in scripts/steps/. They run stage by stage, in this order:
+
+    build    make or update content (notes, lists, generated pages)
+    views    redraw what's derived from content (World Map, place page maps, the editor's list)
+    report   tell you things; never stops the submit
+    check    stops the submit if anything is wrong
+    submit   commit, then push
+
+To add a step, copy scripts/steps/_example.py to a new name without the underscore and fill it in.
+To switch one off, set ENABLED = False in it, or start its file name with an underscore.
 """
 from __future__ import annotations
-import argparse, os, subprocess, sys
+import argparse, importlib.util, os, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-PY = sys.executable
-
-# (title, script and arguments, does a failure stop the submit?)
-STEPS = [
-    ("Map editor note list", ["map_index.py"], True),
-    ("World Map page", ["map_sync.py", "--obsidian"], True),
-    ("Place page maps", ["map_sync.py", "--pages"], True),
-    ("Map and notes report", ["map_sync.py"], False),
-]
+STEPS_DIR = os.path.join(HERE, "steps")
+STAGES = ["build", "views", "report", "check", "submit"]
 
 
-def run(cmd, **kw):
-    return subprocess.run(cmd, cwd=ROOT, text=True, encoding="utf-8", errors="replace", **kw)
+class Context:
+    """What a step gets: where the vault is, the options, and helpers to run things."""
+
+    def __init__(self, args):
+        self.root = ROOT
+        self.scripts = HERE
+        self.message = args.message
+        self.push = args.push
+        self.commit = not args.no_commit
+        self.notes = []  # lines a step wants shown in the summary at the end
+
+    def run(self, *cmd, capture=False):
+        """Run a command in the vault root. Returns the CompletedProcess."""
+        return subprocess.run(list(cmd), cwd=ROOT, text=True, encoding="utf-8", errors="replace",
+                              capture_output=capture)
+
+    def script(self, name, *args, capture=False):
+        """Run one of the scripts in scripts/ with this Python."""
+        return self.run(sys.executable, os.path.join(HERE, name), *args, capture=capture)
+
+    def git(self, *args):
+        return self.run("git", *args, capture=True)
 
 
-def git(*args, check=True):
-    r = run(["git", *args], capture_output=True)
-    if check and r.returncode:
-        sys.exit(f"git {' '.join(args)} failed:\n{r.stderr.strip()}")
-    return r.stdout.strip()
+class Step:
+    def __init__(self, path):
+        self.key = os.path.splitext(os.path.basename(path))[0].lstrip("_").split("_", 1)[-1]
+        spec = importlib.util.spec_from_file_location(f"step_{self.key}", path)
+        self.mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(self.mod)
+        self.file = os.path.basename(path)
+        self.name = getattr(self.mod, "NAME", self.key)
+        self.stage = getattr(self.mod, "STAGE", "build")
+        self.order = getattr(self.mod, "ORDER", 50)
+        self.blocking = getattr(self.mod, "BLOCKING", self.stage != "report")
+        self.enabled = getattr(self.mod, "ENABLED", True) and not self.file.startswith("_")
+        self.about = (self.mod.__doc__ or "").strip().splitlines()[0] if self.mod.__doc__ else ""
+        if self.stage not in STAGES:
+            sys.exit(f"{self.file}: STAGE must be one of {', '.join(STAGES)}, not {self.stage!r}")
+        if not callable(getattr(self.mod, "run", None)):
+            sys.exit(f"{self.file}: a step needs a run(ctx) function")
+
+
+def load_steps():
+    steps = [Step(os.path.join(STEPS_DIR, f)) for f in sorted(os.listdir(STEPS_DIR))
+             if f.endswith(".py") and f != "_example.py"]
+    return sorted(steps, key=lambda s: (STAGES.index(s.stage), s.order, s.file))
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except AttributeError:
+            pass
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("-m", "--message", help="commit message, e.g. feat(geography): place the Ashen Range")
-    ap.add_argument("--no-commit", action="store_true", help="run the tools and the check, commit nothing")
+    ap.add_argument("--no-commit", action="store_true", help="run the steps up to the check, commit nothing")
     ap.add_argument("--push", action="store_true", help="push master to origin after committing")
+    ap.add_argument("--list", action="store_true", help="list the steps and stop")
+    ap.add_argument("--only", nargs="+", metavar="STEP", help="run only these steps")
+    ap.add_argument("--skip", nargs="+", metavar="STEP", default=[], help="leave these steps out")
     args = ap.parse_args()
-    if not args.no_commit and not args.message:
+    steps = load_steps()
+
+    if args.list:
+        for st in steps:
+            state = "" if st.enabled else "  (off)"
+            print(f"  {st.stage:<7} {st.key:<16} {st.name}{state}")
+            if st.about:
+                print(f"  {'':<7} {'':<16} {st.about}")
+        return
+
+    known = {s.key for s in steps}
+    for k in (args.only or []) + args.skip:
+        if k not in known:
+            sys.exit(f"No step called {k}. Steps: {', '.join(sorted(known))}")
+    if not args.no_commit and not args.message and not args.only:
         ap.error("give a commit message with -m, or use --no-commit")
 
-    branch = git("rev-parse", "--abbrev-ref", "HEAD")
+    ctx = Context(args)
+    branch = ctx.git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
     if branch != "master":
         sys.exit(f"This is branch {branch}. Lore is submitted from master only.")
 
-    for i, (title, cmd, blocking) in enumerate(STEPS, 1):
-        print(f"\n== {i}. {title} ==", flush=True)
-        r = run([PY, os.path.join(HERE, cmd[0]), *cmd[1:]])
-        if r.returncode and blocking:
-            sys.exit(f"Stopped: {title} failed.")
+    results = []
+    for i, st in enumerate(steps, 1):
+        why = None
+        if not st.enabled:
+            why = "off"
+        elif args.only and st.key not in args.only:
+            why = "not asked for"
+        elif st.key in args.skip:
+            why = "skipped"
+        elif st.stage == "submit" and not ctx.commit:
+            why = "--no-commit"
+        if why:
+            results.append((st, "skip", why, 0))
+            continue
+        print(f"\n== {st.stage}: {st.name} ==", flush=True)
+        t = time.time()
+        try:
+            ok = st.mod.run(ctx)
+        except Exception as e:  # a broken step reports, it doesn't crash the rest of the summary
+            print(f"  {type(e).__name__}: {e}")
+            ok = False
+        ok = ok is not False
+        results.append((st, "ok" if ok else "FAILED", "", time.time() - t))
+        if not ok and st.blocking:
+            summary(results, steps[i:])
+            sys.exit(f"\nStopped at '{st.name}'. Fix it, then submit again.")
+    summary(results, [])
+    for line in ctx.notes:
+        print(line)
 
-    print(f"\n== {len(STEPS) + 1}. Vault check ==", flush=True)
-    r = run([PY, os.path.join(HERE, "check_vault.py"), "--github"], capture_output=True)
-    errors = [l for l in r.stdout.splitlines() if l.startswith("::error")]
-    warnings = sum(1 for l in r.stdout.splitlines() if l.startswith("::warning"))
-    for l in errors:
-        meta, msg = l[len("::error "):].split("::", 1)
-        f = dict(p.split("=", 1) for p in meta.split(","))
-        print(f"  {f.get('file', '')}: {f.get('title', '')}: {msg}".replace("%0A", " ").replace("%25", "%"))
-    print(f"  {len(errors)} errors, {warnings} warnings (links to notes not written yet)")
-    if r.returncode:
-        sys.exit("Stopped: fix the errors above, then submit again.")
 
-    if args.no_commit:
-        print("\nTools and check done. Nothing committed (--no-commit).")
-        return
-    git("add", "-A")
-    if not git("status", "--porcelain"):
-        print("\nNothing changed, nothing to commit.")
-    else:
-        print(f"\n== {len(STEPS) + 2}. Commit ==")
-        print(git("commit", "-q", "-m", args.message) or git("log", "-1", "--oneline"))
-    if args.push:
-        print(f"\n== {len(STEPS) + 3}. Push ==")
-        r = run(["git", "push", "origin", "master"])
-        if r.returncode:
-            sys.exit("Push failed: the commit is kept locally.")
-    print("\nSubmitted.")
+def summary(results, rest):
+    print("\n== Summary ==")
+    for st, state, why, secs in results:
+        extra = f" ({why})" if why else (f" {secs:.1f}s" if state != "skip" else "")
+        print(f"  {state:<6} {st.stage:<7} {st.name}{extra}")
+    for st in rest:
+        print(f"  {'-':<6} {st.stage:<7} {st.name} (not reached)")
 
 
 if __name__ == "__main__":

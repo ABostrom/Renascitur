@@ -129,7 +129,7 @@ with the region component, for example. Connection rules apply to each component
 3. Link it upward (continent, province, inside, affiliation...) and add it to each parent's list.
 4. Link it sideways in the body, where it's mentioned.
 5. Run `python scripts/check_vault.py --only "<its folder>"` and fix what it reports.
-6. Commit as `feat(<area>): <what was added>`.
+6. Submit with `python scripts/submit.py -m "feat(<area>): <what was added>"`.
 
 Example, a new town in Pyrosia: create `R/Geography/Pyrosia/Cities/<Town>.md` from
 `templates/Settlement.md`. Set `continent: "[[Pyrosia]]"`, plus `province:` and `controlled_by:` if
@@ -153,6 +153,19 @@ feature. Coordinates are fractions of the image, x from the left and y from the 
   plugin map with a pin for every placed note.
 - Where the map and a note disagree, ask Aaron. Never move a place on the map to match a guess.
 - Every name `map_sync.py` reports as having no note yet needs a note: make it from the right template.
+
+## Submitting: the pipeline
+
+`python scripts/submit.py -m "<message>"` is how changes go in. It runs every step in
+`scripts/steps/`, stage by stage (build, views, report, check, submit): it redraws the World Map and
+the map at the top of each placed note, reports where the map and the notes disagree, runs the
+checker, and commits. `--push` pushes too, `--no-commit` stops before committing, `--list` shows the
+steps, and `--only`/`--skip` pick steps by name.
+
+A step is one small file. To add a tool to the pipeline, copy `scripts/steps/_example.py` (it lists
+what a step gets) and set its `STAGE` and `ORDER`. Set `ENABLED = False` to switch a step off.
+Never edit the `%% map: start %%` blocks on notes or the images in `images/maps/places/`: the
+place-maps step rewrites them from `maps/renascita.json`.
 
 ## The checker
 
