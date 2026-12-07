@@ -17,7 +17,7 @@ rival_factions: []
 created: '2025-02-01'
 updated: '2026-12-07'
 ---
-The Quintumvirate, or God Hand, is the five generals of [[Ishna]]: a quintumvirate of aberration sovereigns who act as executors of [[Ishna|Ishna's]] will. See also [[Aberrations]].
+The Quintumvirate, or God Hand, is the five generals of [[Ishna]]: a quintumvirate of aberration sovereigns who act as executors of [[Ishna|Ishna's]] will. Each is a real being infused with Ishna's power, much as a chaos god's champions are made greater than mortal by their patron. See also [[Aberrations]].
 After [[Tau, Sin Manifest]] was slain by [[Unimus]]
  
 ![[Arachnie, The Matriarch of Pain]]
