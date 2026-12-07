@@ -4,12 +4,12 @@ status: draft
 tags: []
 aliases: []
 continent: "[[Mokoweri]]"
-province: ''
+province: "[[Canopy Height]]"
 inside: ''
 nature: ''
 controlled_by: ''
 created: '2024-03-19'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 
 %% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
