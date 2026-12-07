@@ -2,12 +2,14 @@
 components: [organisation]
 status: draft
 tags: []
-aliases: []
+aliases:
+  - The Order of Magnus
+  - Order of Magnus
 parent_faction: "[[Flamebound of Magnus' Rest]]"
 realm: "[[Renascita]]"
-era_founded: ''
+era_founded: 100 AS
 created: '2025-04-19'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 > *"We do not worship the flame. We serve it. There is a difference."*  
 > — [[Maerra Vulkess]], High Devout of the [[Watch of the Dying Flame]]
@@ -91,3 +93,9 @@ They do not worship **[[Magnus]]** as a god, but honor him as a **flame-bearer**
 > *"We are the silence that surrounds the fire, not the fire itself."*
 
 ---
+
+---
+
+## As the Order of Magnus
+
+The order of [[Magnus]] was formerly recognised following the death of [[Magnus]] Hammerfell in 100 AS. During his life [[Magnus]] has founded his order of Clerics to spread the teachings of the Old God [[Muradin]]. Knowing that [[Muradin]] had saved his life, he felt it his holy duty to spread his teachings to all [[Dwarf|Dwarves]] of the new world.

@@ -24,7 +24,7 @@ An old-world religion of [[The Third Age]], devoted to [[Muradin]], the [[Grundt
 ## Beliefs / Agenda
 
 ## Structure
-- [[The Order of Magnus]]: the order of clerics [[Magnus]] founded to spread Muradin's teachings among the [[Dwarf|dwarves]].
+- [[Magnesium Devouts|The Order of Magnus]] (the Magnesium Devouts): the order of clerics [[Magnus]] founded to spread Muradin's teachings among the [[Dwarf|dwarves]].
 
 ## Notable Figures
 

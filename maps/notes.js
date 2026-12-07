@@ -4623,14 +4623,6 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "The Order of Magnus",
-"components": [
-"faction"
-],
-"path": "Realms/Renascita/Societies/The Order of Magnus/The Order of Magnus.md",
-"place": false
-},
-{
 "name": "The Pardah",
 "components": [
 "technology"
