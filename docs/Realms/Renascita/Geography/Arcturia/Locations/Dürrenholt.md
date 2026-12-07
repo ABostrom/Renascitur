@@ -13,6 +13,10 @@ created: '2025-02-01'
 updated: '2026-12-06'
 ---
 
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Dürrenholt map.jpg]]
+%% map: end %%
+
 aliases:  [[Dürrenholt]] / [[Dürrenholt|Wyrmholt]]
 ## The [[Grundthain]] World Tree – The Tree of Power  
 
