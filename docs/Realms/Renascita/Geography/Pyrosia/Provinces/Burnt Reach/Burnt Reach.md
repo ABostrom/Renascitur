@@ -10,11 +10,11 @@ dominant_culture: ''
 controlled_by: ''
 settlements: []
 created: '2025-04-21'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 
 ## Overview
-A sun-blasted southern wasteland connected only by a narrow land bridge. It holds no known value, but whispers speak of ruins beneath the ash, and strange lights beyond the mountains.
+A sun-blasted southern wasteland connected only by a narrow land bridge. It holds no known value, but whispers speak of ruins beneath the ash, and strange lights beyond the [[Dawnspire Mountains]].
 
 ## Major Cities
 - *None officially recorded*

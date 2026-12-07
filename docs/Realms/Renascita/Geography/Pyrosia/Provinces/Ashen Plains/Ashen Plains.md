@@ -16,11 +16,11 @@ settlements:
   - "[[Lux Oescus]]"
   - "[[Port Ardere]]"
 created: '2025-04-21'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 
 ## Overview
-The political and cultural heartland of the Empire. Fertile, stable, and heavily patrolled, this region is home to many noble houses, institutions of power, and imperial bureaucracy.
+The political and cultural heartland of the Empire. Fertile, stable, and heavily patrolled, this region is home to many noble houses, institutions of power, and imperial bureaucracy. It lies along the eastern flank of the [[Ashen Range]].
 
 ## Major Cities
 - [[Lion's Rest]]

@@ -22,7 +22,6 @@ cities:
 mountains:
   - "[[Calderian Mountains]]"
   - "[[Thornback Ridge]]"
-  - "[[Wyrmspine Mountains]]"
 rivers:
   - "[[Tharic Runoff]]"
   - "[[Icevein River]]"
@@ -30,7 +29,7 @@ rivers:
 features:
   - "[[Aurora Forest]]"
 created: '2025-05-18'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 
 **Arcturia** is a frigid, rugged continent shaped by ice, stone, and ancestral memory. Its frozen forests and jagged ridgelines conceal the remnants of [[Solaran]] influence and the enduring legacy of the [[Grundthain]].

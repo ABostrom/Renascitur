@@ -9,10 +9,10 @@ inside: "[[Thundrakar]]"
 nature: ''
 controlled_by: ''
 created: '2025-04-19'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 ## Overview  
-The [[Stormspire]] is the tallest mountain in the known world — a jagged, sky-piercing peak crowned by an **eternal storm**. It is the spiritual and elemental axis of the [[Stormbound]] [[Dwarf|dwarves]], and the place where [[Muradin]] sealed the fragment of the storm god [[Tempus]] during [[the First Age]].
+The [[Stormspire]] is the tallest mountain in the known world — a jagged, sky-piercing peak crowned by an **eternal storm**. It is the highest peak of the [[Wyrmspine Mountains]], and the spiritual and elemental axis of the [[Stormbound]] [[Dwarf|dwarves]], and the place where [[Muradin]] sealed the fragment of the storm god [[Tempus]] during [[the First Age]].
 
 The storm above has not ceased since the sealing. It never sleeps, never stills. The spire is not just a mountain — it is a **living pylon**, a conduit for divine rage, memory, and skyfire.
 
