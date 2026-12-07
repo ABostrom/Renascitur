@@ -31,6 +31,13 @@ markdown_extensions:
   - toc:
       permalink: true
 
+# DM-only material stays off the public site: see scripts/mkdocs_hooks.py
+exclude_docs: |
+  Story/
+
+hooks:
+  - scripts/mkdocs_hooks.py
+
 plugins:
 - search
 - roamlinks 
@@ -40,5 +47,4 @@ plugins:
 #   reference_links: true
 
 extra_javascript:
-- https://polyfill.io/v3/polyfill.min.js?features=es6
-- https://unpkg.com/mermaid/dist/mermaid.min.js 
+- https://unpkg.com/mermaid@10/dist/mermaid.min.js 
