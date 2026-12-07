@@ -11,6 +11,11 @@ controlled_by: ''
 created: '2023-11-12'
 updated: '2026-12-06'
 ---
+
+%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+![[Mokoruuth map.jpg]]
+%% map: end %%
+
 - **Cultural Influence**: Named by the [[Solaran]]'s, whose pursuit of knowledge and enlightenment shaped their civilization.
 - **Meaning**:
     - _Moko_: Derived from [[Mokoweri]], symbolizing the land it resides in.
