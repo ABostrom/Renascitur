@@ -3487,6 +3487,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Luxan",
+"components": [
+"language"
+],
+"path": "Languages/Ancient/Luxan.md",
+"place": false
+},
+{
 "name": "Luxar",
 "components": [
 "cosmic-force"
