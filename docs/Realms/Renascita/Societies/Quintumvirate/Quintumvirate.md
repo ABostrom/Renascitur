@@ -15,9 +15,9 @@ seats_of_power: []
 allied_factions: []
 rival_factions: []
 created: '2025-02-01'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
-The god hand is a quintumvirate of aberration sovereigns who act as executors of the [[Ishna|Ishna's]] will.
+The Quintumvirate, or God Hand, is the five generals of [[Ishna]]: a quintumvirate of aberration sovereigns who act as executors of [[Ishna|Ishna's]] will. See also [[Aberrations]].
 After [[Tau, Sin Manifest]] was slain by [[Unimus]]
  
 ![[Arachnie, The Matriarch of Pain]]

@@ -1923,7 +1923,7 @@ window.VAULT_NOTES = [
 "components": [
 "character"
 ],
-"path": "Cosmology/Creation/Corruption/The God Hand/Arachnie, The Matriarch of Pain.md",
+"path": "Realms/Renascita/Societies/Quintumvirate/Characters/Arachnie, The Matriarch of Pain.md",
 "place": false
 },
 {
@@ -2347,7 +2347,7 @@ window.VAULT_NOTES = [
 "components": [
 "character"
 ],
-"path": "Cosmology/Creation/Corruption/The God Hand/Cronus, The Endless.md",
+"path": "Realms/Renascita/Societies/Quintumvirate/Characters/Cronus, The Endless.md",
 "place": false
 },
 {
@@ -2396,6 +2396,14 @@ window.VAULT_NOTES = [
 "language"
 ],
 "path": "Languages/Ancient/Denisovan.md",
+"place": false
+},
+{
+"name": "Devouts of Muradin",
+"components": [
+"faction"
+],
+"path": "Realms/Renascita/Societies/Devouts of Muradin/Devouts of Muradin.md",
 "place": false
 },
 {
@@ -3035,7 +3043,7 @@ window.VAULT_NOTES = [
 "components": [
 "character"
 ],
-"path": "Cosmology/Creation/Corruption/The God Hand/Hyperion, The Fallen.md",
+"path": "Realms/Renascita/Societies/Quintumvirate/Characters/Hyperion, The Fallen.md",
 "place": false
 },
 {
@@ -3891,7 +3899,7 @@ window.VAULT_NOTES = [
 "components": [
 "faction"
 ],
-"path": "Cosmology/Creation/Corruption/Quintumvirate.md",
+"path": "Realms/Renascita/Societies/Quintumvirate/Quintumvirate.md",
 "place": false
 },
 {
@@ -4355,7 +4363,7 @@ window.VAULT_NOTES = [
 "components": [
 "character"
 ],
-"path": "Cosmology/Creation/Corruption/The God Hand/Syuul, The Devourer.md",
+"path": "Realms/Renascita/Societies/Quintumvirate/Characters/Syuul, The Devourer.md",
 "place": false
 },
 {
@@ -4371,7 +4379,7 @@ window.VAULT_NOTES = [
 "components": [
 "character"
 ],
-"path": "Cosmology/Creation/Corruption/The God Hand/Tau, Sin Manifest.md",
+"path": "Realms/Renascita/Societies/Quintumvirate/Characters/Tau, Sin Manifest.md",
 "place": false
 },
 {
@@ -4939,7 +4947,7 @@ window.VAULT_NOTES = [
 "components": [
 "character"
 ],
-"path": "Cosmology/Creation/Corruption/The God Hand/Typhon, The Archon of Death.md",
+"path": "Realms/Renascita/Societies/Quintumvirate/Characters/Typhon, The Archon of Death.md",
 "place": false
 },
 {

@@ -7,9 +7,10 @@ pantheon: ''
 domain: []
 residence: ''
 era_of_emergence: ''
-worshipped_by: []
+worshipped_by:
+  - "[[Devouts of Muradin]]"
 created: '2025-02-01'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 ### **The Life of Muradin: The Visionary, the Smith, the God**
 
