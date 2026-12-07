@@ -22,8 +22,10 @@ alignment: ''
 gender: ''
 role: []
 magic: []
+titles:
+  - "[[Pyrethane]]"
 created: '2025-04-19'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 
 > *"I was a child when the night came. [[Magnus]] gave me fire. I have never let it go."*

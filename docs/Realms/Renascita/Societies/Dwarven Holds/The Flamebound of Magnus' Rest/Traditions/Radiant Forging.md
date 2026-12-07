@@ -55,7 +55,7 @@ Forged by [[Volgrin Flameward]] during the defense of the city. Said to burn bri
 ### [[Ashmantle]]
 A cloak of radiant mail that can turn psychic fire and reflect [[soul]]-sapping energies. Only worn by the High Devout.
 
-### [[The Sunforged Anvil]]
+### [[Sunforged Anvil|The Sunforged Anvil]]
 A relic from [[the First Age]]. The only known anvil to **ring in harmony** with the Eternal Flame. No Radiant Forger may begin their work without touching it in prayer.
 
 ---

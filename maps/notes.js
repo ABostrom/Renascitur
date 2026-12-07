@@ -1911,6 +1911,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Anvil of Eternity",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Anvil of Eternity.md",
+"place": false
+},
+{
 "name": "Aquasi",
 "components": [
 "race"
@@ -2276,6 +2284,14 @@ window.VAULT_NOTES = [
 "event"
 ],
 "path": "History/First Age/Collapse of Solara.md",
+"place": false
+},
+{
+"name": "Common",
+"components": [
+"language"
+],
+"path": "Languages/Modern/Common.md",
 "place": false
 },
 {
@@ -2764,6 +2780,14 @@ window.VAULT_NOTES = [
 "faction"
 ],
 "path": "Realms/Renascita/Societies/Dwarven Holds/The Flamebound of Magnus' Rest/Flamebound of Magnus' Rest.md",
+"place": false
+},
+{
+"name": "Flameforging",
+"components": [
+"tradition"
+],
+"path": "Realms/Renascita/Societies/Dwarven Holds/The Flamebound of Magnus' Rest/Traditions/Flameforging.md",
 "place": false
 },
 {
@@ -3887,6 +3911,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Pyrethane",
+"components": [
+"title"
+],
+"path": "Realms/Renascita/Societies/Dwarven Holds/The Flamebound of Magnus' Rest/Pyrethane.md",
+"place": false
+},
+{
 "name": "Quintavius - Fifth Emperor",
 "components": [
 "character"
@@ -4340,6 +4372,14 @@ window.VAULT_NOTES = [
 "deity"
 ],
 "path": "Cosmology/Gods/Third Age/Luxar Gods/Sune.md",
+"place": false
+},
+{
+"name": "Sunforged Anvil",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Sunforged Anvil.md",
 "place": false
 },
 {
