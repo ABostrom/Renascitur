@@ -98,6 +98,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Brightspan",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/Brightspan.md",
+"place": true
+},
+{
 "name": "Bronzegate",
 "components": [
 "settlement"
@@ -164,6 +172,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Charwater",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Charwater.md",
+"place": true
+},
+{
 "name": "Cinder Lantern",
 "components": [
 "landmark"
@@ -177,6 +193,22 @@ window.VAULT_NOTES = [
 "waterway"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Rivers/Cinderbeck.md",
+"place": true
+},
+{
+"name": "Cinderspan",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/Cinderspan.md",
+"place": true
+},
+{
+"name": "Clarabeck",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Clarabeck.md",
 "place": true
 },
 {
@@ -265,6 +297,14 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Arcturia/Locations/Dürrenholt.md",
+"place": true
+},
+{
+"name": "Earthspur Beck",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Earthspur Beck.md",
 "place": true
 },
 {
@@ -508,11 +548,35 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Gullwater",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Gullwater.md",
+"place": true
+},
+{
+"name": "Hearthford",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/Hearthford.md",
+"place": true
+},
+{
 "name": "Hollowbrook",
 "components": [
 "waterway"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Rivers/Hollowbrook.md",
+"place": true
+},
+{
+"name": "Hornbeck",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Islands/Thundrakar/Hornbeck.md",
 "place": true
 },
 {
@@ -604,11 +668,35 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Kindle Arch",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/Kindle Arch.md",
+"place": true
+},
+{
+"name": "Kindlewater",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Kindlewater.md",
+"place": true
+},
+{
 "name": "Korunda Gate",
 "components": [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Cities/Lux Oescus/Locations/Korunda Gate.md",
+"place": true
+},
+{
+"name": "Kuh-e Tanha",
+"components": [
+"range"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Mountains/Kuh-e Tanha.md",
 "place": true
 },
 {
@@ -673,6 +761,14 @@ window.VAULT_NOTES = [
 "settlement"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Cities/Magnus's Rest/Magnus's Rest.md",
+"place": true
+},
+{
+"name": "Marrow Ferry",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/Marrow Ferry.md",
 "place": true
 },
 {
@@ -797,6 +893,30 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Ormsblood",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Islands/Thundrakar/Ormsblood.md",
+"place": true
+},
+{
+"name": "Pol-e Muzahir",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Locations/Pol-e Muzahir.md",
+"place": true
+},
+{
+"name": "Pol-e Vahir",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Locations/Pol-e Vahir.md",
+"place": true
+},
+{
 "name": "Port Ardere",
 "components": [
 "settlement"
@@ -837,11 +957,35 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Rah-e Ahan",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Locations/Rah-e Ahan.md",
+"place": true
+},
+{
+"name": "Rah-e Sul",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Locations/Rah-e Sul.md",
+"place": true
+},
+{
 "name": "Raining Bay",
 "components": [
 "settlement"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Cities/Raining Bay/Raining Bay.md",
+"place": true
+},
+{
+"name": "Raining Ferry",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/Raining Ferry.md",
 "place": true
 },
 {
@@ -965,6 +1109,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Sanguine Bridge",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/Sanguine Bridge.md",
+"place": true
+},
+{
 "name": "Shadelake Tributary",
 "components": [
 "waterway"
@@ -997,11 +1149,27 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Slagford",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/Slagford.md",
+"place": true
+},
+{
 "name": "Slagrun",
 "components": [
 "waterway"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Rivers/Slagrun.md",
+"place": true
+},
+{
+"name": "Smokewater",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/Smokewater.md",
 "place": true
 },
 {
@@ -1034,6 +1202,14 @@ window.VAULT_NOTES = [
 "waterway"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Rivers/Soot Beck.md",
+"place": true
+},
+{
+"name": "Sootford",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/Sootford.md",
 "place": true
 },
 {
@@ -1074,6 +1250,14 @@ window.VAULT_NOTES = [
 "range"
 ],
 "path": "Realms/Renascita/Geography/Qethusiyya/Mountains/Sulamir Escarpment.md",
+"place": true
+},
+{
+"name": "Tailwater",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Islands/Thundrakar/Tailwater.md",
 "place": true
 },
 {
@@ -1133,6 +1317,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "The Broken Span",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/The Broken Span.md",
+"place": true
+},
+{
 "name": "The City of Gold",
 "components": [
 "settlement"
@@ -1173,6 +1365,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "The Grey Bridge",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/The Grey Bridge.md",
+"place": true
+},
+{
 "name": "The Highwold",
 "components": [
 "feature"
@@ -1194,6 +1394,14 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Cities/Lion's Rest/Locations/The Honour Grounds.md",
+"place": true
+},
+{
+"name": "The Iron Span",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/The Iron Span.md",
 "place": true
 },
 {
@@ -1293,6 +1501,22 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "The Sanguine",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/The Sanguine.md",
+"place": true
+},
+{
+"name": "The Scoria",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/The Scoria.md",
+"place": true
+},
+{
 "name": "The Serpentine Citadel",
 "components": [
 "landmark"
@@ -1317,6 +1541,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "The Sparkway",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/The Sparkway.md",
+"place": true
+},
+{
 "name": "The Sundered Coast",
 "components": [
 "region"
@@ -1325,11 +1557,51 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "The Sunderway",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/The Sunderway.md",
+"place": true
+},
+{
+"name": "The Thornrush",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/The Thornrush.md",
+"place": true
+},
+{
 "name": "The Wakened Trench",
 "components": [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Islands/Draumhavn/Locations/The Wakened Trench.md",
+"place": true
+},
+{
+"name": "The Wardline",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/The Wardline.md",
+"place": true
+},
+{
+"name": "The Weeping Sister",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/The Weeping Sister.md",
+"place": true
+},
+{
+"name": "The Wending",
+"components": [
+"waterway"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Rivers/The Wending.md",
 "place": true
 },
 {
@@ -1403,6 +1675,14 @@ window.VAULT_NOTES = [
 "settlement"
 ],
 "path": "Realms/Renascita/Geography/Arcturia/Cities/Uftine/Uftine.md",
+"place": true
+},
+{
+"name": "Vael's Steps",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Locations/Vael's Steps.md",
 "place": true
 },
 {

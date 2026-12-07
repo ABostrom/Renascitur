@@ -45,6 +45,7 @@ mountains:
   - "[[Muzari Heights]]"
   - "[[Ravenspine Cliffs]]"
   - "[[Sulamir Escarpment]]"
+  - "[[Kuh-e Tanha]]"
 rivers:
   - "[[Iksandrun]]"
   - "[[Tang-e Iksandrun]]"
@@ -54,7 +55,7 @@ rivers:
   - "[[Razan Tributary]]"
   - "[[Sul Vahir]]"
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-07'
 ---
 **Qethusiyya** is a continent of sweeping contrasts — blistering desert plains, lush river deltas, and coastal cities forged in the aftermath of Solaran collapse. The ancient city of [[Solara]] still casts its long shadow over [[Eltabarr]] and [[Thelassia]], while the fractured empires of [[Thraysia]] and [[Vasir]] vie for dominance across windswept trade routes.
 
