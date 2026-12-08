@@ -78,11 +78,19 @@ The [[Elder Races]], created as **stewards of existence**, each tell the story i
 
 Thus, the races of the world do not stand united in purpose. Some **seek to preserve**, others **to rebuild**, others **to cleanse**, and others **to move forward**.
 
+Nor do they agree on the ending itself, the great turning when enough souls are charged and the world is made anew.
+
+%% Proposed by Claude (8 Dec), read from each race's gift from the Aeternum: Aaron to check. %%
+- **The [[Solaran|Solarans]]**, given long lives by [[Aelion]], have the most to lose. They watched whole ages pass, and they cannot bear to see the order they built unmade. To them the turning is the last darkness, to be held back at any cost.
+- **The [[Grundthain]]**, made to endure by [[Tharamos]], call it the great reforging. Every blade goes back into the fire one day. They do not ask whether the world will be broken, only whether what comes after will be worthy of the hammer.
+- **The [[Kyojin]]**, who keep [[Sylara|Sylara's]] cycle, see a winter. Leaves fall, the tree sleeps, and spring follows. They grieve the dying world and trust the next one, and they fear only a winter that never ends.
+- **The Humans**, given choice and change by [[Valtor]], shrug at it more than any. Everything they have ever known has ended, and something else has always come. The turning is one more tide, and they mean to be standing when it goes out.
+
 But **one truth remains**:
 
-**For the Cycle was always meant to close. Each world was to bud and bloom and fall, and from the fallen seed the next would rise. If the Machinery of Souls fails, this world will never fall. It will cling to the bough long past its season, brown and brittle, waiting on a spring that will not come.**
+**If the Machinery of Souls fails completely, the Cycle will end. And with it, the universe itself.**
 
-What becomes of a universe that cannot die is unknown. Even [[Aeternum|the Aeternum]], in all their wisdom, **do not know what lies beyond the breaking of the Cycle**.
+What happens next is unknown. Even [[Aeternum|the Aeternum]], in all their wisdom, **do not know what lies beyond the breaking of the Cycle**.
 
 Perhaps it will be oblivion.
 
