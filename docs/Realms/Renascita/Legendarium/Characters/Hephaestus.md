@@ -31,6 +31,8 @@ updated: '2026-12-08'
 
 ## History
 
+Hephaestus was [[Vecna|Vecna's]] son. He died in battle, and his father would not let him go. Vecna bound his [[soul]] into [[Nox Lapis]] and housed it in a war-machine, and Hephaestus woke as the first of the [[Forgeborn]] (see [[Creation of Hephaestus, Forgeborn Prime]]).
+
 During the [[Hexweave Binding|Hexweave sealing]], Hephaestus stood guard at [[The Forge of Souls]], the last fail-safe should the pylons falter. A death slaad general broke in at the head of [[Ishna|Ishna's]] servants. [[Vecna]] reached his son in time, and in that moment [[Kasabian|Kas]] struck. Vecna fell, and Hephaestus was left broken (see [[Betrayal of Vecna]]).
 
 ## Connections
