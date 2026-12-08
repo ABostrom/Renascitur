@@ -21,7 +21,7 @@ The number is fixed. The machinery drives each soul from life to life until it h
 
 ## The failing cycle
 
-[[Ishna]] whispers to souls as they pass through the cycle. Those who listen stop moving with it and feed on it instead, becoming [[Aberrations]]. The weight of these corrupted souls clogs the machinery, and fewer souls complete the journey (see [[Creation Story]]). This cycle of the universe has lived too long: with so many souls lost to corruption, too few can become charged for it to end and begin again.
+[[Ishna]] whispers to souls as they pass through the cycle. Those who listen stop moving with it and feed on it instead, becoming [[Aberrations]]. The weight of these corrupted souls clogs the machinery, and fewer souls complete the journey (see [[Creation Story]]). This cycle of the universe has lived too long: with so many souls lost to corruption, too few can become charged for it to end and begin again. Aberrations do not die, do not return and do not end. Should every soul become one, the cycle locks for good, and that is where [[Ishna|Ishna's]] corruption leads.
 
 - The [[Solaran|Solarans]] saw the machinery begin to fail and built the [[Endless Sun]] to keep souls flowing. It failed.
 - Ishna's gathering of [[Divine Soul|Divine Souls]] into the [[Quintumvirate|God Hand]] wore the machinery down over the ages. After the [[Psychic Schism]] it broke outright. Souls that could not be reborn crystallised: the pure ones fell from the sky as [[Lux Lapis]], and the corrupt formed something monstrous.
