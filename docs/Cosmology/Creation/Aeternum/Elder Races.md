@@ -21,7 +21,7 @@ The **[[Solaran|Solarans]]** were the first and greatest civilization of [[the F
 
 Their connection to [[Mokoruuth]], the Tree of Knowledge, symbolized their endless pursuit of enlightenment. When their civilization fell[[Iris Andras]] a [[Solaran]] scientist merged with the tree ascneding to godhood as [[Irasandra]].
 
-Though their empire is gone, remnants of the [[Solaran|Solarans]] remain scattered throughout the world—some hiding in the ruins of their lost cities, others living among the High Elves, still carrying the flickering embers of their once-glorious knowledge.
+Though their empire is gone, remnants of the [[Solaran|Solarans]] remain scattered throughout the world—some hiding in the ruins of their lost cities, others living among other peoples, still carrying the flickering embers of their once-glorious knowledge.
 
 
 ### **The [[Grundthain]]: Chosen of [[Tharamos]]**
@@ -52,7 +52,7 @@ The **[[Kyojin]]**, ancestors of the [[Orc|orcs]], were the most spiritually att
 
 The **[[Kyojin]] Tree** was their sacred anchor, binding them to the natural flow of existence. Through its roots, the spirits of the dead could return to the earth, and from its branches, new souls were born.
 
-Their devotion to the balance of life led them to clash with those who sought to pervert death—namely **[[Vecna]]**, who sought to replace the broken **[[Machinery of Death]]** with his own dominion. The fall of the [[Kyojin]] civilization left the world vulnerable to the spread of undeath, and over time, their descendants—the [[Orc|orcs]]—lost much of their ancient wisdom. Yet, deep within the spiritual heartlands of their people, the last of the **[[Kyojin]] Shamans** still whisper the old songs of the Verdant [[Soul]].
+Their devotion to the balance of life led them to clash with those who sought to pervert death—namely **[[Vecna]]**, who sought to replace the failing **[[Machinery of Death]]** with his own dominion. The fall of the [[Kyojin]] civilization left the world vulnerable to the spread of undeath, and over time, their descendants—the [[Orc|orcs]]—lost much of their ancient wisdom. Yet, deep within the spiritual heartlands of their people, the last of the **[[Kyojin]] Shamans** still whisper the old songs of the Verdant [[Soul]].
 
 
 ### **The [[Terran|Humans]]: Chosen of [[Valtor]]**

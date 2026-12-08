@@ -17,7 +17,7 @@ These creations took on a twisted, cruel imitation of life. Devoid of emotion, a
 
 Some [[Aberrations]] were cold, calculating and entered into uneasy pacts with their maker, others were nothing more than mindless servants, just extensions of their maker's will.
 
-[[Vecna]] reached out into the stars and saw glimpses of the destruction [[Ishna]] was reeking across the cosmos. Realising it was only a matter of time before his sights were set on his world (Oerth) he forged a pact with his friend Kasabian, and sought to protect their world. Realising the power that [[Ishna]] could wield, and the manner in which he was corrupting mortal life. [[Vecna]] aided and built enormous war machines using arcanometry to battle the [[Aberrations]]. He built great machines that would house mortals, giving them the strength of 10 men, and the fire power of a highly trained wizard. This was not enough. They could stem the tide of the onslaught and gain respite. But year on year, more souls would be destroyed and more lives lost. The most prominent of which was his son, [[Hephaestus]].
+[[Vecna]] reached out into the stars and saw glimpses of the destruction [[Ishna]] was reeking across the cosmos. Realising it was only a matter of time before Ishna's sights were set on his world (Oerth) he forged a pact with his friend Kasabian, and sought to protect their world. Realising the power that [[Ishna]] could wield, and the manner in which he was corrupting mortal life. [[Vecna]] aided and built enormous war machines using arcanometry to battle the [[Aberrations]]. He built great machines that would house mortals, giving them the strength of 10 men, and the fire power of a highly trained wizard. This was not enough. They could stem the tide of the onslaught and gain respite. But year on year, more souls would be destroyed and more lives lost. The most prominent of which was his son, [[Hephaestus]].
 
 The losses weighed heavy on his mind, and [[Vecna]] began to experiment with Necromancy and [[Soul]] magic. [[Vecna]] sought for a way to prevent his son from becoming that which all Oerthians had sworn to destroy. [[Vecna]], experimenting with himself and his son, discovered the secret to immortality. He bound his [[soul]] to a phylactery and became a Lich.
 
@@ -41,12 +41,12 @@ He constructed the Hexweave pylons – large [[[Soul]] Kristals](https://docs.go
 
 The plan was set, all 6 hexweave pylons would need to be activated at once. Haephestus would guard the forge of souls, during the final assault as a fail safe. 
 
-[[Ishna]] was sealed in the space between planes – where his power was diminished and the Hexweave pylons could contain his essence and prevent him from impacting the mortal worlds again.
+[[Ishna]] was sealed in the space between planes – where their power was diminished and the Hexweave pylons could contain their essence and prevent them from impacting the mortal worlds again.
 
 [[Ishna]]’s servants staged a retaliatory assault on the forge of souls, hoping to learn the locations of the pylons, and undo the binding of their master. A large force of [[aberrations]] and bound [[Slaad|Slaads]] made their way into the forge and destroyed a large proportion of the machinery. [[Vecna]] managed to arrive in the nick of time, and save his son from certain death. It was in this moment of weakness [[Kasabian]] struck, killing [[Vecna]] and finishing off his son. 
 
-Many of his worshippers came and went. Seeking to release [[Ishna]] and bring about his return. All failed. [[Vecna]]’s undead servants bound to the mortal realm through necromantic magic have sought to protect humanity from his agents ([[Souls of the Devourer|The Souls of the Devourer]]). To them, the unending oblivion [[Ishna]] offers is all they seek.
+Many of his worshippers came and went. Seeking to release [[Ishna]] and bring about their return. All failed. [[Vecna]]’s undead servants bound to the mortal realm through necromantic magic have sought to protect humanity from his agents ([[Souls of the Devourer|The Souls of the Devourer]]). To them, the unending oblivion [[Ishna]] offers is all they seek.
 
 “What is darkness, but the absence of light” – [[Vecna]]
 
-When the world was reformed after the release of [[Ishna]] from his imprisonment, the universe and the balance of power shifted. Once, the world was a balanced mix of light and shadow. Now it is wreathed in eternal darkness, whilst the last flickers of light are dying out.
+When the world was reformed after the release of [[Ishna]] from their imprisonment, the universe and the balance of power shifted. Once, the world was a balanced mix of light and shadow. Now it is wreathed in eternal darkness, whilst the last flickers of light are dying out.
