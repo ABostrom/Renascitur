@@ -22,7 +22,7 @@ Divine Souls are not bound to one people. One waits in a [[Saurian]] egg in the 
 
 ## Corrupted Divine Souls
 
-Every one of the [[Quintumvirate|God Hand]], [[Ishna|Ishna's]] five generals, is a corrupted Divine Soul. Ishna has gathered them over the ages, turning or recruiting one after another. So many held at once is a deep wound in the cycle: Divine Souls are meant to be rare, and these no longer return to the world as they should.
+Every one of the [[Quintumvirate|God Hand]], [[Ishna|Ishna's]] five generals, is a corrupted Divine Soul. Ishna has gathered them over the ages, turning or recruiting one after another. So many held at once is a deep wound in the cycle, for Divine Souls are meant to be rare. Worse, corruption has made them deathless. They never die and return, so they never get the fresh start each new life brings.
 
 ## How peoples know them
 
