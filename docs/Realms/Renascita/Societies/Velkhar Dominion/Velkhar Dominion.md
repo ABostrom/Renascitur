@@ -54,7 +54,7 @@ The vampires of Velkhar are aristocrats, not monsters hiding in crypts. They hav
 
 ## Why They Exist
 
-The vampires arose in the aftermath of the [[Psychic Schism|Schism]]. The undead are immune to the corruption and mutation of [[Ishna]], which gives them a rare advantage in a world where the living are vulnerable to aberrant influence. They are not simply predators who have carved out a kingdom: they are a defence against something far worse, and the living under their rule are safer for it, at the price of submission.
+The first vampire was [[Kasabian|Kas]], at the end of the [[The Second Age|Second Age]]. Through the [[The Third Age|Third Age]] he was slow and calculating, learning a new world in which his old master had become a god, their dreaded foe was bound, and the peace was false. The vampires rose to power in the aftermath of the [[Psychic Schism|Schism]]. The undead are immune to the corruption and mutation of [[Ishna]], which gives them a rare advantage in a world where the living are vulnerable to aberrant influence. They are not simply predators who have carved out a kingdom: they are a defence against something far worse, and the living under their rule are safer for it, at the price of submission.
 
 ## Behind the Screen
 
