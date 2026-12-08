@@ -4,8 +4,20 @@ status: draft
 tags: []
 topic: ''
 created: '2024-12-29'
-updated: '2026-12-06'
+updated: '2026-12-08'
+aliases:
+  - Divine Souls
+  - Ba Ntr
 ---
-The divine [[soul]] is someone who is descended from the sacred line of [[Solaran]] society. 
 
-When divine souls die their [[soul]] does not enter the [[machinery of death]] - instead they manifest as souls that can bond with another living being. In ancient [[Solaran]] society the Ba Ntr were revered and to be bonded with one's ancestors was a great privilege.
+# Divine Soul
+
+A Divine Soul exists outside the [[Machinery of Death]]. When one dies it is not taken into the cycle of rebirth. It returns by bonding with a living being instead, and it can reach the memories of every life it has lived.
+
+They are an anomaly in the cycle, as [[Ishna]] is, though on a far smaller scale. There have only ever been a handful. Two alive at once is very rare, and after each life a Divine Soul needs time before it can return.
+
+## Among the Solarans
+
+The [[Solaran|Solarans]] called them the Ba Ntr and revered them. To be bonded with one's ancestors was a great privilege. Solaran records describe the Divine Soul as rare children of the sacred line, born once a century under unique alignments, whom Sun Speakers raised as prophetic figures (see [[Solarans]]).
+
+%% Open (Aaron, 8 Dec): whether Divine Souls are a fifth cosmic force; whether bloodline or the stars make one; whether a Saurian can be one (the egg in [[Imprisonment of Lord Syuul]]). %%

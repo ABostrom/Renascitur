@@ -4,11 +4,26 @@ status: draft
 tags: []
 topic: ''
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-08'
 aliases:
   - soul
 ---
 
+# Soul
+
+Every soul in the universe was made at the dawn of creation. No new ones are made. When a living being dies, its soul passes into the [[Machinery of Death]], is cleansed of the weight of its last life, and is born again. A soul carries its [[Luminis]] from life to life: the weight of its choices.
+
+The number is fixed, so the cycle has to keep turning. When there are no more souls to be reborn, the machinery stops, and time and the universe end with it.
+
+## The failing cycle
+
+[[Ishna]] whispers to souls as they pass through the cycle. Those who listen stop moving with it and feed on it instead, becoming [[Aberrations]]. The weight of these corrupted souls clogs the machinery, and fewer souls complete the journey (see [[Creation Story]]).
+
+- The [[Solaran|Solarans]] saw the machinery begin to fail and built the [[Endless Sun]] to keep souls flowing. It failed.
+- After the [[Psychic Schism]] the machinery broke outright. Souls that could not be reborn crystallised: the pure ones fell from the sky as [[Lux Lapis]], and the corrupt formed something monstrous.
+- The [[Ferrun]] bind the souls of their dead in the [[Vault of Souls]] rather than let them fade.
+- Every [[Forgeborn]] is a soul housed in a crystal, with a machine for a body. Technically undead, they cannot be corrupted by Ishna or aberrant forces.
+
 ## Divine Souls
 
-
+A few souls stand outside the cycle altogether. See [[Divine Soul]].
