@@ -24,7 +24,7 @@ Divine Souls are not bound to one people. One waits in a [[Saurian]] egg in the 
 
 ## Corrupted Divine Souls
 
-Every one of the [[Quintumvirate|God Hand]], [[Ishna|Ishna's]] five generals, is a corrupted Divine Soul. Ishna has gathered them over the ages, turning or recruiting one after another. So many held at once is a deep wound in the cycle, for Divine Souls are meant to be rare. Worse, corruption has made them deathless. They never die and return, so they never get the fresh start each new life brings, and the souls of the world charge more slowly without them. Over the ages this wore the [[Machinery of Death]] down, until the [[Psychic Schism]] broke it outright (see [[Lux Lapis]]).
+Every one of the [[Quintumvirate|God Hand]], [[Ishna|Ishna's]] five generals, is a corrupted Divine Soul. Ishna has gathered them over the ages, turning or recruiting one after another. %% Proposed by Aaron (8 Dec, unsure): [[Hyperion, The Fallen|Hyperion]] may be the exception, an empty imitation with no Divine Soul inside Unimus's body. %% So many held at once is a deep wound in the cycle, for Divine Souls are meant to be rare. Worse, corruption has made them deathless. They never die and return, so they never get the fresh start each new life brings, and the souls of the world charge more slowly without them. Over the ages this wore the [[Machinery of Death]] down, until the [[Psychic Schism]] broke it outright (see [[Lux Lapis]]).
 
 ## How peoples know them
 

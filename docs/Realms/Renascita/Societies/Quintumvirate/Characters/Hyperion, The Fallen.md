@@ -21,7 +21,7 @@ gender: ''
 role: []
 magic: []
 created: '2023-06-18'
-updated: '2026-12-07'
+updated: '2026-12-08'
 ---
 # Hyperion, The Fallen
 
@@ -29,3 +29,5 @@ Hyperion is the corpse of [[Unimus]], claimed by [[Ishna]] and raised as one of 
 
 > [!question] To confirm
 > Aaron thinks Hyperion is the name of the resurrected Unimus, but isn't certain.
+
+%% Proposed by Aaron (8 Dec, unsure): Hyperion may not be like the rest of the God Hand. No corrupted Divine Soul, just an empty imitation wearing Unimus's body. %%
