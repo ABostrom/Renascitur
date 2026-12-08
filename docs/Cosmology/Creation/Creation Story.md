@@ -88,10 +88,10 @@ Nor do they agree on the ending itself, the great turning when enough souls are 
 
 But **one truth remains**:
 
-**If the Machinery of Souls fails completely, the Cycle will end. And with it, the universe itself.**
+**If the Machinery of Souls fails completely, the Cycle will never close. The world will not end. It will go on, and on, growing older and emptier, and never be made new.**
 
-What happens next is unknown. Even [[Aeternum|the Aeternum]], in all their wisdom, **do not know what lies beyond the breaking of the Cycle**.
+What becomes of a world that cannot die is unknown. Even [[Aeternum|the Aeternum]], in all their wisdom, **do not know what lies beyond the breaking of the Cycle**.
 
-Perhaps it will be oblivion.
+Perhaps it will rot into stillness.
 
 Perhaps it will be something far worse.
