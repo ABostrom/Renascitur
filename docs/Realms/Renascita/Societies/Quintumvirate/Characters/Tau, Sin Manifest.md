@@ -21,8 +21,10 @@ gender: ''
 role: []
 magic: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-08'
 ---
 ## Tau, Sin Manifest
 
 When the armies of light marched on
+
+%% Open (Aaron, 8 Dec): the God Hand are deathless, yet [[Unimus]] slew Tau. What became of Tau's corrupted [[Divine Soul]] when Tau fell is not known. %%
