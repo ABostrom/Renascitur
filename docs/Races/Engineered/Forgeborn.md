@@ -10,13 +10,13 @@ spoken-language:
 - "[[Valeshi]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-06'
+updated: '2026-12-08'
 ---
 
 # Forgeborn
 
 **Summary:**  
-The Forgeborn are souldbound constructs created by [[Vecna]] in [[the Second Age]], forged by binding souls into mechanical bodies powered by dark magic and arcane technology. Their mission is to eradicate entropy and [[aberrations]] from the multiverse.
+The Forgeborn are both undead and construct: soulbound machines created by [[Vecna]] in [[the Second Age]], forged by binding souls into mechanical bodies powered by dark magic and arcane technology. Their mission is to eradicate entropy and [[aberrations]] from the multiverse.
 
 ---
 
