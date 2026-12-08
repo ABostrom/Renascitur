@@ -17,7 +17,7 @@ A soul is more than spirit. It has threads that tie it to memory, fate, ancestry
 
 The gods draw on this same force. They did not make it and do not own it: they are beings attuned to it beyond any mortal, and a mortal can become one, as [[Muradin]] did.
 
-The number is fixed. The machinery drives each soul from life to life until it has gathered enough [[Luminis]] to become charged. Once enough souls are charged, the universe has finished its cycle, and it begins anew.
+The number is fixed. The machinery drives each soul from life to life until it has gathered enough [[Luminis]] to become charged. Once enough souls are charged, the universe has finished its cycle, and it begins anew. There is nothing wrong in that ending: a universe is meant to grow, wither and be reborn, as the seasons turn. What is wrong is a universe that cannot.
 
 ## The failing cycle
 

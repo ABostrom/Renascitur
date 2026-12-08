@@ -80,9 +80,9 @@ Thus, the races of the world do not stand united in purpose. Some **seek to pres
 
 But **one truth remains**:
 
-**If the Machinery of Souls fails completely, the Cycle will end. And with it, the universe itself.**
+**A universe is meant to bloom, wither and be reborn, as winter gives way to spring. If the Machinery of Souls fails completely, this one never will. It will grow older, more broken and more stagnant, a winter with no spring.**
 
-What happens next is unknown. Even [[Aeternum|the Aeternum]], in all their wisdom, **do not know what lies beyond the breaking of the Cycle**.
+What becomes of a universe that cannot die is unknown. Even [[Aeternum|the Aeternum]], in all their wisdom, **do not know what lies beyond the breaking of the Cycle**.
 
 Perhaps it will be oblivion.
 
