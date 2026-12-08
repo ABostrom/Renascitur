@@ -28,3 +28,5 @@ Wherever there is light, the Flame is in it: in suns and stars, in fire, in the 
 
 ## Mortal Contact
 
+No one has ever said what the Flame truly is. The [[Solaran|Solarans]] spent lifetimes asking, and every answer they wrote down is a little different from the last.
+
