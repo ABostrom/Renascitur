@@ -9,7 +9,7 @@ aat-race-tier: ''
 spoken-language: []
 related-cultures: []
 created: '2026-12-06'
-updated: '2026-12-06'
+updated: '2026-12-08'
 ---
 # Human
 
@@ -22,6 +22,8 @@ Human is the archetype. A human is either from the main realm, a [[Terran]], or 
 - [[Elasi]]: the humans of the planes
 
 ## Origins
+
+Theirs is air and spring: the wind that never settles, and the green that breaks through whatever came before. Humans are always the ones who start again.
 
 ## Appearance
 

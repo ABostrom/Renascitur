@@ -10,7 +10,7 @@ spoken-language:
 - "[[Natsugen]]"
 related-cultures: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-08'
 ---
 
 # Kyojin
@@ -26,6 +26,8 @@ The Kyojin are a primal and spiritual race deeply connected to the cycles of lif
 - Divided into clans that would give rise to descendants like [[Orc|Orcs]] and [[Leonin]].
 
 ---
+
+Theirs is water and autumn: rivers that carry the dead back to the earth, and leaves let go without complaint. The Kyojin grieve what falls and trust what follows.
 
 ## Appearance
 

@@ -9,7 +9,7 @@ aat-race-tier: elder
 spoken-language: "[[Elyssan]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-07'
+updated: '2026-12-08'
 ---
 
 # Solaran
@@ -25,6 +25,8 @@ The Solarans are an ancient and advanced civilization deeply connected to celest
 - Once rulers of the star city of [[Solara]], their civilization fell after catastrophic events tied to aberrant corruption and entropy.
 
 ---
+
+Theirs is fire and the height of summer: the long, blazing day that never wants to end. It is why they built suns, and why they dread the turning more than any other people.
 
 ## Appearance
 

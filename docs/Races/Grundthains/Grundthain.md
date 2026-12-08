@@ -9,7 +9,7 @@ aat-race-tier: "[[Elder Races]]"
 spoken-language: "[[Karathic]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-06'
+updated: '2026-12-08'
 ---
 
 # Grundthain
@@ -25,6 +25,8 @@ The Grundthain are towering beings of elemental power and harmony, intrinsically
 - Divided into elemental clans: Frost, Fire, Storm, and Hill Giants.
 
 ---
+
+Theirs is earth and the dead of winter. Stone outlasts the cold, and the forge burns hottest when all else is frozen. To the Grundthain, the end of a world is only the long night before the reforging.
 
 ## Appearance
 
