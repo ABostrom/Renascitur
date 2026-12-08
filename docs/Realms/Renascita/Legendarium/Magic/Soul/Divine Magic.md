@@ -15,6 +15,6 @@ updated: '2026-12-08'
 ---
 
 ## Description
-Divine Magic is a form of [[soul]] magic. Belief, devotion, oaths and conviction give it shape. A cleric's power need not be granted by a god: their own faith is what channels it.
+%% Proposed, not confirmed (old GPT notes, 8 Dec): Divine Magic is a form of [[soul]] magic shaped by belief, devotion and oaths, so a cleric's power need not come from a god. %%
 
 ## Significance

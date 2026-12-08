@@ -13,9 +13,9 @@ aliases:
 
 Every soul in the universe was made at the dawn of creation. No new ones are made. When a living being dies, its soul passes into the [[Machinery of Death]], is cleansed of the weight of its last life, and is born again. A soul carries its [[Luminis]] from life to life: the weight of its choices.
 
-A soul is more than spirit. It has threads that tie it to memory, fate, ancestry and the afterlife, and those threads can be worked: see [[Astral Weaving]]. [[Divine Magic]] is soul magic too, shaped by faith, devotion and oaths.
+A soul is more than spirit. It has threads that tie it to memory, fate, ancestry and the afterlife, and those threads can be worked through soul magic: see [[Astral Weaving]].
 
-The number is fixed, so the cycle has to keep turning. When there are no more souls to be reborn, the machinery stops, and time and the universe end with it.
+The number is fixed, so the cycle has to keep turning. The universe can only renew itself once enough souls have gathered their Luminis. When there are no more souls to be reborn, the machinery stops, and time and the universe end with it.
 
 ## The failing cycle
 

@@ -20,4 +20,4 @@ They are an anomaly in the cycle, as [[Ishna]] is, though on a far smaller scale
 
 The [[Solaran|Solarans]] called them the Ba Ntr and revered them. To be bonded with one's ancestors was a great privilege. Solaran records describe the Divine Soul as rare children of the sacred line, born once a century under unique alignments, whom Sun Speakers raised as prophetic figures (see [[Solarans]]).
 
-%% Open (Aaron, 8 Dec): whether Divine Souls are a fifth cosmic force; whether bloodline or the stars make one; whether a Saurian can be one (the egg in [[Imprisonment of Lord Syuul]]). %%
+%% Open (Aaron, 8 Dec): whether Divine Souls are a fifth cosmic force; whether bloodline or the stars make one; whether a Saurian can be one (the egg in [[Imprisonment of Lord Syuul]]); whether Divine Souls are tied to the gods. Old idea (Feb 2024): a Divine Soul fused from [[Luxar]] and [[Noxar]], unclear if one soul or the origin of all. %%
