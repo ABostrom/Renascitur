@@ -21,4 +21,4 @@ updated: '2026-12-08'
 ![[Breaking of the Hexweave Seal]]
  ![[Psychic Schism]]
 
-%% Proposed by Aaron (8 Dec): the corruption of the [[Endless Sun]] may be what let [[Ishna]] pass from a force into an entity. This would reconcile the two tellings of Ishna's origin: born as a force from the flaw in creation ([[Creation Story]], [[Entropy]]), and later a being with will and generals. %%
+Ishna was born a force, the flaw in creation (see [[Creation Story]] and [[Entropy]]). Ishna is not the [[Endless Sun]], but when the Endless Sun's cosmic power was corrupted, it was the catalyst that tipped Ishna from a force into a being. So began Ishna's rampage, which drove [[Vecna]] to begin [[The Forge Wars]].
