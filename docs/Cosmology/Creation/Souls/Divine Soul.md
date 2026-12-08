@@ -22,6 +22,6 @@ Divine Souls are not bound to one people. One waits in a [[Saurian]] egg in the 
 
 ## Among the Solarans
 
-The [[Solaran|Solarans]] called them the Ba Ntr and revered them. To be born with an ancestor's soul was a great privilege. The Solarans were the first to notice Divine Souls. Their records describe them as rare children, born once a century under unique alignments, whom Sun Speakers raised as prophetic figures (see [[Solarans]]).
+Ba Ntr is the Solaran word for a Divine Soul, and the [[Solaran|Solarans]] revered them. To be born with an ancestor's soul was a great privilege. The Solarans were the first to notice Divine Souls. Their records describe them as rare children, born once a century under unique alignments, whom Sun Speakers raised as prophetic figures (see [[Solarans]]).
 
 %% Open (Aaron, 8 Dec): whether Divine Souls are a fifth cosmic force; Old idea (Feb 2024): a Divine Soul fused from [[Luxar]] and [[Noxar]], unclear if one soul or the origin of all. Aaron's tentative idea: Divine Souls may be a byproduct of Solaran longevity. Proposed: Solarans lived long enough to watch a soul return remembering, and read it as a sacred bloodline; the bloodline is their belief, not fact. Leaning, not settled: Divine Souls gather no [[Luminis]]. Open idea (old Google Doc): the [[Rahalan Nomads]] commune with their ancestors in rites using Eversoul Root, Dreamweaver's milk and Blood of a Divine Soul. %%
