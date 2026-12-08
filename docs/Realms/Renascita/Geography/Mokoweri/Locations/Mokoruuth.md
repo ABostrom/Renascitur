@@ -83,4 +83,4 @@ While the [[Solaran|Solarans]] originally sought to understand and rectify the [
 
 Unbeknownst to the island's inhabitants, [[Irasandra]] continues to [[weave]] its unique anomalies, gently affecting the souls that venture onto [[Mokoweri]]'s shores. It is an unwitting protector of the anomalous, a silent guardian of the enigmas of the universe.
 
-Mokoruuth was the [[Solaran]] World Tree, the Tree of Knowledge. After Solara fell, [[Iris Andras]] merged with it and ascended as [[Irasandra]].
+Mokoruuth was the [[Solaran]] World Tree, the Tree of Knowledge. When Solara fell, [[Iris Andras]] gave herself to the tree and rose from it as [[Irasandra]].

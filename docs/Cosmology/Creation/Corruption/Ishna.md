@@ -21,4 +21,8 @@ updated: '2026-12-08'
 ![[Breaking of the Hexweave Seal]]
  ![[Psychic Schism]]
 
-Ishna was born a force, the flaw in creation (see [[Creation Story]] and [[Entropy]]). Ishna is not the [[Endless Sun]], but when the Endless Sun's cosmic power was corrupted, it was the catalyst that tipped Ishna from a force into a being. So began Ishna's rampage, and with it the first corruption of a [[Divine Soul]], the first of the [[Quintumvirate|God Hand]]. That rampage drove [[Vecna]] to begin [[The Forge Wars]]. That first was [[Syuul, The Devourer|Syuul]]: he had already done great harm and helped bring down the Endless Sun, but he only changed fully after Ishna became a being (see his research logs).
+For an age Ishna was only a hunger in the dark, the flaw at the heart of creation, felt in dreams and never seen (see [[Creation Story]] and [[Entropy]]). It was the poisoning of the [[Endless Sun]] that gave the hunger a will. The Sun never became Ishna. Its tainted light was the spark that woke them, and from it Ishna rose as a thing that could choose and command.
+
+Ishna's first choice was a soul. [[Syuul, The Devourer|Syuul]] had long been doing harm, and his hand was in the Sun's ruin, yet the last of his old self only burned away once Ishna woke (his research logs trace the slide). He was the first [[Divine Soul]] Ishna turned, and the first of the [[Quintumvirate|God Hand]].
+
+What followed was a rampage across the planes, and it set [[Vecna]] on the road to [[The Forge Wars]].

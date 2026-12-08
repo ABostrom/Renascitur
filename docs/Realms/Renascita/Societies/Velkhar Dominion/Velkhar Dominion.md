@@ -54,7 +54,7 @@ The vampires of Velkhar are aristocrats, not monsters hiding in crypts. They hav
 
 ## Why They Exist
 
-The first vampire was [[Kasabian|Kas]], at the end of the [[The Second Age|Second Age]]. Through the [[The Third Age|Third Age]] he was slow and calculating, learning a new world in which his old master had become a god, their dreaded foe was bound, and the peace was false. The Dominion has stood for two ages. It was the only realm prepared for [[Ishna|Ishna's]] return, and so, after the [[Psychic Schism|Schism]], the only one that is safe. The undead are immune to the corruption and mutation of [[Ishna]], which gives them a rare advantage in a world where the living are vulnerable to aberrant influence. They are not simply predators who have carved out a kingdom: they are a defence against something far worse, and the living under their rule are safer for it, at the price of submission.
+The first of them was [[Kasabian|Kas]], made in the hour he betrayed his master at the close of the [[The Second Age|Second Age]]. He woke to a world he did not know: Vecna a god, Ishna in chains, and a peace everyone had agreed to believe in. Kas never believed in it. He spent the [[The Third Age|Third Age]] watching and waiting, and the Dominion founded in that age was the only realm ready when Ishna came back. Since the [[Psychic Schism|Schism]] it is the only realm that is safe. The undead are immune to the corruption and mutation of [[Ishna]], which gives them a rare advantage in a world where the living are vulnerable to aberrant influence. They are not simply predators who have carved out a kingdom: they are a defence against something far worse, and the living under their rule are safer for it, at the price of submission.
 
 ## Behind the Screen
 

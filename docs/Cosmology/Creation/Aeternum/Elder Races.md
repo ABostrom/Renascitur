@@ -50,7 +50,7 @@ The destruction of **[[Runehart]]** marked the end of the [[Grundthain]] as a un
 
 The **[[Kyojin]]**, ancestors of the [[Orc|orcs]], were the most spiritually attuned of the Elder Races. Chosen by **[[Sylara]]**, the **[[Aeternum]] of the Forest**, they understood the cycle of life and death better than any other race. Their **shamanistic traditions** allowed them to walk between the physical and spiritual realms, acting as **stewards of the [[soul]] cycle**.
 
-The **[[Kyojin]] Tree** was their sacred anchor, binding them to the natural flow of existence. Through its roots, the spirits of the dead could return to the earth, and souls returning from the [[Machinery of Death]] hung on its branches like leaves, falling when their time came to enter a new body.
+The **[[Kyojin]] Tree** was their sacred anchor, binding them to the natural flow of existence. Through its roots, the spirits of the dead could return to the earth, and souls on their way back from the [[Machinery of Death]] hung in its boughs like leaves, dropping when their season came to be born again.
 
 Their devotion to the balance of life led them to clash with those who sought to pervert death—namely **[[Vecna]]**, who sought to replace the failing **[[Machinery of Death]]** with his own dominion. The fall of the [[Kyojin]] civilization left the world vulnerable to the spread of undeath, and over time, their descendants—the [[Orc|orcs]]—lost much of their ancient wisdom. Yet, deep within the spiritual heartlands of their people, the last of the **[[Kyojin]] Shamans** still whisper the old songs of the Verdant [[Soul]].
 

@@ -21,4 +21,4 @@ updated: '2026-12-08'
 
 The Endless Sun is corrupted by [[Ishna]]’s influence. What was meant to heal begins to unravel reality. Aberrant storms sweep across [[Solaran]] space. The age of collapse begins.
 
-Ishna is not the Endless Sun. But its corrupted power was the catalyst that tipped [[Ishna]] from a force into a being, and began the rampage that would lead [[Vecna]] to begin [[The Forge Wars]].
+From the Sun's tainted light, [[Ishna]] drew a will. What had been a hunger in the dark became a being, and its rampage would one day drive [[Vecna]] to [[The Forge Wars]].

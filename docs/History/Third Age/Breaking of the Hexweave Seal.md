@@ -18,7 +18,7 @@ updated: '2026-12-08'
 
 ## Causes
 
-The death slaad general bound in the [[Book of Vile Darkness]] was released. The book holds the location of every pylon, and that knowledge let [[Ishna]] return.
+The death slaad general bound in the [[Book of Vile Darkness]] was set loose, and with it went the secret of where every pylon stood. That was all [[Ishna]] needed.
 
 ## Consequences
 

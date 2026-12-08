@@ -80,7 +80,7 @@ Thus, the races of the world do not stand united in purpose. Some **seek to pres
 
 But **one truth remains**:
 
-**A universe is meant to bloom, wither and be reborn, as winter gives way to spring. If the Machinery of Souls fails completely, this one never will. It will grow older, more broken and more stagnant: a flower withered on the stem that never falls, a winter with no spring.**
+**For the Cycle was always meant to close. Each world was to bud and bloom and fall, and from the fallen seed the next would rise. If the Machinery of Souls fails, this world will never fall. It will cling to the bough long past its season, brown and brittle, waiting on a spring that will not come.**
 
 What becomes of a universe that cannot die is unknown. Even [[Aeternum|the Aeternum]], in all their wisdom, **do not know what lies beyond the breaking of the Cycle**.
 

@@ -45,7 +45,7 @@ The plan was set, all 6 hexweave pylons would need to be activated at once. Haep
 
 [[Ishna]]’s servants staged a retaliatory assault on the forge of souls, hoping to learn the locations of the pylons, and undo the binding of their master. A large force of [[aberrations]] and bound [[Slaad|Slaads]] made their way into the forge and destroyed a large proportion of the machinery. [[Vecna]] managed to arrive in the nick of time, and save his son from certain death. It was in this moment of weakness [[Kasabian]] struck, killing [[Vecna]] and leaving his son badly damaged.
 
-The assault was led by a death slaad general. It was bound into [[Vecna|Vecna's]] book, the [[Book of Vile Darkness]], which holds the location of every pylon. When the slaad was released, it gave up those locations, and that is what let [[Ishna]] return (see [[Breaking of the Hexweave Seal]]). 
+At the head of the assault was a death slaad general. It did not die at the forge. It was bound into the pages of [[Vecna|Vecna's]] book, the [[Book of Vile Darkness]], the same pages that held the place of every pylon. When at last it was loosed, the secret of the pylons went with it, and the way to [[Ishna|Ishna's]] prison lay open (see [[Breaking of the Hexweave Seal]]). 
 
 Many of his worshippers came and went. Seeking to release [[Ishna]] and bring about their return. All failed. [[Vecna]]’s undead servants bound to the mortal realm through necromantic magic have sought to protect humanity from his agents ([[Souls of the Devourer|The Souls of the Devourer]]). To them, the unending oblivion [[Ishna]] offers is all they seek.
 

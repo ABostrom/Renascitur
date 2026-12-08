@@ -31,6 +31,6 @@ updated: '2026-12-08'
 
 ## History
 
-During the [[Hexweave Binding|Hexweave sealing]], Hephaestus guarded [[The Forge of Souls]] as the fail-safe. A death slaad general led [[Ishna|Ishna's]] servants against the forge. [[Vecna]] arrived in time to save him, and in that moment [[Kasabian|Kas]] struck, slaying Vecna and leaving Hephaestus badly damaged (see [[Betrayal of Vecna]]).
+During the [[Hexweave Binding|Hexweave sealing]], Hephaestus stood guard at [[The Forge of Souls]], the last fail-safe should the pylons falter. A death slaad general broke in at the head of [[Ishna|Ishna's]] servants. [[Vecna]] reached his son in time, and in that moment [[Kasabian|Kas]] struck. Vecna fell, and Hephaestus was left broken (see [[Betrayal of Vecna]]).
 
 ## Connections

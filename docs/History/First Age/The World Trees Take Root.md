@@ -20,4 +20,4 @@ updated: '2026-12-08'
 
 The great World Trees—such as [[Mokoruuth]]—emerge in sacred sites across the world. These ancient living conduits bind [[soul]], nature, and magic into one vast, interconnected lattice.
 
-The World Trees tap into the [[Machinery of Death]] as it hands souls on to new lives. Souls hang on their branches like leaves, and fall when it is time for them to move into a body.
+Their roots reach down into the [[Machinery of Death]] itself. Souls bound for new lives rise through them and wait in the canopy, until their season comes and they drift down into a waiting body.
