@@ -55,3 +55,5 @@ When the world was reformed after the release of [[Ishna]] from their imprisonme
 
 > [!note] Behind the screen
 > The party saw this sequence played out in the [[The Fourth Age|Fourth Age]], after [[Dorian|Dorian Blakesly's]] failed teleportation spell, meant to take them from the Andiamo to the Silver Hand vaults, threw them into the future.
+
+%% Proposed by Aaron (8 Dec, tentative): the Blade of [[Typhon, The Archon of Death|Typhon]] and the sword [[Vecna]] gave Kas are the same blade. Vecna's people found it in pieces in the ruins of [[Runehart]], perhaps while searching for the secrets of the Anvil of Eternity to build [[The Forge of Souls]], and Vecna reforged it. %%
