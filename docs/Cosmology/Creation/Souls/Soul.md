@@ -25,6 +25,7 @@ The number is fixed. The machinery drives each soul from life to life until it h
 
 - The [[Solaran|Solarans]] saw the machinery begin to fail and built the [[Endless Sun]] to keep souls flowing. It failed.
 - Ishna's gathering of [[Divine Soul|Divine Souls]] into the [[Quintumvirate|God Hand]] wore the machinery down over the ages. After the [[Psychic Schism]] it broke outright. Souls that could not be reborn crystallised: the pure ones fell from the sky as [[Lux Lapis]], and the corrupt formed something monstrous.
+%% Proposed by Aaron (8 Dec, tentative): since the Schism, a soul that cannot return to the machinery and does not crystallise into Lux Lapis or Nox Lapis may slip into a nearby newborn instead. This is how children still have souls. Open: whether this is the only way, and what it means for a soul that skips the cleansing. %%
 - The [[Ferrun]] bind the souls of their dead in the [[Vault of Souls]] rather than let them fade.
 - Every [[Forgeborn]] is a soul housed in a crystal, with a machine for a body. Technically undead, they cannot be corrupted by Ishna or aberrant forces.
 
