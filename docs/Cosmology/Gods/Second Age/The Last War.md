@@ -9,7 +9,7 @@ residence: ''
 era_of_emergence: ''
 worshipped_by: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-08'
 ---
 [[Ishna]] could twist and contort the souls of mortals into unnatural [[aberrations]].
 
@@ -43,7 +43,9 @@ The plan was set, all 6 hexweave pylons would need to be activated at once. Haep
 
 [[Ishna]] was sealed in the space between planes – where their power was diminished and the Hexweave pylons could contain their essence and prevent them from impacting the mortal worlds again.
 
-[[Ishna]]’s servants staged a retaliatory assault on the forge of souls, hoping to learn the locations of the pylons, and undo the binding of their master. A large force of [[aberrations]] and bound [[Slaad|Slaads]] made their way into the forge and destroyed a large proportion of the machinery. [[Vecna]] managed to arrive in the nick of time, and save his son from certain death. It was in this moment of weakness [[Kasabian]] struck, killing [[Vecna]] and finishing off his son. 
+[[Ishna]]’s servants staged a retaliatory assault on the forge of souls, hoping to learn the locations of the pylons, and undo the binding of their master. A large force of [[aberrations]] and bound [[Slaad|Slaads]] made their way into the forge and destroyed a large proportion of the machinery. [[Vecna]] managed to arrive in the nick of time, and save his son from certain death. It was in this moment of weakness [[Kasabian]] struck, killing [[Vecna]] and leaving his son badly damaged.
+
+The assault was led by a death slaad general. It was bound into [[Vecna|Vecna's]] book, the [[Book of Vile Darkness]], which holds the location of every pylon. When the slaad was released, it gave up those locations, and that is what let [[Ishna]] return (see [[Breaking of the Hexweave Seal]]). 
 
 Many of his worshippers came and went. Seeking to release [[Ishna]] and bring about their return. All failed. [[Vecna]]’s undead servants bound to the mortal realm through necromantic magic have sought to protect humanity from his agents ([[Souls of the Devourer|The Souls of the Devourer]]). To them, the unending oblivion [[Ishna]] offers is all they seek.
 

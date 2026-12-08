@@ -16,13 +16,13 @@ seats_of_power:
 allied_factions: []
 rival_factions: []
 created: '2025-05-18'
-updated: '2026-12-06'
+updated: '2026-12-08'
 ---
 **Type**:: Sovereign Protectorate  
 **Capital**:: [[Calvereth]]  
 **Ruler**:: [[Vaelira]], *The Lady of Velkhar*  
 **Location**:: [[Khalgar]], southeast of the [[Kaldar Range]], [[Qethusiyya]]  
-**Founded**:: ~250 years ago, in the aftermath of the [[Psychic Schism|Schism]]
+**Founded**:: at the beginning of the [[The Third Age|Third Age]], after [[Kasabian|Kas]] slew [[Vecna]]
 
 ---
 
@@ -54,7 +54,7 @@ The vampires of Velkhar are aristocrats, not monsters hiding in crypts. They hav
 
 ## Why They Exist
 
-The first vampire was [[Kasabian|Kas]], at the end of the [[The Second Age|Second Age]]. Through the [[The Third Age|Third Age]] he was slow and calculating, learning a new world in which his old master had become a god, their dreaded foe was bound, and the peace was false. The vampires rose to power in the aftermath of the [[Psychic Schism|Schism]]. %% Proposed by Aaron (8 Dec): the Dominion may have stood for two ages, through the Third Age and into the Fourth: the only realm that was ready for Ishna's return, and so the only one that is "safe". If so, the **Founded** line (~250 years ago, after the Schism) needs changing. %% The undead are immune to the corruption and mutation of [[Ishna]], which gives them a rare advantage in a world where the living are vulnerable to aberrant influence. They are not simply predators who have carved out a kingdom: they are a defence against something far worse, and the living under their rule are safer for it, at the price of submission.
+The first vampire was [[Kasabian|Kas]], at the end of the [[The Second Age|Second Age]]. Through the [[The Third Age|Third Age]] he was slow and calculating, learning a new world in which his old master had become a god, their dreaded foe was bound, and the peace was false. The Dominion has stood for two ages. It was the only realm prepared for [[Ishna|Ishna's]] return, and so, after the [[Psychic Schism|Schism]], the only one that is safe. The undead are immune to the corruption and mutation of [[Ishna]], which gives them a rare advantage in a world where the living are vulnerable to aberrant influence. They are not simply predators who have carved out a kingdom: they are a defence against something far worse, and the living under their rule are safer for it, at the price of submission.
 
 ## Behind the Screen
 
