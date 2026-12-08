@@ -27,4 +27,4 @@ updated: '2026-12-08'
 
 When the armies of light marched on
 
-%% Open (Aaron, 8 Dec): the God Hand are deathless, yet [[Unimus]] slew Tau. What became of Tau's corrupted [[Divine Soul]] when Tau fell is not known. %%
+%% Deliberately open (Aaron, 8 Dec): the God Hand are deathless, yet [[Unimus]] slew Tau. What became of Tau's corrupted [[Divine Soul]] when Tau fell is not known. %%
