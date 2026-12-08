@@ -17,7 +17,7 @@ A soul is more than spirit. It has threads that tie it to memory, fate, ancestry
 
 The gods draw on this same force. They did not make it and do not own it: they are beings attuned to it beyond any mortal, and a mortal can become one, as [[Muradin]] did.
 
-The number is fixed, so the cycle has to keep turning. The universe can only renew itself once enough souls have gathered their Luminis. When there are no more souls to be reborn, the machinery stops, and time and the universe end with it.
+The number is fixed. The machinery drives each soul from life to life until it has gathered enough karma to become charged. Once enough souls are charged, the universe has finished its cycle, and it begins anew.
 
 ## The failing cycle
 

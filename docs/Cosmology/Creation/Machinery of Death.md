@@ -8,12 +8,12 @@ aliases:
 opposed_by: ''
 related_forces: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-08'
 ---
 
 
 # Machinery of Death
-The machinery of death. The cogs turn and whur, this is the cycle that ensures the souls in the universe are reincarnated. All souls were created at the dawn of the universe, and when no more souls exist, the animus machina will cease to function, and time and the universe will end. 
+The machinery of death. The cogs turn and whur, this is the cycle that ensures the souls in the universe are reincarnated. All souls were created at the dawn of the universe, and the machinery drives them from life to life until each has gathered enough karma to become charged. When enough souls are charged, the universe has finished its cycle and begins anew. 
 
 In the world of Renascitur, the concept of the Machinery of Death represents the intricate system that governs the journey of souls in the afterlife. It is a cosmic mechanism that ensures the cycle of life and death, maintaining balance and allowing for the continuation of existence.
 
