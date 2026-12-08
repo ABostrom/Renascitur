@@ -15,6 +15,8 @@ Every soul in the universe was made at the dawn of creation. No new ones are mad
 
 A soul is more than spirit. It has threads that tie it to memory, fate, ancestry and the afterlife, and those threads can be worked through soul magic: see [[Astral Weaving]].
 
+The gods draw on this same force. They did not make it and do not own it: they are beings attuned to it beyond any mortal, and a mortal can become one, as [[Muradin]] did.
+
 The number is fixed, so the cycle has to keep turning. The universe can only renew itself once enough souls have gathered their Luminis. When there are no more souls to be reborn, the machinery stops, and time and the universe end with it.
 
 ## The failing cycle
