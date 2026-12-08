@@ -17,3 +17,5 @@ In response, the [[Solaran|Solarans]] sought to create the Endless Sun, a new so
 
 ## Umbra
 The Endless Sun still hangs in the sky, broken and corrupted. Today it is [[Umbra]], the black sun paired with [[Sol]], also called the Broken Sun. Most people have no idea it was ever made.
+
+%% Settled (Aaron, 8 Dec): how the Endless Sun worked stays a deliberate mystery. It was a great machine that channelled cosmic power to keep the cycle turning; don't spell out its workings. %%
