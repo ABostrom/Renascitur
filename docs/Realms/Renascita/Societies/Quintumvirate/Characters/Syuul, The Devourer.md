@@ -52,6 +52,9 @@ Despite his imprisonment, Syuul is not a passive villain. He is an ancient schem
 
 # Memories
 
+> [!note] Behind the screen
+> The logs could have been written at any point in Syuul's long life, and he may not know the true epoch himself. Don't trust their dating.
+
 ### Research Log 1: Initial Infusion
 
 **[[Solaran]] Sunspeaker: Aelarion Brightscale** **Date: Cycle 412, Epoch of Twilight's Lament**
