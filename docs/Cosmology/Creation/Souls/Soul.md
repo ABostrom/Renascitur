@@ -24,7 +24,7 @@ The number is fixed. The machinery drives each soul from life to life until it h
 [[Ishna]] whispers to souls as they pass through the cycle. Those who listen stop moving with it and feed on it instead, becoming [[Aberrations]]. The weight of these corrupted souls clogs the machinery, and fewer souls complete the journey (see [[Creation Story]]). This cycle of the universe has lived too long: with so many souls lost to corruption, too few can become charged for it to end and begin again.
 
 - The [[Solaran|Solarans]] saw the machinery begin to fail and built the [[Endless Sun]] to keep souls flowing. It failed.
-- After the [[Psychic Schism]] the machinery broke outright. Souls that could not be reborn crystallised: the pure ones fell from the sky as [[Lux Lapis]], and the corrupt formed something monstrous.
+- Ishna's gathering of [[Divine Soul|Divine Souls]] into the [[Quintumvirate|God Hand]] wore the machinery down over the ages. After the [[Psychic Schism]] it broke outright. Souls that could not be reborn crystallised: the pure ones fell from the sky as [[Lux Lapis]], and the corrupt formed something monstrous.
 - The [[Ferrun]] bind the souls of their dead in the [[Vault of Souls]] rather than let them fade.
 - Every [[Forgeborn]] is a soul housed in a crystal, with a machine for a body. Technically undead, they cannot be corrupted by Ishna or aberrant forces.
 
