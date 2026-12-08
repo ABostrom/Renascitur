@@ -9,7 +9,7 @@ inside: ''
 nature: ''
 controlled_by: ''
 created: '2023-11-12'
-updated: '2026-12-07'
+updated: '2026-12-08'
 ---
 
 %% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
@@ -83,3 +83,4 @@ While the [[Solaran|Solarans]] originally sought to understand and rectify the [
 
 Unbeknownst to the island's inhabitants, [[Irasandra]] continues to [[weave]] its unique anomalies, gently affecting the souls that venture onto [[Mokoweri]]'s shores. It is an unwitting protector of the anomalous, a silent guardian of the enigmas of the universe.
 
+Mokoruuth was the [[Solaran]] World Tree, the Tree of Knowledge. After Solara fell, [[Iris Andras]] merged with it and ascended as [[Irasandra]].

@@ -4,7 +4,7 @@ status: draft
 tags: []
 topic: ''
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-08'
 ---
 **The Elder Races and Their Connection to [[Aeternum|the Aeternum]] and the Three World Trees**
 
@@ -15,11 +15,11 @@ The Elder Races were the first mortal civilizations shaped by the divine forces 
 
 **Blessing:** Longevity, mastery of light and celestial energy  
 **[[Aeternum]] Patron:** [[Aelion]], The Everburning Light  
-**World Tree Connection:** **[[Irasandra]], the [[Solaran]] Tree** (Knowledge and Understanding)
+**World Tree Connection:** **[[Mokoruuth]], the [[Solaran]] Tree**, later [[Irasandra]] (Knowledge and Understanding)
 
 The **[[Solaran|Solarans]]** were the first and greatest civilization of [[the First Age]], chosen by **[[Aelion]]** to be the bearers of wisdom, innovation, and celestial power. Their mastery over **solar energy** and arcane technology allowed them to build vast cities that touched the stars. However, their ambition led to the creation of the **Endless Sun**, a failed attempt to restore the celestial order after [[Ishna]]’s corruption of the **Primal Forces**.
 
-Their connection to [[Mokoruuth]], the Tree of Knowledge, symbolized their endless pursuit of enlightenment. When their civilization fell[[Iris Andras]] a [[Solaran]] scientist merged with the tree ascneding to godhood as [[Irasandra]].
+Their connection to [[Mokoruuth]], the Tree of Knowledge, symbolized their endless pursuit of enlightenment. When their civilization fell, [[Iris Andras]], a [[Solaran]] scientist, merged with the tree, ascending to godhood as [[Irasandra]].
 
 Though their empire is gone, remnants of the [[Solaran|Solarans]] remain scattered throughout the world—some hiding in the ruins of their lost cities, others living among other peoples, still carrying the flickering embers of their once-glorious knowledge.
 
