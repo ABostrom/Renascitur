@@ -38,4 +38,6 @@ Ketharion is a [[Divine Soul]]. His companion [[SOL-4R]] still keeps his laborat
 
 "Greetings, travelers. As you access the records on this ancient command console, you will gain insight into the [[Solaran|Solarans]]' understanding of the [[machinery of death]] and their quest to create the endless sun. Remember, the endless sun was not merely about attaining immortality, but about ensuring balance in the universe. It was an ambitious project that ultimately failed, leading to the downfall of our civilization. But in our failure lies a lesson: the delicate balance of life and death must be respected and upheld. Use this knowledge wisely and with great care, for the fate of the universe is in your hands. May the endless sun shine upon you."
 
+Ketharion signed himself the last of the Solarans, and believed it. Shut away in the [[Solaran Research Complex]] with [[Syuul, The Devourer|Syuul]] sealed beneath him, he never learned that others of his blood had survived the fall.
+
 One of the player characters is Ketharion reborn, as was revealed in play around 2023. His final journal, written in hope to a future he knew his soul would reach, was a letter to himself.
