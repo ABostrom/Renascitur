@@ -14,7 +14,7 @@ aliases:
 
 A Divine Soul exists outside the [[Machinery of Death]]. When one dies it is not taken into the cycle of rebirth. It is born again straight into a new life as that being's own soul, and it can reach the memories of every life it has lived.
 
-They are an anomaly in the cycle, as [[Ishna]] is, though on a far smaller scale. A Divine Soul is not a god, nor a god in the making. There have only ever been a handful. Two alive at once is very rare, and after each life a Divine Soul needs time before it can return.
+They are an anomaly in the cycle, as [[Ishna]] is, though on a far smaller scale. A Divine Soul is not a god, nor a god in the making. There have only ever been a handful. Two alive at once is very rare, and after each life a Divine Soul returns to the world only in its own time.
 
 Divine Souls are not bound to one people. One waits in a [[Saurian]] egg in the vault where [[Ketharion]] sealed [[Syuul, The Devourer|Syuul]] (see [[Imprisonment of Lord Syuul]]). The Saurians know it as the golden child of [[The Prophecy of the Golden Dawn]].
 
