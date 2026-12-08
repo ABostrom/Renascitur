@@ -20,6 +20,10 @@ They are an anomaly in the cycle, as [[Ishna]] is, though on a far smaller scale
 
 Divine Souls are not bound to one people. One waits in a [[Saurian]] egg in the vault where [[Ketharion]] sealed [[Syuul, The Devourer|Syuul]] (see [[Imprisonment of Lord Syuul]]).
 
+## Corrupted Divine Souls
+
+Every one of the [[Quintumvirate|God Hand]], [[Ishna|Ishna's]] five generals, is a corrupted Divine Soul. Ishna has gathered them over the ages, turning or recruiting one after another. So many held at once is a deep wound in the cycle: Divine Souls are meant to be rare, and these no longer return to the world as they should.
+
 ## How peoples know them
 
 Each people names and understands them in its own way.
@@ -32,4 +36,4 @@ Ba Ntr is the Solaran word for a Divine Soul, and the [[Solaran|Solarans]] rever
 
 The [[Saurian|Saurians]] await a Divine Soul as the golden child of [[The Prophecy of the Golden Dawn]].
 
-%% "Divine Soul" is the wiki term; each culture has its own name and reading (only Solaran and Saurian known). Open (Aaron, 8 Dec): whether Divine Souls are a fifth cosmic force; Old idea (Feb 2024): a Divine Soul fused from [[Luxar]] and [[Noxar]], unclear if one soul or the origin of all. Aaron's tentative idea: Divine Souls may be a byproduct of Solaran longevity. Proposed: Solarans lived long enough to watch a soul return remembering, and read it as a sacred bloodline; the bloodline is their belief, not fact. Leaning, not settled: Divine Souls gather no [[Luminis]]. Proposed by Aaron (8 Dec, a musing): every member of the [[Quintumvirate|God Hand]] may be a corrupted Divine Soul. Open idea (old Google Doc): the [[Rahalan Nomads]] commune with their ancestors in rites using Eversoul Root, Dreamweaver's milk and Blood of a Divine Soul. %%
+%% "Divine Soul" is the wiki term; each culture has its own name and reading (only Solaran and Saurian known). Open (Aaron, 8 Dec): whether Divine Souls are a fifth cosmic force; Old idea (Feb 2024): a Divine Soul fused from [[Luxar]] and [[Noxar]], unclear if one soul or the origin of all. Aaron's tentative idea: Divine Souls may be a byproduct of Solaran longevity. Proposed: Solarans lived long enough to watch a soul return remembering, and read it as a sacred bloodline; the bloodline is their belief, not fact. Leaning, not settled: Divine Souls gather no [[Luminis]]. Open idea (old Google Doc): the [[Rahalan Nomads]] commune with their ancestors in rites using Eversoul Root, Dreamweaver's milk and Blood of a Divine Soul. %%
