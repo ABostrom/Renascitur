@@ -38,6 +38,10 @@ Theirs is water and autumn: rivers that carry the dead back to the earth, and le
 
 ## Culture
 
+The Kyojin are a quiet people. They speak slowly, listen long and act with care, as befits those who keep the turning of the year. Autumn is their season: the time to gather in, to grieve what falls, and to let it go. Much of their life is spent in contemplation of the spirit, and a Kyojin would rather sit with a hard truth until it settles than rush to answer it.
+
+%% Proposed (Claude, 8 Dec), not yet settled: rivers carry their dead; shamans walk souls home; their great rite falls with the leaves. The Leonin keep autumn as an ordered harvest, the Orcs as the storm season. %%
+
 - Deeply spiritual, with shamanistic traditions and reverence for the [[Machinery of Death]].  
 - Emphasis on honor, family, and the balance of life and death.
 

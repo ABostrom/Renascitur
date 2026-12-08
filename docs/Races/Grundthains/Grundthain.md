@@ -37,6 +37,10 @@ Theirs is earth and the dead of winter. Stone outlasts the cold, and the forge b
 
 ## Culture
 
+The Grundthain are made for the long winter. They are stubborn, stoic and slow to trust, and they build their halls to be held rather than admired. But a Grundthain's word, once given, is iron. They are loyal to the end, honest to a fault and tireless at the anvil, and there is no ally a person would rather have at their back when the cold comes.
+
+%% Proposed (Claude, 8 Dec), not yet settled: forges lit hottest at midwinter; the dead go back to the anvil. %%
+
 - Elemental clans hold ancient traditions and elemental worship.  
 - Guardians of natural cycles, resisting corruption by [[Ishna]].
 

@@ -38,6 +38,10 @@ Theirs is fire and the height of summer: the long, blazing day that never wants 
 
 ## Culture
 
+The Solarans burn like the summer they belong to. Their hunger for answers never cools: every question solved opens three more, and they chase each one down without rest, as if the light might go out before they reach the end. It made them the greatest minds the world has known. It also made them a people who could never leave a thing alone, and who could not bear to watch the long day close.
+
+%% Proposed (Claude, 8 Dec), not yet settled: midsummer as their holiest day; lives kept in chambers of memory; the Ba Ntr raised as lamps for their people. %%
+
 - Valuing knowledge, wisdom, and cosmic harmony.  
 - Society structured around scholars known as Sun Speakers, custodians of arcane and scientific knowledge.  
 - Art, music, and poetry are sacred expressions tied to celestial worship and the cycles of life and death.  
