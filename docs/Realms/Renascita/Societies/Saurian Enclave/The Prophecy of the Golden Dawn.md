@@ -10,9 +10,11 @@ era: ''
 foretold_in: Saurian oral tradition
 fulfilled_by: []
 created: '2024-04-07'
-updated: '2026-07-22'
+updated: '2026-12-08'
 ---
 The prophecy of the "golden" child is a profound element within the tapestry of [[Saurian]] lore, deeply woven into the spiritual and cultural fabric of their society. According to ancient foretellings preserved by the Elders of Aeloria, the emergence of this prophesied child is a beacon of hope, symbolizing a pivotal shift towards an era of renewal and enlightenment for the [[Saurian]] people and perhaps the world beyond.
+
+The golden child is a [[Divine Soul]]. Its egg lies in the vault where [[Ketharion]] sealed [[Syuul, The Devourer|Syuul]] (see [[Imprisonment of Lord Syuul]]).
 
 # The Prophecy Unveiled
 
