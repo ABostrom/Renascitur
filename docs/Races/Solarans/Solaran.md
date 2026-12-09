@@ -36,9 +36,11 @@ The Solarans are an ancient and advanced civilization deeply connected to celest
 
 ## Culture
 
-Fire is their element and high summer their season, the long day that never wants to end. Their hunger for answers never cools, and they chase each question as if the light might go out before they reach the end of it. It made them the greatest minds the world has known. It also made them a people who could never leave a thing alone, and it is why they built suns, and why they dread the turning more than anyone.
+Fire is their element and high summer their season, the long day that never wants to end. Their hunger for answers never cools, and they chase each question as if the light might go out before they reach the end of it. No people has known more, and none has been less able to leave a thing alone. They built suns rather than let a day close, and they dread the turning more than anyone.
 
 > [!note]- Behind the screen: open threads
+> **Proposed:** the element, season and temperament above are a first draft, not settled.
+>
 > **Proposed:** midsummer is their holiest day; lives are kept in chambers of memory; the [[Divine Soul|Ba Ntr]] are raised as lamps for their people.
 
 - Valuing knowledge, wisdom, and cosmic harmony.  

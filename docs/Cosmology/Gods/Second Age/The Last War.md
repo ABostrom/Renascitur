@@ -54,7 +54,7 @@ Many of his worshippers came and went. Seeking to release [[Ishna]] and bring ab
 When the world was reformed after the release of [[Ishna]] from their imprisonment, the universe and the balance of power shifted. Once, the world was a balanced mix of light and shadow. Now it is wreathed in eternal darkness, whilst the last flickers of light are dying out.
 
 > [!note] Behind the screen
-> The party saw this sequence played out in the [[The Fourth Age|Fourth Age]], after [[Dorian|Dorian Blakesly's]] failed teleportation spell, meant to take them from the Andiamo to the Silver Hand vaults, threw them into the future.
+> The party saw the betrayal at the forge played out (see [[Betrayal of Vecna]]).
 
 > [!note]- Behind the screen: open threads
-> **Proposed:** the Blade of [[Typhon, The Archon of Death|Typhon]] and the sword [[Vecna]] gave Kas are one blade. Vecna's people found it in pieces in the ruins of [[Runehart]], perhaps while hunting the secrets of the Anvil of Eternity to build [[The Forge of Souls]], and Vecna reforged it.
+> **Proposed:** the sword [[Vecna]] gave Kas was the Blade of [[Typhon, The Archon of Death|Typhon]], reforged (see [[Kas Finds the Blade of Typhon]]).

@@ -30,3 +30,5 @@ Wherever there is light, the Flame is in it: in suns and stars, in fire, in the 
 
 No one has ever said what the Flame truly is. The [[Solaran|Solarans]] spent lifetimes asking, and every answer they wrote down is a little different from the last.
 
+> [!note]- Behind the screen: open threads
+> **Proposed:** this whole note is a first draft, not settled.

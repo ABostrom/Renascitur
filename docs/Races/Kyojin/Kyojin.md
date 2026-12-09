@@ -39,6 +39,8 @@ The Kyojin are a primal and spiritual race deeply connected to the cycles of lif
 Water is their element and autumn their season. The Kyojin are a quiet people who keep the turning of the year: they gather in, grieve what falls, and let it go. A Kyojin would rather sit with a hard truth until it settles than rush to answer it.
 
 > [!note]- Behind the screen: open threads
+> **Proposed:** the element, season and temperament above are a first draft, not settled.
+>
 > **Proposed:** rivers carry their dead, and shamans walk souls home. Their great rite falls with the leaves. The Leonin keep autumn as an ordered harvest, the Orcs as the storm season.
 
 - Deeply spiritual, with shamanistic traditions and reverence for the [[Machinery of Death]].  

@@ -10,7 +10,7 @@ related_forces: []
 part_of: ''
 members: []
 created: '2024-12-29'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 
 
@@ -26,3 +26,6 @@ For an age Ishna was only a hunger in the dark, the flaw at the heart of creatio
 Ishna's first choice was a soul. [[Syuul, The Devourer|Syuul]] had long been doing harm, and his hand was in the Sun's ruin, yet the last of his old self only burned away once Ishna woke (his research logs trace the slide). He was the first [[Divine Soul]] Ishna turned, and the first of the [[Quintumvirate|God Hand]].
 
 What followed was a rampage across the planes, and it set [[Vecna]] on the road to [[The Forge Wars]].
+
+> [!note]- Behind the screen: open threads
+> **Proposed:** the poisoned Endless Sun gave Ishna a will. Ishna's influence poisoned the Sun in the first place, so the waking feeds on itself. Whether that loop is the point is not settled.
