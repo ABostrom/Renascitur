@@ -11,7 +11,7 @@ aliases:
 
 # Soul
 
-Every soul in the universe was made at the dawn of creation. The [[Elder Races]] tell that the [[Aeternum]] forged them, finite in number (see [[Creation Story]]). No new ones are made. When a living being dies, its soul transmigrates through the [[Machinery of Death]] into a new life, carrying its [[Luminis]] with it.
+Every soul in the universe was made at the dawn of creation. The [[Elder Races]] tell that the [[Aeternum]] forged them, finite in number (see [[Creation Story]]). No new ones are made. When a living being dies, its soul transmigrates through the [[Machinery of Death]] into a new life, carrying its [[Luminis]] with it. No memory goes along. Memory belongs to the mind and dies with the body, and no soul has ever held one.
 
 A soul is more than spirit. It has threads that tie it to memory, fate, ancestry and the afterlife, and those threads can be worked through soul magic: see [[Astral Weaving]].
 
@@ -30,7 +30,7 @@ The machinery drives each soul from life to life until it has gathered enough [[
 
 ## The weariness
 
-A soul that slips into a newborn without passing through the machinery comes uncleansed, and brings its last life's wear with it: a tiredness that has no name. Each life fills the cup a little faster than the last, and the old grow heavy long before their years. It is in the bones of this age. People feel it in a grandmother who sighs at a sunrise, in a young soldier who already seems spent, and in the way so few expect anything to get better.
+Every life leaves a residue on the soul itself, deeper than any thought: the strain of having lived at all. The machinery draws it off, and a soul goes into its next life renewed. Since the [[Psychic Schism]] nothing is drawn off. A soul that slips into a newborn comes uncleansed, still carrying the residue of every life it has lived since the machinery broke. No one remembers why. It is felt in the soul, a tiredness that has no name, and the fuller the life before, the sooner it settles on the new one. The old grow heavy long before their years. It is in the bones of this age. People feel it in a grandmother who sighs at a sunrise, in a young soldier who already seems spent, and in the way so few expect anything to get better.
 
 > [!note]- Behind the screen: open threads
 > **Proposed:** since the Schism, a soul that cannot return to the machinery and does not crystallise into [[Lux Lapis]] or [[Nox Lapis]] slips into a nearby newborn instead. That is how children are still born with souls, and why they come uncleansed.
