@@ -62,7 +62,7 @@ Yet, this perfection was not to last.
 ## The Flaw of [[Ishna]]
 Though each of [[Aeternum]] played a role in crafting the cosmos, **they did not see the flaw in their design**. Within **[[Aelion]]’s light**, a shadow took root. Within **[[Tharamos]]’ structure**, a fracture formed. Within **[[Sylara]]’s cycle**, a stagnation appeared. Within **[[Valtor]]’s motion**, chaos whispered.
 
-From this unseen flaw, [[Ishna]] emerged—not a creator, but a devourer. She was the **entropy that gnawed at the edges of existence**, the corruption that twisted [[Soul]] into **[[aberrations]]**, breaking the cycle and halting the path to enlightenment.
+From this unseen flaw, [[Ishna]] emerged—not a creator, but a devourer. They were the **entropy that gnawed at the edges of existence**, the corruption that twisted [[Soul]] into **[[aberrations]]**, breaking the cycle and halting the path to enlightenment.
 
 The corruption of the [[Machinery of Death]] is now accelerating. As fewer [[Soul]] complete their journey, the cosmic balance falters. If left unchecked, the universe will stagnate, unable to renew itself. The grand design of [[Aeternum]], once flawless, now stands on the brink of collapse.
 

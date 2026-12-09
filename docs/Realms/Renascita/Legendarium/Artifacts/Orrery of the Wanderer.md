@@ -9,7 +9,7 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2026-12-06'
-updated: '2026-12-06'
+updated: '2026-12-09'
 ---
 ## Description
 The Orrery of the Wanderer was once an artifact of great power, created by [[Vecna]].
@@ -25,6 +25,10 @@ Each of the six components that powers the Orrery is a powerful magic relic in i
 | The rotor of return | [[Ormr]] the Thunder of the Deep |
 | The timepiece of travel ([[Time piece of travel]]) | [[Ferrousania]] the Sorrowful |
 | The wheel of stars | Imperium Deorum |
+
+> [!warning] Behind the screen
+> The Orrery is a road to [[Solara]]. Scattered among the great wyrms and the far planes, its pieces are meant to be gathered by the party in the main campaign, and once whole the Wanderer turns its eye toward the lost city. What the pieces show along the way, and how much they give away, is kept back for the table.
+> Related: whatever [[Eddreict]] guards for the Solarans may also point toward Solara (a hook for later, not settled).
 
 ## Powers / Properties
 - While attuned to the artifact, you are immune to disease.

@@ -14,7 +14,7 @@ updated: '2026-12-06'
 **Aspect**: Unmaking, Dissolution, Void  
 **Opposes**: [[Weave]] itself  
 **Domain**: Nihilism, corrosion, unravelling  
-**Associated Entity**: [[Ishna]], the Unborn God  
+**Associated Entity**: [[Ishna]]  
 **Place in the Cosmos**: The cancer of un-being.
 
 ---

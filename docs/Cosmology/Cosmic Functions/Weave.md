@@ -12,7 +12,7 @@ updated: '2026-12-06'
 
 **Nature**: The foundational structure of reality—like the fabric of spacetime  
 **Created By**: The [[Aeternum]], using the [[Aetherglyphs]]  
-**Composed Of**: The four cosmic forces ([[Luxar]], [[Noxar]], [[Ordar]], [[Chaor]]) + [[Time]]  
+**Composed Of**: The four cosmic forces ([[Luxar]], [[Noxar]], [[Ordar]], [[Chaor]]), and the [[Time]] that rises from them  
 **Opposed By**: [[Entropy]], the anomaly  
 **Role**: The universal substrate that governs existence, consciousness, motion, and meaning
 
@@ -37,7 +37,7 @@ The result was a stable, harmonious framework upon which **everything else could
 
 ## How the Weave Was Made
 
-The Weave was formed from the interplay of **five glyphic forces**:
+The Weave was formed from the interplay of **four glyphic forces**, and of what their meeting makes:
 
 | Force | Function |
 |-------|----------|
@@ -45,7 +45,7 @@ The Weave was formed from the interplay of **five glyphic forces**:
 | [[Noxar]] | Mystery, concealment, potential |
 | [[Ordar]] | Structure, memory, continuity |
 | [[Chaor]] | Instinct, change, spontaneity |
-| **Time** | The universal constant that sequences all things |
+| **Time** | Not a force of its own. Where the four meet, Time is what comes of it, the way a chord comes of four notes struck together |
 
 The Weave is the **logical container** that allows:
 - Time to pass  

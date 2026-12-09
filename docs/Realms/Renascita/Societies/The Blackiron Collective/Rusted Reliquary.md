@@ -9,7 +9,7 @@ inside: "[[Thelassia]]"
 nature: ''
 controlled_by: "[[The Blackiron Collective]]"
 created: '2024-12-29'
-updated: '2026-12-06'
+updated: '2026-12-08'
 ---
 
 
@@ -21,7 +21,7 @@ The obsidian tablet, standing nearly ten feet tall and polished to a mirror-like
 - **Carvings**: Depictions of celestial cities suspended in starlight, massive crystalline structures harnessing the energy of the sun, and [[Solaran|Solarans]] clad in flowing robes working in unity.
 
 ## [[The Fall of the Endless Sun]]
-- **Text**: This panel describes the corruption of the Endless Sun by **[[Ishna]]**, and the devastating [[psychic schism]] that shattered their civilization. The words describe the [[Solaran|Solarans]]’ desperate attempts to flee their dying world, their sacrifices, and their ultimate descent into the darkness below.
+- **Text**: This panel describes the corruption of the Endless Sun by **[[Ishna]]**, and the ruin that followed when the light meant to tend every soul turned sour, breaking their civilization apart. The words describe the [[Solaran|Solarans]]’ desperate attempts to flee their dying world, their sacrifices, and their ultimate descent into the darkness below.
 - **Carvings**: The Endless Sun, darkened and cracked, radiates chaotic energy. Beneath it, [[Solaran|Solarans]] flee into the void, their figures transformed by grief and desperation. Tendrils of aberrant corruption snake through the image.
 
 ## The Rise of the [[Ferrun]]

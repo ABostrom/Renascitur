@@ -13,8 +13,8 @@ caused_by: []
 caused: []
 chronicled_in: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-08'
 ---
 
 
-[[Vecna]] binds a [[soul]] into Nox Lapis — creating **[[Hephaestus]]**, the first of the [[Forgeborn]]. A soulless construct with unmatched strength and resilience. It is modeled on [[Vecna]]’s lost son.
+[[Vecna|Vecna's]] son falls in battle. Vecna will not let him go: he binds the boy's [[soul]] into [[Nox Lapis]] and sets it in a body of war, and so **[[Hephaestus]]** wakes again as the first of the [[Forgeborn]], with strength and endurance no living body could match.

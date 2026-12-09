@@ -38,7 +38,7 @@ Sessions: [[Session 1 - The Coral Gate]].
 The outcast's way home is to do something no Rahalan has done: find a clue to Solara. The trail leads to the [[Eimlaq]], the Arcanomata: [[Vecna]]'s stone war-golem, the prototype before the [[Forgeborn]], buried deep in the sands with its shoulders jutting out of the dunes. In the mind of anyone who reads its plinth: *"My name is Vecna, saviour of worlds. Look on my works, Ishna, and despair!"*
 
 > [!warning] Behind the screen (proposed)
-> The Eimlaq fell in the Forge Wars while marching on Solara against the aberrant Solaran remnants, and its fallen face still glares the way it was going: the bearing the outcast carries home. It feeds on the souls of the slain, and it lies in a desert full of Solara's unreborn dead. It is dormant for want of power. Every death near it, at the dig or in a fight, feeds it.
+> The Eimlaq fell in the Forge Wars while marching on Solara against the aberrant Solaran remnants, and its fallen face still glares the way it was going: the bearing the outcast carries home. It feeds on the souls of the slain. The sand around it is littered with the dead who came to test it over the years, and failed. It is dormant for want of power. Every death near it, at the dig or in a fight, feeds it.
 
 ### Act 3: the deal
 The outcast brings the clue to the matriarchs and wins back their place, and the Rahalan grant the trade agreement. The small win: the outcast goes home, and the Rahalan hold the first real knowledge of Solara in ages. The cost: the route now exists, and the Athenaeum, Azdaham and the Majlis all have a door.

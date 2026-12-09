@@ -8,7 +8,7 @@ opposed_by: ''
 related_forces: []
 part_of: "[[Aeternum]]"
 created: '2025-02-01'
-updated: '2026-12-06'
+updated: '2026-12-08'
 ---
 
 # [[Tharamos]], The Worldforger
@@ -36,4 +36,4 @@ He is the master of creation through hardship, believing that all things must be
 To [[Tharamos]], [[Ishna]] is the fracture in an otherwise perfect design. A weakness in the great forging of reality, a flaw that must be reforged or purged. He believes that only through the destruction of the weak and the strengthening of the worthy can the cosmos be restored.
 
 ## Worship and Legacy
-Among the [[Grundthain]], [[Tharamos]] is honored as the Worldforger and the Eternal Anvil. His teachings are recorded in the [[Iron Codex]], a sacred text written in [[Aetherglyphs|Aetherglyphic]]. His influence can still be seen in the great mountain halls and the unyielding spirit of those who follow the path of the forge.
+Among the [[Grundthain]], [[Tharamos]] is honored as the Worldforger and the Eternal Anvil. His teachings are recorded in the [[The Codex of Iron|Iron Codex]], a sacred text written in [[Aetherglyphs|Aetherglyphic]]. His influence can still be seen in the great mountain halls and the unyielding spirit of those who follow the path of the forge.

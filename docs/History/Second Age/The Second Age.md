@@ -20,7 +20,7 @@ updated: '2026-12-06'
 
 The Second Age marks the desperate struggle of mortals to resist the creeping entropy left in the wake of Solara’s fall. It is a time of fractured unity, relentless war, and sacrifice on a scale the world had never seen.
 
-In the beginning, the [[Elder Races]] rebuild. The [[Kyojin]] fracture after a great spiritual [[Psychic Schism|schism]], dividing into the noble [[Races/Kyojin/Leonin/Leonin|Leonin]] and the primal [[Orc|Orcs]]. Their war devastates the spirit of their people, breaking their connection to their World Tree and the goddess [[Sylara]].
+In the beginning, the [[Elder Races]] rebuild. The [[Kyojin]] fracture after a great spiritual [[The Kyojin Schism|schism]], dividing into the noble [[Races/Kyojin/Leonin/Leonin|Leonin]] and the primal [[Orc|Orcs]]. Their war devastates the spirit of their people, breaking their connection to their World Tree and the [[Aeternum]] [[Sylara]].
 
 In the West, Runehart becomes a sanctuary of knowledge and resistance. [[Muradin]], now an elemental immortal, spreads his teachings and seals the corrupted [[Grundthain]] [[Typhon, The Archon of Death|Typhon]] into a cursed blade with the Anvil of Eternity. But Runehart collapses soon after, and the weapon is lost.
 
