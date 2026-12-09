@@ -78,7 +78,7 @@ The [[Elder Races]], created as **stewards of existence**, each tell the story i
 
 Thus, the races of the world do not stand united in purpose. Some **seek to preserve**, others **to rebuild**, others **to cleanse**, and others **to move forward**.
 
-Nor do they agree on the ending itself, the great turning when enough souls are charged and the world is made anew. Each race holds one season of the year and one element of the world, and each sees the turning through its own.
+Nor do they agree on the ending itself, the great turning when the machinery is full and the world is made anew. Each race holds one season of the year and one element of the world, and each sees the turning through its own.
 
 - **The [[Solaran|Solarans]]**, given long lives by [[Aelion]], have the most to lose. They watched whole ages pass, and they cannot bear to see the order they built unmade. To them the turning is the last darkness, to be held back at any cost.
 - **The [[Grundthain]]**, made to endure by [[Tharamos]], call it the great reforging. Every blade goes back into the fire one day. They do not ask whether the world will be broken, only whether what comes after will be worthy of the hammer.
