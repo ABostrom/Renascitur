@@ -17,7 +17,7 @@ founded_era: ''
 nature: ruin
 inside: ''
 created: '2024-12-29'
-updated: '2026-12-06'
+updated: '2026-12-09'
 ---
 
 %% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
@@ -26,7 +26,7 @@ updated: '2026-12-06'
 
 # Thelassia: The City of the Endless Flame
 
-Nestled deep beneath the Dead Desert, Thelassia is an industrious haven of innovation and survival. Carved into the subterranean rock, this small industrial city is built around its lifeblood: a massive coal-burning generator that provides the energy necessary to sustain the Metal Elves and their coal-punk civilization.
+Nestled deep beneath the Dead Desert, Thelassia is an industrious haven of innovation and survival. Carved into the subterranean rock, this small industrial city is built around its lifeblood: a massive coal-burning generator that provides the energy necessary to sustain the [[Ferrun]] and their coal-punk civilization.
 
 ## Two Cities
 Thelassia is a city in two parts. The city below is hidden, and connected with the dwarves. The ruins above are thought to be an archaeological site.
@@ -34,7 +34,7 @@ Thelassia is a city in two parts. The city below is hidden, and connected with t
 ## City Layout
 
 - **The Core**: At the heart of Thelassia stands the [[Coalforge Engine]] a gargantuan coal-burning generator that powers the city. Its constant thrum reverberates through every corner of Thelassia, with glowing conduits distributing energy to the workshops, homes, and factories surrounding it.
-- **The Forge District**: The workshops and foundries of the Forge District are where Metal Elves craft their machinery and inventions. Steam hisses, and the clang of hammers on metal creates an ever-present symphony of industry.
+- **The Forge District**: The workshops and foundries of the Forge District are where the Ferrun craft their machinery and inventions. Steam hisses, and the clang of hammers on metal creates an ever-present symphony of industry.
 - **The Crag-Tiers**: Housing is arranged in tiered layers spiraling outward from the Core. Each tier is connected by lifts and ladders, with the higher levels reserved for esteemed inventors and engineers.
 - **The Chimney Spires**: Massive chimneys extend upward to the surface, venting smoke and heat from the Coalforge Engine. These spires also double as observation posts for any intrusions from above.
 - **The Deep Mines**: Below the city, miners extract coal and rare minerals necessary to keep the Coalforge Engine running. The mines are treacherous and sometimes lead to strange and ancient ruins, remnants of [[Solaran]] civilization.
@@ -42,17 +42,17 @@ Thelassia is a city in two parts. The city below is hidden, and connected with t
 
 ## Life in Thelassia
 
-- **Survival Through Innovation**: Every citizen of Thelassia contributes to the city’s survival, whether by crafting, mining, or engineering. The Metal Elves are pragmatic and industrious, valuing ingenuity above all else.
+- **Survival Through Innovation**: Every citizen of Thelassia contributes to the city’s survival, whether by crafting, mining, or engineering. The Ferrun are pragmatic and industrious, valuing ingenuity above all else.
 - **A City of Shadows and Light**: The dim glow of the Coalforge Engine illuminates the city, casting long shadows across its metal walkways and mechanical structures. The atmosphere is one of constant activity, with steam and smoke filling the air.
-- **Community by Necessity**: While the Metal Elves are independent by nature, their shared reliance on the Coalforge Engine fosters a sense of unity. Festivals are rare but revolve around the generator’s maintenance cycles.
+- **Community by Necessity**: While the Ferrun are independent by nature, their shared reliance on the Coalforge Engine fosters a sense of unity. Festivals are rare but revolve around the generator’s maintenance cycles.
 
 ## Structure of Society in Thelassia
 
-The society in Thelassia is a tightly-knit, industrious community organized around the principles of innovation, survival, and resource management. Its structure reflects the Metal Elves’ coal-punk ethos, emphasizing meritocracy, technological progress, and the maintenance of their precarious underground existence.
+The society in Thelassia is a tightly-knit, industrious community organized around the principles of innovation, survival, and resource management. Its structure reflects the Ferrun’s coal-punk ethos, emphasizing meritocracy, technological progress, and the maintenance of their precarious underground existence.
 
 ## Cultural Values
 
-- **Innovation as Survival**: The Metal Elves see technological progress as the key to their survival, fostering a culture of constant invention.
+- **Innovation as Survival**: The Ferrun see technological progress as the key to their survival, fostering a culture of constant invention.
 - **Community Over Individualism**: The society values collective effort, as every role contributes to the city’s survival.
 - **Pragmatism**: Emotions and traditions take a backseat to practicality, and decisions are made based on logic and efficiency.
 
@@ -147,4 +147,4 @@ The bustling **Gearhall Market** is a sprawling bazaar located near the center o
 ### The Rusted Reliquary
 
 **Description**:  
-The **Rusted Reliquary** is a solemn shrine dedicated to the memory of the [[Solaran|Solarans]] and their scientific legacy. Located on the lowest tier of Thelassia, the reliquary is filled with ancient artifacts and remnants of [[Solaran]] technology, preserved and studied by the city’s historians. A massive obsidian tablet stands at its center, inscribed with glowing runes that recount the fall of the [[Solaran|Solarans]] and the rise of the Metal Elves.
+The **Rusted Reliquary** is a solemn shrine dedicated to the memory of the [[Solaran|Solarans]] and their scientific legacy. Located on the lowest tier of Thelassia, the reliquary is filled with ancient artifacts and remnants of [[Solaran]] technology, preserved and studied by the city’s historians. A massive obsidian tablet stands at its center, inscribed with glowing runes that recount the fall of the [[Solaran|Solarans]] and the rise of the Ferrun.

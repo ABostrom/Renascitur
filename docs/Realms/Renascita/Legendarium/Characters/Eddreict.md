@@ -20,13 +20,13 @@ gender: ''
 role: []
 magic: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-09'
 ---
 # Eddreict - Lord of Ice
 
 Ancient Silver Dragon
 
-Guardian of the star-elves secret
+Guardian of the [[Solaran|Solarans]]' secret
 
 Location: [[Pirate Isles]]
 Possession: [[Astarions Spyglass]]
