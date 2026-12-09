@@ -47,6 +47,8 @@ The [[Saurian|Saurians]] await a Divine Soul as the golden child of [[The Prophe
 > - Every soul may need [[Luxar]] and [[Noxar]] bound together to hold stable, a balanced pair, as the Solarans saw them.
 > - The Solarans lived long enough to watch a soul come back remembering, and took it for a sacred bloodline. The bloodline is their belief, not the truth.
 >
+> **Kept a mystery on purpose:** whether a corrupted soul, an Aberration or one of the God Hand, can ever be cleansed.
+>
 > **Open:**
 > - Are Divine Souls a fifth cosmic force?
 > - An older idea: a Divine Soul is fused from Luxar and Noxar.
