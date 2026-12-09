@@ -13,10 +13,19 @@ updated: '2026-12-09'
 
 
 # Machinery of Death
-The machinery of death. The cogs turn and whir, and souls go round with them. Every soul in the universe was made at its dawn, and the machinery drives each from life to life until it has gathered enough [[Luminis]] to become charged. When enough souls are charged, the universe has finished its cycle and begins anew.
+The machinery of death. The cogs turn and whir, and souls go round with them. Every soul in the universe was made at its dawn, and each one passes through the machinery between one life and the next.
 
-When a living thing dies, its [[soul]] slips free of the body and is drawn in. Where the machinery stands, no one can say. The oldest accounts put it in the gap between worlds, and some speak of keepers who tend it, though no one living claims to have met one. What is agreed is the work it does. Every life leaves a residue on a soul, the strain of having lived, and the machinery draws it off, so that the soul comes out renewed and ready to be born again. Its essence and its [[Luminis]] go on with it untouched, from one life to the next. Nothing of the mind goes with it.
+When a living thing dies, its [[soul]] slips free of the body and is drawn in. Where the machinery stands, no one can say. The oldest accounts put it in the gap between worlds, and some speak of keepers who tend it, though no one living claims to have met one. What is agreed is the work it does. Every life gathers [[Luminis]] onto a soul, and as the soul passes through, the machinery draws that Luminis off and keeps it. The soul goes on into its next life light again. Nothing of the mind goes with it.
+
+So the machinery fills, a little with every death. When it is full, the universe has finished its cycle and the turning comes: the world withers, falls, and is made new. The Solaran name for it, the Divine Sun, was meant that way, a light gathering until it is bright enough to kindle the next world.
+
+## Since the Schism
+
+Since the [[Psychic Schism]] the machinery no longer does its work cleanly. Souls still pass through, but they come out with part of their Luminis still clinging to them, and what is not carried on is never stored. Where it goes depends on who tells it. Ferrun engineers say the separation has failed, and the machine draws but no longer holds. Kyojin shamans say the gate between worlds stands half shut, and the Luminis spills into the dark beyond it. In the Empire's taverns they say the old wheel simply bleeds. All of them agree on what can be seen. The charge no longer rises, and children are born already tired (see [[Soul#The weariness|the weariness]]).
 
 Every people has its own rites for the dead, and its own idea of what waits on the far side. All of them, in one way or another, have a name for the wheel.
 
 Known in select circles as the Animus Machina in the [[Firebrand Empire]] and among the [[Arcanii]] and [[Velastri]] of [[Thraysian Magocracy]] it is called Alat Altanasukh and among the ancient people of [[Solaran]] it was called - The Divine Sun.
+
+> [!note]- Behind the screen: open threads
+> **Kept a mystery on purpose:** how the extraction fails since the Schism. The three accounts above are in-world guesses and none is the truth. Only the effect is known: souls keep part of their Luminis, and the rest is lost.

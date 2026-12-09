@@ -8,7 +8,7 @@ cultures_of_origin: []
 related_events: []
 chronicled_in: []
 created: '2025-05-25'
-updated: '2026-12-06'
+updated: '2026-12-09'
 ---
 ## The [[Aeternum]] and the [[Machinery of Death]]
 
@@ -36,9 +36,9 @@ And [[Tharamos]] said: _“They must be tested, tempered like steel upon the anv
 And [[Aelion]] decreed: _“They must be judged by the weight of their deeds.”_  
 And [[Valtor]] whispered: _“They must never stand still, lest they fall to ruin.”_
 
-And so, [[Machinery of Death]] was wrought—a vast and intricate design spanning the planes of existence, through which each [[soul]] would **transmigrate** across lifetimes, gathering knowledge, experience, and **[[Luminis]]**—the divine weight of their choices.
+And so, [[Machinery of Death]] was wrought—a vast and intricate design spanning the planes of existence, through which each [[soul]] would **transmigrate** across lifetimes, gathering **[[Luminis]]**—the divine weight of their choices.
 
-With each passing life, a [[soul]] would carry forth its essence, shaped by rials and tribulations, victories and failures, kindness and cruelty. Those who gathered enough [[Luminis]] would ascend, becoming part of the great cosmic renewal, ensuring that when the universe had reached its final cycle, all would be reborn anew.
+With each passing life, a [[soul]] would carry forth its essence, shaped by trials and tribulations, victories and failures, kindness and cruelty. At each death the machinery would draw its [[Luminis]] off and hold it, and when it held enough, the universe would reach its final cycle and all would be reborn anew. And any soul that gathered enough in one life to outshine the wheel would ascend.
 
 This was the grand design, the perfect system that would sustain eternity itself.
 

@@ -8,8 +8,8 @@ realm: ''
 sources: []
 uses: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-09'
 ---
-An obsidian black crystal, originally created by [[Vecna]] to house the souls of mortal beings. These were used to power the [[Forgeborn]] and give them life. 
+An obsidian-black crystal. Where [[Lux Lapis]] forms of itself when a soul has nowhere to go, Nox Lapis is made. [[Vecna]] worked out how, to house the souls of mortal beings and give the [[Forgeborn]] life.
 
-They manifested as black kristals as the [[Soul]] housed inside them became corrupted by the necromantic energy infused to give them new “incorruptable” souls.
+Binding a soul into a crystal is dark magic. The necromancy that does it stains the stone black and leaves the [[soul]] inside beyond Ishna's reach, made “incorruptible” by being corrupted first.
