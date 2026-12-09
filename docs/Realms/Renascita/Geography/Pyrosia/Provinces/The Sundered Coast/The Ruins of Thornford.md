@@ -19,9 +19,6 @@ updated: '2026-12-09'
 
 # The Ruins of Thornford
 
-> [!note] Proposed
-> Proposed by Claude on 7 Dec 2026 while dressing the world map. Aaron OK'd the idea; the name and details are not settled canon yet.
-
 ## Description
 A river-crossing town inland from [[The Ruins of Vaelhaven|Vaelhaven]], at the foot of the [[Ashen Range]].
 
@@ -30,3 +27,6 @@ One of the ruins of the old world on [[The Sundered Coast]], fallen in the [[Psy
 
 ## Adventure Hooks
 - Beneath the ruins, old mine-cuts lead down into [[Ironfang Deep]].
+
+> [!note]- Behind the screen: open threads
+> **Proposed:** Thornford was added while dressing the world map. Its name and details are not settled.

@@ -9,7 +9,7 @@ inside: ''
 nature: ''
 controlled_by: ''
 created: '2023-11-12'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 
 %% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
@@ -24,7 +24,7 @@ updated: '2026-12-08'
     - **[[Irasandra]]**: A name used in modern times after Iris Andras merged with the tree.
     - **The Luminous Grove**: A poetic name used by scholars.
 
-[[Irasandra]], the colossal tree that graces the island of [[Mokoweri]], stands as a monumental testament to the forgotten era of [[Solaran]] science and their struggle to control aberrant [[soul]] experiments. This majestic tree was crafted with care and purpose by the [[Solaran]] scientist, [[Iris Andras]].
+[[Irasandra]], the colossal tree that graces the island of [[Mokoweri]], stands as a monumental testament to the forgotten era of [[Solaran]] science and their struggle to control aberrant [[soul]] experiments. It grew on the island as a World Tree long before the Solarans came to it, and it was the [[Solaran]] scientist [[Iris Andras]] who remade it.
 
 
 ### Grove Warden
@@ -33,7 +33,7 @@ updated: '2026-12-08'
 
 **A Monument of [[Solaran]] Science:**
 
-[[Irasandra]] was not a product of nature but a marvel of [[Solaran]] artifice, representing the zenith of their scientific and magical prowess. Constructed with both botanical and arcanometric precision, this towering sentinel was formed to fulfill a dual role: to maintain a sanctuary on [[Mokoweri]] and to protect the rest of the world from the dangerous experiments conducted there.
+The tree the Solarans found was old and living. What they made of it was a marvel of [[Solaran]] artifice, the height of their science and magic. Reshaped with both botanical and arcanometric precision, this towering sentinel was formed to fulfill a dual role: to maintain a sanctuary on [[Mokoweri]] and to protect the rest of the world from the dangerous experiments conducted there.
 
 **The Quest for Understanding:**
 

@@ -7,7 +7,7 @@ opposed_by: ''
 related_forces: []
 part_of: "[[Aeternum]]"
 created: '2025-02-01'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 # [[Sylara]], The Verdant [[Soul]]
 
@@ -36,4 +36,5 @@ To [[Sylara]], [[Ishna]] is a wound in the cycle, a rot that prevents [[Soul]]s 
 ## Worship and Legacy
 Among the [[Kyojin]], [[Sylara]] is revered as the Spirit Weaver and the Keeper of the Cycle. Her teachings are passed down through the [[Verdant Sutras]], written in [[Natsugen]], the whispering language of nature itself.
 
-%% Open (Aaron, 8 Dec): the Verdant Sutras are to be workshopped; nothing is settled. Aaron's first, tentative idea: they may not be written at all, but carried in the blood, encoded in every living thing as nature itself. %%
+> [!note]- Behind the screen: open threads
+> **Open:** the [[Verdant Sutras]] are not settled. One idea: they were never written down at all, but are carried in the blood of every living thing.

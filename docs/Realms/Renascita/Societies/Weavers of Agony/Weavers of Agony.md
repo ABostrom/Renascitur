@@ -78,5 +78,3 @@ While many hobgoblin clans denounce the Weavers as heretics, their influence is 
 - **Silkborne Plague**: An afflicted village suffers psychic pain and scarification, symptoms believed to be a curse from [[Arachnie, the Matriarch of Pain]].
     
 - **The Return of Varkhaal**: Now a horror of silk and claw, he marches toward a dwarven city to begin the First Weaving—a grand act of worship that will open a gate to [[The World Beneath]].
-
-%% Settled (Aaron, 9 Dec): the hook's old name Salacia is Thelassia, the Ferrun city beneath the desert. %%

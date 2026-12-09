@@ -9,7 +9,7 @@ residence: ''
 era_of_emergence: ''
 worshipped_by: []
 created: '2023-06-18'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 # God of Death, The Anima Mea
 

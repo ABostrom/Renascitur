@@ -25,7 +25,7 @@ role:
   - The Last Sun Speaker
 magic: []
 created: '2023-11-12'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 # The Last Sun Speaker
 Ketharion is a towering figure, standing over 9 feet tall, with broad shoulders and a muscular build. His skin is a deep, rich brown, and his eyes are a piercing golden hue that seem to glow in the right light. He has a bald head with a long, thick beard that hangs down to his chest, giving him an almost regal appearance.
@@ -40,4 +40,5 @@ Ketharion is a [[Divine Soul]]. His companion [[SOL-4R]] still keeps his laborat
 
 Ketharion signed himself the last of the Solarans, and believed it. Shut away in the [[Solaran Research Complex]] with [[Syuul, The Devourer|Syuul]] sealed beneath him, he never learned that others of his blood had survived the fall.
 
-One of the player characters is Ketharion reborn, as was revealed in play around 2023. His final journal, written in hope to a future he knew his soul would reach, was a letter to himself.
+> [!note]- Behind the screen
+> One of the player characters is Ketharion reborn, revealed in play. His final journal, written in hope to a future he knew his soul would reach, was a letter to himself.

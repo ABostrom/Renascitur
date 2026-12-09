@@ -22,7 +22,7 @@ reveals:
   - "[[Machinery of Death]]"
   - "[[Solara]]"
 created: '2026-12-08'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 # Final Words of Ketharion
 
@@ -51,4 +51,4 @@ The last journal entry of [[Ketharion]], kept on the command console of his labo
 
 ## Behind the Screen
 
-The entry points the players toward [[Solara]] and its hidden location. Its date was never set. Ketharion wrote it thousands of years before the party's time, and knew it. As a [[Divine Soul]] he knew he would go on, and the words are a hope sent forward. He was, in truth, writing to himself: one of the player characters is his reincarnation, revealed in play around 2023.
+The entry points the players toward [[Solara]] and its hidden location. Its date was never set. Ketharion wrote it thousands of years before the party's time, and knew it. As a [[Divine Soul]] he knew he would go on, and the words are a hope sent forward. He was, in truth, writing to himself: one of the player characters is his reincarnation, as was revealed in play.

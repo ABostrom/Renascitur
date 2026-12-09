@@ -18,9 +18,6 @@ updated: '2026-12-09'
 
 # Ironfang Deep
 
-> [!note] Proposed
-> The name is Aaron's, from the old maps. Its place beneath the ruins of Thornford, where the Ashen Range begins, was proposed by Claude on 9 Dec 2026 and is not settled.
-
 ## Description
 Under the broken mill-stones of [[The Ruins of Thornford|Thornford]], where the old river crossing meets the first roots of the [[Ashen Range]], the ground opens into old mine-cuts that go down further than any miner would have dared. The deeper levels are lined with iron that was never smelted. It grew there, in ridges and teeth, around something vast that sleeps below.
 
@@ -30,3 +27,6 @@ That something is [[Ferrousania]], the Sorrowful. The few who come back up speak
 The lair of an ancient iron dragon, and the hiding place of the [[Time piece of travel|Timepiece of Travel]], one of the six pieces of the [[Orrery of the Wanderer]].
 
 ## Adventure Hooks
+
+> [!note]- Behind the screen: open threads
+> **Proposed:** the name comes from the old maps. Its place beneath Thornford, where the Ashen Range begins, is not settled.

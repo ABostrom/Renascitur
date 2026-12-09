@@ -10,7 +10,7 @@ related_forces: []
 part_of: ''
 members: []
 created: '2024-12-29'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 
 
@@ -21,7 +21,7 @@ updated: '2026-12-08'
 ![[Breaking of the Hexweave Seal]]
  ![[Psychic Schism]]
 
-For an age Ishna was only a hunger in the dark, the flaw at the heart of creation, felt in dreams and never seen (see [[Creation Story]] and [[Entropy]]). It was the poisoning of the [[Endless Sun]] that gave the hunger a will. The Sun never became Ishna. Its tainted light was the spark that woke them, and from it Ishna rose as a thing that could choose and command.
+For an age Ishna was only a force, the flaw at the heart of creation, a hunger felt in dreams and never seen (see [[Creation Story]] and [[Entropy]]). It could whisper and it could rot, but it could not choose. Its rot reached the [[Endless Sun]], the machine the Solarans built to keep the souls of the world turning, and when that great light soured and fell, the force was tipped over into a being. The Sun never became Ishna. Its fall was the last weight on the scale, and Ishna rose from it as a thing that could choose and command.
 
 Ishna's first choice was a soul. [[Syuul, The Devourer|Syuul]] had long been doing harm, and his hand was in the Sun's ruin, yet the last of his old self only burned away once Ishna woke (his research logs trace the slide). He was the first [[Divine Soul]] Ishna turned, and the first of the [[Quintumvirate|God Hand]].
 

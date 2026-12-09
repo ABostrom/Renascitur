@@ -6,14 +6,12 @@ aliases: []
 opposed_by: ''
 related_forces: []
 created: '2023-06-18'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
-Luminis is karma. A [[soul]] gathers it life after life in the [[Machinery of Death]] until it is charged, and once enough souls are charged the universe ends its cycle and begins anew.
+Luminis is the charge a [[soul]] gathers as it lives. Every act adds to it, the weight of all that soul has done. A kindness or a betrayal settles on it alike. Luminis only ever adds. No life can take a soul backwards, and none is too small to count. A shepherd who never leaves her valley gathers as surely as a king.
 
-Luminis embodies the cosmic balance of actions and consequences, the intricate interplay of energies that shape the destiny of souls. It encompasses the notion of cause and effect, reflecting the belief that every action, intention, and thought reverberates throughout the universe, leaving an indelible mark on the fabric of existence.
+When the soul dies, the [[Machinery of Death]] draws its Luminis off and keeps it. It is the machinery that charges, life by life and death by death, and when it is full the universe ends its cycle and begins anew. Now and then a soul gathers so much in a single life, before the machinery can take it, that it rises beyond the wheel altogether. That is how a mortal becomes a god, as [[Muradin]] did.
 
-Just as light illuminates the darkness, Luminis reveals the hidden connections between deeds and their repercussions. It symbolizes the radiance of enlightened choices, the gleaming path toward spiritual growth and harmony.
+The name comes from light, and the old teachers said it was apt, because Luminis shows what a life was once the life itself is gone. Those who believe in it live as though someone were keeping the ledger. Most mortals never think of it at all, and gather it anyway.
 
-By embracing the concept of Luminis, beings in Renascitur understand the profound significance of their actions and strive to cultivate positive energy, harmonize their intentions, and uphold the cosmic balance. It reminds them that every choice carries weight and contributes to the grand tapestry of existence.
-
-Thus, Luminis becomes the guiding force, the cosmic currency that shapes the destiny of souls and determines their progress within the eternal cycle of life, death, and rebirth in Renascitur.
+That was the promise, at least. Since the [[Psychic Schism]] the machinery no longer takes it cleanly. Part of it stays on the soul and goes with it into the next life, a weight felt and never remembered (see [[Soul#The weariness|the weariness]]). The rest is lost. The charge no longer rises, and the old teaching has curdled into a question few priests care to answer: if a good life no longer carries anyone forward, why live one?

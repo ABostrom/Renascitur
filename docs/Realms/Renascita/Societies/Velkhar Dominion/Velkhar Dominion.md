@@ -16,7 +16,7 @@ seats_of_power:
 allied_factions: []
 rival_factions: []
 created: '2025-05-18'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 **Type**:: Sovereign Protectorate  
 **Capital**:: [[Calvereth]]  
@@ -54,7 +54,7 @@ The vampires of Velkhar are aristocrats, not monsters hiding in crypts. They hav
 
 ## Why They Exist
 
-The first of them was [[Kasabian|Kas]], made in the hour he betrayed his master at the close of the [[The Second Age|Second Age]]. He woke to a world he did not know: Vecna a god, Ishna in chains, and a peace everyone had agreed to believe in. Kas never believed in it. He spent the [[The Third Age|Third Age]] watching and waiting, and the Dominion founded in that age was the only realm ready when Ishna came back. Since the [[Psychic Schism|Schism]] it is the only realm that is safe. The undead are immune to the corruption and mutation of [[Ishna]], which gives them a rare advantage in a world where the living are vulnerable to aberrant influence. They are not simply predators who have carved out a kingdom: they are a defence against something far worse, and the living under their rule are safer for it, at the price of submission.
+The first of them was [[Kasabian|Kas]], made in the hour he betrayed his master at the close of the [[The Second Age|Second Age]]. He woke to a world he did not know: Vecna a god, Ishna in chains, and a peace everyone had agreed to believe in. Kas never believed in it, and the Dominion founded in the [[The Third Age|Third Age]] was the only realm ready when Ishna came back. Since the [[Psychic Schism|Schism]] few realms are as safe. The undead are immune to the corruption and mutation of [[Ishna]], which gives them a rare advantage in a world where the living are vulnerable to aberrant influence. They are not simply predators who have carved out a kingdom: they are a defence against something far worse, and the living under their rule are safer for it, at the price of submission.
 
 ## Behind the Screen
 

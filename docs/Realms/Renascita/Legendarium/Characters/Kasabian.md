@@ -21,8 +21,8 @@ gender: ''
 role: []
 magic: []
 created: '2023-06-18'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 # Kasabian - First General of [[Vecna]]
 
-Kas was the first vampire, made in the hour he betrayed [[Vecna]] (see [[Betrayal of Vecna]]). The world he woke to was strange to him: his old master a god, [[Ishna]] in chains, and a peace too comfortable to trust. Through the [[The Third Age|Third Age]] he moved slowly and kept his own counsel. The [[Velkhar Dominion]], founded at the start of that age, was ready when Ishna returned.
+Kas was the first vampire, made in the hour he betrayed [[Vecna]] (see [[Betrayal of Vecna]]). He never trusted the peace that followed, and the [[Velkhar Dominion]], founded at the start of the [[The Third Age|Third Age]], was the only realm ready when [[Ishna]] returned.

@@ -8,7 +8,7 @@ cultures_of_origin: []
 related_events: []
 chronicled_in: []
 created: '2025-05-25'
-updated: '2026-12-06'
+updated: '2026-12-09'
 ---
 ## The [[Aeternum]] and the [[Machinery of Death]]
 
@@ -36,9 +36,9 @@ And [[Tharamos]] said: _“They must be tested, tempered like steel upon the anv
 And [[Aelion]] decreed: _“They must be judged by the weight of their deeds.”_  
 And [[Valtor]] whispered: _“They must never stand still, lest they fall to ruin.”_
 
-And so, [[Machinery of Death]] was wrought—a vast and intricate design spanning the planes of existence, through which each [[soul]] would **transmigrate** across lifetimes, gathering knowledge, experience, and **[[Luminis]]**—the divine weight of their choices.
+And so, [[Machinery of Death]] was wrought—a vast and intricate design spanning the planes of existence, through which each [[soul]] would **transmigrate** across lifetimes, gathering **[[Luminis]]**—the divine weight of their choices.
 
-With each passing life, a [[soul]] would carry forth its essence, shaped by rials and tribulations, victories and failures, kindness and cruelty. Those who gathered enough [[Luminis]] would ascend, becoming part of the great cosmic renewal, ensuring that when the universe had reached its final cycle, all would be reborn anew.
+With each passing life, a [[soul]] would carry forth its essence, shaped by trials and tribulations, victories and failures, kindness and cruelty. At each death the machinery would draw its [[Luminis]] off and hold it, and when it held enough, the universe would reach its final cycle and all would be reborn anew. And any soul that gathered enough in one life to outshine the wheel would ascend.
 
 This was the grand design, the perfect system that would sustain eternity itself.
 
@@ -78,7 +78,7 @@ The [[Elder Races]], created as **stewards of existence**, each tell the story i
 
 Thus, the races of the world do not stand united in purpose. Some **seek to preserve**, others **to rebuild**, others **to cleanse**, and others **to move forward**.
 
-Nor do they agree on the ending itself, the great turning when enough souls are charged and the world is made anew. Each race holds one season of the year and one element of the world, and each sees the turning through its own.
+Nor do they agree on the ending itself, the great turning when the machinery is full and the world is made anew. Each race holds one season of the year and one element of the world, and each sees the turning through its own.
 
 - **The [[Solaran|Solarans]]**, given long lives by [[Aelion]], have the most to lose. They watched whole ages pass, and they cannot bear to see the order they built unmade. To them the turning is the last darkness, to be held back at any cost.
 - **The [[Grundthain]]**, made to endure by [[Tharamos]], call it the great reforging. Every blade goes back into the fire one day. They do not ask whether the world will be broken, only whether what comes after will be worthy of the hammer.

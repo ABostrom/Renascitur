@@ -13,10 +13,11 @@ caused_by: []
 caused: []
 chronicled_in: []
 created: '2025-04-20'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 
 
 Kas, once [[Vecna]]’s most loyal general, finds the **Blade of [[Typhon, The Archon of Death|Typhon]]** among the ruins. The cursed weapon whispers to him, eroding his loyalty and preparing him for betrayal.
 
-%% Proposed by Aaron (8 Dec, tentative): the Blade of [[Typhon, The Archon of Death|Typhon]] and the sword [[Vecna]] gave Kas are the same blade. Vecna's people found it in pieces in the ruins of [[Runehart]], perhaps while searching for the secrets of the Anvil of Eternity to build [[The Forge of Souls]], and Vecna reforged it. %%
+> [!note]- Behind the screen: open threads
+> **Proposed:** this is the sword [[Vecna]] gave Kas. Vecna's people found it in pieces in the ruins of [[Runehart]], perhaps while hunting the secrets of the Anvil of Eternity to build [[The Forge of Souls]], and Vecna reforged it.

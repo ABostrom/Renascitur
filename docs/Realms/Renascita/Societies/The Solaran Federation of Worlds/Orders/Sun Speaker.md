@@ -7,7 +7,8 @@ parent_faction: "[[Solarans]]"
 realm: "[[Renascita]]"
 era_founded: ''
 created: '2023-06-18'
-updated: '2026-07-20'
+updated: '2026-12-09'
 ---
 
-%% Proposed by Aaron (8 Dec, unsure): the [[Lex Solara]] may be no book at all, but etched into the souls of the [[Sun Speaker|Sun Speakers]] themselves, their divine purpose. Note: [[Ketharion]], the last Sun Speaker, was a [[Divine Soul]], and one of the player characters is him reborn, so the Lex may still be carried in that character's soul. %%
+> [!note]- Behind the screen: open threads
+> **Proposed:** the [[Lex Solara]] may be no book at all, but written into the souls of the [[Sun Speaker|Sun Speakers]] as their purpose. [[Ketharion]], the last of them, was a [[Divine Soul]], and one of the player characters is Ketharion reborn, so the Lex may still be carried in that character.
