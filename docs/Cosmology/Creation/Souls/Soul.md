@@ -11,13 +11,13 @@ aliases:
 
 # Soul
 
-Every soul in the universe was made at the dawn of creation. The [[Elder Races]] tell that the [[Aeternum]] forged them, finite in number (see [[Creation Story]]). No new ones are made. When a living being dies, its soul passes into the [[Machinery of Death]], is cleansed of the weight of its last life, and is born again. A soul carries its [[Luminis]] from life to life: the weight of its choices.
+Every soul in the universe was made at the dawn of creation. The [[Elder Races]] tell that the [[Aeternum]] forged them, finite in number (see [[Creation Story]]). No new ones are made. When a living being dies, its soul passes into the [[Machinery of Death]], is cleansed of the memories and burdens of its last life, and is born again. A soul carries its [[Luminis]] from life to life: the weight of its choices.
 
 A soul is more than spirit. It has threads that tie it to memory, fate, ancestry and the afterlife, and those threads can be worked through soul magic: see [[Astral Weaving]].
 
 The gods draw on this same force. It was here before them, and they are only attuned to it beyond any mortal. A mortal can rise to it, as [[Muradin]] did.
 
-The number is fixed. The machinery drives each soul from life to life until it has gathered enough [[Luminis]] to become charged. Once enough souls are charged, the universe has finished its cycle, and it begins anew. The old sages did not dread that ending. They spoke of it the way farmers speak of harvest. What they dreaded was a world that could never reach it, kept alive long after its time.
+The machinery drives each soul from life to life until it has gathered enough [[Luminis]] to become charged. Once enough souls are charged, the universe has finished its cycle, and it begins anew. The old sages did not dread that ending. They spoke of it the way farmers speak of harvest. What they dreaded was a world that could never reach it, kept alive long after its time.
 
 ## The failing cycle
 

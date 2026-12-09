@@ -31,15 +31,15 @@ With an army of immortal steel warriors, and those whose souls could not be boun
 
  [[Vecna]] summoned his war council, some of whom could not comprehend what he had done to himself. [[Kasabian]], his most trusted general and friend, at first was horrified, he spoke with [[Vecna]] and was vehemently against the trajectory the war effort was going, [[Vecna]] forged for Kas a Necro sword of immense power, which he presented to Kas. Feeling the blade in his hands, the weight of the task ahead weighed heavily on his mind. The sword hungered for the souls of the fallen, even those twisted into [[aberrations]].
 
-Eventually the army of flesh and steel drove back [[Ishna]]'s assault. Unrelenting, [[Vecna]] pressed on, consumed in his 1000 year war to rid the Universe of [[Ishna]] he could not stop. He pursued [[Ishna]]' forces across the cosmos. Eventually devising a plan to seal her away.
+Eventually the army of flesh and steel drove back [[Ishna]]'s assault. Unrelenting, [[Vecna]] pressed on, consumed in his 1000 year war to rid the Universe of [[Ishna]] he could not stop. He pursued [[Ishna|Ishna's]] forces across the cosmos, and at last devised a plan to seal them away.
 
 [[Vecna]] presented his plan to the war council again. [[Vecna]] revealed that in order to construct the hexweave pylons, each pylon would need the souls of a billion mortals on every world. Not enough to render a world devoid of life, but a serious toll on its inhabitants. [[Vecna]] argued that inorder to save trillions, they must kill billions. This level of sacrifice was a hefty toll. The council argued for weeks and deliberated. [[Vecna]] assured them all there was no other way. 
 
 Kasabian had grown weary, his trust in [[Vecna]] wavering. He stormed off in a rage vowing to [[Vecna]] that he had gone too far. “You are not a god, this is not your decision to make”. “Some prices are too steep, there must be a better way”.
 
-He constructed the Hexweave pylons – large [[[Soul]] Kristals](https://docs.google.com/document/d/17UBeTKd3Fl4TwHLNa-uxBUu0vXz8Ud6m6s0cmIC5HpY/edit#heading=h.sw19c2sw9u3o) born from the sacrifices of all mortals within that realm.
+He constructed the Hexweave pylons – large [[Soul]] kristals born from the sacrifices of all mortals within that realm.
 
-The plan was set, all 6 hexweave pylons would need to be activated at once. Haephestus would guard the forge of souls, during the final assault as a fail safe. 
+The plan was set, all 6 hexweave pylons would need to be activated at once. [[Hephaestus]] would guard the forge of souls, during the final assault as a fail safe. 
 
 [[Ishna]] was sealed in the space between planes – where their power was diminished and the Hexweave pylons could contain their essence and prevent them from impacting the mortal worlds again.
 
@@ -47,7 +47,7 @@ The plan was set, all 6 hexweave pylons would need to be activated at once. Haep
 
 At the head of the assault was a death slaad general. It did not die at the forge. It was bound into the pages of [[Vecna|Vecna's]] book, the [[Book of Vile Darkness]], the same pages that held the place of every pylon. When at last it was loosed, the secret of the pylons went with it, and the way to [[Ishna|Ishna's]] prison lay open (see [[Breaking of the Hexweave Seal]]). 
 
-Many of his worshippers came and went. Seeking to release [[Ishna]] and bring about their return. All failed. [[Vecna]]’s undead servants bound to the mortal realm through necromantic magic have sought to protect humanity from his agents ([[Souls of the Devourer|The Souls of the Devourer]]). To them, the unending oblivion [[Ishna]] offers is all they seek.
+Many of Ishna's worshippers came and went, each seeking to release [[Ishna]] and bring about their return. All failed. [[Vecna]]’s undead servants bound to the mortal realm through necromantic magic have sought to protect humanity from Ishna's agents ([[Souls of the Devourer|The Souls of the Devourer]]). To them, the unending oblivion [[Ishna]] offers is all they seek.
 
 “What is darkness, but the absence of light” – [[Vecna]]
 
