@@ -73,10 +73,10 @@ While many hobgoblin clans denounce the Weavers as heretics, their influence is 
 
 ## Adventure Hooks
 
-- **[[Ferrun]] Engineers Abducted**: The cult is stealing workers for a massive living altar under [[Salacia]], their ritual chamber linked directly to [[The World Beneath]].
+- **[[Ferrun]] Engineers Abducted**: The cult is stealing workers for a massive living altar under [[Thalassia]], their ritual chamber linked directly to [[The World Beneath]].
     
 - **Silkborne Plague**: An afflicted village suffers psychic pain and scarification, symptoms believed to be a curse from [[Arachnie, the Matriarch of Pain]].
     
 - **The Return of Varkhaal**: Now a horror of silk and claw, he marches toward a dwarven city to begin the First Weaving—a grand act of worship that will open a gate to [[The World Beneath]].
 
-%% Open (Aaron, 9 Dec): what Salacia is, and where, is undecided. Tracked in GitHub issue 172. %%
+%% Settled (Aaron, 9 Dec): the hook's old name Salacia is Thalassia. Open: Thalassia has no note yet, and what kind of place it is, and where, is still to be confirmed (GitHub issue 172). %%
