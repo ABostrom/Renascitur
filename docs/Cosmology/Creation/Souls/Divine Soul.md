@@ -16,7 +16,7 @@ A Divine Soul exists outside the [[Machinery of Death]]. When one dies it is not
 
 A Divine Soul gathers no [[Luminis]] of its own. Yet in each life it lives, the souls around it charge faster, and great ages tend to gather around them.
 
-They are an anomaly in the cycle, as [[Ishna]] is, though on a far smaller scale. A Divine Soul is not a god, nor a god in the making. They are rare, a few to an age, and in the natural way of things seldom two walk the world at once. After each life a Divine Soul returns to the world only in its own time.
+They are an anomaly in the cycle, as [[Ishna]] is, though on a far smaller scale. A Divine Soul is not a god, nor a god in the making. By the natural order they are few, a handful in all the ages, and two in the world at once is a rare thing. After each life a Divine Soul returns only in its own time. That order no longer holds. [[Ishna]] has been taking them, one by one, for longer than any record runs.
 
 [[Ketharion]], the last Sun Speaker of Solara, was one.
 
@@ -24,7 +24,7 @@ Divine Souls are not bound to one people. One waits in a [[Saurian]] egg in the 
 
 ## Corrupted Divine Souls
 
-Every one of the [[Quintumvirate|God Hand]], [[Ishna|Ishna's]] five generals, is a corrupted Divine Soul. Ishna has gathered them over the ages, turning or recruiting one after another. The first fell to Ishna soon after the [[Endless Sun]] was poisoned, when Ishna woke to a will of their own. So many held at once is a deep wound in the cycle, for Divine Souls are meant to be rare. Worse, corruption has made them deathless. A soul that cannot die never comes back to walk among the newborn, and the generations that should have ripened in its light ripen slowly, or not at all. Over the ages this wore the [[Machinery of Death]] down, until the [[Psychic Schism]] broke it outright (see [[Lux Lapis]]).
+Every one of the [[Quintumvirate|God Hand]], [[Ishna|Ishna's]] five generals, is a corrupted Divine Soul. Ishna has gathered them over the ages, turning or recruiting one after another. The first was [[Syuul, The Devourer|Syuul]], taken in Ishna's first rampage after the fall of the [[Endless Sun]]. Five held at once, where the cycle would allow one or two, is a deep wound, and it is why the old rarity now seems a lie. Worse, corruption has made them deathless. A soul that cannot die never comes back to walk among the newborn, and the generations that should have ripened in its light ripen slowly, or not at all. Over the ages this wore the [[Machinery of Death]] down, until the [[Psychic Schism]] broke it outright (see [[Lux Lapis]]).
 
 ## How peoples know them
 

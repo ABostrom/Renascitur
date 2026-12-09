@@ -15,7 +15,7 @@ updated: '2026-12-09'
 
 Vecna is a mysterious and enigmatic deity, worshipped by those who seek to understand the secrets of life and death. He is said to hold the power of the [[soul]], able to manipulate and control the very essence of life itself.
 
-Vecna was born as a human, centuries ago as a member of the untouchable caste of a city on a distant world, long since lost. He was initially trained by his mother in the art of magic.
+Vecna was born as a human, centuries ago as a member of the untouchable caste of a city on a distant world, long since lost. He was initially trained by his mother, Hesra, in the art of magic.
 He was naturally gifted in the ways of the arcane and in the ways of technology and alchemy.
 
 Through his own unique understanding of the cosmos, Vecna created his own form of technology, which combined science, magic and alchemy to create wondrous devices of power. He called this Arcanometry - the study of combining Magic into geometric shapes and patterns to create powerful magical equations which could be bound into the very fabric of reality.
