@@ -21,7 +21,7 @@ The **Codex of Iron** is a legendary artifact and sacred text created during [[t
 
 #### **Creation and Purpose**
 
-The **Codex of Iron** was forged by [[Muradin]] and his most devoted followers during the height of [[Runehart]]’s glory. It was inscribed on indestructible sheets of [[Aetherium]] each rune-etched page imbued with divine energy, ensuring the teachings within could withstand the ravages of time. The codex served as a guiding light for those who embraced the path of Metal, offering knowledge to create weapons, tools, and structures capable of resisting the aberrant forces of [[Ishna]].
+The **Codex of Iron** was forged by [[Muradin]] and his most devoted followers during the height of [[Runehart]]’s glory, to house the teachings [[Tharamos]] had passed down to the [[Grundthain]]. It was inscribed on indestructible sheets of [[Aetherium]] each rune-etched page imbued with divine energy, ensuring the teachings within could withstand the ravages of time. The codex served as a guiding light for those who embraced the path of Metal, offering knowledge to create weapons, tools, and structures capable of resisting the aberrant forces of [[Ishna]].
 
 [[Muradin]] saw the codex not only as a repository of knowledge but as a blueprint for a better future. It taught his followers how to balance the raw power of innovation with the wisdom of restraint, ensuring their creations would serve the greater good rather than fall into destructive excess.
 
