@@ -7,7 +7,7 @@ race: ''
 culture: ''
 affiliation: []
 house: ''
-location: ''
+location: "[[Ironfang Deep]]"
 continent: ''
 era: ''
 era_of_birth: ''
@@ -20,7 +20,7 @@ gender: ''
 role: []
 magic: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-09'
 ---
 # Ferrousania - The Sorrowful
 Ancient Iron Dragon

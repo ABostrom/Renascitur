@@ -628,6 +628,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Ironfang Deep",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Provinces/The Sundered Coast/Ironfang Deep.md",
+"place": true
+},
+{
 "name": "Jal'korran Ridge",
 "components": [
 "range"
@@ -2215,6 +2223,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Celestial Flame",
+"components": [
+"cosmic-force"
+],
+"path": "Cosmology/Cosmic Functions/Celestial Flame.md",
+"place": false
+},
+{
 "name": "Chaor",
 "components": [
 "cosmic-force"
@@ -2764,6 +2780,15 @@ window.VAULT_NOTES = [
 "race"
 ],
 "path": "Races/Solarans/Variants/Ferrun.md",
+"place": false
+},
+{
+"name": "Final Words of Ketharion",
+"components": [
+"chronicle",
+"handout"
+],
+"path": "Realms/Renascita/Legendarium/Chronicles/Final Words of Ketharion.md",
 "place": false
 },
 {

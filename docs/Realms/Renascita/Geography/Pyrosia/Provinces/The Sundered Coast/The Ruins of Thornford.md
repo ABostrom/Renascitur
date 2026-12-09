@@ -10,7 +10,7 @@ inside: ''
 nature: ruin
 controlled_by: ''
 created: '2026-12-07'
-updated: '2026-12-07'
+updated: '2026-12-09'
 ---
 
 %% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
@@ -29,3 +29,4 @@ A river-crossing town inland from [[The Ruins of Vaelhaven|Vaelhaven]], at the f
 One of the ruins of the old world on [[The Sundered Coast]], fallen in the [[Psychic Schism]] and never reclaimed.
 
 ## Adventure Hooks
+- Beneath the ruins, old mine-cuts lead down into [[Ironfang Deep]].
