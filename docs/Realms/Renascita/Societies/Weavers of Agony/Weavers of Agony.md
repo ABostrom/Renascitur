@@ -23,7 +23,7 @@ seats_of_power:
 allied_factions: []
 rival_factions: []
 created: '2025-04-13'
-updated: '2026-07-22'
+updated: '2026-12-09'
 ---
 # [[Weavers of Agony]]
 
@@ -78,3 +78,5 @@ While many hobgoblin clans denounce the Weavers as heretics, their influence is 
 - **Silkborne Plague**: An afflicted village suffers psychic pain and scarification, symptoms believed to be a curse from [[Arachnie, the Matriarch of Pain]].
     
 - **The Return of Varkhaal**: Now a horror of silk and claw, he marches toward a dwarven city to begin the First Weaving—a grand act of worship that will open a gate to [[The World Beneath]].
+
+%% Open (Aaron, 9 Dec): what Salacia is, and where, is undecided. Tracked in GitHub issue 172. %%
