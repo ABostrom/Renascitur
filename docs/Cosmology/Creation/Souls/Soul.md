@@ -4,7 +4,7 @@ status: draft
 tags: []
 topic: ''
 created: '2023-06-18'
-updated: '2026-12-08'
+updated: '2026-12-09'
 aliases:
   - soul
 ---
@@ -25,7 +25,6 @@ The number is fixed. The machinery drives each soul from life to life until it h
 
 - The [[Solaran|Solarans]] saw the machinery begin to fail and built the [[Endless Sun]] to keep souls flowing. It failed.
 - Ishna's gathering of [[Divine Soul|Divine Souls]] into the [[Quintumvirate|God Hand]] wore the machinery down over the ages. After the [[Psychic Schism]] it broke outright. Souls that could not be reborn crystallised: the pure ones fell from the sky as [[Lux Lapis]], and the corrupt formed something monstrous.
-%% Proposed by Aaron (8 Dec, tentative): since the Schism, a soul that cannot return to the machinery and does not crystallise into Lux Lapis or Nox Lapis may slip into a nearby newborn instead. This is how children still have souls. %%
 - The [[Ferrun]] bind the souls of their dead in the [[Vault of Souls]] rather than let them fade.
 - Every [[Forgeborn]] is a soul housed in a crystal, with a machine for a body. Technically undead, they cannot be corrupted by Ishna or aberrant forces.
 
@@ -33,7 +32,10 @@ The number is fixed. The machinery drives each soul from life to life until it h
 
 A soul that slips into a newborn without passing through the machinery comes uncleansed. Nothing of its last life is remembered, but something of it is carried: a tiredness that has no name. Each life fills the cup a little faster than the last, and the old grow heavy long before their years. It is in the bones of this age. People feel it in a grandmother who sighs at a sunrise, in a young soldier who already seems spent, and in the way so few expect anything to get better.
 
-%% Deliberately left open (Aaron, 8 Dec), not gaps: what [[Solara]] holds when it is opened (a mending, a forced turning, or something else); the full cost of skipping the cleansing; whether [[Luxar]] and [[Noxar]] must bind to make a stable soul; what became of [[Tau, Sin Manifest|Tau's]] soul. %%
+> [!note]- Behind the screen: open threads
+> **Proposed:** since the Schism, a soul that cannot return to the machinery and does not crystallise into [[Lux Lapis]] or [[Nox Lapis]] slips into a nearby newborn instead. That is how children are still born with souls, and why they come uncleansed.
+>
+> **Kept as mysteries on purpose:** what [[Solara]] holds when it is opened (a mending, a forced turning, or something else); the full cost of skipping the cleansing; whether [[Luxar]] and [[Noxar]] must bind together to make a stable soul; what became of [[Tau, Sin Manifest|Tau's]] soul.
 
 ## Divine Souls
 

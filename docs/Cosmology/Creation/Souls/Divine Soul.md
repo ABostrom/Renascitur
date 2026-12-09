@@ -4,7 +4,7 @@ status: draft
 tags: []
 topic: ''
 created: '2024-12-29'
-updated: '2026-12-08'
+updated: '2026-12-09'
 aliases:
   - Divine Souls
   - Ba Ntr
@@ -24,7 +24,7 @@ Divine Souls are not bound to one people. One waits in a [[Saurian]] egg in the 
 
 ## Corrupted Divine Souls
 
-Every one of the [[Quintumvirate|God Hand]], [[Ishna|Ishna's]] five generals, is a corrupted Divine Soul. Ishna has gathered them over the ages, turning or recruiting one after another. The first fell to Ishna soon after the [[Endless Sun]] was poisoned, when Ishna woke to a will of their own. %% Proposed by Aaron (8 Dec, unsure): [[Hyperion, The Fallen|Hyperion]] may be the exception, an empty imitation with no Divine Soul inside Unimus's body. %% So many held at once is a deep wound in the cycle, for Divine Souls are meant to be rare. Worse, corruption has made them deathless. A soul that cannot die never comes back to walk among the newborn, and the generations that should have ripened in its light ripen slowly, or not at all. %% Proposed by Aaron (8 Dec, tentative): it may be both. A corrupted Divine Soul is absent from the cycle, and the souls it slays are corrupted into [[Aberrations]] and never return. %% Over the ages this wore the [[Machinery of Death]] down, until the [[Psychic Schism]] broke it outright (see [[Lux Lapis]]).
+Every one of the [[Quintumvirate|God Hand]], [[Ishna|Ishna's]] five generals, is a corrupted Divine Soul. Ishna has gathered them over the ages, turning or recruiting one after another. The first fell to Ishna soon after the [[Endless Sun]] was poisoned, when Ishna woke to a will of their own. So many held at once is a deep wound in the cycle, for Divine Souls are meant to be rare. Worse, corruption has made them deathless. A soul that cannot die never comes back to walk among the newborn, and the generations that should have ripened in its light ripen slowly, or not at all. Over the ages this wore the [[Machinery of Death]] down, until the [[Psychic Schism]] broke it outright (see [[Lux Lapis]]).
 
 ## How peoples know them
 
@@ -38,4 +38,16 @@ Ba Ntr is the Solaran word for a Divine Soul, and the [[Solaran|Solarans]] rever
 
 The [[Saurian|Saurians]] await a Divine Soul as the golden child of [[The Prophecy of the Golden Dawn]].
 
-%% "Divine Soul" is the wiki term; each culture has its own name and reading (only Solaran and Saurian known). Open (Aaron, 8 Dec): whether Divine Souls are a fifth cosmic force; Old idea (Feb 2024): a Divine Soul fused from [[Luxar]] and [[Noxar]]. Proposed by Aaron (8 Dec): every soul may need both Luxar and Noxar bound together to hold stable, a balanced pair (fits the Solaran yin-and-yang view of them). Aaron's tentative idea: Divine Souls may be a byproduct of Solaran longevity. Proposed: Solarans lived long enough to watch a soul return remembering, and read it as a sacred bloodline; the bloodline is their belief, not fact. Open idea (old Google Doc): the [[Rahalan Nomads]] commune with their ancestors in rites using Eversoul Root, Dreamweaver's milk and Blood of a Divine Soul. %%
+> [!note]- Behind the screen: open threads
+> Only the Solaran and Saurian names for a Divine Soul are known. Other peoples will have their own.
+>
+> **Proposed:**
+> - [[Hyperion, The Fallen|Hyperion]] may be the exception among the God Hand: an empty imitation wearing Unimus's body, with no Divine Soul inside.
+> - The God Hand slow the cycle twice over. Each corrupted Divine Soul is missing from it, and the souls it slays are twisted into [[Aberrations]] and never return.
+> - Every soul may need [[Luxar]] and [[Noxar]] bound together to hold stable, a balanced pair, as the Solarans saw them.
+> - The Solarans lived long enough to watch a soul come back remembering, and took it for a sacred bloodline. The bloodline is their belief, not the truth.
+>
+> **Open:**
+> - Are Divine Souls a fifth cosmic force?
+> - An older idea: a Divine Soul is fused from Luxar and Noxar.
+> - The [[Rahalan Nomads]] may commune with their ancestors in a rite using Eversoul Root, Dreamweaver's milk and the blood of a Divine Soul.

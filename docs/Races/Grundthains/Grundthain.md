@@ -9,7 +9,7 @@ aat-race-tier: "[[Elder Races]]"
 spoken-language: "[[Karathic]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 
 # Grundthain
@@ -26,8 +26,6 @@ The Grundthain are towering beings of elemental power and harmony, intrinsically
 
 ---
 
-Theirs is earth and the dead of winter. Stone outlasts the cold, and the forge burns hottest when all else is frozen. To the Grundthain, the end of a world is only the long night before the reforging.
-
 ## Appearance
 
 - Massive and imposing, often reflecting their elemental affinity.  
@@ -37,9 +35,10 @@ Theirs is earth and the dead of winter. Stone outlasts the cold, and the forge b
 
 ## Culture
 
-The Grundthain are made for the long winter. They are stubborn, stoic and slow to trust, and they build their halls to be held rather than admired. But a Grundthain's word, once given, is iron. They are loyal to the end, honest to a fault and tireless at the anvil, and there is no ally a person would rather have at their back when the cold comes.
+Earth is their element and deep winter their season. Stone outlasts the cold, and a Grundthain forge burns hottest when the world outside is frozen. They are stubborn and slow to trust, and they build their halls to be held rather than admired. A Grundthain's word, once given, is iron, and there is no one a traveller would rather have at their back when the cold comes. To them the end of a world is only the long night before the reforging.
 
-%% Proposed (Claude, 8 Dec), not yet settled: forges lit hottest at midwinter; the dead go back to the anvil. %%
+> [!note]- Behind the screen: open threads
+> **Proposed:** the forges are lit hottest at midwinter, and the dead go back to the anvil.
 
 - Elemental clans hold ancient traditions and elemental worship.  
 - Guardians of natural cycles, resisting corruption by [[Ishna]].

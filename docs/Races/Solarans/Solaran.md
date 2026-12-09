@@ -9,7 +9,7 @@ aat-race-tier: elder
 spoken-language: "[[Elyssan]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 
 # Solaran
@@ -26,8 +26,6 @@ The Solarans are an ancient and advanced civilization deeply connected to celest
 
 ---
 
-Theirs is fire and the height of summer: the long, blazing day that never wants to end. It is why they built suns, and why they dread the turning more than any other people.
-
 ## Appearance
 
 - Radiant skin tones ranging from warm gold to ethereal iridescence.  
@@ -38,9 +36,10 @@ Theirs is fire and the height of summer: the long, blazing day that never wants 
 
 ## Culture
 
-The Solarans burn like the summer they belong to. Their hunger for answers never cools: every question solved opens three more, and they chase each one down without rest, as if the light might go out before they reach the end. It made them the greatest minds the world has known. It also made them a people who could never leave a thing alone, and who could not bear to watch the long day close.
+Fire is their element and high summer their season, the long day that never wants to end. Their hunger for answers never cools, and they chase each question as if the light might go out before they reach the end of it. It made them the greatest minds the world has known. It also made them a people who could never leave a thing alone, and it is why they built suns, and why they dread the turning more than anyone.
 
-%% Proposed (Claude, 8 Dec), not yet settled: midsummer as their holiest day; lives kept in chambers of memory; the Ba Ntr raised as lamps for their people. %%
+> [!note]- Behind the screen: open threads
+> **Proposed:** midsummer is their holiest day; lives are kept in chambers of memory; the [[Divine Soul|Ba Ntr]] are raised as lamps for their people.
 
 - Valuing knowledge, wisdom, and cosmic harmony.  
 - Society structured around scholars known as Sun Speakers, custodians of arcane and scientific knowledge.  

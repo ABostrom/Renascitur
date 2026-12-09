@@ -7,7 +7,7 @@ era_of_invention: ''
 invented_by: "[[Solaran]]"
 discipline: soul engineering / cosmology
 created: '2024-12-29'
-updated: '2026-12-06'
+updated: '2026-12-09'
 ---
 The Endless Sun was a machine designed to ensure balance in the universe. They believed that the finite number of souls in existence was essential to the stability of existence, and that the natural cycle of birth, life, and death was a fundamental component of that balance.
 
@@ -18,4 +18,5 @@ In response, the [[Solaran|Solarans]] sought to create the Endless Sun, a new so
 ## Umbra
 The Endless Sun still hangs in the sky, broken and corrupted. Today it is [[Umbra]], the black sun paired with [[Sol]], also called the Broken Sun. Most people have no idea it was ever made.
 
-%% Settled (Aaron, 8 Dec): how the Endless Sun worked stays a deliberate mystery. It was a great machine that channelled cosmic power to keep the cycle turning; don't spell out its workings. %%
+> [!note]- Behind the screen
+> How the Endless Sun worked stays a mystery on purpose. It was a great machine that channelled cosmic power to keep the cycle turning. Don't spell out more than that.

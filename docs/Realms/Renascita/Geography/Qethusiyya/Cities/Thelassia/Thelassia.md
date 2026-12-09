@@ -2,7 +2,8 @@
 components: [settlement, landmark]
 status: draft
 tags: []
-aliases: []
+aliases:
+  - Salacia
 continent: "[[Qethusiyya]]"
 province: "[[Al-Ramal]]"
 size: ''

@@ -9,7 +9,7 @@ residence: ''
 era_of_emergence: ''
 worshipped_by: []
 created: '2023-06-18'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 [[Ishna]] could twist and contort the souls of mortals into unnatural [[aberrations]].
 
@@ -17,7 +17,7 @@ These creations took on a twisted, cruel imitation of life. Devoid of emotion, a
 
 Some [[Aberrations]] were cold, calculating and entered into uneasy pacts with their maker, others were nothing more than mindless servants, just extensions of their maker's will.
 
-[[Vecna]] reached out into the stars and saw glimpses of the destruction [[Ishna]] was reeking across the cosmos. Realising it was only a matter of time before Ishna's sights were set on his own world, he forged a pact with his friend Kasabian, and sought to protect their world. Realising the power that [[Ishna]] could wield, and the manner in which he was corrupting mortal life. [[Vecna]] aided and built enormous war machines using arcanometry to battle the [[Aberrations]]. He built great machines that would house mortals, giving them the strength of 10 men, and the fire power of a highly trained wizard. This was not enough. They could stem the tide of the onslaught and gain respite. But year on year, more souls would be destroyed and more lives lost. The most prominent of which was his son, [[Hephaestus]].
+[[Vecna]] reached out into the stars and saw glimpses of the destruction [[Ishna]] was reeking across the cosmos. Realising it was only a matter of time before Ishna's sights were set on his own world, he forged a pact with his friend Kasabian, and sought to protect their world. He saw the power [[Ishna]] could wield, and the way they twisted mortal life. [[Vecna]] aided and built enormous war machines using arcanometry to battle the [[Aberrations]]. He built great machines that would house mortals, giving them the strength of 10 men, and the fire power of a highly trained wizard. This was not enough. They could stem the tide of the onslaught and gain respite. But year on year, more souls would be destroyed and more lives lost. The most prominent of which was his son, [[Hephaestus]].
 
 The losses weighed heavy on his mind, and [[Vecna]] began to experiment with Necromancy and [[Soul]] magic. [[Vecna]] sought for a way to prevent his son from becoming that which all his people had sworn to destroy. [[Vecna]], experimenting with himself and his son, discovered the secret to immortality. He bound his [[soul]] to a phylactery and became a Lich.
 
@@ -56,4 +56,5 @@ When the world was reformed after the release of [[Ishna]] from their imprisonme
 > [!note] Behind the screen
 > The party saw this sequence played out in the [[The Fourth Age|Fourth Age]], after [[Dorian|Dorian Blakesly's]] failed teleportation spell, meant to take them from the Andiamo to the Silver Hand vaults, threw them into the future.
 
-%% Proposed by Aaron (8 Dec, tentative): the Blade of [[Typhon, The Archon of Death|Typhon]] and the sword [[Vecna]] gave Kas are the same blade. Vecna's people found it in pieces in the ruins of [[Runehart]], perhaps while searching for the secrets of the Anvil of Eternity to build [[The Forge of Souls]], and Vecna reforged it. %%
+> [!note]- Behind the screen: open threads
+> **Proposed:** the Blade of [[Typhon, The Archon of Death|Typhon]] and the sword [[Vecna]] gave Kas are one blade. Vecna's people found it in pieces in the ruins of [[Runehart]], perhaps while hunting the secrets of the Anvil of Eternity to build [[The Forge of Souls]], and Vecna reforged it.

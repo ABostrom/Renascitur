@@ -10,15 +10,15 @@ related_forces:
 part_of: ''
 members: []
 created: '2026-12-08'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 # Celestial Flame
 
 ## Nature
 
-The first light, kindled by [[Aelion]] in the Void before there was anything for it to fall upon. The Celestial Flame is not a fire that burns in one place. It is what light is made of, and the law that lets light be at all.
+The first light, kindled by [[Aelion]] in the Void before there was anything for it to fall upon. The Celestial Flame burns in no one place. It is what light is made of, and the law that lets light be at all.
 
-It is two things at once, and both wholly. It is a substance a smith could gather and a meaning no hand can hold. It is the spark struck and the warmth that spreads from it, the thought of dawn and the hope a person feels when they see one.
+The Solarans wrote of it as twofold. A smith could gather it like ore, and yet it is also the hope that rises in a person at first light, which no hand will ever hold.
 
 [[Sol]] is made of it, and so is every star, but none of them is the Flame itself, and none is its only source. A candle in a cottage window draws on the same Flame as the sun, in its small way.
 

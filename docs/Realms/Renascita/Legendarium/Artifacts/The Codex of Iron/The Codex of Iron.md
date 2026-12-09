@@ -11,7 +11,7 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2025-04-18'
-updated: '2026-12-08'
+updated: '2026-12-09'
 ---
 ### **The Codex of Iron**
 
@@ -26,8 +26,6 @@ The **Codex of Iron** was forged by [[Muradin]] and his most devoted followers d
 [[Muradin]] saw the codex not only as a repository of knowledge but as a blueprint for a better future. It taught his followers how to balance the raw power of innovation with the wisdom of restraint, ensuring their creations would serve the greater good rather than fall into destructive excess.
 
 ---
-
-%% Settled (Aaron, 8 Dec): the Codex is a real, physical book, not a legend or a metaphor. It is engraved into the strongest metal there is, which this note already names as Aetherium. %%
 
 #### **Division and Legacy**
 
