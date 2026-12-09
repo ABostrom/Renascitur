@@ -12,7 +12,7 @@ aliases:
 
 # Divine Soul
 
-A Divine Soul exists outside the [[Machinery of Death]]. When one dies it is not taken into the cycle of rebirth. It is born again straight into a new life as that being's own soul.
+A Divine Soul exists outside the [[Machinery of Death]]. When one dies it is not taken into the cycle of rebirth. It is born again straight into a new life as that being's own soul. No other soul holds a memory, but a Divine Soul remembers. It can reach back into every life it has lived.
 
 A Divine Soul gives no [[Luminis]] to the machinery. Yet in each life it lives, the souls around it gather Luminis faster, and great ages tend to gather around them.
 
@@ -48,7 +48,6 @@ The [[Saurian|Saurians]] await a Divine Soul as the golden child of [[The Prophe
 > - The Solarans lived long enough to watch a soul come back remembering, and took it for a sacred bloodline. The bloodline is their belief, not the truth.
 >
 > **Open:**
-> - Memory is never stored in a soul. Can a Divine Soul recall anything of its past lives, and if so, how?
 > - Are Divine Souls a fifth cosmic force?
 > - An older idea: a Divine Soul is fused from Luxar and Noxar.
 > - The [[Rahalan Nomads]] may commune with their ancestors in a rite using Eversoul Root, Dreamweaver's milk and the blood of a Divine Soul.
