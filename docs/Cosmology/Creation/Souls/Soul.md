@@ -11,7 +11,7 @@ aliases:
 
 # Soul
 
-Every soul in the universe was made at the dawn of creation. The [[Elder Races]] tell that the [[Aeternum]] forged them, finite in number (see [[Creation Story]]). No new ones are made. When a living being dies, its soul passes into the [[Machinery of Death]], is cleansed of the memories and burdens of its last life, and is born again. A soul carries its [[Luminis]] from life to life: the weight of its choices.
+Every soul in the universe was made at the dawn of creation. The [[Elder Races]] tell that the [[Aeternum]] forged them, finite in number (see [[Creation Story]]). No new ones are made. When a living being dies, its soul passes into the [[Machinery of Death]], is washed clean of its memories, and is born again. What it keeps is its [[Luminis]], the weight of every life it has lived, carried forward into the next.
 
 A soul is more than spirit. It has threads that tie it to memory, fate, ancestry and the afterlife, and those threads can be worked through soul magic: see [[Astral Weaving]].
 

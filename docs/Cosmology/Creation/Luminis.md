@@ -8,7 +8,7 @@ related_forces: []
 created: '2023-06-18'
 updated: '2026-12-09'
 ---
-Luminis is the weight a soul's deeds leave on it, what some tongues call karma. A [[soul]] gathers it life after life in the [[Machinery of Death]] until it is charged, and once enough souls are charged the universe ends its cycle and begins anew.
+Luminis is the weight a soul's deeds leave on it, the burden of every life it has lived. A [[soul]] gathers it life after life in the [[Machinery of Death]] until it is charged, and once enough souls are charged the universe ends its cycle and begins anew.
 
 Every act leaves its mark. A kindness or a betrayal settles on the soul and stays there when the rest is washed away. The name comes from light, and the old teachers said it was apt, because Luminis shows what a life was once the life itself is gone.
 
