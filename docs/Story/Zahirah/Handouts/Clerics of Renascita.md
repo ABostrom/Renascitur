@@ -79,9 +79,9 @@ Your soul does the work, so you don't strictly need anyone listening.
 ## A Cleric of the Lightbringer
 *Joel's cleric, as it stands.*
 
-He served [[Unimus]] in a temple that no longer stands. Everyone in it was slaughtered. He walked away from the bodies and kept walking, and on the first night out a crowd of strangers huddled at a warding stone with the dark pressing in. He held them together until morning. It is what the Lightbringer did in the first years of the [[Night War]], gathering the lost around a light and keeping them alive through the night, and he knows it.
+For years he was a cleric the way Thraysia means it: a licensed tilsimar who drew healing glyphs for pay and believed in nothing. Then his temple was slaughtered, everyone in it, and he walked away from the bodies and kept walking. On the first night out a crowd of strangers huddled at a warding stone with the dark pressing in, and he held them together until morning. Somewhere in that night he stopped drawing glyphs and started praying, and the light came anyway. It is what [[Unimus|the Lightbringer]] did in the first years of the [[Night War]], gathering the lost around a light and keeping them alive through the night. He knows it now.
 
-In Thraysia he passes as one more faithless cleric with a qalam. Every spell he draws is written in aberrant ink, and it hurts. He feels the corruption go through him with each stroke. He draws them anyway, because a cleric who won't use the ink is a cleric the Order starts watching.
+He still passes as one more faithless cleric with a qalam. Since that night the aberrant ink hurts. He feels the corruption go through him with each stroke, and he draws the glyphs anyway, because a cleric who won't use the ink is a cleric the Order starts watching.
 
 ## Behind the Screen
 - **Settled (13 Dec):** a cleric casts from their own soul, shaped by faith; a god may answer, but it can't be proven. See [[Divine Magic]].
@@ -89,7 +89,7 @@ In Thraysia he passes as one more faithless cleric with a qalam. Every spell he 
   - Unimus is the Empire's god, and the Empire bans soul magic. Every answered prayer makes him a heretic in his own god's empire.
   - Unimus's corpse walks as [[Hyperion, The Fallen|Hyperion]], one of the [[Quintumvirate|God Hand]]. Unimus himself did not fall; only his body was taken. A cleric of Unimus will one day face his god's face on Ishna's side.
   - [[Lightbringer]] was forged from the stones that fell after the Schism, the [[Lux Lapis]]: the souls of the good dead (secret).
-- **Settled (13 Dec): Joel's backstory.** His temple of Unimus was slaughtered. He left, and saved people at a warding stone in the night, the way the Lightbringer gathered people in the night in the early Night War. All undead-facing cleric features and spells target aberrations instead (Turn Aberration and so on).
+- **Settled (13 Dec): Joel's backstory.** He was a faithless cleric for a while. His temple was slaughtered. He left, and saved people at a warding stone in the night, the way the Lightbringer gathered people in the night in the early Night War. That night was his turn to faith in Unimus. All undead-facing cleric features and spells target aberrations instead (Turn Aberration and so on).
 - **Open:** where his temple stood, who slaughtered it and why; which warding stone (a [[The Pardah|pardah]]-stone on the road north?); who the people he saved are, and where they are now.
 - **Proposed (13 Dec, waiting on Aaron): Joel's cleric is one of the [[Chosen of the Twilight]].** Unimus, the god he serves, has picked him as its champion on [[Renascita]], and its essence is slowly seeping into his soul. That is why his prayers work when most priests' never do. He doesn't know it, and nor does his temple. It can surface slowly: a voice that isn't his own in the middle of a prayer, a spell that comes out stronger than it should, other champions (Luxar and Noxar alike) who recognise him before he recognises them.
 - **Following from that:** a cleric's magic is soul magic, so it falls under the Empire's ban.
