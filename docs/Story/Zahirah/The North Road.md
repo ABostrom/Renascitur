@@ -36,6 +36,27 @@ Four days up the west bank of the [[Muzahir]]: [[Golrud]], [[Sangabad]], [[Kuhpa
 **Day 4, Kuhpayeh to the ferry and Sang-e Akhar**
 > *The road drops out of the hills, and the land beyond is sand: first in drifts against the rocks, then in long gold dunes running north farther than you can see. At their edge the [[Talinur]] shines like a cut. The ferry is a flat barge on a rope cable, and the ferryman watches the sun more than he watches you. Halfway across the ward behind you ends, and the one ahead hasn't started. For a few long minutes you're on the water with nothing around you at all.*
 
+
+## Night 3: the Noise
+**Navid** (proposed): about seventeen, a Zinnarat clerk's nephew on his first crossing, sure the old rules are for old men. *"Three nights of whispering. If the things out there were coming, they'd have come."* Caught: *"It was one song. One!"*
+
+> *Past midnight the goat pens are a heap of sleeping bodies. Then a voice rises, young and tuneless: Navid, on his back by the stone, singing a drinking song under his breath, and then not under it. Someone hisses at him. He laughs. A goat bolts and the pen gate bangs, and the herders sit up white-faced. On the stone, the pale glyphs flicker like a guttering lamp, and the pebble line in the dark seems to creep inward. Out past it, something stops moving. Then something else does. Then a sound like knuckles cracking, a lot of knuckles, coming down the slope.*
+
+**Encounter** (stat blocks: [[Session 1 - The Coral Gate#7. Day two: the dusk run (30 min, a fight)|the dusk run]]): 4 Nakhuns over the rocks; a Gurzan breaks through a pen wall at the start of round 3. Hard for six level 1 characters; drop a Nakhun for four or five players.
+
+**The weakened ward**
+- The safe circle is 15 ft from the stone. The pens are outside it.
+- Each round of loud combat, or blood spilt inside, shrinks it by 5 ft. At 0 it is gone until dawn.
+- A tilsimar can use an action to draw on the stone (DC 12 Arcana) and push it out 5 ft. Every stroke hurts Joel.
+- Nakhuns go for the loudest and the smallest: Navid, the goats, a herder's child.
+
+**Joel's light**
+- Turn Aberration, or healing in the open, leaves his hands as light with no glyph before it. A DC 13 Insight or Arcana check by a witness notices there was no line.
+- Cover: drawing on the stone at the same time makes it look like the ward flaring. Away from the stone, it's his choice: save Navid in the open, or let him get hurt and stay hidden.
+- If the light shows, the ward snaps back to a full 30 ft and every aberration inside takes 1d6 radiant damage. The herders call it a miracle of the stone; someone in the caravan knows it wasn't.
+
+**After.** Navid is shaken and loyal, or dead, which makes the road's rules real. Either way, Bahram makes him bottle the blood.
+
 ## Behind the Screen
 - **The weakened stone.** The ward covers half its usual circle until a tilsimar re-inks it: an hour, ink, and a DC 12 Arcana check, before dark. Joel's ink hurts the whole time he works, and everyone is watching. If he lets his god's light do the work instead, the ward comes back brighter than it should, and the herders will talk about that (his secret: see [[Clerics of Renascita]]). If nobody fixes it, something tests the ward all night, with everyone packed shoulder to shoulder in the goat pens.
 - **Proposed:** the roadside details (the empty farmstead, the whitewashed stone, the lost goat). The ash-black Shazir slopes follow the session's "volcanic peaks".
