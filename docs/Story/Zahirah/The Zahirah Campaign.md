@@ -30,7 +30,7 @@ Tone: grimdark and no-win. The world is broken; the party's wins are small, pers
 ### Act 1: Zahirah to the last stone
 The commission, the city's politics, and the road north. Beyond the last pardah-stone waits **the outcast**: a Rahalan who failed their trial, can't go home, and scrapes a living as a go-between at Azdaham's end of the desert trade. The only Rahalan who will talk to outsiders, because they have nothing left to lose.
 
-Sessions: [[Session 1 - The Coral Gate]]. Scene: [[Two Tilsimar at the Gate]] (Joel and Joe join, session 2).
+Sessions: [[Session 1 - The Coral Gate]]. Scene: [[Two Tilsimar at the Gate]] (Joel and Joe join, session 2). Read-aloud for the road: [[The North Road]].
 
 ### Act 2: the deep desert
 
