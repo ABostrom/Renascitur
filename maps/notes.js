@@ -2455,14 +2455,6 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Divan-e Tilsim",
-"components": [
-"organisation"
-],
-"path": "Realms/Renascita/Societies/Thraysian Magocracy/Orders/Divan-e Tilsim.md",
-"place": false
-},
-{
 "name": "Divine Magic",
 "components": [
 "tradition"
@@ -4829,6 +4821,14 @@ window.VAULT_NOTES = [
 "celestial"
 ],
 "path": "Realms/Renascita/Sky/Constellations/The Serpent's Coil.md",
+"place": false
+},
+{
+"name": "The Silsila",
+"components": [
+"organisation"
+],
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Orders/The Silsila.md",
 "place": false
 },
 {

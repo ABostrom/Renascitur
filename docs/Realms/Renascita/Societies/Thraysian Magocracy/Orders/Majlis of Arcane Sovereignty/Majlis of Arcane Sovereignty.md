@@ -32,7 +32,7 @@ The Magocracy's magical institutions:
 |---|---|
 | Majlis of Arcane Sovereignty | Supreme magical authority; establishes the Codes and oversees magical governance |
 | [[The Inscripted Order]] | Enforces the [[Magisterial Glyph Codes]] |
-| [[Divan-e Tilsim]] | The bureau every licensed tilsimar serves in: rolls, stipends, postings and ink |
+| [[The Silsila]] | The bureau every licensed tilsimar serves in: rolls, stipends, postings and ink |
 | [[The Glyphwardens]] | Local magical infrastructure, the [[The Four Acts|Four Acts]], local inspection |
 | [[Athenaeum of Arcane Arts and Sciences|The Athenaeum]] | Research, scholarship and preservation of knowledge |
 
