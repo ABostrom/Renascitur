@@ -31,7 +31,7 @@ It holds no power of its own. The Majlis commands it and the [[The Inscripted Or
 Wizards, healers, ward-carvers, and the faithless clerics who heal and ward with qalam and ink: everyone who casts tilsim with a licence. ### In Zahirah
 [[Zahirah]] is a vassal state. The Sultan and the Khadis govern its streets and its trade, but every healer, ward-keeper and stamped permit in the city is Silsila, and answers to [[Eltabarr]].
 
-The Silsila's own papers call this a loan. Zahirah has no tilsimar of its own standing, so the Majlis seconds its servants there under charter, and the Khadiyats pay for them in tithes. Ask a Zahiran and you hear another word. The Silsila holds the city's water, its walls, its sick and its records, and the [[The Inscripted Order|Inscripted Order]] walks behind it. A city whose every ward can be lifted from Eltabarr is not borrowing anything. It is occupied, and it pays rent on the garrison. Which telling a Zahiran gives depends on who is listening, and the Khadis are split between the two (see [[Tamirah Qadat]], [[Razan Sharal]]).
+The Silsila's own papers call this a loan. Even a tilsimar born in Zahirah is enrolled, posted and paid from Eltabarr, seconded to the city under charter, and the Khadiyats pay for them in tithes. Ask a Zahiran and you hear another word. The Silsila holds the city's water, its walls, its sick and its records, and the [[The Inscripted Order|Inscripted Order]] walks behind it. A city whose every ward can be lifted from Eltabarr is not borrowing anything. It is occupied, and it pays rent on the garrison. Which telling a Zahiran gives depends on who is listening, and the Khadis are split between the two (see [[Tamirah Qadat]], [[Razan Sharal]]).
 
 ## History
 
