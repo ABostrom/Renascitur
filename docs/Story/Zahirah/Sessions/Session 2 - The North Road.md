@@ -263,3 +263,6 @@ End the session on the outcast's offer, or their first question:
 
 **For three players,** halve its hit points. **For five or more,** keep it as written, and the second one is a real threat.
 
+
+## Notes After Play
+- Played 13 Dec: after the night-three fight, the rogue tried to extract aberrant blood from the bodies, and the two tilsimar (the caps) talked him out of it.
