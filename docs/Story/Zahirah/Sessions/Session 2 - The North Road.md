@@ -163,6 +163,11 @@ Roll or choose one beat by day and one by night:
 
 **Afterwards.** Bahram shows them how to drain and bottle the blood from the bodies before dawn. Azdaham's agents pay well for aberration blood: *"For the tanneries,"* he says, and believes it. (It goes to Nehrun to become ink. See [[Glyph Magic]].) Whether they bottle it is a good early moral flag for you to watch.
 
+**The Nakhun (read-aloud)**
+> *It comes over the rocks on all fours, low and fast, about the size of a child, and it doesn't move like anything with bones. Every limb bends one joint too many. Its skin is the grey of old candle-wax, stretched so tight over the ribs you can count them, and it has no face to speak of, only a long split of a mouth crowded with teeth, more teeth than there should be room for. Its fingers end in long yellow nails, and it clicks them on the stone as it comes. At the edge of the light it stops, and then it stands up on its hind legs like a man, and that is somehow the worst part. Then it opens its mouth.*
+
+Table cues (proposed): they click their nails on the stone to talk to each other, they go silent just before they rush, and when one dies the others stop to smell it.
+
 > **Nakhun**
 > *Small aberration, unaligned*
 >
