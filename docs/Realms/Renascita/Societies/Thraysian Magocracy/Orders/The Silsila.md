@@ -28,7 +28,10 @@ It keeps the rolls of its own as carefully: every name, every master, every [[Ri
 It holds no power of its own. The Majlis commands it and the [[The Inscripted Order|Inscripted Order]] polices it, and the rolls are the Order's first book when someone goes missing from them.
 
 ## Membership
-Wizards, healers, ward-carvers, and the faithless clerics who heal and ward with qalam and ink: everyone who casts tilsim with a licence. In [[Zahirah]] the Sultan and the Khadis govern, but the Silsila still runs the city's magic: the Majlis lends its servants out under charter, and every healer, ward-keeper and stamped permit there answers to [[Eltabarr]] in the end.
+Wizards, healers, ward-carvers, and the faithless clerics who heal and ward with qalam and ink: everyone who casts tilsim with a licence. ### In Zahirah
+[[Zahirah]] is a vassal state. The Sultan and the Khadis govern its streets and its trade, but every healer, ward-keeper and stamped permit in the city is Silsila, and answers to [[Eltabarr]].
+
+The Silsila's own papers call this a loan. Zahirah has no tilsimar of its own standing, so the Majlis seconds its servants there under charter, and the Khadiyats pay for them in tithes. Ask a Zahiran and you hear another word. The Silsila holds the city's water, its walls, its sick and its records, and the [[The Inscripted Order|Inscripted Order]] walks behind it. A city whose every ward can be lifted from Eltabarr is not borrowing anything. It is occupied, and it pays rent on the garrison. Which telling a Zahiran gives depends on who is listening, and the Khadis are split between the two (see [[Tamirah Qadat]], [[Razan Sharal]]).
 
 ## History
 
@@ -36,5 +39,7 @@ Wizards, healers, ward-carvers, and the faithless clerics who heal and ward with
 > **Settled (Aaron, 13 Dec):** an administrative body every tilsimar belongs to; tilsimar are public servants. The Silsila is the whole civil service of the Magocracy: healing, government and administration.
 > **Settled (13 Dec):** the name, the Silsila (the chain of masters).
 > **Proposed:** the stipend and seal, postings, and the Glyphwardens as its local officers.
+>
+> **Proposed (13 Dec):** in Zahirah, "loan" is the Silsila's word and "occupation" the Zahirans'. Both are tellings, not the truth (unreliable narrators).
 >
 > The rolls are a perfect record for the Order: anyone who learned [[Glyph Magic#Sirrat|sirrat]] off the rolls is, by definition, someone to find.
