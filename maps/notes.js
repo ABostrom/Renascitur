@@ -4232,6 +4232,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Session 2 - The North Road",
+"components": [
+"session"
+],
+"path": "Story/Zahirah/Sessions/Session 2 - The North Road.md",
+"place": false
+},
+{
 "name": "Sextus - Sixth Emperor",
 "components": [
 "character"
@@ -4768,6 +4776,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "The North Road",
+"components": [
+"scene"
+],
+"path": "Story/Zahirah/The North Road.md",
+"place": false
+},
+{
 "name": "The Pardah",
 "components": [
 "technology"
@@ -5069,6 +5085,14 @@ window.VAULT_NOTES = [
 "tradition"
 ],
 "path": "Realms/Renascita/Societies/People of Mokoweri/Tyrannosaurs of Mokoweri/Trials of the Tyrannosaurs.md",
+"place": false
+},
+{
+"name": "Two Tilsimar at the Gate",
+"components": [
+"scene"
+],
+"path": "Story/Zahirah/Two Tilsimar at the Gate.md",
 "place": false
 },
 {

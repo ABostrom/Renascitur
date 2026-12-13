@@ -14,7 +14,7 @@ updated: '2026-12-13'
 ---
 # The North Road
 
-Read-aloud for each day of the caravan's road north, from [[Zahirah]] to [[Sang-e Akhar]]. Used in session 2 (13 Dec). See [[Session 1 - The Coral Gate#Part Two: Under the Pardah|Under the Pardah]] for the road's rules and the beats.
+Read-aloud for each day of the caravan's road north, from [[Zahirah]] to [[Sang-e Akhar]]. Used in session 2 (13 Dec). See [[Session 2 - The North Road]] for the road's rules and the beats.
 
 ## Setup
 Four days up the west bank of the [[Muzahir]]: [[Golrud]], [[Sangabad]], [[Kuhpayeh]], then the ferry at [[Gozar-e Talinur]] and the last stone at [[Sang-e Akhar]]. On the third night the stone at Kuhpayeh is failing.
@@ -42,7 +42,7 @@ Four days up the west bank of the [[Muzahir]]: [[Golrud]], [[Sangabad]], [[Kuhpa
 
 > *Past midnight the goat pens are a heap of sleeping bodies. Then a voice rises, young and tuneless: Navid, on his back by the stone, singing a drinking song under his breath, and then not under it. Someone hisses at him. He laughs. A goat bolts and the pen gate bangs, and the herders sit up white-faced. On the stone, the pale glyphs flicker like a guttering lamp, and the pebble line in the dark seems to creep inward. Out past it, something stops moving. Then something else does. Then a sound like knuckles cracking, a lot of knuckles, coming down the slope.*
 
-**Encounter** (stat blocks: [[Session 1 - The Coral Gate#7. Day two: the dusk run (30 min, a fight)|the dusk run]]): 4 Nakhuns over the rocks; a Gurzan breaks through a pen wall at the start of round 3. Hard for six level 1 characters; drop a Nakhun for four or five players.
+**Encounter** (stat blocks: [[Session 2 - The North Road#4. Day two: the dusk run (30 min, a fight)|the dusk run]]): 4 Nakhuns over the rocks; a Gurzan breaks through a pen wall at the start of round 3. Hard for six level 1 characters; drop a Nakhun for four or five players.
 
 **The weakened ward**
 - The safe circle is 15 ft from the stone. The pens are outside it.

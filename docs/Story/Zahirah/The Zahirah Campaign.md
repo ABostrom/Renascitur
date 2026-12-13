@@ -28,9 +28,9 @@ Tone: grimdark and no-win. The world is broken; the party's wins are small, pers
 ## Arc
 
 ### Act 1: Zahirah to the last stone
-The commission, the city's politics, and the road north. Beyond the last pardah-stone waits **the outcast**: a Rahalan who failed their trial, can't go home, and scrapes a living as a go-between at Azdaham's end of the desert trade. The only Rahalan who will talk to outsiders, because they have nothing left to lose.
+The commission, the city's politics, and the road north. At the north gate two tilsimar join the caravan, posted by [[The Silsila]]: one of them, Joel's cleric of [[Unimus]], hides a god behind his qalam. On the road the pardah is failing, and only the licensed can mend it. Beyond the last pardah-stone waits **the outcast**: a Rahalan who failed their trial, can't go home, and scrapes a living as a go-between at Azdaham's end of the desert trade. The only Rahalan who will talk to outsiders, because they have nothing left to lose.
 
-Sessions: [[Session 1 - The Coral Gate]]. Scene: [[Two Tilsimar at the Gate]] (Joel and Joe join, session 2). Read-aloud for the road: [[The North Road]].
+Sessions: [[Session 1 - The Coral Gate]] (the city), [[Session 2 - The North Road]] (the gate and the road). Scenes: [[Two Tilsimar at the Gate]], [[The North Road]].
 
 ### Act 2: the deep desert
 
@@ -49,26 +49,27 @@ The outcast brings the clue to the matriarchs and wins back their place, and the
 - [[Clerics of Renascita]]: what a cleric can be and kneel to, given at character creation.
 
 ## Story Beats
-A five-session shape (eight at most). The party starts at **level 1** and finishes at **level 3**, levelling at story milestones rather than every session: **level 2** on reaching the [[Eimlaq]] (end of session 2) and **level 3** once the deal is struck (end of session 4), so Black Noon is played at level 3. If the campaign stretches past five sessions, keep the same two milestones; there's room up to eight. Each session ends on a turn. Umbra's cycle runs underneath: the party leaves Zahirah as [[Umbra]] begins to wax, and the deep desert is reached as it nears full.
+A six-session shape (eight at most). The city took all of session 1, so the road became session 2 and everything after moved back one. The party starts at **level 1** and finishes at **level 3**, levelling at story milestones rather than every session: **level 2** on reaching the [[Eimlaq]] (end of session 3) and **level 3** once the deal is struck (end of session 5), so Black Noon is played at level 3. If the campaign stretches past six sessions, keep the same two milestones; there's room up to eight. Each session ends on a turn. Umbra's cycle runs underneath: the party leaves Zahirah as [[Umbra]] begins to wax, and the deep desert is reached as it nears full.
 
 | # | Session | Beats | Ends on |
 |---|---|---|---|
-| 1 | [[Session 1 - The Coral Gate]] | Razan's commission; the Inscripted Order at work; Khadir and Tamirah take notice; the north gate; the road north under the pardah, stone to stone | The last pardah-stone, and someone waiting beyond it: the outcast |
-| 2 | Beyond the last stone | The outcast's bargain (guide them in, and they'll find you the Rahalan, if you help them do what no Rahalan has done). Open desert with no wards. First sight of a Gaia ship on the horizon. The outcast's story | The shoulders of the [[Eimlaq]] jutting out of the dunes |
-| 3 | The Arcanomata | Someone is already digging: an [[Eclipsed Civilisations Initiative]] dig, or Azdaham's salvagers, or both. The inscription in their minds. Every death at the dig feeds it. The fallen face and its bearing | The party has the bearing, and something under the sand is awake enough to notice. **Doom:** the Eimlaq tests them like a sphinx; fail and one of them is consumed. The answers lie with the dead it consumed before |
-| 4 | The Matriarchs | The outcast leads them to the Rahalan. The outcast stands before the matriarchs with the bearing towards Solara. The trade agreement, and what the Rahalan ask in return. Khadir's agents, or the Athenaeum, close in | Black Noon: Umbra crosses Sol, and the desert goes dark at midday |
-| 5 | The Second Door | Surviving Black Noon in the open. The road home. What the party tells Razan, what they hand Tamirah, what they keep from Eltabarr | The deal is done. Small win: the outcast is home. The cost: the door is open |
+| 1 | [[Session 1 - The Coral Gate]] | Razan's commission; the Inscripted Order at work; Khadir and Tamirah take notice; the market | The night before the caravan leaves |
+| 2 | [[Session 2 - The North Road]] | The north gate, where Joel and Joe join as the caravan's tilsimar; the road north under the pardah, stone to stone; the dusk run; the failing stone at Kuhpayeh and Navid's noise; the ferry | The last pardah-stone, and someone waiting beyond it: the outcast |
+| 3 | Beyond the last stone | The outcast's bargain (guide them in, and they'll find you the Rahalan, if you help them do what no Rahalan has done). Open desert with no wards. First sight of a Gaia ship on the horizon. The outcast's story | The shoulders of the [[Eimlaq]] jutting out of the dunes |
+| 4 | The Arcanomata | Someone is already digging: an [[Eclipsed Civilisations Initiative]] dig, or Azdaham's salvagers, or both. The inscription in their minds. Every death at the dig feeds it. The fallen face and its bearing | The party has the bearing, and something under the sand is awake enough to notice. **Doom:** the Eimlaq tests them like a sphinx; fail and one of them is consumed. The answers lie with the dead it consumed before |
+| 5 | The Matriarchs | The outcast leads them to the Rahalan. The outcast stands before the matriarchs with the bearing towards Solara. The trade agreement, and what the Rahalan ask in return. Khadir's agents, or the Athenaeum, close in | Black Noon: Umbra crosses Sol, and the desert goes dark at midday |
+| 6 | The Second Door | Surviving Black Noon in the open. The road home. What the party tells Razan, what they hand Tamirah, what they keep from Eltabarr | The deal is done. Small win: the outcast is home. The cost: the door is open |
 
 ### The Doom: make it obvious
 Failing the [[Eimlaq]]'s test costs a character, permanently. That only feels fair if every player sees it coming, so the campaign says it plainly, at least five times, before anyone answers a riddle.
 
 | When | How the players learn it |
 |---|---|
-| Session 2, the outcast's story | The outcast says it straight: "My mother's brother went to the stone giant. It asked him something. He answered wrong, and it kept him." |
-| Session 2, first sight | Around the jutting shoulders, the sand is scattered with the dead: old bones, salvagers' kit, a Rahalan scarf. No scavengers touch them. |
-| Session 3, at the dig | The diggers have a rule, chalked on a board: *Don't answer it.* One of their crew is missing. |
-| Session 3, a demonstration | Before the party's turn, an NPC answers the Eimlaq (a salvager after a reward, or a dig foreman under orders) and fails. The players watch them consumed: no save, no body, nothing left. |
-| Session 3, the Eimlaq's own terms | Before the test it states its rules aloud, the same words every time: *"Answer, and I will give. Fail, and I will keep the one who answered. Walk away, and I will wait."* |
+| Session 3, the outcast's story | The outcast says it straight: "My mother's brother went to the stone giant. It asked him something. He answered wrong, and it kept him." |
+| Session 3, first sight | Around the jutting shoulders, the sand is scattered with the dead: old bones, salvagers' kit, a Rahalan scarf. No scavengers touch them. |
+| Session 4, at the dig | The diggers have a rule, chalked on a board: *Don't answer it.* One of their crew is missing. |
+| Session 4, a demonstration | Before the party's turn, an NPC answers the Eimlaq (a salvager after a reward, or a dig foreman under orders) and fails. The players watch them consumed: no save, no body, nothing left. |
+| Session 4, the Eimlaq's own terms | Before the test it states its rules aloud, the same words every time: *"Answer, and I will give. Fail, and I will keep the one who answered. Walk away, and I will wait."* |
 | Out of character | Before the test, the DM says it at the table too: "If you fail this, the character who answered dies and is gone for good. You can walk away." Then ask who answers. |
 
 **Rules of the test.** One character answers each riddle and stakes themself on it. The party may confer, but the Eimlaq takes only the one who speaks. They can always walk away, and the Eimlaq will wait for them, or for whoever comes next.

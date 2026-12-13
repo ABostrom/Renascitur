@@ -16,7 +16,7 @@ updated: '2026-12-13'
 ---
 # Two Tilsimar at the Gate
 
-Joel's cleric of [[Unimus]] (see [[Clerics of Renascita]]) and Joe's tilsimar join the party at the north gate in session 2, as the caravan is about to head out. Use with [[Session 1 - The Coral Gate#4. The north gate (10 to 15 min)|the north gate]].
+Joel's cleric of [[Unimus]] (see [[Clerics of Renascita]]) and Joe's tilsimar join the party at the north gate in session 2, as the caravan is about to head out. Used in [[Session 2 - The North Road#1. The north gate (15 to 20 min)|the north gate]].
 
 ## Setup
 Razan's charter for the road north needs licensed tilsimar to re-ink the pardah-stone wards along the way. [[The Silsila]] has posted two to the caravan, with sealed orders. They are strangers to each other and neither asked for the job. The orders were stamped this morning, which is fast for the Silsila: somebody pushed them through.
