@@ -187,6 +187,11 @@ Table cues (proposed): they click their nails on the stone to talk to each other
 >
 > *Too many joints, too many teeth. They run on all fours and stand up to bite.*
 
+**The Gurzan (read-aloud)**
+> *The back wall of the goat pen bursts inward in a spray of stones and screaming animals. Something steps through the gap, the height of a tall man and twice as broad, walking upright the way a man walks when he's carrying something too heavy. One arm is a man's arm, the hand still opening and closing. The other has grown into a club of fused, knotted bone as long as a leg, dragging a furrow in the dirt behind it. There are scraps of cloth still on it, and a caravaner's belt sunk into the flesh of its waist where it grew around it. Its head turns slowly to the light. Somewhere in that face there was once a man. It lifts the club.*
+
+Table cue (proposed): it never hurries until it sees a target, then it charges straight at them, through goats, pens, anything in the way.
+
 > **Gurzan**
 > *Medium aberration, unaligned*
 >
