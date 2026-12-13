@@ -19,7 +19,7 @@ updated: '2026-12-13'
 Glyphwardens are experienced, licensed [[Glyph Magic|tilsimar]] who oversee magical infrastructure and local magical responsibilities: the roadway sigils, village wards and other tilsim that keep ordinary life safe.
 
 ## Structure
-Upkeep of the glyphs is the responsibility of **every** tilsimar in [[The Silsila]], not only the Glyphwardens. Glyphwardens don't do it all themselves: they organise it, assign the work, check it and answer for the result.
+Upkeep of the glyphs is the responsibility of **every** tilsimar in the [[Divan-e Tilsim|Divan]], not only the Glyphwardens. Glyphwardens don't do it all themselves: they organise it, assign the work, check it and answer for the result.
 
 Glyphwardens work locally. They are the everyday link between a community and the magical authorities:
 - they oversee the [[The Four Acts|Four Acts]]: assigning or recommending the work, verifying it, recording it in the apprentice's magical record, and reporting repeated failures;
