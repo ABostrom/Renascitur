@@ -29,7 +29,7 @@ updated: '2026-12-13'
 >
 > **That makes you dangerous.** Magic is rare and feared. In the [[Firebrand Empire]] magic of the soul is banned, so a priest whose prayers are answered is a heretic in their own temple. In [[Thraysian Magocracy|Thraysia]] you must cast through the qalam like any tilsimar (see [[Magic in Thraysia]]). Your holy symbol is carved into it.
 >
-> **Pick what you kneel to.** A god, a force, a flame or a creed. Each one below lists the domains that suit it, where its clerics come from, and the trouble it brings with it. Anything here can be bent to fit your character: talk to the DM.
+> **Kneel to a god of light.** In this campaign your cleric serves one of the [[#The Gods of Light|Gods of Light]]. Each lists the domains that suit it, where its clerics come from, and the trouble it brings with it. The shadow gods and the godless faiths are here so you know what else people pray to. Anything can be bent to fit your character: talk to the DM.
 
 ## The Gods of Light
 The [[Pantheon Of Luxar]]. Most were mortals once, and rose.
@@ -76,6 +76,7 @@ Your soul does the work, so you don't strictly need anyone listening.
 
 ## Behind the Screen
 - **Settled (13 Dec):** a cleric casts from their own soul, shaped by faith; a god may answer, but it can't be proven. See [[Divine Magic]].
+- **Proposed (13 Dec, waiting on Aaron): Joel's cleric is one of the [[Chosen of the Twilight]].** The Luxar god he serves has picked him as its champion on [[Renascita]], and its essence is slowly seeping into his soul. That is why his prayers work when most priests' never do. He doesn't know it, and nor does his temple. It can surface slowly: a voice that isn't his own in the middle of a prayer, a spell that comes out stronger than it should, other champions (Luxar and Noxar alike) who recognise him before he recognises them.
 - **Following from that:** a cleric's magic is soul magic, so it falls under the Empire's ban. In Thraysia a cleric who casts without the qalam really is casting as the [[Nafsar|nafsar]] do, and is closer to it than any other class: the Redactors would be right to be interested.
 - **Not for player characters without talking first:** [[Ishna]] and the [[Souls of the Devourer]] (the hidden fourth source, Corruption), and the hobgoblin cult of the [[Weavers of Agony]]. A cleric who drifts that way is a story, not a build.
 - **Kept from this guide on purpose:** that [[Irasandra]] was a Solaran scientist fused with a tree; that [[Lux Lapis]] is the souls of the good dead; the [[Chosen of the Twilight]] (each god may pick a champion on Renascita, a high-level secret that fits a cleric very well); the [[Sun Speaker|Sun Speakers]] and [[Divine Soul|Divine Souls]]. The [[Rahalan Nomads|Rahalan]] are left off because the campaign's outcast is meant to be the party's only way in.
