@@ -11,7 +11,7 @@ setting:
 leads_to: ''
 follows: ''
 created: '2026-12-06'
-updated: '2026-12-06'
+updated: '2026-12-13'
 ---
 # The Zahirah Campaign
 
@@ -46,6 +46,7 @@ The outcast brings the clue to the matriarchs and wins back their place, and the
 ## Player Handouts
 - [[Magic in Thraysia]]: casting rules for this campaign, given at character creation.
 - [[The Khadi's Summons]]: Razan's letter, which opens session 1.
+- [[Clerics of Renascita]]: what a cleric can be and kneel to, given at character creation.
 
 ## Story Beats
 A five-session shape (eight at most). The party starts at **level 1** and finishes at **level 3**, levelling at story milestones rather than every session: **level 2** on reaching the [[Eimlaq]] (end of session 2) and **level 3** once the deal is struck (end of session 4), so Black Noon is played at level 3. If the campaign stretches past five sessions, keep the same two milestones; there's room up to eight. Each session ends on a turn. Umbra's cycle runs underneath: the party leaves Zahirah as [[Umbra]] begins to wax, and the deep desert is reached as it nears full.

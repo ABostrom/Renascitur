@@ -11,12 +11,18 @@ society: ''
 realm: "[[Renascita]]"
 era: ''
 created: '2025-05-17'
-updated: '2026-12-09'
+updated: '2026-12-13'
 ---
 
 ## Description
+A priest's miracle is cast from the priest's own [[soul]]. Faith is what gives it shape: the prayer, the vow, the years of kneeling all teach the soul which way to bend, until it bends when asked. The gods draw on the same force, only far more of it, and a god may hear and add its weight to a prayer. Nobody can prove whether one did. A wound closes under a cleric's hand and the temple says the god answered. A heretic says the cleric did it alone. Both have seen the same thing.
 
-> [!note]- Behind the screen: open threads
-> **Proposed:** Divine Magic is [[soul]] magic shaped by belief, devotion and oaths, so a cleric's power need not come from a god.
+So a faith does not need its god to be listening, and some have no god at all. The [[Tidebound]] keep the Creed and the [[Magnesium Devouts]] serve a flame, and their rites work as well as any temple's.
+
+It is soul-casting all the same, and that is how the law sees it. In the [[Firebrand Empire]], where magic of the Soul is banned, a priest whose prayers are answered is a heretic. In [[Thraysian Magocracy|Thraysia]], a cleric who casts without the qalam is casting as the [[Nafsar|bareheaded]] do.
 
 ## Significance
+See [[Clerics of Renascita]] for what a cleric can be in the world today.
+
+> [!warning] Behind the screen
+> Settled: a cleric's power comes from their own soul, shaped by faith. A god may answer, but it can never be proven, so a cleric without a god is possible.
