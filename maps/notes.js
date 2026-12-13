@@ -4824,6 +4824,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "The Silsila",
+"components": [
+"organisation"
+],
+"path": "Realms/Renascita/Societies/Thraysian Magocracy/Orders/The Silsila.md",
+"place": false
+},
+{
 "name": "The Solarans Reach the Stars",
 "components": [
 "event"
