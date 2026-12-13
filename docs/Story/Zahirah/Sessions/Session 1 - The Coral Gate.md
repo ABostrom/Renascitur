@@ -15,7 +15,7 @@ npcs:
   - "[[Khadir Zahir]]"
   - "[[Tamirah Qadat]]"
 created: '2026-12-06'
-updated: '2026-12-06'
+updated: '2026-12-13'
 ---
 # Session 1: The Coral Gate
 
@@ -185,7 +185,7 @@ The city has noticed them before they've packed a bag. Let the players choose wh
 - **Bribery.** Yazdan can't be bribed: he's Khadir's man. Parvin can't be bribed either, but she can be *interested*: a bit of real gossip about the Khadiyats buys her inattention. Bribing her with coin is a crime, and she'll write it down.
 - **Bahram.** If he's with them, he greets Parvin by name (the right name, for once). She softens and the search is quicker, with advantage on any check to hide something.
 
-**If someone casts without a qalam.** Parvin stands up. The gate goes silent. She asks, very politely, to see the caster's qalam. If they can't produce one, she doesn't arrest them. She writes their name and face in a separate book, a small black one, and lets them through. That is far worse, and Bahram, if he's there, won't look at them for the rest of the morning. (Behind the Screen: that name goes to [[The Redactors]]. It pays off later in the campaign.)
+**If someone casts without a qalam.** Parvin stands up. The gate goes silent. She asks, very politely, to see the caster's qalam. If they can't produce one, she doesn't arrest them. She writes their name and face in a separate book, a small black one, and lets them through. That is far worse, and Bahram, if he's there, won't look at them for the rest of the morning. (Behind the Screen: that name goes to the Order's redactors, the ones who take memories. It pays off later in the campaign.)
 
 **If they had tea with Khadir.** Yazdan waves them through without a search and says only: *"The Khadi says safe road. He also says remember the gate is his on the way back, too."*
 

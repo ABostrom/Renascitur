@@ -11,7 +11,7 @@ era_of_invention: ''
 invented_by: "[[Majlis of Arcane Sovereignty]]"
 discipline: glyph law
 created: '2025-05-17'
-updated: '2026-12-06'
+updated: '2026-12-13'
 ---
 # Magisterial Glyph Codes
 
@@ -31,15 +31,14 @@ Making the law and enforcing it are kept apart:
 | [[Majlis of Arcane Sovereignty]] | Establishes and interprets the Codes |
 | [[The Inscripted Order]] | Administers and enforces them |
 | [[The Glyphwardens]] | Carry out local inspections and report violations |
-| [[The Redactors]] | Work outside the ordinary process, dealing with forbidden knowledge and threats to the magical establishment |
 
-The Majlis makes the law. The Inscripted Order enforces it. The Redactors protect the secrets.
+The Majlis makes the law. The Inscripted Order enforces it, and in secret it protects what the law never names.
 
 ## Forbidden Glyphs
-The Codes forbid certain glyph constructions because of what they do. They say nothing about the [[Glyph Magic#Sirrat|sirrat]] or the [[Nafsar|nafsar]]. Those are not regulated, because officially they do not exist; they are the Redactors' business. The Codes regulate recognised magic. The Redactors protect the secrets behind it.
+The Codes forbid certain glyph constructions because of what they do. They say nothing about the [[Glyph Magic#Sirrat|sirrat]] or the [[Nafsar|nafsar]]. Those are not regulated, because officially they do not exist; they are the Order's secret business. The Codes regulate recognised magic. The Order's redactors protect the secrets behind it.
 
 ## Revisions History
 
 ## Behind the Screen
 - **Settled:** the Codes are a legal or regulatory framework, distinct from Glyph Magic as a system; the Inscripted Order enforces them.
-- **Settled (Aaron, 6 Dec):** the three areas, the split between the Majlis, the Order, the Glyphwardens and the Redactors, and the Codes' silence on sirrat and the nafsar.
+- **Settled (Aaron, 6 Dec):** the three areas, the split between the Majlis, the Order and the Glyphwardens, and the Codes' silence on sirrat and the nafsar.

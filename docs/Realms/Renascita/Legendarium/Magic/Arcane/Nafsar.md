@@ -18,7 +18,7 @@ society: ''
 realm: "[[Renascita]]"
 era: ''
 created: '2026-12-06'
-updated: '2026-12-06'
+updated: '2026-12-13'
 ---
 # Nafsar
 
@@ -40,10 +40,10 @@ The nafsar are the deepest of the three layers of forbidden knowledge in the Mag
 | Sirrat (see [[Glyph Magic]]) | Anyone with the ink can cast tilsim | Who may practise magic |
 | Nafsar | Glyphs aren't needed at all: magic can be cast from the soul | How magic works |
 
-Sirrat undermines the Majlis's monopoly. The nafsar undermine the whole intellectual and institutional foundation of glyph magic, because they show that glyphs only direct magic and are not its source. [[The Redactors]] suppress both. Most Redactors know the sirrat, but only the highest know the nafsar are real.
+Sirrat undermines the Majlis's monopoly. The nafsar undermine the whole intellectual and institutional foundation of glyph magic, because they show that glyphs only direct magic and are not its source. [[The Inscripted Order]] suppresses both. Most of its redactors know the sirrat, but only the highest know the nafsar are real.
 
 ## Behind the Screen
-- **Settled:** the concept, the three layers, and the Redactors as the single order suppressing both secrets. The tilsimar and nafsar contrast was inspired by the pointed caps and brimmed caps of *Witch Hat Atelier*. "Brimmed Cap" is kept as an alias for old references.
+- **Settled:** the concept, the three layers, and the [[The Inscripted Order|Inscripted Order]] as the single order suppressing both secrets (the Redactors were folded into it, 13 Dec). The tilsimar and nafsar contrast was inspired by the pointed caps and brimmed caps of *Witch Hat Atelier*. "Brimmed Cap" is kept as an alias for old references.
 - **Settled (Aaron, 6 Dec):** tilsim takes its forms from the [[Weave]] (via arcanometry) and its power from Corruption (aberration blood). [[Arcanometry]] combines the Weave and the Soul; the nafsar have the Soul without the forms.
 - **Settled (6 Dec):** ordinary mages are allowed in Thraysia, but every spell must be cast with a qalam and ink: extra Somatic and Material components for the [[The Zahirah Campaign|Zahirah campaign]]. See [[Magic in Thraysia]]. A PC who casts without a qalam is casting as a nafsar.
 - **Settled (Aaron, 6 Dec): the sources of casting.** Magic is cast from three sources: the **Soul**, the [[Weave]] and **Nature**. There is also a fourth, forbidden, hidden or unknown kind, drawn from Corruption and [[Ishna]]. The nafsar cast from the Soul, as Solarans do.

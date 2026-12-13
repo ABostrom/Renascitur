@@ -13,7 +13,7 @@ parent_faction: "[[Thraysian Magocracy]]"
 realm: "[[Renascita]]"
 era_founded: ''
 created: '2025-05-17'
-updated: '2026-12-06'
+updated: '2026-12-13'
 ---
 # Majlis of Arcane Sovereignty
 
@@ -32,7 +32,6 @@ The Magocracy's magical institutions:
 |---|---|
 | Majlis of Arcane Sovereignty | Supreme magical authority; establishes the Codes and oversees magical governance |
 | [[The Inscripted Order]] | Enforces the [[Magisterial Glyph Codes]] |
-| [[The Redactors]] | Suppress forbidden knowledge: the [[Glyph Magic#Sirrat|sirrat]] and the [[Nafsar|nafsar]] |
 | [[The Glyphwardens]] | Local magical infrastructure, the [[The Four Acts|Four Acts]], local inspection |
 | [[Athenaeum of Arcane Arts and Sciences|The Athenaeum]] | Research, scholarship and preservation of knowledge |
 

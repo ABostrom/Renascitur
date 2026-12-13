@@ -2279,6 +2279,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Clerics of Renascita",
+"components": [
+"handout"
+],
+"path": "Story/Zahirah/Handouts/Clerics of Renascita.md",
+"place": false
+},
+{
 "name": "Coalforge Engine",
 "components": [
 "technology"
@@ -4789,14 +4797,6 @@ window.VAULT_NOTES = [
 "artifact"
 ],
 "path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Technology/The Radiant Dawn.md",
-"place": false
-},
-{
-"name": "The Redactors",
-"components": [
-"organisation"
-],
-"path": "Realms/Renascita/Societies/Thraysian Magocracy/Orders/The Redactors.md",
 "place": false
 },
 {

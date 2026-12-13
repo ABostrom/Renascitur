@@ -27,7 +27,7 @@ role:
   - Khadi of Nehrun
 magic: []
 created: '2025-05-17'
-updated: '2026-12-06'
+updated: '2026-12-13'
 ---
 # Tamirah Qadat
 
@@ -41,7 +41,7 @@ Nehrun's tilsim-ink charter makes her the most closely watched Khadi in the city
 Outwardly the most correct of the Khadis: punctual with her tithes and spotless at inspection. Privately she wants Zahirah free of Eltabarr more than any of them, and she plays the longest game. She never acts herself. She lets things be known to the right people at the right time.
 
 ## Background
-Years ago, Tamirah lost something. She does not know what. There is a season of her life she cannot account for, a gap in her own ledgers, and a scar of absence she has learned to recognise in others: the work of [[The Redactors]]. She keeps a private book of everything she knows she has forgotten. It is the only document in Zahirah never copied.
+Years ago, Tamirah lost something. She does not know what. There is a season of her life she cannot account for, a gap in her own ledgers, and a scar of absence she has learned to recognise in others: the work of the [[The Inscripted Order|Inscripted Order]]'s redactors. She keeps a private book of everything she knows she has forgotten. It is the only document in Zahirah never copied.
 
 ## Public Image
 Elegant, quiet and precise, with ink-stained fingers she refuses to hide. People say she never forgets a debt. It amuses her, privately, that this is not quite true.
@@ -53,4 +53,4 @@ Elegant, quiet and precise, with ink-stained fingers she refuses to hide. People
 
 ## Behind the Screen
 
-Tamirah was redacted for working out what her ink is made of, and what that means: that anyone with the ink and a steady hand could be a tilsimar. The Redactors took the knowledge. They couldn't take the instinct that led her to it, and her quiet push for Zahirah's freedom is that instinct at work.
+Tamirah was redacted for working out what her ink is made of, and what that means: that anyone with the ink and a steady hand could be a tilsimar. The Order took the knowledge. They couldn't take the instinct that led her to it, and her quiet push for Zahirah's freedom is that instinct at work.
