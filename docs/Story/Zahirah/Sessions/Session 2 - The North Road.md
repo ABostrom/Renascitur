@@ -266,3 +266,4 @@ End the session on the outcast's offer, or their first question:
 
 ## Notes After Play
 - Played 13 Dec: after the night-three fight, the rogue tried to extract aberrant blood from the bodies, and the two tilsimar (the caps) talked him out of it.
+- Played 13 Dec: nobody but the tilsimar may touch aberrant bodies. The caps cleared the blood off the caravaners with Prestidigitation. (Now in [[Glyph Magic]].)
