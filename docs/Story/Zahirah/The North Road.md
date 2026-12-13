@@ -42,7 +42,7 @@ Four days up the west bank of the [[Muzahir]]: [[Golrud]], [[Sangabad]], [[Kuhpa
 
 > *Past midnight the goat pens are a heap of sleeping bodies. Then a voice rises, young and tuneless: Navid, on his back by the stone, singing a drinking song under his breath, and then not under it. Someone hisses at him. He laughs. A goat bolts and the pen gate bangs, and the herders sit up white-faced. On the stone, the pale glyphs flicker like a guttering lamp, and the pebble line in the dark seems to creep inward. Out past it, something stops moving. Then something else does. Then a sound like knuckles cracking, a lot of knuckles, coming down the slope.*
 
-**Encounter** (stat blocks: [[Session 2 - The North Road#4. Day two: the dusk run (30 min, a fight)|the dusk run]]): 4 Nakhuns over the rocks; a Gurzan breaks through a pen wall at the start of round 3. Hard for six level 1 characters; drop a Nakhun for four or five players.
+**Encounter** (stat blocks: [[Session 2 - The North Road#5. Day three and the Kuhpayeh stone (60 min, the fight)|session 2, night three]]): 4 Nakhuns over the rocks; a Gurzan breaks through a pen wall at the start of round 3. Hard for six level 1 characters; drop a Nakhun for four or five players.
 
 **The weakened ward**
 - The safe circle is 15 ft from the stone. The pens are outside it.

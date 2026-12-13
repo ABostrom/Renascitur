@@ -25,7 +25,7 @@ The players should leave knowing the road's rules, that the pardah is failing, a
 
 **Everything is inline below.** The same read-aloud is also kept in [[The North Road]] and [[Two Tilsimar at the Gate]].
 
-**Running time:** about 3½ to 4 hours. If time is short, drop the wreck and play day three as one beat, but keep the dusk run and the Kuhpayeh stone.
+**Running time:** about 3½ to 4 hours. If time is short, drop the wreck and play days two and three as one beat each, but keep the Kuhpayeh stone: it's the session's one real fight.
 
 ## Scenes
 
@@ -110,20 +110,58 @@ At dawn, a few hundred yards past the ward, they find an Azdaham caravan that di
 
 Bahram won't touch the jars and won't say why. Whatever the party does with them (leave them, take them, break one open), someone in Zahirah will want to know.
 
-### 4. Day two: the dusk run (30 min, a fight)
+### 4. Day two: Sangabad (10 min)
 
 **Day 2, Golrud to Sangabad**
 > *The farms give up the further north you go. Canals run dry and nobody has cleared them, and fields go back to thorn. A shrine to someone's dead stands at a crossroads, and its offering bowl is empty. In the afternoon you pass a farmstead with the door off its hinges and no smoke, and no one in the caravan mentions it. Sangabad is the last place where anything grows: a dozen mud houses, one well, and a pardah-stone that the villagers have whitewashed, as though it might take care of them. [[Umbra]] rises a little fuller than last night.*
 
+A quiet day and a quiet night: they reach the stone in good time. Use a beat from the day-three table if you want one, but no fight. Let them feel the road getting emptier.
+
+### 5. Day three and the Kuhpayeh stone (60 min, the fight)
+
+**Day 3, Sangabad to Kuhpayeh**
+> *No more fields, only scrub and stone, and the ground starting to climb. The Shazir foothills shoulder up ahead, black where old fire ran down them, and the road winds between boulders the size of houses. The wind smells of ash and goats. Kuhpayeh is a herders' hamlet of stone pens and low roofs built into the slope, and the people come out to meet the caravan, which nobody has done until now. They don't greet you. They point at their stone.*
+
+Roll or choose one beat by day and one by night:
+
+| d6 | By day | By night |
+|---|---|---|
+| 1 | A caravan heading south, its drivers hollow-eyed, trading news for water | A light out on the road beyond the ward, moving slowly closer, then gone |
+| 2 | An Azdaham patrol checks their papers and notes the Zinnarat seal | Bahram talks in his sleep, giving directions to a place none of them know |
+| 3 | A pardah-stone whose carving has **drifted**, with half its tilsim worn away. The ward is half its usual size tonight | Something tests the ward all night, circling, never crossing |
+| 4 | A sandstorm forces a choice: push on to the stone, or shelter in the open | A player wakes and, for a moment, can't remember the day before |
+| 5 | A sail on the horizon, too far off to see clearly, moving fast across the dunes with no wind: a Gaia ship | Total silence; even the insects stop. Then the sound of something enormous passing far away |
+| 6 | A roadside shrine scratched with Rahalan marks, with offerings of bone and blood | A Rahalan voice singing, far off, in a language none of them speak |
+
+**Night three is fixed:** the drifted stone is the one at [[Kuhpayeh]]. Run it as below: Navid's noise, the shrinking ward, and the party's two tilsimar, who are the only ones who can mend it. Use the table for day three's road, and on night two if you want a quiet beat.
+
+#### Night 3: the Kuhpayeh stone
+> *The pardah-stone at Kuhpayeh leans. Half its face has flaked away, and the glyphs that remain have gone pale and soft, like writing left out in the rain. A herder shows you where the ward reached last month, a line of pebbles thirty paces out, and then where it reaches now, close enough to spit. Last week they lost a goat inside the line. Tonight they'll sleep in the pens with you. Everyone looks at the two caps.*
+
+- **The weakened stone.** The ward covers half its usual circle until a tilsimar re-inks it: an hour, ink, and a DC 12 Arcana check, before dark. Joel's ink hurts the whole time he works, and everyone is watching. If he lets his god's light do the work instead, the ward comes back brighter than it should, and the herders will talk about that (his secret: see [[Clerics of Renascita]]). If nobody fixes it, something tests the ward all night, with everyone packed shoulder to shoulder in the goat pens.
+
+#### The noise
+**Navid** (proposed): about seventeen, a Zinnarat clerk's nephew on his first crossing, sure the old rules are for old men. *"Three nights of whispering. If the things out there were coming, they'd have come."* Caught: *"It was one song. One!"*
+
+> *Past midnight the goat pens are a heap of sleeping bodies. Then a voice rises, young and tuneless: Navid, on his back by the stone, singing a drinking song under his breath, and then not under it. Someone hisses at him. He laughs. A goat bolts and the pen gate bangs, and the herders sit up white-faced. On the stone, the pale glyphs flicker like a guttering lamp, and the pebble line in the dark seems to creep inward. Out past it, something stops moving. Then something else does. Then a sound like knuckles cracking, a lot of knuckles, coming down the slope.*
 
 ![[nakhun-dusk-run.webp]]
-Something slows them on day two: the drifted stone (below), a broken axle, or the time they spent at the wreck. The sun is going down and the next pardah-stone is still half a mile off. Bahram stops talking and starts walking fast.
+**Encounter:** 4 Nakhuns over the rocks; a Gurzan breaks through a pen wall at the start of round 3. Hard for six level 1 characters; drop a Nakhun for four or five players. Stat blocks below.
 
-They're caught on the open road by a pack: **three Nakhuns** at first, and a **Gurzan** that arrives at the start of round 3. **The goal is the ward, not the kill.** Anyone who reaches the circle and goes quiet drops out of the pack's senses, and once the whole party is inside, the survivors circle once and leave. That gives the players a choice: run for the stone, or stand and fight in the open as it gets dark.
+**The weakened ward**
+- The safe circle is 15 ft from the stone. The pens are outside it.
+- Each round of loud combat, or blood spilt inside, shrinks it by 5 ft. At 0 it is gone until dawn.
+- A tilsimar can use an action to draw on the stone (DC 12 Arcana) and push it out 5 ft. Every stroke hurts Joel.
+- Nakhuns go for the loudest and the smallest: Navid, the goats, a herder's child.
 
-Built for four level 1 characters: Hard if they fight it out, Medium if they run. With Joel and Joe at the table (six players), add a Nakhun.
+**Joel's light**
+- Turn Aberration, or healing in the open, leaves his hands as light with no glyph before it. A DC 13 Insight or Arcana check by a witness notices there was no line.
+- Cover: drawing on the stone at the same time makes it look like the ward flaring. Away from the stone, it's his choice: save Navid in the open, or let him get hurt and stay hidden.
+- If the light shows, the ward snaps back to a full 30 ft and every aberration inside takes 1d6 radiant damage. The herders call it a miracle of the stone; someone in the caravan knows it wasn't.
 
-**Afterwards.** Bahram shows them how to drain and bottle the blood from the bodies, quickly, before full dark. Azdaham's agents pay well for aberration blood: *"For the tanneries,"* he says, and believes it. (It goes to Nehrun to become ink. See [[Glyph Magic]].) Whether they bottle it is a good early moral flag for you to watch.
+**After.** Navid is shaken and loyal, or dead, which makes the road's rules real. Either way, Bahram makes him bottle the blood.
+
+**Afterwards.** Bahram shows them how to drain and bottle the blood from the bodies before dawn. Azdaham's agents pay well for aberration blood: *"For the tanneries,"* he says, and believes it. (It goes to Nehrun to become ink. See [[Glyph Magic]].) Whether they bottle it is a good early moral flag for you to watch.
 
 > **Nakhun**
 > *Small aberration, unaligned*
@@ -160,49 +198,6 @@ Built for four level 1 characters: Hard if they fight it out, Medium if they run
 > ***Bone Maul.*** *Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 9 (1d12 + 3) bludgeoning damage.
 >
 > *One arm has grown into a club of fused bone. It might once have been a man.*
-
-### 5. Day three and the Kuhpayeh stone (40 min)
-
-**Day 3, Sangabad to Kuhpayeh**
-> *No more fields, only scrub and stone, and the ground starting to climb. The Shazir foothills shoulder up ahead, black where old fire ran down them, and the road winds between boulders the size of houses. The wind smells of ash and goats. Kuhpayeh is a herders' hamlet of stone pens and low roofs built into the slope, and the people come out to meet the caravan, which nobody has done until now. They don't greet you. They point at their stone.*
-
-Roll or choose one beat by day and one by night:
-
-| d6 | By day | By night |
-|---|---|---|
-| 1 | A caravan heading south, its drivers hollow-eyed, trading news for water | A light out on the road beyond the ward, moving slowly closer, then gone |
-| 2 | An Azdaham patrol checks their papers and notes the Zinnarat seal | Bahram talks in his sleep, giving directions to a place none of them know |
-| 3 | A pardah-stone whose carving has **drifted**, with half its tilsim worn away. The ward is half its usual size tonight | Something tests the ward all night, circling, never crossing |
-| 4 | A sandstorm forces a choice: push on to the stone, or shelter in the open | A player wakes and, for a moment, can't remember the day before |
-| 5 | A sail on the horizon, too far off to see clearly, moving fast across the dunes with no wind: a Gaia ship | Total silence; even the insects stop. Then the sound of something enormous passing far away |
-| 6 | A roadside shrine scratched with Rahalan marks, with offerings of bone and blood | A Rahalan voice singing, far off, in a language none of them speak |
-
-**Night three is fixed:** the drifted stone is the one at [[Kuhpayeh]]. Run it as below: Navid's noise, the shrinking ward, and the party's two tilsimar, who are the only ones who can mend it. Use the table for day three's road, and on night two if you want a quiet beat.
-
-#### Night 3: the Kuhpayeh stone
-> *The pardah-stone at Kuhpayeh leans. Half its face has flaked away, and the glyphs that remain have gone pale and soft, like writing left out in the rain. A herder shows you where the ward reached last month, a line of pebbles thirty paces out, and then where it reaches now, close enough to spit. Last week they lost a goat inside the line. Tonight they'll sleep in the pens with you. Everyone looks at the two caps.*
-
-- **The weakened stone.** The ward covers half its usual circle until a tilsimar re-inks it: an hour, ink, and a DC 12 Arcana check, before dark. Joel's ink hurts the whole time he works, and everyone is watching. If he lets his god's light do the work instead, the ward comes back brighter than it should, and the herders will talk about that (his secret: see [[Clerics of Renascita]]). If nobody fixes it, something tests the ward all night, with everyone packed shoulder to shoulder in the goat pens.
-
-#### The noise
-**Navid** (proposed): about seventeen, a Zinnarat clerk's nephew on his first crossing, sure the old rules are for old men. *"Three nights of whispering. If the things out there were coming, they'd have come."* Caught: *"It was one song. One!"*
-
-> *Past midnight the goat pens are a heap of sleeping bodies. Then a voice rises, young and tuneless: Navid, on his back by the stone, singing a drinking song under his breath, and then not under it. Someone hisses at him. He laughs. A goat bolts and the pen gate bangs, and the herders sit up white-faced. On the stone, the pale glyphs flicker like a guttering lamp, and the pebble line in the dark seems to creep inward. Out past it, something stops moving. Then something else does. Then a sound like knuckles cracking, a lot of knuckles, coming down the slope.*
-
-**Encounter** (stat blocks in 4, the dusk run, above): 4 Nakhuns over the rocks; a Gurzan breaks through a pen wall at the start of round 3. Hard for six level 1 characters; drop a Nakhun for four or five players.
-
-**The weakened ward**
-- The safe circle is 15 ft from the stone. The pens are outside it.
-- Each round of loud combat, or blood spilt inside, shrinks it by 5 ft. At 0 it is gone until dawn.
-- A tilsimar can use an action to draw on the stone (DC 12 Arcana) and push it out 5 ft. Every stroke hurts Joel.
-- Nakhuns go for the loudest and the smallest: Navid, the goats, a herder's child.
-
-**Joel's light**
-- Turn Aberration, or healing in the open, leaves his hands as light with no glyph before it. A DC 13 Insight or Arcana check by a witness notices there was no line.
-- Cover: drawing on the stone at the same time makes it look like the ward flaring. Away from the stone, it's his choice: save Navid in the open, or let him get hurt and stay hidden.
-- If the light shows, the ward snaps back to a full 30 ft and every aberration inside takes 1d6 radiant damage. The herders call it a miracle of the stone; someone in the caravan knows it wasn't.
-
-**After.** Navid is shaken and loyal, or dead, which makes the road's rules real. Either way, Bahram makes him bottle the blood.
 
 
 ### 6. The last stone (20 min)
