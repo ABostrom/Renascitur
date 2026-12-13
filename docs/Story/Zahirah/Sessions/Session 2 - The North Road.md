@@ -161,7 +161,7 @@ Roll or choose one beat by day and one by night:
 
 **After.** Navid is shaken and loyal, or dead, which makes the road's rules real. Either way, Bahram makes him bottle the blood.
 
-**Afterwards.** Bahram, who holds a blood-permit (proposed), shows them how to drain and bottle the blood from the bodies before dawn. Azdaham's agents pay well for aberration blood: *"For the tanneries,"* he says, and believes it. (It goes to Nehrun to become ink. See [[Glyph Magic]].) Whether they bottle it is a good early moral flag for you to watch.
+**Afterwards.** Few caravans ever stand over an aberration they've killed, so this is a rare moment that calls for authority: only the permitted may handle the bodies and the blood, which here means the party's two tilsimar. Bahram won't go near them and keeps everyone else back. Whatever the caps do with the blood, someone will ask about it in Zahirah (it goes to Nehrun to become ink: see [[Glyph Magic]]). Whether anyone tries to bottle it anyway is a good moral flag to watch.
 
 **The Nakhun (read-aloud)**
 > *It comes over the rocks on all fours, low and fast, about the size of a child, and it doesn't move like anything with bones. Every limb bends one joint too many. Its skin is the grey of old candle-wax, stretched so tight over the ribs you can count them, and it has no face to speak of, only a long split of a mouth crowded with teeth, more teeth than there should be room for. Its fingers end in long yellow nails, and it clicks them on the stone as it comes. At the edge of the light it stops, and then it stands up on its hind legs like a man, and that is somehow the worst part. Then it opens its mouth.*
@@ -266,4 +266,4 @@ End the session on the outcast's offer, or their first question:
 
 ## Notes After Play
 - Played 13 Dec: after the night-three fight, the rogue tried to extract aberrant blood from the bodies, and the two tilsimar (the caps) talked him out of it.
-- Played 13 Dec: only those with a permit may handle aberrant bodies (the rogue had none). The caps cleared the blood off the caravaners with Prestidigitation. (Now in [[Glyph Magic]].)
+- Played 13 Dec: only those with a permit may handle aberrant bodies (the rogue had none). Travellers rarely kill or survive these encounters, so it is a rare moment that needs authority. The caps cleared the blood off the caravaners with Prestidigitation. (Now in [[Glyph Magic]].)

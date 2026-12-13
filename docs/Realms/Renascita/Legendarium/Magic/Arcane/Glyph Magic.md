@@ -26,7 +26,7 @@ In the [[Thraysian Magocracy]] glyph magic is called **tilsim**, and someone who
 
 A licensed tilsimar wears the **kolah**, a tall pointed felt cap. In the Magocracy a pointed cap means sanctioned magic. Every spell is drawn with a **qalam**, a cut-reed pen, in tilsim-ink. Keeping the glyphs in repair, from roadway sigils to village wards, is every tilsimar's duty.
 
-Only those with a permit may handle the body of an aberration or its blood. Everyone else keeps their hands off the dead; on the road the caps clear the blood from anyone splashed in a fight, with a word and a flick of the qalam. (Established in play, 13 Dec. Proposed: old caravan hands like Bahram hold a blood-permit, which is how Azdaham's agents buy from them.)
+Travellers on the road rarely kill an aberration, and more rarely live to stand over one. When they do, the body is a matter for authority: only those with a permit, a licensed tilsimar or an officer of the state, may handle it or its blood. Everyone else keeps their hands off the dead, and the caps clear the blood from anyone splashed in the fight with a word and a flick of the qalam. (Established in play, 13 Dec.)
 
 Thraysia is one of the only cultures in the world that uses magic in any form. Everywhere else, magic is super rare and generally shunned or kept very quiet; in the [[Firebrand Empire]] it is expressly banned. For players, see [[Magic in Thraysia]].
 
