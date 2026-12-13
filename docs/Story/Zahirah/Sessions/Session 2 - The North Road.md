@@ -23,14 +23,14 @@ The players should leave knowing the road's rules, that the pardah is failing, a
 
 **Umbra** is waxing: each night on the road is a little worse than the last.
 
-**Read-aloud for every day of the road:** [[The North Road]].
+**Everything is inline below.** The same read-aloud is also kept in [[The North Road]] and [[Two Tilsimar at the Gate]].
 
 **Running time:** about 3½ to 4 hours. If time is short, drop the wreck and play day three as one beat, but keep the dusk run and the Kuhpayeh stone.
 
 ## Scenes
 
 ### 1. The north gate (15 to 20 min)
-Joel and Joe join here: run [[Two Tilsimar at the Gate]] once the party reaches Parvin's lamp.
+Run the gate as written below. Joel and Joe join here, once the party reaches Parvin's lamp.
 
 > *You leave at first light. The north gate is a deep, double arch in the city wall with the Azdaham gate-house built into its side, and it is already loud with camels, drivers and argument. Caravans queue in the half-dark between the arches. At the outer arch, under a lamp that hasn't been put out yet, a narrow table blocks half the road. Behind it sits an inspector of the Inscripted Order, warrant-lines inked up both forearms, working through the queue one pack at a time.*
 >
@@ -62,6 +62,24 @@ Joel and Joe join here: run [[Two Tilsimar at the Gate]] once the party reaches 
 
 **What it gives them:** the last moment of the city's law before the road, and the sense that they are watched, catalogued, and talked about. Whatever they hid or showed here, someone will remember it when they come back.
 
+
+#### Two tilsimar join (Joel and Joe)
+Razan's charter for the road north needs licensed tilsimar to re-ink the pardah-stone wards along the way. [[The Silsila]] has posted two to the caravan, with sealed orders. They are strangers to each other and neither asked for the job. The orders were stamped this morning, which is fast for the Silsila: somebody pushed them through.
+
+> *The caravan is half-loaded and the camels are complaining when two figures come up the road in kolahs, the tall felt caps grey with dust. One carries a satchel of inkwells that clink at every step. Both hold out the same thing: a folded paper with the Silsila's seal in black wax. Inspector Parvin takes them both, reads them twice, and looks at the caravan, then at you.*
+> *"Your road just got two servants of the state,"* she says. *"Congratulations."*
+
+**Lines**
+- **Parvin**, checking their qalams: *"Draw me a line. Anything. I like to see a hand before it goes under the pardah."*
+- **Bahram**, quietly to the party: *"Ward-cutters. Good. The stones past the fourth are tired."*
+- **Yazdan**, loudly: *"Two tilsimar for one Zinnarat caravan. Somebody in Eltabarr cares where you're going."*
+
+**Behind the screen**
+- **Joel's secret.** He must keep his god magic hidden: that is his challenge for the whole campaign. This scene is the first test of it, in front of the one person whose job is to notice.
+- **Joel's ink.** Parvin's test line: a DC 10 Constitution save, or just let Joel describe it. The ink goes in like a splinter, cold and wrong up the qalam into his hand. On a failure he flinches and the line wavers. Parvin notices, says nothing, and makes a small mark in her book. At the first ward stone it stings again, and anyone watching closely sees him grit his teeth through a simple glyph.
+- **Joe.** Same test line, done cleanly. Parvin's *"Thank you"* to him is warm; to Joel it isn't. If Joe has a secret, she asks him one extra question: his master's name. Every tilsimar can recite their silsila.
+- **Proposed:** who pushed the orders through (Razan, Tamirah, or Eltabarr itself) is open. Parvin's mark on Joel goes to the Inscripted Order with the rest of her black book.
+
 ## Under the Pardah
 
 ### How the road works
@@ -79,6 +97,10 @@ Read or paraphrase through Bahram, so the players learn the rules in-world:
 **Stops on the road:** the caravan takes the river road up the west bank of the [[Muzahir]] (a quicker, dry road runs straight to Kuhpayeh, if the party splits from the caravan). Night one at [[Golrud]], the first stone outside the city; night two at [[Sangabad]], the last farming village; night three at [[Kuhpayeh]], a herders' hamlet in the Shazir foothills; then the ferry at [[Gozar-e Talinur]] and the last stone at [[Sang-e Akhar]] on the far bank. (The other way in is over the mountains: quicker, unwarded and volcanic. The Rahalan use it; caravans don't.)
 
 ### 2. Night one: the test (25 min)
+
+**Day 1, Zahirah to Golrud**
+> *The city lets go of you slowly. First the dyers' yards, then the brick kilns, then nothing but the Muzahir on your right, brown and patient, and the farms of [[Vasir]] on your left: barley in squares, water-wheels groaning, children who stop to watch the caravan pass and never wave. Every hour or so a waystone stands at the roadside with a tilsim cut into its face, and Bahram touches each one as he passes without breaking stride. By late afternoon the fields are thinner. The stone at Golrud is a grey column taller than a man, its glyphs freshly inked. The village gates are already shut, and the shadows are getting long.*
+
 The first stone, at the edge of the farmland. After midnight, something passes down the road: an aberration, close enough to hear it breathing. Run a **group Stealth check** (or Wisdom, to stay calm). On a failure, someone's noise or panic thins the ward and it turns towards them. Let it come right to the edge of the circle before it decides they aren't interesting.
 
 It shouldn't be a fight unless they make one, and if they do, it should be terrifying. Any blood spilled inside the ward thins it for the rest of the night.
@@ -89,6 +111,10 @@ At dawn, a few hundred yards past the ward, they find an Azdaham caravan that di
 Bahram won't touch the jars and won't say why. Whatever the party does with them (leave them, take them, break one open), someone in Zahirah will want to know.
 
 ### 4. Day two: the dusk run (30 min, a fight)
+
+**Day 2, Golrud to Sangabad**
+> *The farms give up the further north you go. Canals run dry and nobody has cleared them, and fields go back to thorn. A shrine to someone's dead stands at a crossroads, and its offering bowl is empty. In the afternoon you pass a farmstead with the door off its hinges and no smoke, and no one in the caravan mentions it. Sangabad is the last place where anything grows: a dozen mud houses, one well, and a pardah-stone that the villagers have whitewashed, as though it might take care of them. [[Umbra]] rises a little fuller than last night.*
+
 
 ![[nakhun-dusk-run.webp]]
 Something slows them on day two: the drifted stone (below), a broken axle, or the time they spent at the wreck. The sun is going down and the next pardah-stone is still half a mile off. Bahram stops talking and starts walking fast.
@@ -136,6 +162,10 @@ Built for four level 1 characters: Hard if they fight it out, Medium if they run
 > *One arm has grown into a club of fused bone. It might once have been a man.*
 
 ### 5. Day three and the Kuhpayeh stone (40 min)
+
+**Day 3, Sangabad to Kuhpayeh**
+> *No more fields, only scrub and stone, and the ground starting to climb. The Shazir foothills shoulder up ahead, black where old fire ran down them, and the road winds between boulders the size of houses. The wind smells of ash and goats. Kuhpayeh is a herders' hamlet of stone pens and low roofs built into the slope, and the people come out to meet the caravan, which nobody has done until now. They don't greet you. They point at their stone.*
+
 Roll or choose one beat by day and one by night:
 
 | d6 | By day | By night |
@@ -147,9 +177,39 @@ Roll or choose one beat by day and one by night:
 | 5 | A sail on the horizon, too far off to see clearly, moving fast across the dunes with no wind: a Gaia ship | Total silence; even the insects stop. Then the sound of something enormous passing far away |
 | 6 | A roadside shrine scratched with Rahalan marks, with offerings of bone and blood | A Rahalan voice singing, far off, in a language none of them speak |
 
-**Night three is fixed:** the drifted stone is the one at [[Kuhpayeh]]. Run it with the read-aloud and fight in [[The North Road#Night 3: the Noise|The North Road]]: Navid's noise, the shrinking ward, and the party's two tilsimar, who are the only ones who can mend it. Use the table for day three's road, and on night two if you want a quiet beat.
+**Night three is fixed:** the drifted stone is the one at [[Kuhpayeh]]. Run it as below: Navid's noise, the shrinking ward, and the party's two tilsimar, who are the only ones who can mend it. Use the table for day three's road, and on night two if you want a quiet beat.
+
+#### Night 3: the Kuhpayeh stone
+> *The pardah-stone at Kuhpayeh leans. Half its face has flaked away, and the glyphs that remain have gone pale and soft, like writing left out in the rain. A herder shows you where the ward reached last month, a line of pebbles thirty paces out, and then where it reaches now, close enough to spit. Last week they lost a goat inside the line. Tonight they'll sleep in the pens with you. Everyone looks at the two caps.*
+
+- **The weakened stone.** The ward covers half its usual circle until a tilsimar re-inks it: an hour, ink, and a DC 12 Arcana check, before dark. Joel's ink hurts the whole time he works, and everyone is watching. If he lets his god's light do the work instead, the ward comes back brighter than it should, and the herders will talk about that (his secret: see [[Clerics of Renascita]]). If nobody fixes it, something tests the ward all night, with everyone packed shoulder to shoulder in the goat pens.
+
+#### The noise
+**Navid** (proposed): about seventeen, a Zinnarat clerk's nephew on his first crossing, sure the old rules are for old men. *"Three nights of whispering. If the things out there were coming, they'd have come."* Caught: *"It was one song. One!"*
+
+> *Past midnight the goat pens are a heap of sleeping bodies. Then a voice rises, young and tuneless: Navid, on his back by the stone, singing a drinking song under his breath, and then not under it. Someone hisses at him. He laughs. A goat bolts and the pen gate bangs, and the herders sit up white-faced. On the stone, the pale glyphs flicker like a guttering lamp, and the pebble line in the dark seems to creep inward. Out past it, something stops moving. Then something else does. Then a sound like knuckles cracking, a lot of knuckles, coming down the slope.*
+
+**Encounter** (stat blocks in 4, the dusk run, above): 4 Nakhuns over the rocks; a Gurzan breaks through a pen wall at the start of round 3. Hard for six level 1 characters; drop a Nakhun for four or five players.
+
+**The weakened ward**
+- The safe circle is 15 ft from the stone. The pens are outside it.
+- Each round of loud combat, or blood spilt inside, shrinks it by 5 ft. At 0 it is gone until dawn.
+- A tilsimar can use an action to draw on the stone (DC 12 Arcana) and push it out 5 ft. Every stroke hurts Joel.
+- Nakhuns go for the loudest and the smallest: Navid, the goats, a herder's child.
+
+**Joel's light**
+- Turn Aberration, or healing in the open, leaves his hands as light with no glyph before it. A DC 13 Insight or Arcana check by a witness notices there was no line.
+- Cover: drawing on the stone at the same time makes it look like the ward flaring. Away from the stone, it's his choice: save Navid in the open, or let him get hurt and stay hidden.
+- If the light shows, the ward snaps back to a full 30 ft and every aberration inside takes 1d6 radiant damage. The herders call it a miracle of the stone; someone in the caravan knows it wasn't.
+
+**After.** Navid is shaken and loyal, or dead, which makes the road's rules real. Either way, Bahram makes him bottle the blood.
+
 
 ### 6. The last stone (20 min)
+
+**Day 4, Kuhpayeh to the ferry and Sang-e Akhar**
+> *The road drops out of the hills, and the land beyond is sand: first in drifts against the rocks, then in long gold dunes running north farther than you can see. At their edge the [[Talinur]] shines like a cut. The ferry is a flat barge on a rope cable, and the ferryman watches the sun more than he watches you. Halfway across the ward behind you ends, and the one ahead hasn't started. For a few long minutes you're on the water with nothing around you at all.*
+
 
 ![[last-stone-outcast.webp]]
 **The ferry.** Late on the fourth day the road reaches the [[Talinur]]. A rope ferry crosses it: a flat barge hauled along a cable between two stone landings, worked by a ferryman who takes the toll in water, coin or news. The pardah runs to the south landing and starts again on the north bank, but **the ward ends at the water's edge**. For the few minutes of the crossing, everyone is unwarded. Make them feel it: the ferryman hauls faster, nobody speaks, and something moves in the dusk on the far shore. Only then does it turn out to be the last stone's light.
