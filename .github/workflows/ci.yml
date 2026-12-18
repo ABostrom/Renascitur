@@ -1,6 +1,7 @@
 # Publishes the public wiki to GitHub Pages on every push to master.
 # It is built with Lorewright (`lorewright site --public`) when its Linux build can be downloaded
-# (the ABostrom/lorewright "latest" release: public, or reachable with a LOREWRIGHT_TOKEN secret).
+# (the "latest" release of ABostrom/lorewright-releases, public; or of ABostrom/lorewright with a
+# LOREWRIGHT_TOKEN secret).
 # Until then it falls back to MkDocs, as before. Both keep the same hiding rules: no Story/, no
 # `publish: false` notes, no "Behind the screen" callouts.
 name: ci
@@ -26,7 +27,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.LOREWRIGHT_TOKEN || github.token }}
         run: |
-          gh release download latest -R ABostrom/lorewright -p lorewright-linux-x64.tar.gz -D /tmp/lw
+          gh release download latest -R ABostrom/lorewright-releases -p lorewright-linux-x64.tar.gz -D /tmp/lw \
+            || gh release download latest -R ABostrom/lorewright -p lorewright-linux-x64.tar.gz -D /tmp/lw
           tar -xzf /tmp/lw/lorewright-linux-x64.tar.gz -C /tmp/lw
           /tmp/lw/lorewright --help > /dev/null
       - name: Build the site with Lorewright
