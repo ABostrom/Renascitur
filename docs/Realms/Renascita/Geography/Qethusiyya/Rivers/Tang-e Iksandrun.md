@@ -15,7 +15,7 @@ created: '2026-12-06'
 updated: '2026-12-06'
 ---
 
-%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+%% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%
 ![[Tang-e Iksandrun map.jpg]]
 %% map: end %%
 

@@ -13,7 +13,7 @@ created: '2025-02-01'
 updated: '2026-12-07'
 ---
 
-%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+%% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%
 ![[Yōkuro no Ki map.jpg]]
 %% map: end %%
 

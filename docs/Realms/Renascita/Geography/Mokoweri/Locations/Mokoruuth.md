@@ -12,7 +12,7 @@ created: '2023-11-12'
 updated: '2026-12-09'
 ---
 
-%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+%% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%
 ![[Mokoruuth map.jpg]]
 %% map: end %%
 

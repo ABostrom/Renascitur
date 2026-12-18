@@ -26,7 +26,7 @@ houses:
   - "[[House Deneith]]"
 ---
 
-%% map: start. Written by scripts/map_sync.py --pages from maps/renascita.json: edit the map, not this. %%
+%% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%
 ![[Lion's Rest map.jpg]]
 %% map: end %%
 
