@@ -1,0 +1,48 @@
+# How Lorewright's content browser shows each trait: which columns the table has, which fields get
+# chips, the default order, and how the sentence reads ("Showing deceased characters of the
+# Firebrand Empire"). Field names only; nothing here is lore.
+
+[trait.character]
+columns = ["role", "affiliation", "race", "location", "living_status", "importance"]
+chips = ["affiliation", "race", "living_status"]
+order = "importance"
+before = ["living_status", "importance"]
+[trait.character.phrases]
+affiliation = "of {}"
+race = "who are {}"
+location = "in {}"
+role = "who are {}"
+
+[trait.settlement]
+columns = ["province", "size", "controlled_by", "populated_by", "continent"]
+chips = ["province", "size", "controlled_by"]
+order = "size"
+before = ["size"]
+[trait.settlement.phrases]
+province = "in {}"
+controlled_by = "held by {}"
+continent = "on {}"
+populated_by = "home to {}"
+
+[trait.landmark]
+columns = ["inside", "province", "nature", "controlled_by"]
+chips = ["province", "nature"]
+[trait.landmark.phrases]
+inside = "in {}"
+province = "in {}"
+controlled_by = "held by {}"
+
+[trait.faction]
+columns = ["scale", "continent", "leadership", "seats_of_power"]
+chips = ["scale", "continent"]
+before = ["scale"]
+[trait.faction.phrases]
+continent = "on {}"
+leadership = "led by {}"
+
+[trait.region]
+columns = ["continent", "controlled_by", "climate", "dominant_culture"]
+chips = ["continent", "controlled_by"]
+[trait.region.phrases]
+continent = "on {}"
+controlled_by = "held by {}"

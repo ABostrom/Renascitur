@@ -1,28 +1,54 @@
-name: ci 
+# Publishes the public wiki to GitHub Pages on every push to master.
+# It is built with Lorewright (`lorewright site --public`) when its Linux build can be downloaded
+# (the "latest" release of ABostrom/lorewright-releases, public; or of ABostrom/lorewright with a
+# LOREWRIGHT_TOKEN secret).
+# Until then it falls back to MkDocs, as before. Both keep the same hiding rules: no Story/, no
+# `publish: false` notes, no "Behind the screen" callouts.
+name: ci
 on:
   push:
     branches:
-      - master 
+      - master
       - main
+  workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-python@v4
+      - uses: actions/checkout@v4
+      - name: Get Lorewright
+        id: lorewright
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.LOREWRIGHT_TOKEN || github.token }}
+        run: |
+          gh release download latest -R ABostrom/lorewright-releases -p lorewright-linux-x64.tar.gz -D /tmp/lw \
+            || gh release download latest -R ABostrom/lorewright -p lorewright-linux-x64.tar.gz -D /tmp/lw
+          tar -xzf /tmp/lw/lorewright-linux-x64.tar.gz -C /tmp/lw
+          /tmp/lw/lorewright --help > /dev/null
+      - name: Build the site with Lorewright
+        if: steps.lorewright.outcome == 'success'
+        run: /tmp/lw/lorewright --root . site --public --out site --title Renascitur --repo "${{ github.repository }}" --branch master
+      - name: Publish the Lorewright site
+        if: steps.lorewright.outcome == 'success'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          force_orphan: true
+
+      # Fallback: the MkDocs wiki.
+      - uses: actions/setup-python@v5
+        if: steps.lorewright.outcome != 'success'
         with:
           python-version: 3.x
-      - run: echo "cache_id=$(date --utc '+%V')" >> $GITHUB_ENV 
-      - uses: actions/cache@v3
-        with:
-          key: mkdocs-material-${{ env.cache_id }}
-          path: .cache
-          restore-keys: |
-            mkdocs-material-
-      - run: pip install mkdocs-material
-      - run: pip install mkdocs-callouts
-      - run: pip install mkdocs-ezlinks-plugin
-      - run: pip install mkdocs-roamlinks-plugin
-      - run: mkdocs gh-deploy --force
+      - if: steps.lorewright.outcome != 'success'
+        run: |
+          echo "cache_id=$(date --utc '+%V')" >> $GITHUB_ENV
+          pip install mkdocs-material mkdocs-callouts mkdocs-ezlinks-plugin mkdocs-roamlinks-plugin
+          mkdocs gh-deploy --force
