@@ -54,6 +54,12 @@ FIELD_TARGETS = {
     "origin-plane": {"realm"},
     "inhabited_by": {"race", "culture", "faction"},
     "populated_by": {"race", "culture"},
+    "role_of": {"settlement", "faction", "house", "organisation", "region"},
+    "spouse": {"character"},
+    "parents": {"character"},
+    "children": {"character"},
+    "friends": {"character"},
+    "rivals": {"character"},
 }
 
 # (child component, child field, parent component, parent list field): a child naming a parent
@@ -69,6 +75,10 @@ TWO_WAY = [
     ("cosmic-force", "part_of", "cosmic-force", "members"),
     ("character", "titles", "title", "holders"),
     ("celestial", "paired_with", "celestial", "paired_with"),
+    ("character", "spouse", "character", "spouse"),
+    ("character", "parents", "character", "children"),
+    ("character", "friends", "character", "friends"),
+    ("character", "rivals", "character", "rivals"),
 ]
 
 LINK = re.compile(r"!?\[\[([^\[\]|#^]*)(?:[#^][^\[\]|]*)?(?:\|[^\[\]]*)?\]\]")

@@ -1,0 +1,30 @@
+# One household in a town that already exists: its head, husband or wife, children and old folk.
+description = "A household in an existing village or town"
+
+[[stage]]
+id = "head"
+generator = "householder"
+
+[[stage]]
+id = "spouse"
+generator = "spouse"
+from = "head"
+chance = 0.75
+
+[[stage]]
+id = "children"
+generator = "child"
+from = "head"
+n = [0, 4]
+
+[[stage]]
+id = "elder"
+generator = "elder"
+from = "head"
+chance = 0.25
+
+[[stage]]
+id = "workplace"
+generator = "workplace"
+from = "head"
+when = { field = "profession", is = "smith|miller|innkeeper|priest|brewer|baker|potter|tanner|boatwright|merchant|midwife" }

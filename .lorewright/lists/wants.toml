@@ -1,0 +1,9 @@
+# What someone wants. Generators add more that follow from their age, trade and place.
+values = [
+  "to be left alone", "respect from the elders", "to pay off an old debt", "a better plot of land",
+  "to be forgiven for something long ago", "to find a sibling who went away", "to marry above their station",
+  "to see their children do better", "revenge on someone who wronged their family", "to go on pilgrimage",
+  "to be thought wise", "a quiet death in their own bed", "to know what happened to their father",
+  "to prove a rival wrong", "to win back a lost love", "to be rich, whatever it costs",
+  "to keep a secret buried", "to hold office in the village", "to see the sea once",
+]

@@ -1,0 +1,23 @@
+# Character qualities. Each axis holds opposites: a person never gets both ends of one.
+[axes]
+courage = ["brave", "timid"]
+honesty = ["honest", "sly"]
+hand = ["generous", "grasping"]
+temper = ["patient", "hot-tempered"]
+mood = ["cheerful", "dour"]
+reverence = ["pious", "irreverent"]
+mind = ["curious", "incurious"]
+pride = ["proud", "humble"]
+loyalty = ["loyal", "fickle"]
+touch = ["gentle", "harsh"]
+tongue = ["talkative", "taciturn"]
+reach = ["ambitious", "content"]
+belief = ["superstitious", "sceptical"]
+order = ["tidy", "slovenly"]
+heart = ["kind", "cruel"]
+wits = ["quick-witted", "slow"]
+trust = ["trusting", "suspicious"]
+nerve = ["steady", "nervous"]
+[weights]
+cruel = 0.4
+slow = 0.6

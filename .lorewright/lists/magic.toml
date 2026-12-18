@@ -1,0 +1,19 @@
+# How magic touches daily life in a village. One or two; some places want nothing to do with it.
+values = [
+  "a hedge-witch sells charms against fever and bad luck",
+  "ward-stones ring the fields and are renewed each spring",
+  "the well's water closes small wounds",
+  "an empty mage's tower stands above the village",
+  "the smith quenches blades in water that hums",
+  "the midwife reads dreams and names the day of births",
+  "a weather-caller is paid in grain to bring the rain",
+  "bones are cast to choose the planting day",
+  "nobody here will touch it: magic is feared and its users driven out",
+  "a travelling mage comes twice a year to mend what the village cannot",
+  "lamps are lit with a word instead of a flint",
+  "an old battle-curse lingers in one field; nothing grows there",
+  "the dead are sung to sleep so they stay in the ground",
+  "children who show the spark are sent away and rarely come back",
+  "a ward on the bridge keeps something on the far bank",
+  "glowing stones from an old ruin are traded as heat in winter",
+]

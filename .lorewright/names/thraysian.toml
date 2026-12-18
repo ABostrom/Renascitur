@@ -1,0 +1,121 @@
+# Names in Thraysia: Persian blended with Arabic. No "house": a family is a lineage, a blood.
+# Kinds as in imperial.toml. A Thraysian wife keeps her own father's name; children take their father's.
+
+for = ["Thraysian", "Thraysian Magocracy", "Thraysia", "Qethusiyya", "Sultanate of Zahirah",
+       "Khadiyat-e Talvareh", "Khadiyat-e Zinnarat", "Thraysian Common", "Vasir", "Al-Ramal",
+       "Shazir Coast", "Zakhmir"]
+given = ["place", "family", "keeper"]
+
+[parts]
+m = ["Farid", "Malik", "Rafiq", "Khadir", "Sariv", "Kaveh", "Dariush", "Bahram", "Arash", "Navid",
+     "Omid", "Payam", "Rostam", "Siavash", "Shahin", "Kian", "Babak", "Jamshid", "Kamran", "Mehrdad",
+     "Parviz", "Hamid", "Tariq", "Nasir", "Idris", "Harun", "Saif", "Anwar", "Jalal", "Kamal", "Murad",
+     "Qasim", "Rashid", "Samir", "Faris", "Ziyad", "Bahir", "Firuz", "Garshasp", "Hormoz", "Iraj",
+     "Khosrow", "Manuchehr", "Nima", "Ardavan", "Sohrab", "Yazdan", "Zal", "Bijan", "Esfandiar"]
+father = ["Farid", "Malik", "Rafiq", "Khadir", "Sariv", "Kaveh", "Dariush", "Bahram", "Arash", "Navid",
+     "Omid", "Payam", "Rostam", "Siavash", "Shahin", "Kian", "Babak", "Jamshid", "Kamran", "Mehrdad",
+     "Parviz", "Hamid", "Tariq", "Nasir", "Idris", "Harun", "Saif", "Anwar", "Jalal", "Kamal", "Murad",
+     "Qasim", "Rashid", "Samir", "Faris", "Ziyad", "Bahir", "Firuz", "Garshasp", "Hormoz", "Iraj",
+     "Khosrow", "Manuchehr", "Nima", "Ardavan", "Sohrab", "Yazdan", "Zal", "Bijan", "Esfandiar"]
+f = ["Tamirah", "Razan", "Shirin", "Parisa", "Laleh", "Roshanak", "Soraya", "Yasmin", "Nasrin", "Mahsa",
+     "Golnar", "Afsaneh", "Azadeh", "Darya", "Leila", "Mina", "Nahid", "Pari", "Setareh", "Simin",
+     "Taraneh", "Zohreh", "Farah", "Amira", "Dalia", "Hala", "Jamila", "Nur", "Rania", "Salma", "Samira",
+     "Yara", "Zainab", "Hayat", "Lubna", "Sahar", "Banafsheh", "Delaram", "Gordafarid", "Homa",
+     "Katayun", "Manijeh", "Rudabeh", "Shahrzad", "Tahmineh", "Vashti", "Yasaman", "Ziba"]
+root = ["Bashaad", "Salhar", "Ruhana", "Kavir", "Sahrab", "Zarin", "Tashk", "Mehran", "Ramal", "Qadar",
+        "Shahr", "Nakhun", "Pardah", "Iksand", "Sarab", "Marjan", "Ahan", "Sul", "Zinnar", "Talvar",
+        "Darab", "Hakim", "Zahir", "Sharal", "Qadat", "Nasim", "Kuhsar", "Abgir", "Shabdiz", "Golab",
+        "Tir", "Mehr", "Anar", "Dasht", "Khavar", "Sepid", "Siyah", "Bahar"]
+suffix = ["i", "zadeh", "pour", "far", "an", "nejad", "abadi"]
+trade = ["al-Haddad", "al-Najjar", "al-Khayyat", "al-Attar", "al-Sabbagh", "al-Farran", "al-Sayigh",
+         "al-Warraq", "al-Fakhkhar", "al-Tahhan", "al-Sammak", "al-Zayyat", "Ahangar", "Kuzehgar",
+         "Bazargan", "Asiyaban", "Sayyad", "Bafandeh"]
+tp = ["Gol", "Sang", "Kuh", "Gandom", "Shab", "Zar", "Ab", "Mah", "Sar", "Darya", "Nakh", "Khak", "Sabz",
+      "Talkh", "Anar", "Bad", "Dasht", "Namak", "Sorkh", "Shir", "Morvarid", "Ahan", "Kavir", "Nar"]
+ts = ["abad", "rud", "zar", "payeh", "gard", "an", "dan", "kadeh", "shahr", "ban", "sar", "estan", "kuh"]
+tw = ["Marjan", "Sefid", "Khorshid", "Sabz", "Nur", "Zarin", "Mahtab", "Shirin", "Kohneh", "Now", "Bala", "Pain", "Golestan", "Firuzeh", "Yaqut", "Sahar", "Sorush", "Bahar", "Tir", "Anar"]
+bz = ["Copper", "Saffron", "Lamp", "Rose", "Salt", "Silk", "Dawn", "Jasmine", "Glass", "Pomegranate"]
+
+[patterns]
+"person.male" = ["{m} al-{root}", "{m} {root}{suffix}", "{m} {root}{suffix}"]
+"person.female" = ["{f} al-{root}", "{f} {root}{suffix}"]
+person = ["{m} al-{root}", "{f} {root}{suffix}"]
+"family.male" = ["{m} {root}{suffix}", "{m} al-{root}"]
+"family.female" = ["{f} {root}{suffix}", "{f} al-{root}"]
+"trade.male" = ["{m} {trade}"]
+"trade.female" = ["{f} {trade}"]
+"place.male" = ["{m} {place}i", "{m} al-{place}"]
+"place.female" = ["{f} {place}i", "{f} al-{place}"]
+"father.male" = ["{m} ibn {father}"]
+"father.female" = ["{f} bint {father}"]
+"patronym.male" = ["{m} ibn {father}"]
+"patronym.female" = ["{f} bint {father}"]
+"none.male" = ["{m}"]
+"none.female" = ["{f}"]
+# Children carry their father's family name; a wife keeps her own.
+"child.male" = ["{m} {family}"]
+"child.female" = ["{f} {family}"]
+place = ["{tp}{ts}", "{tp}{ts}", "{tp}{ts}", "Deh-e {tw}", "Bandar-e {tw}", "Qal'eh {tp}{ts}", "Al-{tp}{ts}"]
+building = ["The {bz} Gate", "Bagh-e {tw}", "Khaneh-ye {m}", "The {bz} House", "Sara-ye {tw}"]
+"building.granary" = ["Anbar-e {tw}", "The {bz} Granary", "{m}'s Granary"]
+"building.meeting-house" = ["Majles-e {tw}", "The {bz} Hall", "Divankhaneh-ye {m}"]
+"building.inn" = ["Caravanserai of {m}", "The {bz} Caravanserai"]
+"building.tavern" = ["The {bz} Teahouse", "Chaikhaneh-ye {tw}"]
+"building.smithy" = ["{m}'s Forge", "The {bz} Forge"]
+"building.chapel" = ["The {bz} Shrine", "Ziyaratgah-e {tw}"]
+"building.shrine" = ["Shrine of {m}", "The {bz} Shrine"]
+"building.mill" = ["{m}'s Mill", "Asiyab-e {tw}"]
+"building.watchtower" = ["Borj-e {tw}", "The {bz} Tower"]
+"building.well" = ["Qanat-e {tw}", "The {bz} Cistern"]
+"building.bathhouse" = ["Hammam-e {tw}", "The {bz} Hammam"]
+
+"workplace.smithy" = ["{keeper}'s Forge", "Kargah-e {keeper}"]
+"workplace.mill" = ["{keeper}'s Mill", "Asiyab-e {keeper}"]
+"workplace.inn" = ["Caravanserai of {keeper}", "The {bz} Caravanserai"]
+"workplace.brewhouse" = ["{keeper}'s Press", "The {bz} Press"]
+"workplace.bakehouse" = ["Nanvai-ye {keeper}", "{keeper}'s Oven"]
+"workplace.kiln" = ["Kureh-ye {keeper}", "{keeper}'s Kiln"]
+"workplace.tannery" = ["Dabbagh-khaneh-ye {keeper}", "The {bz} Tannery"]
+"workplace.boatyard" = ["Lenj-saz-e {keeper}", "{keeper}'s Yard"]
+"workplace.shop" = ["Dokkan-e {keeper}", "The {bz} Shop"]
+"workplace.house of birth" = ["Khaneh-ye {keeper}", "The {bz} House"]
+
+[lookup.trade]
+smith = ["al-Haddad", "Ahangar"]
+carpenter = ["al-Najjar"]
+weaver = ["Bafandeh", "al-Hallaj"]
+tailor = ["al-Khayyat"]
+dyer = ["al-Sabbagh"]
+baker = ["al-Farran", "al-Khabbaz"]
+potter = ["al-Fakhkhar", "Kuzehgar"]
+miller = ["al-Tahhan", "Asiyaban"]
+fisher = ["al-Sammak", "Sayyad"]
+merchant = ["Bazargan", "al-Tajir"]
+apothecary = ["al-Attar"]
+goldsmith = ["al-Sayigh"]
+scribe = ["al-Warraq", "Dabir"]
+herder = ["Choupan", "al-Ra'i"]
+farmer = ["Barzegar", "al-Fallah"]
+miner = ["Madanchi"]
+mason = ["Bannaa", "Me'mar"]
+innkeeper = ["Karvansaradar"]
+caravaneer = ["Sarban", "al-Jammal"]
+qanat-digger = ["Muqanni"]
+oil-presser = ["al-Zayyat"]
+saltworker = ["Namakchi"]
+guard = ["Pasban"]
+priest = ["Ruhani"]
+carter = ["al-Hammal", "Gariban"]
+woodcutter = ["Hizumkesh"]
+tanner = ["al-Dabbagh"]
+brewer = ["al-Assar"]
+midwife = ["Qabeleh"]
+hunter = ["Shekarchi", "al-Sayyad"]
+boatwright = ["Lenjsaz"]
+quarrier = ["Sangtarash"]
+reed-cutter = ["Neyzan"]
+
+[rules]
+forbid = ["aaa|eee|iii|ooo|uuu|lll|rrr|sss|nnn|ttt", "al-al", "Ali$"]
+min = 3
+max = 34

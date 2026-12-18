@@ -20,6 +20,10 @@ defenses: ""
 economy: ""
 population: ""
 founded_era: ""
+surnames: ""        # how its common folk take a family name (family, trade, place, father or none); blank: their culture's way
+customs: []
+taboos: []
+magic: []           # how magic touches daily life here
 created: <% tp.date.now("YYYY-MM-DD") %>
 updated: <% tp.date.now("YYYY-MM-DD") %>
 ---

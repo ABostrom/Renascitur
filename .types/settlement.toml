@@ -21,6 +21,10 @@ defenses = { type = "text" }
 economy = { type = "text" }
 population = { type = "text" }
 founded_era = { type = "text" }
+surnames = { type = "text", note = "how its common folk take a family name (family, trade, place, father or none); blank: their culture's way" }
+customs = { type = "list<text>" }
+taboos = { type = "list<text>" }
+magic = { type = "list<text>", note = "how magic touches daily life here" }
 
 # A child names its parent here; the parent's list is kept in step.
 [relations]
