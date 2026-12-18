@@ -1,7 +1,7 @@
 ---
 components: [region]
 status: draft
-tags: [province, region, proposed]
+tags: [province, region]
 aliases: []
 continent: "[[Pyrosia]]"
 climate: ''
@@ -20,9 +20,6 @@ created: '2026-12-07'
 updated: '2026-12-07'
 ---
 # The Sundered Coast
-
-> [!note] Proposed
-> Proposed by Claude on 7 Dec 2026 while dressing the world map. Aaron OK'd the idea; the name and details are not settled canon yet.
 
 ## Overview
 The west coast of [[Pyrosia]], beyond the [[Ashen Range]]. Before the [[Psychic Schism]] it was the richest coast of the old world. Now it is untamed and unclaimed: the [[Firebrand Empire]] has never retaken it, and its cities lie in ruins.

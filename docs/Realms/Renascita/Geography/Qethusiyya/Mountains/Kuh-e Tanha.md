@@ -1,7 +1,7 @@
 ---
 components: [range]
 status: draft
-tags: [proposed]
+tags: []
 aliases:
   - The Lonely Mountain
 continent: "[[Qethusiyya]]"
@@ -16,9 +16,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Kuh-e Tanha
-
-> [!note] Proposed
-> Named by Claude with Aaron on 7 Dec 2026 while naming the world map's rivers, roads and crossings. Not settled canon yet.
 
 ## Geography
 "The Lonely Mountain": a single crag standing alone in the northern sands of [[Al-Ramal]]. Caravans steer by it.

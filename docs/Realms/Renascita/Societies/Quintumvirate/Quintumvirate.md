@@ -23,7 +23,7 @@ Every member of the God Hand is a corrupted [[Divine Soul]], gathered by Ishna o
 After [[Tau, Sin Manifest]] was slain by [[Unimus]], Unimus's own corpse was claimed and raised as [[Hyperion, The Fallen|Hyperion]], who took Tau's place among the five.
 
 > [!note]- Behind the screen: open threads
-> **Proposed:** [[Hyperion, The Fallen|Hyperion]] may be the exception, an empty imitation with no Divine Soul inside Unimus's body.
+> [[Hyperion, The Fallen|Hyperion]] may be the exception, an empty imitation with no Divine Soul inside Unimus's body.
 >
 > **Kept a mystery:** what became of Tau's soul.
 

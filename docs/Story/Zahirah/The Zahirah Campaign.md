@@ -37,7 +37,7 @@ Sessions: [[Session 1 - The Coral Gate]] (the city), [[Session 2 - The North Roa
 ![[eimlaq-dunes.webp]]
 The outcast's way home is to do something no Rahalan has done: find a clue to Solara. The trail leads to the [[Eimlaq]], the Arcanomata: [[Vecna]]'s stone war-golem, the prototype before the [[Forgeborn]], buried deep in the sands with its shoulders jutting out of the dunes. In the mind of anyone who reads its plinth: *"My name is Vecna, saviour of worlds. Look on my works, Ishna, and despair!"*
 
-> [!warning] Behind the screen (proposed)
+> [!warning] Behind the screen
 > The Eimlaq fell in the Forge Wars while marching on Solara against the aberrant Solaran remnants, and its fallen face still glares the way it was going: the bearing the outcast carries home. It feeds on the souls of the slain. The sand around it is littered with the dead who came to test it over the years, and failed. It is dormant for want of power. Every death near it, at the dig or in a fight, feeds it.
 
 ### Act 3: the deal
@@ -80,7 +80,7 @@ Failing the [[Eimlaq]]'s test costs a character, permanently. That only feels fa
 The data about Solara the party brings back to the Rahalan is the seed of the main campaign: finding the way to Solara and opening the city.
 
 ## Open Questions
-- How awake the Eimlaq is, and what waking it would mean. It is an arcanometric program (settled); proposed that it can talk but not move, and that its memory of the march on Solara is the clue.
+- How awake the Eimlaq is, and what waking it would mean. It is an arcanometric program (settled); likely it can talk but not move, and that its memory of the march on Solara is the clue.
 - Later beat: Vecna's remnants in Khalgar (the Velkhar Dominion as Vecna's war still being fought).
-- The Rahalan trial the outcast failed. Proposed: bonding with a Gaia heartseed that never woke.
+- The Rahalan trial the outcast failed. Perhaps bonding with a Gaia heartseed that never woke.
 - The outcast's name and who they were.

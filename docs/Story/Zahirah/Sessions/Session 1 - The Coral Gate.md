@@ -33,7 +33,7 @@ The players should leave knowing: who Razan is and what he wants; that the Khadi
 ## Part One: The City
 
 ### 0. Cold open: the tavern (10 min)
-The party are strangers to one another, each drinking alone in the same harbour tavern, **the Salt Lantern** (name proposed).
+The party are strangers to one another, each drinking alone in the same harbour tavern, **the Salt Lantern**.
 
 > *Zahirah, the night before the market. Umbra is waning, a thin black rind low over the sea, and the harbour has relaxed the way it only does in the bright half of the month.*
 >
@@ -86,7 +86,7 @@ The city has noticed them before they've packed a bag. Let the players choose wh
 #### The phase price (bazaar, 10 min)
 > *The provisioner's stall smells of dried apricot and lamp oil. Prices are chalked on a slate, and as you watch, the stallholder licks his thumb, rubs one out, and writes it higher. He nods up at the sky without looking. "Umbra's turning. Everything that keeps you alive in the dark costs more when the dark gets hungrier."*
 
-- **Dariush the provisioner** (name proposed): fat, cheerful, honest by his own lights. He doesn't haggle on lamp oil or water-skins, and he says so.
+- **Dariush the provisioner**: fat, cheerful, honest by his own lights. He doesn't haggle on lamp oil or water-skins, and he says so.
 - **The Blind Night clause.** Every caravan contract in Zahirah has one: if Umbra is full while a caravan is between stones, the drivers are released from the contract and may abandon the goods and run for the nearest ward. *"No one's paid to die. That's the only law of the north road everyone keeps."*
 - **What they can buy:** dark-lanterns with hooded shutters (a lit lantern under the pardah is a beacon), felt hoof-wraps, water for four days, and **ward-chalk**: cheap and useless, though every first-timer buys it. A DC 12 Insight or Wisdom (Survival) check tells them it's a tourist's trinket. Dariush sells it anyway, with a wink.
 - **Prices:** standard PHB prices +25% for anything for the road, rising each day Umbra waxes. Razan's 500 gp covers it easily, but let them feel the city taking its cut.
@@ -95,8 +95,8 @@ The city has noticed them before they've packed a bag. Let the players choose wh
 #### The hollow guide (caravanserai, 10 to 15 min)
 > *The caravanserai yard is all dust, camels and shouting, except for one corner. There an old man in a faded pardah-cloak sits on an upturned water jar, mending a harness with slow, careful hands. Drivers walk around him the way you'd walk around a shrine. When you ask who knows the north road best, three different people point at him without a word.*
 
-- **Bahram** (name proposed): twenty-six years under the pardah, more crossings than anyone alive in Zahirah. He asks 2 gp a day, or 5 sp if they'll let him walk at the back where it's quiet.
-- **Play him gently.** He is kind, capable and a little hollow. He forgets names, sometimes mid-sentence, and covers it with a joke. Once, early, he calls one of the players by his dead daughter's name, **Shirin** (name proposed), and doesn't notice. If they ask, he has no idea he had a daughter. The other drivers do.
+- **Bahram**: twenty-six years under the pardah, more crossings than anyone alive in Zahirah. He asks 2 gp a day, or 5 sp if they'll let him walk at the back where it's quiet.
+- **Play him gently.** He is kind, capable and a little hollow. He forgets names, sometimes mid-sentence, and covers it with a joke. Once, early, he calls one of the players by his dead daughter's name, **Shirin**, and doesn't notice. If they ask, he has no idea he had a daughter. The other drivers do.
 - **What he knows:** the stones by name and temperament (the first stone hums, the Kuhpayeh stone stands apart from the houses, the last stone is the oldest), where the water is, and that Rahalan come to the last stone to trade but never stay the night in the village.
 - **What he doesn't:** anything past the last stone. *"There's nothing past it. I'd remember."* He laughs at that, a beat too late.
 - **If they don't hire him:** he still finds them at the gate and walks with the caravan anyway. He was going that way. He's always going that way.
@@ -104,7 +104,7 @@ The city has noticed them before they've packed a bag. Let the players choose wh
 
 #### Tea at the caravan gate (Azdaham gate-house, 15 to 20 min)
 
-**The boy.** The invitation comes by **Kamran** (name proposed): about ten, barefoot, quick, with a pale crescent scar across one cheek that pulls his smile a little sideways. He finds the party wherever they are, which is the first sign that Khadir knows where they are.
+**The boy.** The invitation comes by **Kamran**: about ten, barefoot, quick, with a pale crescent scar across one cheek that pulls his smile a little sideways. He finds the party wherever they are, which is the first sign that Khadir knows where they are.
 
 > *A boy drops off a wall in front of you, lands like a cat, and holds out a hand. Not for coin: he wants you to take it, like you're the ones who might get lost. "The Khadi's tea is getting cold," he says. "He hates cold tea. Come on." A pale scar curves across one cheek, from the corner of his eye almost to his mouth, and it pulls his grin a little crooked.*
 
@@ -142,7 +142,7 @@ The city has noticed them before they've packed a bag. Let the players choose wh
 
 **Play Khadir as a villain who might be right.** The players should leave unsure whether he's protecting a monopoly or protecting the Rahalan. He is protecting the Rahalan. Don't let them learn that yet.
 
-**Behind the Screen (proposed):** Kamran is the only survivor of a freelancer salvage caravan that left without a guide and was caught between stones on a waxing Umbra. The Rahalan found him in the morning, half-dead, and carried him to the last stone, where they gave him to the only man in Zahirah they trust. Khadir rode out alone to fetch him, and has kept him ever since. The bead is the Rahalan's mark of a child they've claimed as theirs. **Payoff:** if the party carries Kamran's hello to the Rahalan, it opens a door. The outcast, or the elders in Act 4, know exactly who he is, and the greeting proves the party has sat in Khadir's room and been trusted enough to leave it.
+**Behind the Screen:** Kamran is the only survivor of a freelancer salvage caravan that left without a guide and was caught between stones on a waxing Umbra. The Rahalan found him in the morning, half-dead, and carried him to the last stone, where they gave him to the only man in Zahirah they trust. Khadir rode out alone to fetch him, and has kept him ever since. The bead is the Rahalan's mark of a child they've claimed as theirs. **Payoff:** if the party carries Kamran's hello to the Rahalan, it opens a door. The outcast, or the elders in Act 4, know exactly who he is, and the greeting proves the party has sat in Khadir's room and been trusted enough to leave it.
 
 **What it gives them:** the moral weight of the job, a sense that the gate in the morning won't be a formality, and a password they don't know they're carrying.
 
@@ -164,4 +164,4 @@ The city has noticed them before they've packed a bag. Let the players choose wh
 The session ends the night before the caravan leaves. The gate, the road and the last stone are played in [[Session 2 - The North Road]].
 
 ## Notes After Play
-- Played (Aaron, 13 Dec): the party met [[Khadir Zahir]] and travelled through the market and Ravan. The session stopped before the north gate.
+- Played (13 Dec): the party met [[Khadir Zahir]] and travelled through the market and Ravan. The session stopped before the north gate.

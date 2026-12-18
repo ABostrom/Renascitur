@@ -30,5 +30,5 @@ Glyphwardens work locally. They are the everyday link between a community and th
 ## History
 
 ## Behind the Screen
-- **Settled (Aaron, 6 Dec):** the organisation as written. Upkeep of glyphs is every tilsimar's duty.
+- **Settled (6 Dec):** the organisation as written. Upkeep of glyphs is every tilsimar's duty.
 - In [[Zahirah]], the [[Khadiyat-e Saramun]] holds the charter for carving and re-carving waystones; the city's tilsimar keep them in repair, and Glyphwardens inspect both.

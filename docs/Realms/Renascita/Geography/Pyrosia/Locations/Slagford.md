@@ -1,7 +1,7 @@
 ---
 components: [landmark]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 continent: "[[Pyrosia]]"
 province: "[[Ember Peaks]]"
@@ -17,9 +17,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Slagford
-
-> [!note] Proposed
-> Named by Claude with Aaron on 7 Dec 2026 while naming the world map's rivers, roads and crossings. Not settled canon yet.
 
 ## Description
 A shallow ford where the [[Vialux]] crosses the slag-choked [[Slagrun]], near [[Westgate Lantern]].

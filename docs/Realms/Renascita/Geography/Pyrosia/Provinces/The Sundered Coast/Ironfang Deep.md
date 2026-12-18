@@ -1,7 +1,7 @@
 ---
 components: [landmark]
 status: draft
-tags: [ruin, lair, proposed]
+tags: [ruin, lair]
 aliases: []
 continent: "[[Pyrosia]]"
 province: "[[The Sundered Coast]]"
@@ -29,4 +29,4 @@ The lair of an ancient iron dragon, and the hiding place of the [[Time piece of 
 ## Adventure Hooks
 
 > [!note]- Behind the screen: open threads
-> **Proposed:** the name comes from the old maps. Its place beneath Thornford, where the Ashen Range begins, is not settled.
+> The name comes from the old maps; its place beneath Thornford, where the Ashen Range begins, is not settled.

@@ -1,7 +1,7 @@
 ---
 components: [waterway]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 continent: "[[Pyrosia]]"
 kind: river
@@ -16,9 +16,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # The Sanguine
-
-> [!note] Proposed
-> Named by Claude with Aaron on 7 Dec 2026 while naming the world map's rivers, roads and crossings. Not settled canon yet.
 
 ## Course
 Runs from the south of the [[Ashen Range]] along the north edge of the [[Rainwood]] to the sea at [[Port Ardere]].

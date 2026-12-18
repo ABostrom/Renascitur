@@ -1,7 +1,7 @@
 ---
 components: [waterway]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 continent: "[[Pyrosia]]"
 kind: river
@@ -16,9 +16,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Fenwater
-
-> [!note] Proposed
-> Proposed by Claude on 7 Dec 2026 while adding rivers to the world map. The name and details are not settled canon yet.
 
 ## Course
 Rises in the low hills south of [[Raining Bay]] and flows to the south coast, through a small delta in [[The Sodden Fen]].

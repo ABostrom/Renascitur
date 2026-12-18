@@ -3,7 +3,6 @@ components: [settlement]
 status: draft
 tags:
   - qethusiyya
-  - proposed
 aliases: []
 continent: "[[Qethusiyya]]"
 province: "[[Shazir Coast]]"
@@ -42,4 +41,3 @@ Divers, reef pilots and coral cutters. [[Razan Sharal]] learned to pilot here.
 ## History
 
 ## Behind the Screen
-- Proposed (6 Dec 2026), created at Aaron's request for villages along the routes of Vasir and northern Shazir.

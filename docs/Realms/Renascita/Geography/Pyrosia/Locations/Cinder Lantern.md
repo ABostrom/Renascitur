@@ -1,7 +1,7 @@
 ---
 components: [landmark]
 status: draft
-tags: [proposed, lantern]
+tags: [lantern]
 aliases: []
 continent: "[[Pyrosia]]"
 province: ''
@@ -17,9 +17,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Cinder Lantern
-
-> [!note] Proposed
-> Proposed by Claude on 7 Dec 2026 while adding towns and waystations along the [[Vialux]] to the world map. The name and details are not settled canon yet.
 
 ## Description
 A Lantern: one of the posthouses along the [[Vialux]] that keep a light burning for travellers on the road of light. It stands on the long stretch between [[Lux Oescus]] and [[Magnus's Rest]], west of the [[Soot Beck]], and offers a bed, food, fresh horses and shelter from the road.

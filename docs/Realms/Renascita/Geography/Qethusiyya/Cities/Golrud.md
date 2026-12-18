@@ -3,7 +3,6 @@ components: [settlement]
 status: draft
 tags:
   - qethusiyya
-  - proposed
 aliases: []
 continent: "[[Qethusiyya]]"
 province: "[[Shazir Coast]]"
@@ -42,4 +41,3 @@ Farmers and boatmen, most of them working land leased from the [[Khadiyat-e Talv
 ## History
 
 ## Behind the Screen
-- Proposed (6 Dec 2026), created at Aaron's request for villages along the routes of Vasir and northern Shazir.

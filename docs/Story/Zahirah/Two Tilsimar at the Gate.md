@@ -34,7 +34,7 @@ Razan's charter for the road north needs licensed tilsimar to re-ink the pardah-
 - **Joel's secret.** He must keep his god magic hidden: that is his challenge for the whole campaign. This scene is the first test of it, in front of the one person whose job is to notice.
 - **Joel's ink.** Parvin's test line: a DC 10 Constitution save, or just let Joel describe it. The ink goes in like a splinter, cold and wrong up the qalam into his hand. On a failure he flinches and the line wavers. Parvin notices, says nothing, and makes a small mark in her book. At the first ward stone it stings again, and anyone watching closely sees him grit his teeth through a simple glyph.
 - **Joe.** Same test line, done cleanly. Parvin's *"Thank you"* to him is warm; to Joel it isn't. If Joe has a secret, she asks him one extra question: his master's name. Every tilsimar can recite their silsila.
-- **Proposed:** who pushed the orders through (Razan, Tamirah, or Eltabarr itself) is open. Parvin's mark on Joel goes to the Inscripted Order with the rest of her black book.
+- Who pushed the orders through (Razan, Tamirah, or Eltabarr itself) is open. Parvin's mark on Joel goes to the Inscripted Order with the rest of her black book.
 
 ## Outcomes
 - The party has two tilsimar to keep the wards, and Parvin has a reason to remember one of them.

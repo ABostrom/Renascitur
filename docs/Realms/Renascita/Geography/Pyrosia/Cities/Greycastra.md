@@ -1,7 +1,7 @@
 ---
 components: [settlement]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 continent: "[[Pyrosia]]"
 province: "[[Frontier's Edge]]"
@@ -28,9 +28,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Greycastra
-
-> [!note] Proposed
-> Proposed by Claude on 7 Dec 2026 while adding towns and waystations along the [[Vialux]] to the world map. The name and details are not settled canon yet.
 
 ## Overview
 A walled fort town where the [[Vialux]] crosses the [[Greywater]] on the way to [[Ashgatar]]. A garrison post as much as a town, it watches the edge of the cursed land.

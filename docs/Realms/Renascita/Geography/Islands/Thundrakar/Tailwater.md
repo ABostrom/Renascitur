@@ -1,7 +1,7 @@
 ---
 components: [waterway]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 continent: ''
 kind: river
@@ -16,9 +16,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Tailwater
-
-> [!note] Proposed
-> Named by Claude with Aaron on 7 Dec 2026 while naming the world map's rivers, roads and crossings. Not settled canon yet.
 
 ## Course
 Rises on the south side of the [[Wyrmspine Mountains]], across the mountain from [[Hornbeck]], and runs down the long south-east arm of the island to its tip.

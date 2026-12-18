@@ -1,7 +1,7 @@
 ---
 components: [waterway]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 continent: "[[Pyrosia]]"
 kind: river
@@ -16,9 +16,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Gullwater
-
-> [!note] Proposed
-> Named by Claude with Aaron on 7 Dec 2026 while naming the world map's rivers, roads and crossings. Not settled canon yet.
 
 ## Course
 Rises at the north end of the [[Ashen Range]] and runs west past [[The Ruins of Saltspire]] and [[The Ruins of Hearthwater]] to the sea, with a southern arm splitting off below Hearthwater.

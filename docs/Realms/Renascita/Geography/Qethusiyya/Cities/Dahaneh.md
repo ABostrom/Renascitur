@@ -3,7 +3,6 @@ components: [settlement]
 status: draft
 tags:
   - qethusiyya
-  - proposed
 aliases: []
 continent: "[[Qethusiyya]]"
 province: "[[Shazir Coast]]"
@@ -42,4 +41,3 @@ Fisherfolk and bargemen. Strangers are noticed.
 ## History
 
 ## Behind the Screen
-- Proposed (6 Dec 2026), created at Aaron's request for villages along the routes of Vasir and northern Shazir.

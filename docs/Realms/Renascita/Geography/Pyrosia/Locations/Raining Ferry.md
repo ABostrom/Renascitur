@@ -1,7 +1,7 @@
 ---
 components: [landmark]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 continent: "[[Pyrosia]]"
 province: "[[Flame Coast]]"
@@ -17,9 +17,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Raining Ferry
-
-> [!note] Proposed
-> Named by Claude with Aaron on 7 Dec 2026 while naming the world map's rivers, roads and crossings. Not settled canon yet.
 
 ## Description
 A rope ferry that carries the [[Vialux]] over the mouths of [[The Weeping Sister]] by [[Raining Bay]].

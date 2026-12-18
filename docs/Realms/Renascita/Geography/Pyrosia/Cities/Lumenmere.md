@@ -1,7 +1,7 @@
 ---
 components: [settlement]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 continent: "[[Pyrosia]]"
 province: "[[Ashen Plains]]"
@@ -28,9 +28,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Lumenmere
-
-> [!note] Proposed
-> Proposed by Claude on 7 Dec 2026 while adding towns and waystations along the [[Vialux]] to the world map. The name and details are not settled canon yet.
 
 ## Overview
 A midway town on the [[Vialux]] between [[Lux Oescus]] and [[Port Ardere]], on the edge of the [[Rainwood]].

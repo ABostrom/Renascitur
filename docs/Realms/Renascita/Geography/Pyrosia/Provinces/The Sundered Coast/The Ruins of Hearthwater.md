@@ -1,7 +1,7 @@
 ---
 components: [landmark]
 status: draft
-tags: [ruin, proposed]
+tags: [ruin]
 aliases:
   - Hearthwater
 continent: "[[Pyrosia]]"
@@ -18,9 +18,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # The Ruins of Hearthwater
-
-> [!note] Proposed
-> Proposed by Claude on 7 Dec 2026 while dressing the world map. Aaron OK'd the idea; the name and details are not settled canon yet.
 
 ## Description
 A city of the old world at the northern river mouth, built around a river that was said never to freeze. Behind it lies [[Evergloam Wood]].

@@ -43,9 +43,9 @@ It behaves almost like a sphinx. It guards what it knows, and it tests whoever c
 It needs a vast amount of [[Arcanometry|arcanometric]] power to fuel and maintain it. In war it feeds itself on the souls of everyone slain around it, friend and foe alike.
 
 ## Behind the Screen
-Inspired by Shelley's *Ozymandias*. Proposed for [[The Zahirah Campaign]]: it fell in the [[The Forge Wars|Forge Wars]] while marching on [[Solara]] against the aberrant Solaran remnants, and its fallen face still glares the way it was going. It lies in a desert full of Solara's unreborn dead.
+Inspired by Shelley's *Ozymandias*. In [[The Zahirah Campaign]]: it fell in the [[The Forge Wars|Forge Wars]] while marching on [[Solara]] against the aberrant Solaran remnants, and its fallen face still glares the way it was going. It lies in a desert full of Solara's unreborn dead.
 
-**Proposed: the program and the campaign.**
+**The program and the campaign.**
 - The voice in the reader's mind is the program itself, still running. The inscription is the first thing it says to anyone who comes close.
 - The souls are its power, not its mind. It has been running on almost nothing for an age, so it is slow, literal and patient. It can't move, but it can talk.
 - It eats souls but cannot hold one. It burns the souls of the slain as fuel and nothing is left of them, where a Forgeborn keeps its soul safe from [[Ishna]]. That is the failure that sent Vecna to Hephaestus, and it makes the Eimlaq a hungrier and worse thing than the Forgeborn that followed.

@@ -38,7 +38,7 @@ Four days up the west bank of the [[Muzahir]]: [[Golrud]], [[Sangabad]], [[Kuhpa
 
 
 ## Night 3: the Noise
-**Navid** (proposed): about seventeen, a Zinnarat clerk's nephew on his first crossing, sure the old rules are for old men. *"Three nights of whispering. If the things out there were coming, they'd have come."* Caught: *"It was one song. One!"*
+**Navid**: about seventeen, a Zinnarat clerk's nephew on his first crossing, sure the old rules are for old men. *"Three nights of whispering. If the things out there were coming, they'd have come."* Caught: *"It was one song. One!"*
 
 > *Past midnight the goat pens are a heap of sleeping bodies. Then a voice rises, young and tuneless: Navid, on his back by the stone, singing a drinking song under his breath, and then not under it. Someone hisses at him. He laughs. A goat bolts and the pen gate bangs, and the herders sit up white-faced. On the stone, the pale glyphs flicker like a guttering lamp, and the pebble line in the dark seems to creep inward. Out past it, something stops moving. Then something else does. Then a sound like knuckles cracking, a lot of knuckles, coming down the slope.*
 
@@ -59,7 +59,7 @@ Four days up the west bank of the [[Muzahir]]: [[Golrud]], [[Sangabad]], [[Kuhpa
 
 ## Behind the Screen
 - **The weakened stone.** The ward covers half its usual circle until a tilsimar re-inks it: an hour, ink, and a DC 12 Arcana check, before dark. Joel's ink hurts the whole time he works, and everyone is watching. If he lets his god's light do the work instead, the ward comes back brighter than it should, and the herders will talk about that (his secret: see [[Clerics of Renascita]]). If nobody fixes it, something tests the ward all night, with everyone packed shoulder to shoulder in the goat pens.
-- **Proposed:** the roadside details (the empty farmstead, the whitewashed stone, the lost goat). The ash-black Shazir slopes follow the session's "volcanic peaks".
+- The roadside details (the empty farmstead, the whitewashed stone, the lost goat). The ash-black Shazir slopes follow the session's "volcanic peaks".
 
 ## Outcomes
 - A re-inked stone at Kuhpayeh, or a village that saw a light it shouldn't have.

@@ -1,7 +1,7 @@
 ---
 components: [landmark]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 continent: "[[Pyrosia]]"
 province: ''
@@ -17,9 +17,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Brightspan
-
-> [!note] Proposed
-> Named by Claude with Aaron on 7 Dec 2026 while naming the world map's rivers, roads and crossings. Not settled canon yet.
 
 ## Description
 A white stone bridge with ember-lamps where the [[Vialux]] crosses [[Clarabeck]], north of [[Lux Oescus]].

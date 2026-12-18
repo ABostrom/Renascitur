@@ -1,7 +1,7 @@
 ---
 components: [landmark]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 continent: "[[Pyrosia]]"
 province: "[[The Sundered Coast]]"
@@ -17,9 +17,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # The Sunderway
-
-> [!note] Proposed
-> Named by Claude with Aaron on 7 Dec 2026 while naming the world map's rivers, roads and crossings. Not settled canon yet.
 
 ## Description
 An abandoned highway from [[The Third Age]], forgotten and gone to ruin. It ran down the Sundered Coast from [[The Ruins of Saltspire]] through [[The Ruins of Hearthwater]], [[The Ruins of Vaelhaven]], [[The Ruins of Greyharrow]] and [[The Ruins of Marrowmouth]] to [[Raining Bay]], with a spur to [[The Ruins of Thornford]].

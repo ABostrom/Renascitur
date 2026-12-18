@@ -1,7 +1,7 @@
 ---
 components: [settlement]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 continent: "[[Pyrosia]]"
 province: "[[Ashen Plains]]"
@@ -28,9 +28,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Leonford
-
-> [!note] Proposed
-> Proposed by Claude on 7 Dec 2026 while adding towns and waystations along the [[Vialux]] to the world map. The name and details are not settled canon yet.
 
 ## Overview
 A road town where the [[Vialux]] fords the [[Lionsrun]], a short way south of [[Lion's Rest]]. Carts and legions bound for the northern frontier water and rest here.

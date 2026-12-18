@@ -40,8 +40,6 @@ The [[Saurian|Saurians]] await a Divine Soul as the golden child of [[The Prophe
 
 > [!note]- Behind the screen: open threads
 > Only the Solaran and Saurian names for a Divine Soul are known. Other peoples will have their own.
->
-> **Proposed:**
 > - [[Hyperion, The Fallen|Hyperion]] may be the exception among the God Hand: an empty imitation wearing Unimus's body, with no Divine Soul inside.
 > - The God Hand slow the cycle twice over. Each corrupted Divine Soul is missing from it, and the souls it slays are twisted into [[Aberrations]] and never return.
 > - Every soul may need [[Luxar]] and [[Noxar]] bound together to hold stable, a balanced pair, as the Solarans saw them.

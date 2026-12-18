@@ -37,4 +37,4 @@ Despite his wisdom, [[Aelion]] did not perceive the shadow hidden within his own
 Among the [[Solaran]], [[Aelion]] is revered as the First Light and the Eternal Guide. His ancient teachings are preserved in the [[Lex Solara]], a collection of celestial laws written in the language of [[Luxan]]. Some sects believe that rekindling the [[Celestial Flame]] could undo the flaw of [[Ishna]] and restore the perfection of the original cycle.
 
 > [!note]- Behind the screen: open threads
-> **Proposed:** the [[Lex Solara]] may be no book at all (see [[Sun Speaker]]).
+> The [[Lex Solara]] may be no book at all (see [[Sun Speaker]]).

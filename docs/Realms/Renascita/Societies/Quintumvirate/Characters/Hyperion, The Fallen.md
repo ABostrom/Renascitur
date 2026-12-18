@@ -30,4 +30,4 @@ Hyperion is the corpse of [[Unimus]], claimed by [[Ishna]] and raised as one of 
 > [!note]- Behind the screen: open threads
 > **Open:** Hyperion as the name of the risen Unimus is not certain.
 >
-> **Proposed:** Hyperion may be unlike the rest of the God Hand: no corrupted [[Divine Soul]], just an empty imitation wearing Unimus's body.
+> Hyperion may be unlike the rest of the God Hand: no corrupted [[Divine Soul]], just an empty imitation wearing Unimus's body.

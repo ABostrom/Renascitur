@@ -1,7 +1,7 @@
 ---
 components: [landmark]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 continent: "[[Qethusiyya]]"
 province: ''
@@ -17,9 +17,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Rah-e Sul
-
-> [!note] Proposed
-> Named by Claude with Aaron on 7 Dec 2026 while naming the world map's rivers, roads and crossings. Not settled canon yet.
 
 ## Description
 An abandoned highway from [[The Third Age]], forgotten and gone to ruin. An old paved way from [[Bandar-e Sul]] up to the plateau where [[Eltabarr]] stands.

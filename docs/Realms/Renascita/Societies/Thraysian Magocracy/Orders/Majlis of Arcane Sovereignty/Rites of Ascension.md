@@ -39,4 +39,4 @@ The Rites confer magical standing; the Majlis confers political authority. Becom
 
 ## Behind the Screen
 - **Settled:** Eltabarr is governed by three grand sorcerers: [[Aelar Amakiir]], [[Zariel Mephista]] and [[Farid al-Hakim]].
-- **Settled (Aaron, 6 Dec):** the Rites cover advancement through the whole hierarchy, not only joining the Majlis; the four stages; Majlis appointment as a separate process.
+- **Settled (6 Dec):** the Rites cover advancement through the whole hierarchy, not only joining the Majlis; the four stages; Majlis appointment as a separate process.

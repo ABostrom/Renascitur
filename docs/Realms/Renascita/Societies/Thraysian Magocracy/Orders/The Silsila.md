@@ -36,10 +36,10 @@ The Silsila's own papers call this a loan. Even a tilsimar born in Zahirah is en
 ## History
 
 > [!warning] Behind the screen
-> **Settled (Aaron, 13 Dec):** an administrative body every tilsimar belongs to; tilsimar are public servants. The Silsila is the whole civil service of the Magocracy: healing, government and administration.
+> **Settled (13 Dec):** an administrative body every tilsimar belongs to; tilsimar are public servants. The Silsila is the whole civil service of the Magocracy: healing, government and administration.
 > **Settled (13 Dec):** the name, the Silsila (the chain of masters).
-> **Proposed:** the stipend and seal, postings, and the Glyphwardens as its local officers.
+> The stipend and seal, postings, and the Glyphwardens as its local officers.
 >
-> **Proposed (13 Dec):** in Zahirah, "loan" is the Silsila's word and "occupation" the Zahirans'. Both are tellings, not the truth (unreliable narrators).
+> In Zahirah, "loan" is the Silsila's word and "occupation" the Zahirans'. Both are tellings, not the truth (unreliable narrators).
 >
 > The rolls are a perfect record for the Order: anyone who learned [[Glyph Magic#Sirrat|sirrat]] off the rolls is, by definition, someone to find.

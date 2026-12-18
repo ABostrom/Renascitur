@@ -57,4 +57,4 @@ When the world was reformed after the release of [[Ishna]] from their imprisonme
 > The party saw the betrayal at the forge played out (see [[Betrayal of Vecna]]).
 
 > [!note]- Behind the screen: open threads
-> **Proposed:** the sword [[Vecna]] gave Kas was the Blade of [[Typhon, The Archon of Death|Typhon]], reforged (see [[Kas Finds the Blade of Typhon]]).
+> The sword [[Vecna]] gave Kas was the Blade of [[Typhon, The Archon of Death|Typhon]], reforged (see [[Kas Finds the Blade of Typhon]]).

@@ -41,4 +41,4 @@ The Codes forbid certain glyph constructions because of what they do. They say n
 
 ## Behind the Screen
 - **Settled:** the Codes are a legal or regulatory framework, distinct from Glyph Magic as a system; the Inscripted Order enforces them.
-- **Settled (Aaron, 6 Dec):** the three areas, the split between the Majlis, the Order and the Glyphwardens, and the Codes' silence on sirrat and the nafsar.
+- **Settled (6 Dec):** the three areas, the split between the Majlis, the Order and the Glyphwardens, and the Codes' silence on sirrat and the nafsar.

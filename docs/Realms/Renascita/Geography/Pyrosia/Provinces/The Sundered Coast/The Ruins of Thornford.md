@@ -1,7 +1,7 @@
 ---
 components: [landmark]
 status: draft
-tags: [ruin, proposed]
+tags: [ruin]
 aliases:
   - Thornford
 continent: "[[Pyrosia]]"
@@ -27,6 +27,3 @@ One of the ruins of the old world on [[The Sundered Coast]], fallen in the [[Psy
 
 ## Adventure Hooks
 - Beneath the ruins, old mine-cuts lead down into [[Ironfang Deep]].
-
-> [!note]- Behind the screen: open threads
-> **Proposed:** Thornford was added while dressing the world map. Its name and details are not settled.

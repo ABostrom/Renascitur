@@ -1,7 +1,7 @@
 ---
 components: [settlement]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 continent: "[[Pyrosia]]"
 province: "[[Ember Peaks]]"
@@ -28,9 +28,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Ferrowick
-
-> [!note] Proposed
-> Proposed by Claude on 7 Dec 2026 while adding towns and waystations along the [[Vialux]] to the world map. The name and details are not settled canon yet.
 
 ## Overview
 A forge town on the [[Forgewater]] where it meets the [[Vialux]], between [[Magnus's Rest]] and [[Old Westgate]]. Its smithies work the ore that comes down from [[Veilsmoke Ridge]].

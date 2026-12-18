@@ -1,7 +1,7 @@
 ---
 components: [feature]
 status: draft
-tags: [proposed]
+tags: []
 aliases: []
 kind: forest
 continent: "[[Pyrosia]]"
@@ -17,9 +17,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # Mistveil Wood
-
-> [!note] Proposed
-> Proposed by Claude on 7 Dec 2026 while dressing the world map. Aaron OK'd the idea; the name and details are not settled canon yet.
 
 ## Description
 A coastal fog forest on the western bulge, around the fallen keep of [[The Ruins of Greyharrow|Greyharrow]].

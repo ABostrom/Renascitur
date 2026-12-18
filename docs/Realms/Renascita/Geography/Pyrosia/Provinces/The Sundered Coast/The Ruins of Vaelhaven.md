@@ -1,7 +1,7 @@
 ---
 components: [landmark]
 status: draft
-tags: [ruin, proposed]
+tags: [ruin]
 aliases:
   - Vaelhaven
 continent: "[[Pyrosia]]"
@@ -18,9 +18,6 @@ updated: '2026-12-07'
 %% map: end %%
 
 # The Ruins of Vaelhaven
-
-> [!note] Proposed
-> Proposed by Claude on 7 Dec 2026 while dressing the world map. Aaron OK'd the idea; the name and details are not settled canon yet.
 
 ## Description
 The great harbour city of the old world, on the cliffs above the middle river mouth. Before the [[Psychic Schism]] it was the jewel of this coast.

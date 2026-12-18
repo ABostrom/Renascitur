@@ -37,8 +37,8 @@ Run the gate as written below. Joel and Joe join here, once the party reaches Pa
 > *Beside her, arms folded, stands an Azdaham gate-captain who hasn't taken his eyes off you since you joined the line.*
 
 **Who's on the gate**
-- **Inspector Parvin Asl** (name proposed), of the [[The Inscripted Order|Inscripted Order]]. Precise, courteous and thorough, and bored, which makes her dangerous: anything interesting is a gift. She is checking for **unlicensed tilsim and ink leaving the city**, and for anyone casting without a qalam.
-- **Gate-captain Yazdan** (name proposed), of the [[Khadiyat-e Azdaham]]. He is checking for **relic smugglers and freelancers**, on Khadir's orders, and he knows exactly who the party is.
+- **Inspector Parvin Asl**, of the [[The Inscripted Order|Inscripted Order]]. Precise, courteous and thorough, and bored, which makes her dangerous: anything interesting is a gift. She is checking for **unlicensed tilsim and ink leaving the city**, and for anyone casting without a qalam.
+- **Gate-captain Yazdan**, of the [[Khadiyat-e Azdaham]]. He is checking for **relic smugglers and freelancers**, on Khadir's orders, and he knows exactly who the party is.
 
 **The search.** Each character's pack is searched in turn. Ask each player, one at a time: *what are you carrying that you'd rather she didn't see?* Then let her find it, or not.
 
@@ -78,7 +78,7 @@ Razan's charter for the road north needs licensed tilsimar to re-ink the pardah-
 - **Joel's secret.** He must keep his god magic hidden: that is his challenge for the whole campaign. This scene is the first test of it, in front of the one person whose job is to notice.
 - **Joel's ink.** Parvin's test line: a DC 10 Constitution save, or just let Joel describe it. The ink goes in like a splinter, cold and wrong up the qalam into his hand. On a failure he flinches and the line wavers. Parvin notices, says nothing, and makes a small mark in her book. At the first ward stone it stings again, and anyone watching closely sees him grit his teeth through a simple glyph.
 - **Joe.** Same test line, done cleanly. Parvin's *"Thank you"* to him is warm; to Joel it isn't. If Joe has a secret, she asks him one extra question: his master's name. Every tilsimar can recite their silsila.
-- **Proposed:** who pushed the orders through (Razan, Tamirah, or Eltabarr itself) is open. Parvin's mark on Joel goes to the Inscripted Order with the rest of her black book.
+- Who pushed the orders through (Razan, Tamirah, or Eltabarr itself) is open. Parvin's mark on Joel goes to the Inscripted Order with the rest of her black book.
 
 ## Under the Pardah
 
@@ -141,7 +141,7 @@ Roll or choose one beat by day and one by night:
 - **The weakened stone.** The ward covers half its usual circle until a tilsimar re-inks it: an hour, ink, and a DC 12 Arcana check, before dark. Joel's ink hurts the whole time he works, and everyone is watching. If he lets his god's light do the work instead, the ward comes back brighter than it should, and the herders will talk about that (his secret: see [[Clerics of Renascita]]). If nobody fixes it, something tests the ward all night, with everyone packed shoulder to shoulder in the goat pens.
 
 #### The noise
-**Navid** (proposed): about seventeen, a Zinnarat clerk's nephew on his first crossing, sure the old rules are for old men. *"Three nights of whispering. If the things out there were coming, they'd have come."* Caught: *"It was one song. One!"*
+**Navid**: about seventeen, a Zinnarat clerk's nephew on his first crossing, sure the old rules are for old men. *"Three nights of whispering. If the things out there were coming, they'd have come."* Caught: *"It was one song. One!"*
 
 > *Past midnight the goat pens are a heap of sleeping bodies. Then a voice rises, young and tuneless: Navid, on his back by the stone, singing a drinking song under his breath, and then not under it. Someone hisses at him. He laughs. A goat bolts and the pen gate bangs, and the herders sit up white-faced. On the stone, the pale glyphs flicker like a guttering lamp, and the pebble line in the dark seems to creep inward. Out past it, something stops moving. Then something else does. Then a sound like knuckles cracking, a lot of knuckles, coming down the slope.*
 
@@ -166,7 +166,7 @@ Roll or choose one beat by day and one by night:
 **The Nakhun (read-aloud)**
 > *It comes over the rocks on all fours, low and fast, about the size of a child, and it doesn't move like anything with bones. Every limb bends one joint too many. Its skin is the grey of old candle-wax, stretched so tight over the ribs you can count them, and it has no face to speak of, only a long split of a mouth crowded with teeth, more teeth than there should be room for. Its fingers end in long yellow nails, and it clicks them on the stone as it comes. At the edge of the light it stops, and then it stands up on its hind legs like a man, and that is somehow the worst part. Then it opens its mouth.*
 
-Table cues (proposed): they click their nails on the stone to talk to each other, they go silent just before they rush, and when one dies the others stop to smell it.
+Table cues: they click their nails on the stone to talk to each other, they go silent just before they rush, and when one dies the others stop to smell it.
 
 > **Nakhun**
 > *Small aberration, unaligned*
@@ -190,7 +190,7 @@ Table cues (proposed): they click their nails on the stone to talk to each other
 **The Gurzan (read-aloud)**
 > *The back wall of the goat pen bursts inward in a spray of stones and screaming animals. Something steps through the gap, the height of a tall man and twice as broad, walking upright the way a man walks when he's carrying something too heavy. One arm is a man's arm, the hand still opening and closing. The other has grown into a club of fused, knotted bone as long as a leg, dragging a furrow in the dirt behind it. There are scraps of cloth still on it, and a caravaner's belt sunk into the flesh of its waist where it grew around it. Its head turns slowly to the light. Somewhere in that face there was once a man. It lifts the club.*
 
-Table cue (proposed): it never hurries until it sees a target, then it charges straight at them, through goats, pens, anything in the way.
+Table cue: it never hurries until it sees a target, then it charges straight at them, through goats, pens, anything in the way.
 
 > **Gurzan**
 > *Medium aberration, unaligned*

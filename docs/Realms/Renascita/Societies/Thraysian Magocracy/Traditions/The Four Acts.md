@@ -40,4 +40,4 @@ The Four Acts set a mage's social responsibilities. The [[Magisterial Glyph Code
 
 ## Behind the Screen
 - **Settled:** the core principle: four acts of community service, from the second stage of apprenticeship upwards, rooted in villages and ateliers; examples include repairing roadway sigils and village wards.
-- **Settled (Aaron, 6 Dec):** the four categories, the Glyphwardens' role, and the consequences of refusal. Upkeep of the glyphs is the responsibility of **every** tilsimar, not only the Glyphwardens.
+- **Settled (6 Dec):** the four categories, the Glyphwardens' role, and the consequences of refusal. Upkeep of the glyphs is the responsibility of **every** tilsimar, not only the Glyphwardens.
