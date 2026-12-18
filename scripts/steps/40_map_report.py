@@ -5,4 +5,6 @@ ORDER = 40
 
 
 def run(ctx):
+    if getattr(ctx, "cooked", False):
+        return True  # Lorewright's cook step did this.
     return ctx.script("map_sync.py").returncode == 0

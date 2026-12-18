@@ -141,10 +141,11 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
 a point for a settlement or landmark, a line for a river or range, an area for a region, continent or
 feature. Coordinates are fractions of the image, x from the left and y from the top. Keys are note names.
 
-- **Placing things:** Aaron opens `maps/editor.html` in Chrome or Edge, opens `maps/renascita.json`,
-  picks a note and clicks the map: once for a point, corner by corner for a line or area. Then he saves.
-  "New place" puts a name on the map that has no note yet. Run `python scripts/map_index.py` after
-  adding notes so the editor lists them.
+- **Placing things:** in Lorewright, Map, then Edit map. Drag a place to move it; open a river, range or
+  region to drag its corners (click the dot mid-side to add one, Delete removes one); a note not yet on
+  the map gets "Place it as a point / line / area". Save writes `maps/renascita.json` and redraws the
+  moved notes' maps. The older `maps/editor.html` still works (Chrome or Edge; "New place" puts a name
+  on the map that has no note yet; run `python scripts/map_index.py` after adding notes).
 - **Reading it:** `python scripts/map_sync.py` reports what's placed, which region each place sits in,
   which regions each river crosses, and where the map and the notes disagree. `--near "<note>"` lists
   the nearest places. `--render out.jpg` draws the map with every feature labelled: look at it before
@@ -161,6 +162,11 @@ feature. Coordinates are fractions of the image, x from the left and y from the 
 the map at the top of each placed note, reports where the map and the notes disagree, runs the
 checker, and commits. `--push` pushes too, `--no-commit` stops before committing, `--list` shows the
 steps, and `--only`/`--skip` pick steps by name.
+
+The map work is Lorewright's cook step: `15_cook.py` runs `lorewright build` (place maps, World Map,
+map report) when it finds Lorewright's CLI (`$LOREWRIGHT`, PATH, or the Windows app's
+`%LOCALAPPDATA%\Lorewright\current\lorewright-cli.exe`), and the Python map steps then skip. Without
+Lorewright the Python steps run as before.
 
 A step is one small file. To add a tool to the pipeline, copy `scripts/steps/_example.py` (it lists
 what a step gets) and set its `STAGE` and `ORDER`. Set `ENABLED = False` to switch a step off.
