@@ -157,6 +157,18 @@ Before working out how notes relate by reading them one by one, ask the CLI (`lo
 - `sides <faction> [<faction>]` and `tensions`: who stands where, and ties across rival sides.
 - `titles [note]`: how each role reads.
 - `context <note>`, `get <note> --fields a,b`, `query '<expr>' --select a,b`: narrow reads.
+- `claims <note>`, `lies`, `believes <holder>`, `who-knows <Note#^id>`: the knowledge format (truths,
+  lies, beliefs; see Lorewright's docs/Knowledge.md).
+
+Other tools on the same CLI, all from Lorewright's plugins (`lorewright plugins` lists them):
+
+- `handouts` / `handout <note>`: the handout notes, and one written out for the players with the GM's
+  parts kept off.
+- `export <json|foundry> --out <dir>`: notes for a game engine or Foundry VTT. Public by default,
+  with the wiki's hiding rules.
+- `sync`: one safe git round (pull behind a safety ref, commit only the files named, push), the same
+  as the app's Sync. Lore changes still go in through `scripts/submit.py` (below).
+- `check --profile`: how long each checker rule takes.
 
 ## The map
 
