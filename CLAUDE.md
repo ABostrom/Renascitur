@@ -146,6 +146,18 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
   notes are data only; the gaps a run reports (`lorewright gen village --each region`) are lore
   still to be settled, so ask Aaron rather than filling them in.
 
+## Reasoning about connections (Lorewright CLI)
+
+Before working out how notes relate by reading them one by one, ask the CLI (`lorewright`, or
+`lorewright-cli.exe` on the PC; add `--json` for short machine answers):
+
+- `ties <note>`: every link out and in, by field, plus worked-out kin.
+- `relation <a> <b>` / `kin <note>`: blood and marriage, from `parents`, `children`, `spouse`.
+- `path <a> <b> [--via fields]`: the shortest chain of links between two notes.
+- `sides <faction> [<faction>]` and `tensions`: who stands where, and ties across rival sides.
+- `titles [note]`: how each role reads.
+- `context <note>`, `get <note> --fields a,b`, `query '<expr>' --select a,b`: narrow reads.
+
 ## The map
 
 `maps/renascita.json` holds where every place is on the world map (`images/maps/renascita-map.jpg`):
