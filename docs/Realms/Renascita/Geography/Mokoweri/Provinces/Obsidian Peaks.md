@@ -5,7 +5,7 @@ tags: []
 aliases:
   - Obsidian Spine
 continent: "[[Mokoweri]]"
-climate: ''
+climate: humid below, cooler on the heights
 terrain:
   - mountains
   - cliffs

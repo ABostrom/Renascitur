@@ -4,7 +4,7 @@ status: draft
 tags: [province, region]
 aliases: []
 continent: "[[Pyrosia]]"
-climate: ''
+climate: mild and damp, foggy on the coast
 terrain:
   - coast
   - forest

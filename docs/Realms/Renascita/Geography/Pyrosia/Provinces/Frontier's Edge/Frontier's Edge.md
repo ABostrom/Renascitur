@@ -4,7 +4,7 @@ status: draft
 tags: [province, region]
 aliases: [Frontier's Edge]
 continent: "[[Pyrosia]]"
-climate: ''
+climate: grey, damp and bleak, colder further north
 terrain:
   - highlands
   - river

@@ -10,12 +10,14 @@ ruled_by: ''
 connected_to: []
 inhabited_by: []
 created: '2023-06-18'
-updated: '2026-12-07'
+updated: '2026-12-19'
 ---
 
 ## Overview
 
 ## Nature
+
+The world grows colder to the north. [[Arcturia]] lies under ice and frost, and the north of [[Pyrosia]] turns grey and damp towards [[Frontier's Edge]]. Southward the land warms: the [[Ashen Plains]] are mild, the Empire's southern coasts are wet and stormy, and below them lie the hot wastes of the [[Burnt Reach]], the jungles of [[Mokoweri]] and the deserts of [[Qethusiyya]].
 
 ## Inhabitants
 

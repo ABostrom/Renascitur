@@ -4,7 +4,7 @@ status: draft
 tags: []
 aliases: []
 continent: "[[Qethusiyya]]"
-climate: ''
+climate: hot and arid
 terrain:
   - craters
 dominant_culture: ''
