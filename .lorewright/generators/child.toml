@@ -12,7 +12,7 @@ race = "its.race"
 
 [fields]
 gender = { table = { male = 1, female = 1 } }
-age = { range = [0, "{its.age} - 16"], max = 30 }
+age = { range = [0, "min({its.age}, {its.spouse.age}) - 16"], max = 30 }
 _culture = { group = "cultures", of = ["{origin.controlled_by}", "{origin.continent}", "{its.culture}", "{its.controlled_by}", "{its.continent}"], gap = "nobody has said what people live in {location}" }
 culture = "{_culture}"
 race = { on = "{_culture}", cases = { Imperial = { copy = "its.populated_by", one = true, else = { table = { "[[Human]]" = 3, "[[Leonin]]" = 2 } } }, Thraysian = "[[Human]]" }, else = { copy = "its.race" } }
