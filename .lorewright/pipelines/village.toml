@@ -53,3 +53,12 @@ generator = "building"
 from = "village"
 n = [1, 2]
 optional = true
+
+# Grudges between households (friendships are already picked person by person).
+[[stage]]
+id = "feuds"
+ties = "rivals"
+among = "households"
+n = [0, 2]
+optional = true
+
