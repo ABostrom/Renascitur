@@ -1,0 +1,17 @@
+# The building a householder's trade needs (a smithy, a mill, an inn), kept by them.
+description = "A householder's workplace: smithy, mill, inn, shrine"
+makes = ["landmark"]
+context = false
+folder = "Realms/Renascita/Geography/{continent}/Locations"
+
+[from.character]
+inside = "its.location"
+controlled_by = "it"
+continent = "its.continent"
+
+[fields]
+province = { copy = "inside.province" }
+kind = { on = "{controlled_by.profession}", cases = { smith = "smithy", miller = "mill", innkeeper = "inn", priest = { table = { chapel = 2, shrine = 1 } }, brewer = "brewhouse", baker = "bakehouse", potter = "kiln", tanner = "tannery", boatwright = "boatyard", guard = "watchtower", merchant = "shop", midwife = "house of birth" } }
+_culture = { copy = "controlled_by.culture" }
+nature = { on = "{kind}", cases = { "chapel|shrine" = "divine" } }
+name = { names = "{_culture}", kind = "workplace|building", gender = "{kind}", parts = { family = "{controlled_by:last}", keeper = "{controlled_by:first}" }, gap = "no naming rules for {_culture} buildings" }

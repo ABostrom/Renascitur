@@ -1,0 +1,12 @@
+# Customs found in the Empire, where Leonin and humans live side by side.
+values = [
+  "swaps a child between Leonin and human households to foster for a summer",
+  "has the Leonin elders and the human reeve sit the same bench at moot",
+  "lights a candle at the waystone for every pilgrim who passes",
+  "keeps a muster roll of every family that sent a son or daughter to the Emperor's wars",
+  "blesses every tool at the smithy fire before first use",
+  "reckons a Leonin's age by manes cut, not years",
+  "holds a vigil of lamps on the night the village was founded",
+  "will not cut a mane or beard in the month of mourning",
+  "feasts on the day the road-wardens pass through",
+]

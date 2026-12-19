@@ -1,0 +1,44 @@
+# How a role reads for the person who holds it. A character's `role:` holds the role's kind and
+# `role_of:` what it is of; Lorewright words the title from this table ("Reeve of Old Ashstead").
+# The most specific entry wins: role + culture + kind of thing, then role + culture, role + kind,
+# then the role alone. `word` is the plain form; `male` and `female` follow the person's gender.
+
+[head]
+word = "Head"
+[head.settlement]
+word = "Headman"
+female = "Headwoman"
+[head.Imperial.settlement]
+word = "Reeve"
+[head.Thraysian.settlement]
+word = "Kadkhuda"
+[head.Thraysian.faction]
+word = "Khadi"
+
+[ruler]
+word = "Ruler"
+[ruler.Imperial.faction]
+word = "Emperor"
+female = "Empress"
+[ruler.Thraysian.faction]
+word = "Sultan"
+female = "Sultana"
+
+[priest]
+word = "Priest"
+female = "Priestess"
+
+[steward]
+word = "Steward"
+
+[captain]
+word = "Captain"
+
+# Roles already written in the vault before role_of existed.
+[emperor]
+word = "Emperor"
+female = "Empress"
+[empress]
+word = "Empress"
+["head of house"]
+word = "Head of House"

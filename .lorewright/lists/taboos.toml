@@ -1,0 +1,17 @@
+# Things a village will not do. One, sometimes none.
+values = [
+  "never whistles after dark",
+  "will not cut the old tree at the crossroads",
+  "lights no fire on the longest night",
+  "never speaks the name of the drowned",
+  "will not eat the meat of a beast struck by lightning",
+  "will not sell land to an outsider",
+  "never counts its sheep aloud",
+  "will not build on the hill where the old fort stood",
+  "will not let a mage cross the threshold of the meeting-house",
+  "never takes the last loaf",
+  "will not marry within the same well",
+  "never lets a blade touch the ground at a burial",
+  "will not plough on the day of a death",
+  "never shows the back to a fire",
+]

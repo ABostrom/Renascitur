@@ -1,0 +1,55 @@
+# A whole village: the place, who speaks for it, its households (husbands and wives, children, the
+# old folk), the workplaces their trades need, and a building or two everyone shares. Start it from a
+# region, or at a point on the map.
+description = "A village and its people, households and buildings"
+
+[[stage]]
+id = "village"
+generator = "village"
+
+[[stage]]
+id = "headperson"
+generator = "headperson"
+from = "village"
+link_back = "leadership"
+
+[[stage]]
+id = "households"
+generator = "householder"
+from = "village"
+n = [3, 6]
+optional = true
+
+[[stage]]
+id = "spouse"
+generator = "spouse"
+from = "households"
+chance = 0.7
+
+[[stage]]
+id = "children"
+generator = "child"
+from = "households"
+n = [0, 4]
+optional = true
+
+[[stage]]
+id = "elder"
+generator = "elder"
+from = "households"
+chance = 0.25
+optional = true
+
+[[stage]]
+id = "workplaces"
+generator = "workplace"
+from = "households"
+optional = true
+when = { field = "profession", is = "smith|miller|innkeeper|priest|brewer|baker|potter|tanner|boatwright|merchant|midwife" }
+
+[[stage]]
+id = "buildings"
+generator = "building"
+from = "village"
+n = [1, 2]
+optional = true

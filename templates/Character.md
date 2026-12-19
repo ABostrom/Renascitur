@@ -17,9 +17,27 @@ nature: mortal            # mortal | divine | aberrant | construct | ...
 importance: ""            # minor | notable | major
 alignment: ""
 gender: ""
-role: []
+role: []             # the role's kind: head, ruler, priest... (how it reads is in .lorewright/roles.toml)
+role_of: ""          # what the role is of: a village, a house, a nation
 titles: []           # titles held, e.g. Forgeborn Prime
 magic: []
+age: ""
+profession: ""
+rank: ""             # standing within the trade or office: apprentice, journeyman, master...
+social_class: ""     # where they stand in their society's order
+wealth: ""           # destitute | poor | modest | comfortable | rich
+faith: ""            # how they hold to their faith: devout, observant, lapsed, doubting...
+origin: ""           # where they were born, if not where they live
+qualities: []
+wants: []
+fears: []
+past: []             # what has happened to them: lost a brother to the mines
+marks: []            # scars, limps, tattoos, and what left them
+spouse: ""
+parents: []
+children: []
+friends: []
+rivals: []
 created: <% tp.date.now("YYYY-MM-DD") %>
 updated: <% tp.date.now("YYYY-MM-DD") %>
 ---

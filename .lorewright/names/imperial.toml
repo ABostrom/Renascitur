@@ -1,0 +1,132 @@
+# Names in the Firebrand Empire, for humans and Leonin alike (their speech has run together).
+# Light Latin roots, plain English and the words of fire and ash: Port Ardere, Vialux, Cinderbeck.
+# Kinds: person (the culture's own way), family, trade, place, father, none; spouse and child keep the
+# household's family name; place and building for villages and their buildings.
+
+for = ["Imperial", "Firebrand Empire", "Imperial Leonin", "Imperial Common", "Pyrosia"]
+given = ["place", "family", "keeper"]
+
+[parts]
+m = ["Aldric", "Ambrose", "Anselm", "Ardo", "Aurel", "Bastian", "Benet", "Brand", "Cassel", "Castor",
+     "Cedric", "Clement", "Corvin", "Crispin", "Edric", "Emeric", "Faustin", "Felix", "Florian", "Gaspard",
+     "Gideon", "Gratian", "Hadric", "Ignace", "Ilar", "Jory", "Justin", "Lucan", "Marek", "Matthis",
+     "Odo", "Osric", "Pell", "Remy", "Rufus", "Severin", "Silvan", "Tobin", "Tullan", "Urbain",
+     "Valen", "Wendel", "Aurand", "Bram", "Calder", "Doran", "Evrard", "Halloran", "Leoric", "Maddox",
+     "Orrin", "Piran", "Quill", "Roderic", "Sabin", "Teodor", "Vitus", "Warin"]
+father = ["Aldric", "Ambrose", "Anselm", "Ardo", "Aurel", "Bastian", "Benet", "Brand", "Cassel", "Castor",
+     "Cedric", "Clement", "Corvin", "Crispin", "Edric", "Emeric", "Faustin", "Felix", "Florian", "Gaspard",
+     "Gideon", "Gratian", "Hadric", "Ignace", "Ilar", "Jory", "Justin", "Lucan", "Marek", "Matthis",
+     "Odo", "Osric", "Pell", "Remy", "Rufus", "Severin", "Silvan", "Tobin", "Tullan", "Urbain",
+     "Valen", "Wendel", "Aurand", "Bram", "Calder", "Doran", "Evrard", "Halloran", "Leoric", "Maddox",
+     "Orrin", "Piran", "Quill", "Roderic", "Sabin", "Teodor", "Vitus", "Warin"]
+f = ["Adela", "Agnes", "Alba", "Amabel", "Aurelie", "Beatrix", "Benedicta", "Brigid", "Caelia", "Cecily",
+     "Clara", "Clemence", "Constance", "Dorotea", "Elsbeth", "Emberly", "Faustine", "Gisela", "Grace", "Hesper",
+     "Ida", "Ilse", "Isolde", "Josette", "Livia", "Lucette", "Magda", "Mira", "Odile", "Oriel",
+     "Petra", "Renata", "Rosalind", "Sabine", "Seraphine", "Solenne", "Tamsin", "Ursel", "Verity", "Wren",
+     "Ardith", "Brisa", "Cinda", "Della", "Evette", "Fenna", "Hollis", "Ione", "Lisette", "Marisol",
+     "Nell", "Ottilie", "Perpetua", "Ruth", "Sanna", "Tilde", "Viviane", "Ysolde"]
+fam_a = ["Ash", "Cinder", "Coal", "Ember", "Flint", "Kindle", "Lux", "Brand", "Ard", "Smoke", "Hearth",
+         "Grey", "Hollow", "Fen", "Thorn", "Wick", "Red", "Salt", "Iron", "Soot", "Char", "Vigil", "Oak",
+         "Morrow", "Pale", "Lantern", "Bell"]
+fam_b = ["by", "well", "combe", "ley", "wright", "more", "ford", "brook", "mere", "holt", "hart", "wick",
+         "stead", "field", "ard", "low", "ridge", "ward"]
+family = ["Ardent", "Ashby", "Brandt", "Cindral", "Corrow", "Dunmere", "Emberlain", "Fallowes", "Glenhart",
+          "Greaves", "Harrow", "Hollis", "Lucet", "Marrow", "Morrant", "Oake", "Pellam", "Quillon", "Sallow",
+          "Solvane", "Thorne", "Torrance", "Vane", "Varrow", "Wickham", "Whitlock", "Ardwyn", "Lantry",
+          "Moraine", "Penmarch", "Pyke", "Redmayne", "Embry", "Fennick", "Holloway", "Oresby", "Sootley"]
+trade = ["Ferrier", "Chandler", "Cooper", "Tanner", "Mason", "Fletcher", "Miller", "Thatcher", "Weaver",
+         "Collier", "Brenner", "Kilner", "Potter", "Carter", "Brewer", "Baker", "Fowler", "Shepherd",
+         "Lampwright", "Tallow", "Sexton", "Ward", "Reeve", "Forgeman", "Herd", "Fisher", "Sawyer"]
+pa = ["Ash", "Ember", "Cinder", "Coal", "Kindle", "Smoke", "Brand", "Flint", "Grey", "Red", "Black",
+      "Lion", "Vigil", "Lux", "Ard", "Sol", "Hallow", "Thorn", "Fen", "Reed", "Salt", "Iron", "Slag",
+      "Char", "Soot", "Pyre", "Lantern", "Tallow", "Mane", "Pilgrim", "Bell", "Ward"]
+pb = ["ford", "gate", "holt", "wick", "castra", "mere", "brook", "bridge", "cross", "well", "stead",
+      "field", "hythe", "burn", "croft", "by", "moor", "hollow", "fold", "stow"]
+inn_a = ["Ember", "Kindled", "Ashen", "Gilded", "Sleeping", "Old", "Cold", "Wandering", "Weeping",
+         "Faithful", "Lame", "Red", "Burning", "Patient", "Drowsy", "Penitent", "Last", "Crooked"]
+inn_b = ["Lamp", "Hearth", "Lion", "Pilgrim", "Anvil", "Brazier", "Candle", "Wick", "Coal", "Kettle",
+         "Mane", "Ram", "Bell", "Lantern", "Bellows", "Tinder", "Saint", "Wheel"]
+holy = ["Kindled Flame", "Patient Ember", "Last Light", "Unbroken Wick", "Morning Ash", "Watchful Lamp"]
+
+[patterns]
+"person.male" = ["{m} {family}", "{m} {fam_a}{fam_b}", "{m} {trade}"]
+"person.female" = ["{f} {family}", "{f} {fam_a}{fam_b}", "{f} {trade}"]
+person = ["{m} {family}", "{f} {family}", "{m} {fam_a}{fam_b}"]
+"family.male" = ["{m} {family}", "{m} {fam_a}{fam_b}"]
+"family.female" = ["{f} {family}", "{f} {fam_a}{fam_b}"]
+"trade.male" = ["{m} {trade}"]
+"trade.female" = ["{f} {trade}"]
+"place.male" = ["{m} of {place}"]
+"place.female" = ["{f} of {place}"]
+"father.male" = ["{m} {father}son"]
+"father.female" = ["{f} {father}sdaughter"]
+"patronym.male" = ["{m} {father}son"]
+"patronym.female" = ["{f} {father}sdaughter"]
+"none.male" = ["{m}"]
+"none.female" = ["{f}"]
+# Spouses and children take the household's family name (given outright as `family`).
+"spouse.male" = ["{m} {family}"]
+"spouse.female" = ["{f} {family}"]
+"child.male" = ["{m} {family}"]
+"child.female" = ["{f} {family}"]
+place = ["{pa}{pb}", "{pa}{pb}", "{pa}{pb}", "{m}'s Rest", "{m}'s Cross", "Old {pa}{pb}", "Port {pa}"]
+building = ["The {inn_a} {inn_b}", "{family}'s Yard", "{family}'s House", "The {inn_a} House"]
+"building.granary" = ["The {inn_a} Granary", "{family}'s Granary", "{pa} Barn"]
+"building.meeting-house" = ["The Moot Hall", "The {inn_a} Hall", "{pa} Hall"]
+"building.brewhouse" = ["The {inn_a} Brewhouse", "{family}'s Brewhouse"]
+"building.bakehouse" = ["{family}'s Bakehouse", "The {inn_a} Oven"]
+"building.shop" = ["{family}'s Shop", "The {inn_a} {inn_b}"]
+"building.inn" = ["The {inn_a} {inn_b}", "The {inn_b} and {inn_b}"]
+"building.tavern" = ["The {inn_a} {inn_b}"]
+"building.smithy" = ["{family}'s Forge", "The {inn_a} Anvil"]
+"building.chapel" = ["Chapel of the {holy}", "The {inn_a} Chapel"]
+"building.shrine" = ["Shrine of the {holy}", "The Wayside {inn_b}"]
+"building.mill" = ["{family}'s Mill", "The {pa}{pb} Mill"]
+"building.watchtower" = ["The {pa} Watch", "{pa}{pb} Tower"]
+"building.well" = ["The {inn_a} Well", "{m}'s Well"]
+
+"workplace.smithy" = ["{keeper}'s Forge", "{family}'s Forge", "The {inn_a} Anvil"]
+"workplace.mill" = ["{family}'s Mill", "{keeper}'s Mill"]
+"workplace.inn" = ["The {inn_a} {inn_b}", "{keeper}'s House"]
+"workplace.brewhouse" = ["{family}'s Brewhouse", "The {inn_a} Barrel"]
+"workplace.bakehouse" = ["{family}'s Bakehouse", "{keeper}'s Oven"]
+"workplace.kiln" = ["{family}'s Kiln", "The {inn_a} Kiln"]
+"workplace.tannery" = ["{family}'s Tannery", "The Tan-yard"]
+"workplace.boatyard" = ["{family}'s Slip", "The {inn_a} Keel"]
+"workplace.shop" = ["{family}'s Shop", "The {inn_a} {inn_b}"]
+"workplace.house of birth" = ["{keeper}'s House", "The Birthing House"]
+
+[lookup.trade]
+smith = ["Ferrier", "Smith", "Forgeman"]
+farmer = ["Field", "Tiller", "Acres"]
+herder = ["Shepherd", "Herd"]
+miner = ["Collier", "Delver"]
+mason = ["Mason"]
+weaver = ["Weaver", "Webb"]
+miller = ["Miller"]
+baker = ["Baker"]
+brewer = ["Brewer"]
+potter = ["Potter", "Kilner"]
+fisher = ["Fisher"]
+woodcutter = ["Sawyer", "Woodward"]
+charcoal-burner = ["Collier", "Brenner"]
+carpenter = ["Wright", "Joiner"]
+cooper = ["Cooper"]
+tanner = ["Tanner"]
+chandler = ["Chandler", "Tallow", "Lampwright"]
+carter = ["Carter"]
+innkeeper = ["Hostler", "Tapster"]
+priest = ["Sexton", "Deacon"]
+guard = ["Ward", "Warden"]
+merchant = ["Chapman", "Merchant"]
+boatwright = ["Shipwright"]
+quarrier = ["Quarrier", "Mason"]
+hunter = ["Fowler", "Hunter"]
+midwife = ["Wise"]
+saltworker = ["Salter"]
+reed-cutter = ["Reeder", "Thatcher"]
+
+[rules]
+forbid = ["aaa|eee|iii|ooo|uuu|lll|rrr|sss|nnn|ttt", "^Lux Lux", "Pyre ?Pyre"]
+min = 3
+max = 32

@@ -135,6 +135,17 @@ Example, a new town in Pyrosia: create `R/Geography/Pyrosia/Cities/<Town>.md` fr
 `templates/Settlement.md`. Set `continent: "[[Pyrosia]]"`, plus `province:` and `controlled_by:` if
 known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on its region.
 
+## Characters: roles, kin and the generator pack
+
+- `role` is a neutral key (`head`, `ruler`, `priest`, `steward`, `captain`) and `role_of` links what it
+  is held over. The wording (Reeve, Kadkhuda, Sultana...) comes from `.lorewright/roles.toml`, by
+  culture and by what the role is of. Don't write titles into `role`.
+- Kin are links and go both ways: `spouse` with `spouse`, `parents` with `children`, `friends` and
+  `rivals` with themselves. The checker flags one-way pairs.
+- `.lorewright/` holds the generator pack (generators, pipelines, lists, name grammars). Generated
+  notes are data only; the gaps a run reports (`lorewright gen village --each region`) are lore
+  still to be settled, so ask Aaron rather than filling them in.
+
 ## The map
 
 `maps/renascita.json` holds where every place is on the world map (`images/maps/renascita-map.jpg`):
