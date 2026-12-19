@@ -19,12 +19,13 @@ importance: major
 alignment: ''
 gender: ''
 role:
-  - emperor
+  - ruler
+role_of: "[[Firebrand Empire|the Firebrand Empire]]"
 titles:
   - "[[Emperors]]"
 magic: []
 created: '2024-12-29'
-updated: '2026-12-06'
+updated: '2026-12-19'
 ---
 - **Appearance**: Octavian is depicted as a proud and powerful [[Races/Kyojin/Leonin/Leonin|Leonin]] with a mane of rich auburn. His bright blue eyes shine with intelligence and authority, and he is shown wearing a majestic robe and a crown of gold, symbolizing the empire at its height.
 - **Quote**: "An empire’s true strength lies in the unity of its people and the wisdom of its leaders."

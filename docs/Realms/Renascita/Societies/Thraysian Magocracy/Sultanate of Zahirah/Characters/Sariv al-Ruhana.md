@@ -24,10 +24,11 @@ importance: notable
 alignment: ''
 gender: male
 role:
-  - Khadi of Talvareh
+  - head
+role_of: "[[Khadiyat-e Talvareh|Talvareh]]"
 magic: []
 created: '2025-05-17'
-updated: '2026-12-06'
+updated: '2026-12-19'
 ---
 # Sariv al-Ruhana
 

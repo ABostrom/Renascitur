@@ -11,6 +11,6 @@ controlled_by = "its.controlled_by"
 
 [fields]
 kind = { on = "{its.size}", cases = { hamlet = { table = { well = 3, shrine = 2, "meeting-house" = 1 } } }, else = { table = { well = 2, shrine = 2, chapel = 2, inn = 2, watchtower = 1, granary = 1, "meeting-house" = 1, bathhouse = 0.5 } } }
-_culture = { on = "{its.controlled_by}", cases = { "Firebrand Empire|House Cannith|House Deneith|House Jorasco|House Kundarak|House Lyrandar|House Medani|House Orien|House Phiarlan|House Silverhand|House Sivis|House Tharashk|House Vadalis" = "Imperial", "Thraysian Magocracy|Thraysian|Sultanate of Zahirah|Khadiyat-e Talvareh|Khadiyat-e Zinnarat" = "Thraysian" }, else = { on = "{its.continent}", cases = { Pyrosia = "Imperial", Qethusiyya = "Thraysian" }, gap = "nobody has said what people live in {its.province}" } }
+_culture = { group = "cultures", of = ["{its.controlled_by}", "{its.continent}"], gap = "nobody has said what people live in {its.province}" }
 nature = { on = "{kind}", cases = { "chapel|shrine" = "divine" } }
 name = { names = "{_culture}", kind = "building", gender = "{kind}", gap = "no naming rules for the people of {its.province}" }

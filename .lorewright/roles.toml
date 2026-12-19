@@ -2,6 +2,13 @@
 # `role_of:` what it is of; Lorewright words the title from this table ("Reeve of Old Ashstead").
 # The most specific entry wins: role + culture + kind of thing, then role + culture, role + kind,
 # then the role alone. `word` is the plain form; `male` and `female` follow the person's gender.
+# Without a culture of their own, a person takes it from what the role is of, walking up through
+# parent_faction / controlled_by / province; [cultures] says which notes count as which culture.
+# A link with display text is named that way: "[[Khadiyat-e Zinnarat|Zinnarat]]".
+
+[cultures]
+Imperial = ["Firebrand Empire"]
+Thraysian = ["Thraysian Magocracy", "Sultanate of Zahirah"]
 
 [head]
 word = "Head"
@@ -14,6 +21,8 @@ word = "Reeve"
 word = "Kadkhuda"
 [head.Thraysian.faction]
 word = "Khadi"
+[head.Thraysian.organisation]
+word = "Khadi"
 
 [ruler]
 word = "Ruler"
@@ -23,6 +32,8 @@ female = "Empress"
 [ruler.Thraysian.faction]
 word = "Sultan"
 female = "Sultana"
+[ruler."Velkhar Dominion"]
+female = "Lady"
 
 [priest]
 word = "Priest"
@@ -33,12 +44,3 @@ word = "Steward"
 
 [captain]
 word = "Captain"
-
-# Roles already written in the vault before role_of existed.
-[emperor]
-word = "Emperor"
-female = "Empress"
-[empress]
-word = "Empress"
-["head of house"]
-word = "Head of House"

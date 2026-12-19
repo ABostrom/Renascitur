@@ -24,10 +24,11 @@ importance: notable
 alignment: ''
 gender: male
 role:
-  - Khadi of Zinnarat
+  - head
+role_of: "[[Khadiyat-e Zinnarat|Zinnarat]]"
 magic: []
 created: '2025-05-17'
-updated: '2026-12-06'
+updated: '2026-12-19'
 ---
 # Razan Sharal
 

@@ -21,10 +21,10 @@ alignment: ''
 gender: female
 role:
   - ruler
-  - The Lady of Velkhar
+role_of: "[[Velkhar Dominion|Velkhar]]"
 magic: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-19'
 ---
 # Vaelira
 

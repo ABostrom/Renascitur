@@ -24,10 +24,11 @@ importance: major
 alignment: ''
 gender: ''
 role:
-  - Sultan of Zahirah
+  - ruler
+role_of: "[[Sultanate of Zahirah|Zahirah]]"
 magic: []
 created: '2025-05-17'
-updated: '2026-12-06'
+updated: '2026-12-19'
 ---
 # Sultan Rafiq al-Salhar
 

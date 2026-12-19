@@ -22,10 +22,11 @@ importance: notable
 alignment: ''
 gender: ''
 role:
-  - head of house
+  - head
+role_of: "[[House Deneith]]"
 magic: []
 created: '2025-04-21'
-updated: '2026-07-20'
+updated: '2026-12-19'
 ---
 ## Affiliation
 - **House**: [[House Deneith]]

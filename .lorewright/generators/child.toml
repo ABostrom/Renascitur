@@ -13,7 +13,7 @@ race = "its.race"
 [fields]
 gender = { table = { male = 1, female = 1 } }
 age = { range = [0, "{its.age} - 16"], max = 30 }
-_culture = { on = "{origin.controlled_by}", cases = { "Firebrand Empire|House Cannith|House Deneith|House Jorasco|House Kundarak|House Lyrandar|House Medani|House Orien|House Phiarlan|House Silverhand|House Sivis|House Tharashk|House Vadalis" = "Imperial", "Thraysian Magocracy|Thraysian|Sultanate of Zahirah|Khadiyat-e Talvareh|Khadiyat-e Zinnarat" = "Thraysian" }, else = { on = "{origin.continent}", cases = { Pyrosia = "Imperial", Qethusiyya = "Thraysian" }, else = { copy = "its.culture", else = { on = "{its.controlled_by}", cases = { "Firebrand Empire|House Cannith|House Deneith|House Jorasco|House Kundarak|House Lyrandar|House Medani|House Orien|House Phiarlan|House Silverhand|House Sivis|House Tharashk|House Vadalis" = "Imperial", "Thraysian Magocracy|Thraysian|Sultanate of Zahirah|Khadiyat-e Talvareh|Khadiyat-e Zinnarat" = "Thraysian" }, else = { on = "{its.continent}", cases = { Pyrosia = "Imperial", Qethusiyya = "Thraysian" }, gap = "nobody has said what people live in {location}" } } } } }
+_culture = { group = "cultures", of = ["{origin.controlled_by}", "{origin.continent}", "{its.culture}", "{its.controlled_by}", "{its.continent}"], gap = "nobody has said what people live in {location}" }
 culture = "{_culture}"
 race = { on = "{_culture}", cases = { Imperial = { copy = "its.populated_by", one = true, else = { table = { "[[Human]]" = 3, "[[Leonin]]" = 2 } } }, Thraysian = "[[Human]]" }, else = { copy = "its.race" } }
 profession = { on = "{age}", cases = { "<12" = "blank", "12-17" = "{its.profession}" }, else = { table = { "{its.profession}" = 2, labourer = 1, guard = 0.4, merchant = 0.2, farmer = 0.6 } } }

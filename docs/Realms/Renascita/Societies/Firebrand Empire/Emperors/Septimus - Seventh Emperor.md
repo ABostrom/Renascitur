@@ -19,12 +19,13 @@ importance: major
 alignment: ''
 gender: ''
 role:
-  - emperor
+  - ruler
+role_of: "[[Firebrand Empire|the Firebrand Empire]]"
 titles:
   - "[[Emperors]]"
 magic: []
 created: '2024-12-29'
-updated: '2026-12-06'
+updated: '2026-12-19'
 ---
 - **Appearance**: Septimus is portrayed as a solemn and introspective [[Races/Kyojin/Leonin/Leonin|Leonin]] with a mane of deep black, symbolizing his connection to the mysteries of life and death. His piercing grey eyes reflect his understanding of mortality and the afterlife. He wears a cloak of midnight blue, adorned with symbols of the afterlife.
 - **Quote**: "In understanding death, we find the true meaning of life."

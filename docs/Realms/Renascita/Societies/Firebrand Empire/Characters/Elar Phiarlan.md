@@ -22,10 +22,11 @@ importance: notable
 alignment: ''
 gender: male
 role:
-  - head of house
+  - head
+role_of: "[[House Phiarlan]]"
 magic: []
 created: '2025-04-21'
-updated: '2026-12-06'
+updated: '2026-12-19'
 ---
 ## Affiliation
 - **House**: [[House Phiarlan]]

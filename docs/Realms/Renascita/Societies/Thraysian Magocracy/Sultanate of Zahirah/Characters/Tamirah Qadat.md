@@ -24,10 +24,11 @@ importance: notable
 alignment: ''
 gender: female
 role:
-  - Khadi of Nehrun
+  - head
+role_of: "[[Khadiyat-e Nehrun|Nehrun]]"
 magic: []
 created: '2025-05-17'
-updated: '2026-12-13'
+updated: '2026-12-19'
 ---
 # Tamirah Qadat
 

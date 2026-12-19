@@ -1,0 +1,5 @@
+# Which notes count as which culture, for the `group` picker: a village whose controlled_by is
+# House Orien is Imperial. A continent listed here is the fallback for places with no ruler written.
+[groups]
+Imperial = ["Firebrand Empire", "House Cannith", "House Deneith", "House Jorasco", "House Kundarak", "House Lyrandar", "House Medani", "House Orien", "House Phiarlan", "House Silverhand", "House Sivis", "House Tharashk", "House Vadalis", "Pyrosia"]
+Thraysian = ["Thraysian Magocracy", "Sultanate of Zahirah", "Khadiyat-e Azdaham", "Khadiyat-e Nehrun", "Khadiyat-e Saramun", "Khadiyat-e Talvareh", "Khadiyat-e Zinnarat", "Qethusiyya"]
