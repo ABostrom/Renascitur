@@ -7,7 +7,7 @@ tags:
 aliases:
   - Ashen Plains
 continent: "[[Pyrosia]]"
-climate: ''
+climate: mild and temperate
 terrain:
   - plains
   - river
