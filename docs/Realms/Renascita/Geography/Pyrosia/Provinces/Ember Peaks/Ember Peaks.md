@@ -4,8 +4,12 @@ status: draft
 tags: [province, region]
 aliases: [Ember Peaks]
 continent: "[[Pyrosia]]"
-climate: ''
-terrain: []
+climate: dry, smog-choked
+terrain:
+  - mountains
+  - volcanic
+  - foothills
+  - coast
 dominant_culture: ''
 controlled_by: ''
 settlements:
@@ -14,7 +18,7 @@ settlements:
   - "[[Ferrowick]]"
   - "[[Port Favilla]]"
 created: '2025-04-21'
-updated: '2026-12-07'
+updated: '2026-12-19'
 ---
 
 ## Overview

@@ -4,14 +4,18 @@ status: draft
 tags: []
 aliases: []
 continent: "[[Qethusiyya]]"
-climate: ''
-terrain: []
+climate: hot and arid
+terrain:
+  - desert
+  - coast
+  - escarpment
+  - gorge
 dominant_culture: ''
 controlled_by: ''
 settlements:
   - "[[Eltabarr]]"
 created: '2025-05-17'
-updated: '2026-12-06'
+updated: '2026-12-19'
 ---
 
 %% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%

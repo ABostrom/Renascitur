@@ -8,7 +8,10 @@ aliases:
   - Ashen Plains
 continent: "[[Pyrosia]]"
 climate: ''
-terrain: []
+terrain:
+  - plains
+  - river
+  - coast
 dominant_culture: ''
 controlled_by: ''
 settlements:
@@ -18,7 +21,7 @@ settlements:
   - "[[Leonford]]"
   - "[[Lumenmere]]"
 created: '2025-04-21'
-updated: '2026-12-07'
+updated: '2026-12-19'
 ---
 
 ## Overview

@@ -4,8 +4,8 @@ status: draft
 tags: []
 aliases: []
 continent: ""
-climate: ""
-terrain: []
+climate: ""    # a few words: arid, temperate, humid, frigid, stormy and wet...
+terrain: []    # mountains, foothills, hills, plains, coast, river, estuary, forest, jungle, swamp, desert, glacier...
 dominant_culture: ""
 controlled_by: ""
 settlements: []

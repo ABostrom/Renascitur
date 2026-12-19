@@ -4,14 +4,18 @@ status: draft
 tags: []
 aliases: []
 continent: "[[Qethusiyya]]"
-climate: ''
-terrain: []
+climate: fog-bound
+terrain:
+  - lowlands
+  - river
+  - estuary
+  - cliffs
 dominant_culture: ''
 controlled_by: "[[Velkhar Dominion]]"
 settlements:
   - "[[Calvereth]]"
 created: '2025-05-17'
-updated: '2026-12-06'
+updated: '2026-12-19'
 ---
 
 %% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%

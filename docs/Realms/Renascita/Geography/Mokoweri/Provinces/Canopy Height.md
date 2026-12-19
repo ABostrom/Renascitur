@@ -4,15 +4,16 @@ status: draft
 tags: []
 aliases: []
 continent: "[[Mokoweri]]"
-climate: ''
-terrain: []
+climate: humid
+terrain:
+  - jungle
 dominant_culture: ''
 controlled_by: ''
 settlements: []
 kind: jungle
 inhabited_by: []
 created: '2025-05-18'
-updated: '2026-12-07'
+updated: '2026-12-19'
 ---
 
 %% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%

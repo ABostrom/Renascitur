@@ -4,13 +4,14 @@ status: draft
 tags: []
 aliases: []
 continent: "[[Arcturia]]"
-climate: ''
-terrain: []
+climate: frigid
+terrain:
+  - coast
 dominant_culture: ''
 controlled_by: ''
 settlements: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-19'
 ---
 
 ## Overview

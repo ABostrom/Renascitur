@@ -8,6 +8,7 @@ climate: ''
 terrain:
   - coast
   - forest
+  - river
   - ruins
 dominant_culture: ''
 controlled_by: ''
@@ -17,7 +18,7 @@ features:
   - "[[Mistveil Wood]]"
   - "[[The Highwold]]"
 created: '2026-12-07'
-updated: '2026-12-07'
+updated: '2026-12-19'
 ---
 # The Sundered Coast
 

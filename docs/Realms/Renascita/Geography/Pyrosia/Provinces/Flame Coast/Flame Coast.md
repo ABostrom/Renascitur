@@ -4,14 +4,16 @@ status: draft
 tags: [province, region]
 aliases: [Flame Coast]
 continent: "[[Pyrosia]]"
-climate: ''
-terrain: []
+climate: stormy and wet
+terrain:
+  - coast
+  - forest
 dominant_culture: ''
 controlled_by: ''
 settlements:
   - "[[Raining Bay]]"
 created: '2025-04-21'
-updated: '2026-12-06'
+updated: '2026-12-19'
 ---
 
 ## Overview

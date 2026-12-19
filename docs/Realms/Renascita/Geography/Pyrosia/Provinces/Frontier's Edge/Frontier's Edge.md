@@ -5,14 +5,17 @@ tags: [province, region]
 aliases: [Frontier's Edge]
 continent: "[[Pyrosia]]"
 climate: ''
-terrain: []
+terrain:
+  - highlands
+  - river
+  - coast
 dominant_culture: ''
 controlled_by: ''
 settlements:
   - "[[Ashgatar]]"
   - "[[Greycastra]]"
 created: '2025-04-21'
-updated: '2026-12-07'
+updated: '2026-12-19'
 ---
 
 ## Overview

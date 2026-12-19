@@ -4,13 +4,16 @@ status: draft
 tags: [province, region]
 aliases: [Burnt Reach]
 continent: "[[Pyrosia]]"
-climate: ''
-terrain: []
+climate: hot and arid
+terrain:
+  - wasteland
+  - mountains
+  - coast
 dominant_culture: ''
 controlled_by: ''
 settlements: []
 created: '2025-04-21'
-updated: '2026-12-07'
+updated: '2026-12-19'
 ---
 
 ## Overview

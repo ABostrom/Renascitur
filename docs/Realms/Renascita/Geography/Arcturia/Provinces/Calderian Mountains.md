@@ -5,8 +5,9 @@ tags: []
 aliases:
   - Calderian Peaks
 continent: "[[Arcturia]]"
-climate: ''
-terrain: []
+climate: frigid
+terrain:
+  - mountains
 dominant_culture: ''
 controlled_by: ''
 settlements:
@@ -14,7 +15,7 @@ settlements:
 kind: range
 inhabited_by: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-19'
 ---
 
 %% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%
