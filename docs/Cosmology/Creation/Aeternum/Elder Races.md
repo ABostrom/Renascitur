@@ -4,7 +4,7 @@ status: draft
 tags: []
 topic: ''
 created: '2023-06-18'
-updated: '2026-12-08'
+updated: '2026-12-21'
 ---
 **The Elder Races and Their Connection to [[Aeternum|the Aeternum]] and the Three World Trees**
 
@@ -70,3 +70,8 @@ Unlike the other Elder Races, **Humans** were not bound to a single tree or a si
 This blessing made humans both **versatile and dangerous**. They adapted quickly, learning from the ruins of fallen civilizations and shaping new empires upon their bones. They became **kings, conquerors, scholars, and savages**—a race that could rise to celestial heights or fall into ruin, dictated only by their own choices.
 
 Many of the greatest champions, tyrants, and ascended deities of later ages were human, their fates shaped not by divine decree but by their own actions. Some say that [[Valtor]] never intended to choose a people, only to **set the tides in motion and let them find their own way**.
+
+
+### **Children of Two Peoples**
+
+Mortals of different peoples can have children together, yet the peoples do not blur into one another. Each child is born wholly of one parent's people or of the other's. A household may raise a Leonin son and a human daughter under one roof, and neither is ever caught between.

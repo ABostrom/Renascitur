@@ -15,7 +15,8 @@ gender = { table = { male = 1, female = 1 } }
 age = { range = [0, "min({its.age}, {its.spouse.age}) - 16"], max = 30 }
 _culture = { group = "cultures", of = ["{origin.controlled_by}", "{origin.continent}", "{its.culture}", "{its.controlled_by}", "{its.continent}"], gap = "nobody has said what people live in {location}" }
 culture = "{_culture}"
-race = { on = "{_culture}", cases = { Imperial = { copy = "its.populated_by", one = true, else = { table = { "[[Human]]" = 3, "[[Leonin]]" = 2 } } }, Thraysian = "[[Human]]" }, else = { copy = "its.race" } }
+# A child is born wholly one parent's race or the other's, never between.
+race = { pick = ["{its.race}", "{its.spouse.race}"], else = { copy = "its.race" } }
 profession = { on = "{age}", cases = { "<12" = "blank", "12-17" = "{its.profession}" }, else = { table = { "{its.profession}" = 2, labourer = 1, guard = 0.4, merchant = 0.2, farmer = 0.6 } } }
 rank = { on = "{profession}", cases = { "farmer|herder|labourer|fisher|miner|quarrier|woodcutter|charcoal-burner|reed-cutter|saltworker|hunter|caravaneer|qanat-digger|guard|carter" = { on = "{age}", cases = { "<18" = "hand", "18-30" = { table = { hand = 2, tenant = 2 } }, ">30" = { table = { tenant = 3, freeholder = 1 } } } }, "smith|carpenter|miller|brewer|tanner|weaver|mason|boatwright|cooper|chandler|baker|potter" = { on = "{age}", cases = { "<20" = "apprentice", "20-32" = "journeyman", ">32" = { table = { master = 3, journeyman = 1 } } } }, priest = { on = "{age}", cases = { "<28" = "acolyte", ">=28" = "priest" } } } }
 # A child lives on what the household has: class and wealth come from the parent until they are grown.
