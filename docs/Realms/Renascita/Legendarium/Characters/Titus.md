@@ -7,6 +7,8 @@ race: ''
 culture: ''
 affiliation: []
 house: ''
+children:
+  - "[[Rexaris]]"
 location: ''
 continent: ''
 era: ''

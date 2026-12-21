@@ -7,6 +7,8 @@ race: ''
 culture: ''
 affiliation:
   - "[[Tyrannosaurs of Mokoweri]]"
+parents:
+  - "[[Titus]]"
 house: ''
 location: ''
 continent: "[[Mokoweri]]"
