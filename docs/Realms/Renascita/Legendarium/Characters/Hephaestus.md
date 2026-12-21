@@ -21,6 +21,8 @@ role: []
 titles:
   - "[[Forgeborn Prime]]"
 magic: []
+parents:
+  - "[[Vecna]]"
 created: '2023-06-18'
 updated: '2026-12-08'
 ---

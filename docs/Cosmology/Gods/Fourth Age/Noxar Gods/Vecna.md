@@ -1,5 +1,5 @@
 ---
-components: [deity]
+components: [deity, character]
 status: draft
 tags: []
 aliases: []
@@ -8,6 +8,31 @@ domain: []
 residence: ''
 era_of_emergence: ''
 worshipped_by: []
+race: "[[Human]]"
+culture: ''
+affiliation: []
+house: ''
+location: ''
+continent: ''
+era: ''
+era_of_birth: ''
+era_of_death: ''
+living_status: ''
+nature: ''
+importance: ''
+alignment: ''
+gender: male
+role: []
+role_of: ''
+titles: []
+magic: []
+spouse: ''
+parents:
+  - "[[Hesra]]"
+children:
+  - "[[Hephaestus]]"
+friends: []
+rivals: []
 created: '2023-06-18'
 updated: '2026-12-09'
 ---
