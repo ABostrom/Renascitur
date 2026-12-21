@@ -152,6 +152,12 @@ Before working out how notes relate by reading them one by one, ask the CLI (`lo
 `lorewright-cli.exe` on the PC; add `--json` for short machine answers):
 
 - `ties <note>`: every link out and in, by field, plus worked-out kin.
+- `refs <note> [--depth 2] [--where q | --view v]`: who links to it, by field, with the sentence
+  behind each text mention; `--depth` follows the references back. The quickest way to find what
+  the vault says about something.
+- `around <note> --depth 2 [--where q | --view v]`: everything within n links, by distance and
+  trait (e.g. `around Vecna --depth 2 --where character`).
+- `chains <a> <b>`: the ways two notes are linked, shortest first, quoting each text link.
 - `relation <a> <b>` / `kin <note>`: blood and marriage, from `parents`, `children`, `spouse`.
 - `path <a> <b> [--via fields]`: the shortest chain of links between two notes.
 - `sides <faction> [<faction>]` and `tensions`: who stands where, and ties across rival sides.
