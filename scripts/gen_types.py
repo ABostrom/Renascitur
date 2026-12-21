@@ -18,10 +18,12 @@ COMMON = ["status", "tags", "aliases", "created", "updated"]
 SKIP = {"components"}
 
 # What Lorewright needs to know about the traits, beyond their fields (see its "Traits" manual page).
-# Traits that are places: a note made from one gets it as its `location`.
+# Traits that are places: a note made from one gets it in its place field.
 PLACES = {"settlement", "landmark", "region", "continent", "feature", "range", "waterway", "realm"}
 # Fields a new note copies from the note it was made from.
 INHERIT = {"realm", "continent", "province", "race", "culture"}
+# Fields that say where a note is: the map shows a note that isn't on it at the place they name.
+PLACE_FIELDS = {"location", "inside", "province"}
 # The colour links to a trait wear: on dark themes, on light ones. A trait not listed gets its own.
 GREEN, BLUE, PURPLE, TEAL, ORANGE = (
     ("#86CF86", "#2A692A"),
@@ -98,6 +100,8 @@ def render_field(key, f):
         parts.append(f"note = {q(f['note'])}")
     if key in INHERIT:
         parts.append("inherit = true")
+    if key in PLACE_FIELDS:
+        parts.append("place = true")
     k = key if re.fullmatch(r"[A-Za-z0-9_-]+", key) else q(key)
     return f"{k} = {{ {', '.join(parts)} }}"
 
