@@ -18,7 +18,7 @@ A Divine Soul gives no [[Luminis]] to the machinery. Yet in each life it lives, 
 
 They are an anomaly in the cycle, as [[Ishna]] is, though on a far smaller scale. A Divine Soul is not a god, nor a god in the making. By the natural order they are rare, and two in the world at once rarer still. After each life a Divine Soul returns only in its own time. That order no longer holds. Ever since the fall of the [[Endless Sun]], [[Ishna]] has been taking them, one by one.
 
-[[Ketharion]], the last Sun Speaker of Solara, was one.
+[[Ketharion]], the last Sun Speaker of [[Solara]], was one.
 
 Divine Souls are not bound to one people. One waits in a [[Saurian]] egg in the vault where [[Ketharion]] sealed [[Syuul, The Devourer|Syuul]] (see [[Imprisonment of Lord Syuul]]).
 

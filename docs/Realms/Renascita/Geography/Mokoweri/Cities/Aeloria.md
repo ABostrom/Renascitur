@@ -63,15 +63,15 @@ Each of these locations within Aeloria plays a vital role in the life of the [[S
 # The Elders of Aeloria
 ![[82b7136b-20d5-4612-8e41-b8c46f8b43fa.webp]]
 
-- **Elder Thrasuun**: The de facto leader of the Council, Thrasuun is a formidable presence, known for his deep connection to [[Weave|the weave]] of magic and his unwavering commitment to the [[Saurian]] way of life. His scales bear the marks of ancient wisdom, and his eyes reflect the depth of his knowledge.
+- **[[Elder Thrasuun]]**: The de facto leader of the Council, Thrasuun is a formidable presence, known for his deep connection to [[Weave|the weave]] of magic and his unwavering commitment to the [[Saurian]] way of life. His scales bear the marks of ancient wisdom, and his eyes reflect the depth of his knowledge.
     
-- **Elder Sylthassi**: A master of herbalism and healing, Sylthassi oversees the Grove of Whispers and is revered for her unparalleled knowledge of the jungle’s medicinal resources. She is a gentle [[soul]], with a fierce protectiveness for all living things.
+- **[[Elder Sylthassi]]**: A master of herbalism and healing, Sylthassi oversees the Grove of Whispers and is revered for her unparalleled knowledge of the jungle’s medicinal resources. She is a gentle [[soul]], with a fierce protectiveness for all living things.
     
-- **Elder Kirex**: The youngest of the current elders, Kirex is a brilliant strategist and warrior, responsible for the defense of Aeloria and the training of its guardians. His innovative tactics and prowess in combat have earned him respect among the [[Saurian|Saurians]].
+- **[[Elder Kirex]]**: The youngest of the current elders, Kirex is a brilliant strategist and warrior, responsible for the defense of Aeloria and the training of its guardians. His innovative tactics and prowess in combat have earned him respect among the [[Saurian|Saurians]].
     
-- **Elder Vellara**: Vellara is the keeper of the Archives of the Ancients and a scholar of [[Solaran]] technology. She bridges the gap between the past and present, advocating for the integration of ancient wisdom with contemporary practices.
+- **[[Elder Vellara]]**: Vellara is the keeper of the Archives of the Ancients and a scholar of [[Solaran]] technology. She bridges the gap between the past and present, advocating for the integration of ancient wisdom with contemporary practices.
     
-- **Elder Marn**: An elder druid with a profound connection to the spirits of the land, Marn is the spiritual heart of the Council. His insights and visions guide the [[Saurian|Saurians]] in matters of faith and their relationship with [[Irasandra]].
+- **[[Elder Marn]]**: An elder druid with a profound connection to the spirits of the land, Marn is the spiritual heart of the Council. His insights and visions guide the [[Saurian|Saurians]] in matters of faith and their relationship with [[Irasandra]].
     
 
 These elders, each with their unique strengths and wisdom, govern Aeloria with a collective dedication to the prosperity and preservation of their people and the jungle that cradles their civilization. Together, they navigate the complexities of a world that is both beautiful and perilous, ensuring the legacy of the [[Saurian|Saurians]] endures for generations to come.

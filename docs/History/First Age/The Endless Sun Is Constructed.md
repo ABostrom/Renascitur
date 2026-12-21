@@ -17,4 +17,4 @@ chronicled_in: []
 created: '2025-04-20'
 updated: '2026-12-06'
 ---
-In an attempt to stabilize the failing cosmic order, the [[Solaran|Solarans]] construct the Endless Sun — an artificial star engineered to channel and regulate divine energy. It is their greatest creation, and their greatest mistake.
+In an attempt to stabilize the failing cosmic order, the [[Solaran|Solarans]] construct the [[Endless Sun]] — an artificial star engineered to channel and regulate divine energy. It is their greatest creation, and their greatest mistake.

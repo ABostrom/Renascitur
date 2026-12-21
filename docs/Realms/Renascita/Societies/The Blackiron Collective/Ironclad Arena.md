@@ -26,5 +26,5 @@ updated: '2026-12-06'
 #### **Notable Figures**
 
 - **Pitmaster Korrath Veinstone**: A retired gladiator who oversees the arena. Gruff and pragmatic, Korrath ensures fights are fair and challenges inventive.
-- **Champion Drezna Ironmaul**: A reigning champion known for her dual mechanical arms and her ability to turn the arena’s hazards against her opponents.
+- **Champion [[Drezna Ironmaul]]**: A reigning champion known for her dual mechanical arms and her ability to turn the arena’s hazards against her opponents.
 - **Inventor’s League**: A group of engineers who sponsor gladiators, testing their latest designs in combat to earn prestige.

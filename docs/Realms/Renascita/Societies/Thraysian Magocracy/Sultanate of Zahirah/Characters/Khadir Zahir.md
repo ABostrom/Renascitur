@@ -52,5 +52,5 @@ Hard, scarred, sun-dark and blunt. Zahirah thinks Khadir is the most brutal of t
 
 ## Personality
 - **Silent and watchful.** He talks less than anyone at the Sultan's court, and listens more.
-- **The swing vote.** He belongs to neither Eltabarr's faction nor the autonomists. He sides with whatever keeps the desert closed.
+- **The swing vote.** He belongs to neither [[Eltabarr]]'s faction nor the autonomists. He sides with whatever keeps the desert closed.
 - **Razan's route is his nightmare**, a second door he can't guard.

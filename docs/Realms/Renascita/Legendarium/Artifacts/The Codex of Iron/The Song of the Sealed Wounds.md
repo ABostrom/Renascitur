@@ -50,7 +50,7 @@ With runes etched in grief and steel, [[Muradin]] sought out the scars in the wo
 
 ---
 
-**The Wakened Trench** — Hunger of the Deep  
+**[[The Wakened Trench]]** — Hunger of the Deep  
 
 [[Muradin]] descended into the deepest fissures of the southern seas, where the water turned black and the pressure crushed even memory. There he beheld the wound of [[Leviathan]]’s Hunger—a vast abyss that devoured light, song, and hope.
 
@@ -65,7 +65,7 @@ It **watched**.
 The [[Dwarf|dwarves]] who dwell above are known as the **[[Tidebound]]**. Born of salt and stone, they are sea-hardened smiths and salvagers, whose armor glistens with brine and whose runes echo like whalesong. They dive where others fear to tread and dream of trenches that breathe. They build not temples but breakwaters, and they do not pray—they endure.
 
 ---
-**The Pulsecore** — Stillness of the North
+**[[The Pulsecore]]** — Stillness of the North
 
 In the frost-ridden north, where silence is the only sound, [[Muradin]] delved into the glaciers that held [[Zaratan]]’s wound. The ice pulsed like a dying heart—slow, mournful, hollow.
 
@@ -78,7 +78,7 @@ The [[Dwarf|dwarves]] who dwell above feel it in their bones. They sleep little.
 They are the **[[Icebound]]**—carvers of frost and silence. Their forges burn cold, their tools sing in the key of winter. Their eyes reflect the stillness, their breath the quiet of the grave. They craft with crystal and ice-steel, and they keep their dead in standing tombs of memory. Theirs is the craft of endurance, the patience of glaciers, and the certainty that silence holds secrets even the gods forgot.
 
 ---
-**The Stormspire** — Madness of the Sky
+**The [[Stormspire]]** — Madness of the Sky
 
 [[Muradin]] climbed into the shattered peaks where the winds howled with voices and the air burned with lightning. Atop a mountain no map dares name, where [[Tempus]]' fury danced eternal, he confronted the sky’s fracture.
 
@@ -102,7 +102,7 @@ There was no hiding the wound of [[Phenos]]. It burned at the world’s core—a
 
 So [[Muradin]] crowned it.
 
-He forged a great brazier around the wound and filled it with Aetherium—whisper-forged metal that could drink the fire without being consumed. Into its basin, he poured runes of Containment, Temperance, and Burden.
+He forged a great brazier around the wound and filled it with [[Aetherium]]—whisper-forged metal that could drink the fire without being consumed. Into its basin, he poured runes of Containment, Temperance, and Burden.
   
 The flame still burns. It burns bright.
 

@@ -17,7 +17,7 @@ The obsidian tablet, standing nearly ten feet tall and polished to a mirror-like
 
 
 ## The [[Solaran|Solarans]]’ Ascendancy
-- **Text**: Written in elegant [[Solaran]] script, this section speaks of the [[Solaran|Solarans]]’ mastery over the trifecta of **Arcane**, **Science**, and **Nature**. It extols their creation of wonders, including the Endless Sun, their spacefaring vessels, and their harmonious society.
+- **Text**: Written in elegant [[Solaran]] script, this section speaks of the [[Solaran|Solarans]]’ mastery over the trifecta of **Arcane**, **Science**, and **Nature**. It extols their creation of wonders, including the [[Endless Sun]], their spacefaring vessels, and their harmonious society.
 - **Carvings**: Depictions of celestial cities suspended in starlight, massive crystalline structures harnessing the energy of the sun, and [[Solaran|Solarans]] clad in flowing robes working in unity.
 
 ## [[The Fall of the Endless Sun]]

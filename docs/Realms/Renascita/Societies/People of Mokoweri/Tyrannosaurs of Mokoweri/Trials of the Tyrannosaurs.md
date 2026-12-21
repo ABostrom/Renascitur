@@ -19,7 +19,7 @@ With that, he turns and leads them deeper into the jungle, where the trials awai
 
 
 ## Trial of Courage
-The Trial of Courage is a test of bravery and valor. To face this trial, one must enter the treacherous Embered Caverns, a dark, winding labyrinth deep within the heart of the jungle. These ancient caves are filled with mysterious dangers, including venomous creatures and bottomless chasms. The candidates must navigate the winding tunnels, conquer their fears, and emerge unscathed to prove their courage to the Tyrannosaurs.
+The Trial of Courage is a test of bravery and valor. To face this trial, one must enter the treacherous [[Embered Caverns]], a dark, winding labyrinth deep within the heart of the jungle. These ancient caves are filled with mysterious dangers, including venomous creatures and bottomless chasms. The candidates must navigate the winding tunnels, conquer their fears, and emerge unscathed to prove their courage to the Tyrannosaurs.
 
 **1. The Entrance:** The journey begins as the players enter the dark and winding Embered Caverns. The dimly lit passageways are suffused with an eerie red glow emanating from the walls, creating a mysterious atmosphere.
 

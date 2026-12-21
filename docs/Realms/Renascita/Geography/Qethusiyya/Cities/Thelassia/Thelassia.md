@@ -85,7 +85,7 @@ The beating heart of Thelassia, the **Coalforge Engine** is a towering, coal-bur
 ### The Ironclad Arena
 
 **Description**:  
-A centerpiece of entertainment and tradition, the **Ironclad Arena** is a circular pit of reinforced metal, surrounded by tiered seating crafted from scrap iron and riveted steel. The arena floor is a battlefield of hazards, with steam vents, rotating gears, and shifting platforms adding unpredictability to every fight. Massive smokestacks release plumes into the cavern above, casting the arena in a hazy glow. The roar of the crowd echoes as combatants clash, testing their strength, ingenuity, and determination.
+A centerpiece of entertainment and tradition, the **[[Ironclad Arena]]** is a circular pit of reinforced metal, surrounded by tiered seating crafted from scrap iron and riveted steel. The arena floor is a battlefield of hazards, with steam vents, rotating gears, and shifting platforms adding unpredictability to every fight. Massive smokestacks release plumes into the cavern above, casting the arena in a hazy glow. The roar of the crowd echoes as combatants clash, testing their strength, ingenuity, and determination.
 
 ---
 
@@ -148,4 +148,4 @@ The bustling **Gearhall Market** is a sprawling bazaar located near the center o
 ### The Rusted Reliquary
 
 **Description**:  
-The **Rusted Reliquary** is a solemn shrine dedicated to the memory of the [[Solaran|Solarans]] and their scientific legacy. Located on the lowest tier of Thelassia, the reliquary is filled with ancient artifacts and remnants of [[Solaran]] technology, preserved and studied by the city’s historians. A massive obsidian tablet stands at its center, inscribed with glowing runes that recount the fall of the [[Solaran|Solarans]] and the rise of the Ferrun.
+The **[[Rusted Reliquary]]** is a solemn shrine dedicated to the memory of the [[Solaran|Solarans]] and their scientific legacy. Located on the lowest tier of Thelassia, the reliquary is filled with ancient artifacts and remnants of [[Solaran]] technology, preserved and studied by the city’s historians. A massive obsidian tablet stands at its center, inscribed with glowing runes that recount the fall of the [[Solaran|Solarans]] and the rise of the Ferrun.

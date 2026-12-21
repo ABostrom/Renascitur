@@ -26,7 +26,7 @@ updated: '2026-12-06'
 # Dagrin Thorne
 
 ## Title
-**High Tide Admiral of Draumhavn**
+**High Tide Admiral of [[Draumhavn]]**
 
 ## Overview
 Dagrin Thorne is the current commander and de facto ruler of Draumhavn...

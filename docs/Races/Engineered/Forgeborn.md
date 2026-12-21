@@ -22,7 +22,7 @@ The Forgeborn are both undead and construct: soulbound machines created by [[Vec
 
 ## Origins
 
-- Created by [[Vecna]] from his son [[Hephaestus]]’s [[soul]], becoming the Forgeborn Prime.  
+- Created by [[Vecna]] from his son [[Hephaestus]]’s [[soul]], becoming the [[Forgeborn Prime]].  
 - Mass-produced during the [[The Forge Wars|Forge Wars]] as unstoppable legions.
 
 ---

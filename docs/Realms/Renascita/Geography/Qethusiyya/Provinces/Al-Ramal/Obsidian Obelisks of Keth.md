@@ -11,7 +11,7 @@ controlled_by: ''
 created: '2024-03-19'
 updated: '2026-12-06'
 ---
-Beneath the shadowed canopies of the Forgotten Forest, near the southern borders of Eltabarr, stand the Obsidian Obelisks of Keth. Shrouded in mystery and pulsating with an almost tangible aura of ancient magic, these monoliths are believed to be remnants of a civilization that predated even the earliest records of known history. Recent explorations led by the [[Eclipsed Civilisations Initiative|Eclipsed Civilizations]] Initiative ([[Eclipsed Civilisations Initiative|ECI]]) have unearthed connections to the obscure practice of Arcanometry—a form of magic that manipulates the very fabric of arcane energy.
+Beneath the shadowed canopies of the Forgotten Forest, near the southern borders of [[Eltabarr]], stand the Obsidian Obelisks of Keth. Shrouded in mystery and pulsating with an almost tangible aura of ancient magic, these monoliths are believed to be remnants of a civilization that predated even the earliest records of known history. Recent explorations led by the [[Eclipsed Civilisations Initiative|Eclipsed Civilizations]] Initiative ([[Eclipsed Civilisations Initiative|ECI]]) have unearthed connections to the obscure practice of Arcanometry—a form of magic that manipulates the very fabric of arcane energy.
 
 ### Overview
 
@@ -27,11 +27,11 @@ The magic associated with the Obsidian Obelisks and the practice of [[Arcanometr
 
 ### The Connection to Arcanometry
 
-Investigations by Professor Arthur Denison and his team have revealed that the Obsidian Obelisks served not only as monumental testaments to the Keth civilization's achievements in magic but also as focal points for the practice of Arcanometry. It is theorized that these structures acted as both conduits and amplifiers for magical energy, playing a crucial role in the civilization's ability to perform feats of magic that would be considered impossible today.
+Investigations by Professor [[Arthur Denison]] and his team have revealed that the Obsidian Obelisks served not only as monumental testaments to the Keth civilization's achievements in magic but also as focal points for the practice of Arcanometry. It is theorized that these structures acted as both conduits and amplifiers for magical energy, playing a crucial role in the civilization's ability to perform feats of magic that would be considered impossible today.
 
 ### Implications for Magical Scholarship
 
-The discovery of the Obsidian Obelisks of Keth and their connection to Arcanometry has sent ripples through the academic and magical communities of Eltabarr. The potential to unlock new forms of magic, to understand the underlying principles of arcane energy, and to explore the possibilities of realm manipulation offers both tremendous opportunities and significant risks. Scholars at the Athenaeum of Arcane Arts and Sciences are proceeding with caution, aware that the secrets held by the Obsidian Obelisks could redefine the boundaries of magical science or unleash forces that cannot be controlled.
+The discovery of the Obsidian Obelisks of Keth and their connection to Arcanometry has sent ripples through the academic and magical communities of Eltabarr. The potential to unlock new forms of magic, to understand the underlying principles of arcane energy, and to explore the possibilities of realm manipulation offers both tremendous opportunities and significant risks. Scholars at the [[Athenaeum of Arcane Arts and Sciences]] are proceeding with caution, aware that the secrets held by the Obsidian Obelisks could redefine the boundaries of magical science or unleash forces that cannot be controlled.
 
 ### The Path Forward
 

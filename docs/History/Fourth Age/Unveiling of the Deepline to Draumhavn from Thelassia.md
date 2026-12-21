@@ -18,7 +18,7 @@ updated: '2026-12-06'
 
 ### _The Unveiling of the Deep Line_
 
-The air inside the **Grand Concourse of Thelassia Station** is thick with steam, sweat, and anticipation. From towering platforms carved straight into the obsidian bedrock, citizens from every walk of life press forward. Ferrun engineers in brass-trimmed coats, dwarven runepriests bearing hammers of office, guildmasters with braids woven in silver wire—all have gathered beneath the immense vaulted ceiling, hundreds of feet above.
+The air inside the **Grand Concourse of Thelassia Station** is thick with steam, sweat, and anticipation. From towering platforms carved straight into the obsidian bedrock, citizens from every walk of life press forward. [[Ferrun]] engineers in brass-trimmed coats, dwarven runepriests bearing hammers of office, guildmasters with braids woven in silver wire—all have gathered beneath the immense vaulted ceiling, hundreds of feet above.
 
 The walls are smooth-cut stone, burnished to a mirror sheen, with veins of copper and electrum channelling soft pulses of light that arc across the ceiling like veins of the earth itself. Inlaid along the arches are names—cities, holds, and lost outposts of every dwarven clan, glowing with pale gold script: [[Draumhavn]], [[Thundrakar]], [[Magnus's Rest]], [[Uftine]]. Murmured prayers are whispered to the stone.
 
@@ -70,7 +70,7 @@ This is no cargo hauler or officer's bunkroom. This is **a relic of prestige and
 
 The carriage door opens with a hiss of arcane seals disengaging, and a low chime plays—a tonal phrase familiar to dwarves: **"By iron and effort, you are welcome."**
 
-Inside, warm lamplight spills onto finely grained oak floors, bolted and polished, overlaid with dark green carpets in geometric patterns. The walls are lined in brushed metal with insets of volcanic glass and stone carvings—landmarks from across the dwarven world, from the basalt cliffs of Draumhavn to the lost towers of Runehart.
+Inside, warm lamplight spills onto finely grained oak floors, bolted and polished, overlaid with dark green carpets in geometric patterns. The walls are lined in brushed metal with insets of volcanic glass and stone carvings—landmarks from across the dwarven world, from the basalt cliffs of Draumhavn to the lost towers of [[Runehart]].
 
 There are six heavy leather seats—wide enough for a goliath, contoured for armor, and bracketed with adjustable restraints for sudden stops. Between them sit inlaid tables with built-in map drawers and a sliding chessboard made of ferrum and slate. A small alchemical minibar is tucked to one side, beside a rune-cooled cabinet bearing refreshments and ration crates branded with the seal of Thelassia.
 

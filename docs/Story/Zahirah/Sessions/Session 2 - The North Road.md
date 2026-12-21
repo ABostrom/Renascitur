@@ -72,7 +72,7 @@ Razan's charter for the road north needs licensed tilsimar to re-ink the pardah-
 **Lines**
 - **Parvin**, checking their qalams: *"Draw me a line. Anything. I like to see a hand before it goes under the pardah."*
 - **Bahram**, quietly to the party: *"Ward-cutters. Good. The stones past the fourth are tired."*
-- **Yazdan**, loudly: *"Two tilsimar for one Zinnarat caravan. Somebody in Eltabarr cares where you're going."*
+- **Yazdan**, loudly: *"Two tilsimar for one Zinnarat caravan. Somebody in [[Eltabarr]] cares where you're going."*
 
 **Behind the screen**
 - **Joel's secret.** He must keep his god magic hidden: that is his challenge for the whole campaign. This scene is the first test of it, in front of the one person whose job is to notice.

@@ -17,7 +17,7 @@ updated: '2026-12-13'
 ---
 
 ## Description
-Magic as structured language. Casters draw glyphs to encode and release spells through precision, logic, and form. Dominant in Thraysia and enforced by the Magocracy. Powerful, stable, but creatively rigid.
+Magic as structured language. Casters draw glyphs to encode and release spells through precision, logic, and form. Dominant in [[Thraysia]] and enforced by the Magocracy. Powerful, stable, but creatively rigid.
 
 ## In Thraysia
 Tilsim is an imitation of [[Arcanometry]], [[Vecna]]'s science of magic, copied from what survived of it and never fully understood. The forms are Vecna's, but the power source is wrong: where arcanometry drew on soul resonance, tilsim runs on aberration blood. So tilsim is inherently corrupted, however carefully it is written.
@@ -31,7 +31,7 @@ Travellers on the road rarely kill an aberration, and more rarely live to stand 
 Thraysia is one of the only cultures in the world that uses magic in any form. Everywhere else, magic is super rare and generally shunned or kept very quiet; in the [[Firebrand Empire]] it is expressly banned. For players, see [[Magic in Thraysia]].
 
 ### Sirrat
-**Sirrat** (the secret) is the mechanism of tilsim: the way glyph magic is actually performed. It is forbidden. Everyone in the Magocracy sees tilsim at work, in warded awnings, pardah-stones and preserved grain, but how it is done must remain secret. Only those the [[Majlis of Arcane Sovereignty|Majlis]] sanctions are taught the sirrat. Anyone else who learns it is found by [[The Inscripted Order]], and the Order erases it from them. In Zahirah, "she'd learned sirrat" is how people say someone was taken.
+**Sirrat** (the secret) is the mechanism of tilsim: the way glyph magic is actually performed. It is forbidden. Everyone in the Magocracy sees tilsim at work, in warded awnings, pardah-stones and preserved grain, but how it is done must remain secret. Only those the [[Majlis of Arcane Sovereignty|Majlis]] sanctions are taught the sirrat. Anyone else who learns it is found by [[The Inscripted Order]], and the Order erases it from them. In [[Zahirah]], "she'd learned sirrat" is how people say someone was taken.
 
 ### The Bareheaded
 Below the sirrat lies a rumour so deep that even maji treat it as myth: the [[Nafsar|bareheaded]], who cast magic directly from the soul with no glyph at all, and no kolah. Those who stumble on it are found and erased like anyone who learns the sirrat.

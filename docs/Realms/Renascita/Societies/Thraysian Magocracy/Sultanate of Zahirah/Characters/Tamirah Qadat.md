@@ -39,7 +39,7 @@ Tamirah Qadat is the Khadi of [[Khadiyat-e Nehrun|Nehrun]], mistress of Zahirah'
 Nehrun's tilsim-ink charter makes her the most closely watched Khadi in the city. Every licensed tilsim is written in her ink, so the [[The Inscripted Order|Inscripted Order]] audits Nehrun more often than any other.
 
 ## Political Position
-Outwardly the most correct of the Khadis: punctual with her tithes and spotless at inspection. Privately she wants Zahirah free of Eltabarr more than any of them, and she plays the longest game. She never acts herself. She lets things be known to the right people at the right time.
+Outwardly the most correct of the Khadis: punctual with her tithes and spotless at inspection. Privately she wants Zahirah free of [[Eltabarr]] more than any of them, and she plays the longest game. She never acts herself. She lets things be known to the right people at the right time.
 
 ## Background
 Years ago, Tamirah lost something. She does not know what. There is a season of her life she cannot account for, a gap in her own ledgers, and a scar of absence she has learned to recognise in others: the work of the [[The Inscripted Order|Inscripted Order]]'s redactors. She keeps a private book of everything she knows she has forgotten. It is the only document in Zahirah never copied.

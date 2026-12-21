@@ -41,7 +41,7 @@ Under the guidance of Professor [[Arthur Denison]], the ECI has already made gro
 
 - The Sunken Archives of [[Thelassia]] A library of underwater ruins that housed texts combining elemental magic with architectural marvels, offering new insights into water-based magic.
 - The [[Obsidian Obelisks of Keth]]: A series of obelisks inscribed with a previously unknown magical script, believed to be a key to understanding the arcane energy manipulation techniques of the Keth civilization.
-- **The Forgotten Pathways Network:** A network of ley lines and arcane waypoints used by a civilization for instantaneous travel across vast distances, potentially revolutionizing current understandings of spatial magic.
+- **[[The Forgotten Pathways Network]]:** A network of ley lines and arcane waypoints used by a civilization for instantaneous travel across vast distances, potentially revolutionizing current understandings of spatial magic.
 
 ### Impact and Future Directions
 

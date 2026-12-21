@@ -79,7 +79,7 @@ Your soul does the work, so you don't strictly need anyone listening.
 ## A Cleric of the Lightbringer
 *Joel's cleric, as it stands.*
 
-For years he was a cleric the way Thraysia means it: a licensed tilsimar who drew healing glyphs for pay and believed in nothing. Then his temple was slaughtered, everyone in it, and he walked away from the bodies and kept walking. On the first night out a crowd of strangers huddled at a warding stone with the dark pressing in, and he held them together until morning. Somewhere in that night he stopped drawing glyphs and started praying, and the light came anyway. It is what [[Unimus|the Lightbringer]] did in the first years of the [[Night War]], gathering the lost around a light and keeping them alive through the night. He knows it now.
+For years he was a cleric the way [[Thraysia]] means it: a licensed tilsimar who drew healing glyphs for pay and believed in nothing. Then his temple was slaughtered, everyone in it, and he walked away from the bodies and kept walking. On the first night out a crowd of strangers huddled at a warding stone with the dark pressing in, and he held them together until morning. Somewhere in that night he stopped drawing glyphs and started praying, and the light came anyway. It is what [[Unimus|the Lightbringer]] did in the first years of the [[Night War]], gathering the lost around a light and keeping them alive through the night. He knows it now.
 
 **Your secret is your god.** No one can know that your power answers to Unimus and not to the ink. Keeping it hidden is the challenge of your story.
 

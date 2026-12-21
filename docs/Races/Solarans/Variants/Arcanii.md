@@ -23,7 +23,7 @@ updated: '2026-12-06'
 # Arcanii
 
 **Summary:**  
-The Arcanii are the direct inheritors of [[Solaran]]’ arcane mastery. They live in majestic cities of shimmering spires, where magic is seamlessly integrated into daily life. Known for their elegance and aloof demeanor, Arcanii view themselves as guardians of the ancient knowledge of Solara.
+The Arcanii are the direct inheritors of [[Solaran]]’ arcane mastery. They live in majestic cities of shimmering spires, where magic is seamlessly integrated into daily life. Known for their elegance and aloof demeanor, Arcanii view themselves as guardians of the ancient knowledge of [[Solara]].
 
 ---
 

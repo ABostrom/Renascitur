@@ -35,7 +35,7 @@ Sessions: [[Session 1 - The Coral Gate]] (the city), [[Session 2 - The North Roa
 ### Act 2: the deep desert
 
 ![[eimlaq-dunes.webp]]
-The outcast's way home is to do something no Rahalan has done: find a clue to Solara. The trail leads to the [[Eimlaq]], the Arcanomata: [[Vecna]]'s stone war-golem, the prototype before the [[Forgeborn]], buried deep in the sands with its shoulders jutting out of the dunes. In the mind of anyone who reads its plinth: *"My name is Vecna, saviour of worlds. Look on my works, Ishna, and despair!"*
+The outcast's way home is to do something no Rahalan has done: find a clue to Solara. The trail leads to the [[Eimlaq]], the Arcanomata: [[Vecna]]'s stone war-golem, the prototype before the [[Forgeborn]], buried deep in the sands with its shoulders jutting out of the dunes. In the mind of anyone who reads its plinth: *"My name is Vecna, saviour of worlds. Look on my works, [[Ishna]], and despair!"*
 
 > [!warning] Behind the screen
 > The Eimlaq fell in the Forge Wars while marching on Solara against the aberrant Solaran remnants, and its fallen face still glares the way it was going: the bearing the outcast carries home. It feeds on the souls of the slain. The sand around it is littered with the dead who came to test it over the years, and failed. It is dormant for want of power. Every death near it, at the dig or in a fight, feeds it.
@@ -54,11 +54,11 @@ A six-session shape (eight at most). The city took all of session 1, so the road
 | # | Session | Beats | Ends on |
 |---|---|---|---|
 | 1 | [[Session 1 - The Coral Gate]] | Razan's commission; the Inscripted Order at work; Khadir and Tamirah take notice; the market | The night before the caravan leaves |
-| 2 | [[Session 2 - The North Road]] | The north gate, where Joel and Joe join as the caravan's tilsimar; the road north under the pardah, stone to stone; the failing stone at Kuhpayeh, Navid's noise and the night-three fight; the ferry | The last pardah-stone, and someone waiting beyond it: the outcast |
+| 2 | [[Session 2 - The North Road]] | The north gate, where Joel and Joe join as the caravan's tilsimar; the road north under the pardah, stone to stone; the failing stone at [[Kuhpayeh]], Navid's noise and the night-three fight; the ferry | The last pardah-stone, and someone waiting beyond it: the outcast |
 | 3 | Beyond the last stone | The outcast's bargain (guide them in, and they'll find you the Rahalan, if you help them do what no Rahalan has done). Open desert with no wards. First sight of a Gaia ship on the horizon. The outcast's story | The shoulders of the [[Eimlaq]] jutting out of the dunes |
 | 4 | The Arcanomata | Someone is already digging: an [[Eclipsed Civilisations Initiative]] dig, or Azdaham's salvagers, or both. The inscription in their minds. Every death at the dig feeds it. The fallen face and its bearing | The party has the bearing, and something under the sand is awake enough to notice. **Doom:** the Eimlaq tests them like a sphinx; fail and one of them is consumed. The answers lie with the dead it consumed before |
 | 5 | The Matriarchs | The outcast leads them to the Rahalan. The outcast stands before the matriarchs with the bearing towards Solara. The trade agreement, and what the Rahalan ask in return. Khadir's agents, or the Athenaeum, close in | Black Noon: Umbra crosses Sol, and the desert goes dark at midday |
-| 6 | The Second Door | Surviving Black Noon in the open. The road home. What the party tells Razan, what they hand Tamirah, what they keep from Eltabarr | The deal is done. Small win: the outcast is home. The cost: the door is open |
+| 6 | The Second Door | Surviving Black Noon in the open. The road home. What the party tells Razan, what they hand Tamirah, what they keep from [[Eltabarr]] | The deal is done. Small win: the outcast is home. The cost: the door is open |
 
 ### The Doom: make it obvious
 Failing the [[Eimlaq]]'s test costs a character, permanently. That only feels fair if every player sees it coming, so the campaign says it plainly, at least five times, before anyone answers a riddle.
@@ -81,6 +81,6 @@ The data about Solara the party brings back to the Rahalan is the seed of the ma
 
 ## Open Questions
 - How awake the Eimlaq is, and what waking it would mean. It is an arcanometric program (settled); likely it can talk but not move, and that its memory of the march on Solara is the clue.
-- Later beat: Vecna's remnants in Khalgar (the Velkhar Dominion as Vecna's war still being fought).
+- Later beat: Vecna's remnants in [[Khalgar]] (the [[Velkhar Dominion]] as Vecna's war still being fought).
 - The Rahalan trial the outcast failed. Perhaps bonding with a Gaia heartseed that never woke.
 - The outcast's name and who they were.

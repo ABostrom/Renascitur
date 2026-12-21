@@ -85,7 +85,7 @@ Some fear that **if the seal fails**, [[Phenos]] will awaken—but whether he re
 To the people of [[Magnus's Rest]], the Eternal Flame is not just protection—it is **purpose**.
 
 - It is the **divine legacy of [[Muradin]]**  
-- The **spiritual compass of the Pyrethane**  
+- The **spiritual compass of the [[Pyrethane]]**  
 - The **source of Radiant Forging**, and thus the city’s survival  
 - And the **light in the dark**, when all other fires fail
 

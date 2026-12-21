@@ -35,7 +35,7 @@ After the fall of **Runehart**, the **Codex of Iron** was divided into three par
     
 2. **The Second Fragment**: Kept by the survivors of Runehart’s final battle, passed down through dwarven generations. This fragment became a cultural and spiritual cornerstone, ensuring [[Muradin]]’s teachings remained central to dwarven society.
     
-3. **The Third Fragment**: Lost during the siege of Runehart and believed to lie with the **Anvil of Eternity**, buried deep within the ruins of the hold. Its rediscovery is the subject of countless dwarven legends and a driving force for adventurers seeking to reclaim their lost heritage.
+3. **The Third Fragment**: Lost during the siege of Runehart and believed to lie with the **[[Anvil of Eternity]]**, buried deep within the ruins of the hold. Its rediscovery is the subject of countless dwarven legends and a driving force for adventurers seeking to reclaim their lost heritage.
     
 
 ---

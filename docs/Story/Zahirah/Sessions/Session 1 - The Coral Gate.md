@@ -50,7 +50,7 @@ Hand out [[The Khadi's Summons]]. While they read, the room notices: the dice ga
 Then go round the table. Each player introduces their character as the others see them across the room, and answers one question: *why are you in Zahirah, with nothing tying you to any Khadiyat?* Their answers are why Razan chose them. Let them talk to each other if they want, but they don't have to be friends yet. They have the same letter, which is enough.
 
 ### 1. Through the city to the Coral Gate (15 min)
-Morning, by daylight as instructed. Narrate the walk down the Muzahir's channels: domes, bridges, barges of Talvareh grain, the bazaar's tilsim-awnings shimmering.
+Morning, by daylight as instructed. Narrate the walk down the [[Muzahir]]'s channels: domes, bridges, barges of Talvareh grain, the bazaar's tilsim-awnings shimmering.
 
 > *Morning comes white and hot off the sea. Zahirah wakes all at once: shutters bang, bells ring on the bridges, and the canals fill with boats before the sun has cleared the domes.*
 >
@@ -69,7 +69,7 @@ Then run **Show the Order**.
 ### 2. Razan Sharal (25 min)
 The coral-stone halls of the [[Khadiyat-e Zinnarat]] above the sea gate.
 
-> *The Coral Gate is exactly what its name says: an arch of pink-white reef stone where the city meets the harbour, cut from coral so old it has turned to rock. Through it, the sea is crowded with masts. Dwarven hulls from Draumhavn, iron-banded and low in the water, sit beside island outriggers and Zahirah's own dhows.*
+> *The Coral Gate is exactly what its name says: an arch of pink-white reef stone where the city meets the harbour, cut from coral so old it has turned to rock. Through it, the sea is crowded with masts. Dwarven hulls from [[Draumhavn]], iron-banded and low in the water, sit beside island outriggers and Zahirah's own dhows.*
 >
 > *A clerk in sea-green takes one look at your seals and doesn't ask your names. You are led up through cool halls of coral stone, past ledgers and counting-tables, and out onto a balcony over the harbour, where a lean, sun-dark man is standing at the rail watching the ships come in. He doesn't turn around straight away.*
 >
@@ -77,7 +77,7 @@ The coral-stone halls of the [[Khadiyat-e Zinnarat]] above the sea gate.
 
 - **He offers:** 1,000 gp: 500 gp now and 500 gp on return; a Zinnarat seal-token, so they can prove whose agents they are; a copied map of the north road to the last pardah-stone, and nothing beyond it.
 - **He wants:** a written agreement made directly with the Rahalan, under their own seal. Not goods, not relics: the agreement.
-- **He won't say why now.** Pressed: *"Because a harbour with one channel closes in the first storm, and I can smell weather."* Pressed harder: Azdaham has grown expensive, and Eltabarr has started asking him about desert goods.
+- **He won't say why now.** Pressed: *"Because a harbour with one channel closes in the first storm, and I can smell weather."* Pressed harder: Azdaham has grown expensive, and [[Eltabarr]] has started asking him about desert goods.
 - **His warning:** leave before Umbra is high, keep your voices down under the pardah, and don't trust anyone at the Azdaham gate.
 
 ### 3. The city notices (30 to 45 min; run two or three)
@@ -97,7 +97,7 @@ The city has noticed them before they've packed a bag. Let the players choose wh
 
 - **Bahram**: twenty-six years under the pardah, more crossings than anyone alive in Zahirah. He asks 2 gp a day, or 5 sp if they'll let him walk at the back where it's quiet.
 - **Play him gently.** He is kind, capable and a little hollow. He forgets names, sometimes mid-sentence, and covers it with a joke. Once, early, he calls one of the players by his dead daughter's name, **Shirin**, and doesn't notice. If they ask, he has no idea he had a daughter. The other drivers do.
-- **What he knows:** the stones by name and temperament (the first stone hums, the Kuhpayeh stone stands apart from the houses, the last stone is the oldest), where the water is, and that Rahalan come to the last stone to trade but never stay the night in the village.
+- **What he knows:** the stones by name and temperament (the first stone hums, the [[Kuhpayeh]] stone stands apart from the houses, the last stone is the oldest), where the water is, and that Rahalan come to the last stone to trade but never stay the night in the village.
 - **What he doesn't:** anything past the last stone. *"There's nothing past it. I'd remember."* He laughs at that, a beat too late.
 - **If they don't hire him:** he still finds them at the gate and walks with the caravan anyway. He was going that way. He's always going that way.
 - **What it gives them:** a guide who teaches them the road's rules in-world (see How the road works), and the pardah's cost, walking beside them. If they ask what's wrong with him, a driver says only: *"Too long under the veil. Happens to all of us, if we're lucky enough to get old."*
@@ -147,7 +147,7 @@ The city has noticed them before they've packed a bag. Let the players choose wh
 **What it gives them:** the moral weight of the job, a sense that the gate in the morning won't be a formality, and a password they don't know they're carrying.
 
 #### A note on Nehrun paper (anywhere, 5 min)
-> *A scribe with ink to the elbows catches you in the street, bows, and hands over a slim leather folder with a cream ribbon. Inside is a single sheet of heavy paper, blank but for a watermark you only see when it catches the light: a reed pen crossed with a key. A card in a precise, unhurried hand reads: "With the compliments of the Khadiyat-e Nehrun. Any agreement made in the north deserves good paper. I ask only for a copy of whatever you bring back. T.Q."*
+> *A scribe with ink to the elbows catches you in the street, bows, and hands over a slim leather folder with a cream ribbon. Inside is a single sheet of heavy paper, blank but for a watermark you only see when it catches the light: a reed pen crossed with a key. A card in a precise, unhurried hand reads: "With the compliments of the [[Khadiyat-e Nehrun]]. Any agreement made in the north deserves good paper. I ask only for a copy of whatever you bring back. T.Q."*
 
 - [[Tamirah Qadat]] never appears in person. The scribe knows nothing and says so cheerfully.
 - **The paper is real Nehrun contract stock**, the only paper a Zahirah court will accept for a binding seal. Razan didn't think of that. Tamirah did.

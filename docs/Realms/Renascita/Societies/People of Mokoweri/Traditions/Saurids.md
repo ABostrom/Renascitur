@@ -12,7 +12,7 @@ created: '2026-12-06'
 updated: '2026-12-06'
 ---
 ## Description
-Mokoweri Saurids are a unique subset of druids with a deep connection to the ancient, primal power of the dinosaurs that roam their lands. They have honed their wild shaping to take on the forms of these mighty beasts, mastering the physical abilities and instincts that come with them.
+[[Mokoweri]] Saurids are a unique subset of druids with a deep connection to the ancient, primal power of the dinosaurs that roam their lands. They have honed their wild shaping to take on the forms of these mighty beasts, mastering the physical abilities and instincts that come with them.
 
 Saurids are deeply in tune with the natural world and revere the balance of life. They see themselves as protectors of their homeland and work tirelessly to keep the equilibrium between the creatures of the land and the forces that threaten it.
 

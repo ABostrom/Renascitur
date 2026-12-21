@@ -88,7 +88,7 @@ In the magical city of Eltabarr, the council that governs is known as the "Majli
 
 ### 1. Aelar Amakiir, The Verdant Sage
 
-Aelar Amakiir is the elven member of the Majlis, known as "The Verdant Sage" due to his deep connection with nature and mastery over natural and elemental magics. Aelar is centuries old, with wisdom and knowledge that span generations. He is deeply respected not just for his magical abilities but also for his profound understanding of history and lore. Aelar's vision for Eltabarr is one of harmony between the natural and magical worlds, advocating for practices that sustain and enhance the city's environment. His influence has led to the creation of living architectures and magical gardens throughout Eltabarr, making the city a paradise not just for its inhabitants but also for the flora and fauna that thrive within its enchanted walls.
+[[Aelar Amakiir]] is the elven member of the Majlis, known as "The Verdant Sage" due to his deep connection with nature and mastery over natural and elemental magics. Aelar is centuries old, with wisdom and knowledge that span generations. He is deeply respected not just for his magical abilities but also for his profound understanding of history and lore. Aelar's vision for Eltabarr is one of harmony between the natural and magical worlds, advocating for practices that sustain and enhance the city's environment. His influence has led to the creation of living architectures and magical gardens throughout Eltabarr, making the city a paradise not just for its inhabitants but also for the flora and fauna that thrive within its enchanted walls.
 
 ### 2. [[Zariel Mephista]], The Infernal Diplomat
 
@@ -96,7 +96,7 @@ Zariel Mephista is the tiefling grand sorcerer, often referred to as "The Infern
 
 ### 3. Farid al-Hakim, The Arcane Architect
 
-Farid al-Hakim represents the humans in the Majlis and is known as "The Arcane Architect." He is a master of conjuration and architectural magic, with a keen intellect and a vision for Eltabarr's expansion and prosperity. Farid's contributions to the city's defenses and infrastructure have been invaluable, creating magical constructs that protect and enhance the city's functionality. His innovative approach to magic and governance has ushered in a period of growth and technological advancement in Eltabarr, making it a hub for trade, learning, and magical research. Farid is a pragmatic leader, focusing on the city's future and the well-being of its inhabitants.
+[[Farid al-Hakim]] represents the humans in the Majlis and is known as "The Arcane Architect." He is a master of conjuration and architectural magic, with a keen intellect and a vision for Eltabarr's expansion and prosperity. Farid's contributions to the city's defenses and infrastructure have been invaluable, creating magical constructs that protect and enhance the city's functionality. His innovative approach to magic and governance has ushered in a period of growth and technological advancement in Eltabarr, making it a hub for trade, learning, and magical research. Farid is a pragmatic leader, focusing on the city's future and the well-being of its inhabitants.
 
 ### The Majlis of Arcane Sovereignty
 

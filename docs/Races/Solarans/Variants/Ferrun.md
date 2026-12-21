@@ -29,7 +29,7 @@ The Ferrun are descendants of the [[Solaran|Solarans]] who rejected the arcane a
 
 ## Origins
 
-- Splintered from [[Solaran|Solarans]] post-Solara collapse, focusing on science and industry.  
+- Splintered from [[Solaran|Solarans]] post-[[Solara]] collapse, focusing on science and industry.  
 - Deep respect for [[Muradin]] in his original [[Grundthain]] form.
 
 ---

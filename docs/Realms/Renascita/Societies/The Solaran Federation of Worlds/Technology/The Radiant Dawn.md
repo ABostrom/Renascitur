@@ -29,7 +29,7 @@ updated: '2026-07-20'
 **Key Components**:
 
 - **Solar Sails**: The airship is equipped with expansive, magical sails made from a fabric that absorbs sunlight and converts it into propulsion energy. These sails can adjust their configuration to capture the optimal amount of sunlight.
-- **Sun Topaz Core**: At the heart of the Radiant Dawn is a massive sun topaz crystal that stores and distributes solar energy throughout the vessel. This core powers all of the airship's systems, from propulsion to defense mechanisms.
+- **[[Sun Topaz]] Core**: At the heart of the Radiant Dawn is a massive sun topaz crystal that stores and distributes solar energy throughout the vessel. This core powers all of the airship's systems, from propulsion to defense mechanisms.
 - **Navigation Systems**: The airship includes advanced navigation tools, such as the Star Map Projector, which displays real-time star positions and [[Solaran]] star charts, allowing for precise navigation across the skies.
 - **Arcane Engine**: An engine that combines solar energy and arcane magic to provide lift and thrust. The engine is nearly silent, operating with a hum that resonates with the magical frequencies of the sun.
 - **Life Support**: The airship is equipped with systems that purify the air and generate a comfortable environment for the crew, maintaining optimal conditions for long journeys.

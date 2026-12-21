@@ -62,7 +62,7 @@ Venturing further into the enigmatic depths of the [[Solaran]] Research Complex,
 2. **Anomaly Extractor:** A powerful device used by [[Solaran]] scientists to extract and purify aberrant energy from creatures. When wielded properly, it can weaken or even dispel aberrant entities.
 
 #### Things to find:
--  Discovery of the Eversoul Grove
+-  Discovery of the [[Eversoul Grove]]
 
 ### Tech Workshop
 Venturing deeper into the mysterious [[Solaran]] Research Complex, you find yourself standing at the threshold of the Tech Workshop—an astonishing display of the [[Solaran|Solarans]]' mastery over both magic and machinery. Here, a symphony of gears, ethereal energies, and enigmatic devices play out a narrative of invention and exploration.

@@ -21,7 +21,7 @@ updated: '2026-12-13'
 # Magic in Thraysia
 
 > [!quote] For the players
-> **Magic is rare.** Across the world, magic is shunned or kept very quiet; in the Firebrand Empire it is banned outright. Thraysia is one of the only places where it is practised openly, and even here it is licensed, watched and written down.
+> **Magic is rare.** Across the world, magic is shunned or kept very quiet; in the [[Firebrand Empire]] it is banned outright. [[Thraysia]] is one of the only places where it is practised openly, and even here it is licensed, watched and written down.
 >
 > **Any spellcaster is welcome.** Wizards, sorcerers, warlocks, bards, clerics, druids, paladins and rangers all work as normal. Your class, spell list and slots are unchanged.
 >
@@ -33,7 +33,7 @@ updated: '2026-12-13'
 > - **Ink is your component pouch.** A full inkwell lasts until you finish a long rest. You start with a qalam and three inkwells. Refills come only from licensed ink-sellers.
 > - **Silent casting still needs the line.** Subtle Spell removes the visible flourish but not the ink.
 >
-> **The law.** In Zahirah, [[The Inscripted Order]] checks warrants and audits ink. Your patron's seal covers you while you work for him. Don't cast without a qalam, don't make or sell ink, and don't ask how tilsim really works. People who ask are said to have *learned sirrat*, and they're not seen again in the same way.
+> **The law.** In [[Zahirah]], [[The Inscripted Order]] checks warrants and audits ink. Your patron's seal covers you while you work for him. Don't cast without a qalam, don't make or sell ink, and don't ask how tilsim really works. People who ask are said to have *learned sirrat*, and they're not seen again in the same way.
 >
 > **A rumour you may have heard.** Bazaar gossip tells of **the bareheaded**: casters who need no qalam at all. Most people think they're a children's story. Saying you believe in them is a good way to meet the Order.
 

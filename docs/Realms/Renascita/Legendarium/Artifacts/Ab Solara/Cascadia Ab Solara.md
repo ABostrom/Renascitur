@@ -13,4 +13,4 @@ updated: '2026-12-06'
 ---
 # Cascadia [[Ab Solara]]
 
-Situated near the Eternal Flame, this gate powered the transport of raw Sun Topaz and bio-essence.
+Situated near the Eternal Flame, this gate powered the transport of raw [[Sun Topaz]] and bio-essence.

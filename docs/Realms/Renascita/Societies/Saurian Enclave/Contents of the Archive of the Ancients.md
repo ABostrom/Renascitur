@@ -6,7 +6,7 @@ topic: Catalog of artifacts held in the Archive of the Ancients
 created: '2024-12-29'
 updated: '2026-07-22'
 ---
-Elder Vellara, as the keeper of the Archives of the Ancients and a scholar of [[Solaran]] technology, would oversee a treasure trove of ancient and possibly arcane technology. Given her role and the historical context of the [[Saurian|Saurians]] being created by the [[Solaran|Solarans]] as a form of biological weaponry against cosmic corruption, the archives could contain various types of technology that range from everyday utility to powerful artifacts designed for protection and healing. Here are some examples of what types of technology Elder Vellara might safeguard in the archives:
+[[Elder Vellara]], as the keeper of the Archives of the Ancients and a scholar of [[Solaran]] technology, would oversee a treasure trove of ancient and possibly arcane technology. Given her role and the historical context of the [[Saurian|Saurians]] being created by the [[Solaran|Solarans]] as a form of biological weaponry against cosmic corruption, the archives could contain various types of technology that range from everyday utility to powerful artifacts designed for protection and healing. Here are some examples of what types of technology Elder Vellara might safeguard in the archives:
 
 ### 1. **[[Solaran]] Comm-Links**
 
@@ -38,7 +38,7 @@ A small, intricate device, the Dyna-Key is designed to interface with an unknown
 
 ### 8. **Bioluminescent Growth Accelerator**
 
-An agricultural enhancer that uses bioluminescent fungi and light-sensitive chemicals to stimulate plant growth. It’s particularly useful in the under-canopy areas of Aeloria, where sunlight is scarce.
+An agricultural enhancer that uses bioluminescent fungi and light-sensitive chemicals to stimulate plant growth. It’s particularly useful in the under-canopy areas of [[Aeloria]], where sunlight is scarce.
 
 ### 9. **Temporal Viewer**
 
@@ -48,7 +48,7 @@ This device allows users to view past events in a limited area. It resembles a l
 
 **Title: The Last Address of the [[Solaran]] Elders**
 
-_The following is an enhanced and detailed transcript of the visual and audio memory sequence accessed through the Temporal Viewer, taking place within a grand [[Solaran]] council chamber adorned with celestial artifacts and cosmic symbolism, moments before the final cessation of the Endless Sun project._
+_The following is an enhanced and detailed transcript of the visual and audio memory sequence accessed through the Temporal Viewer, taking place within a grand [[Solaran]] council chamber adorned with celestial artifacts and cosmic symbolism, moments before the final cessation of the [[Endless Sun]] project._
 
 ---
 
@@ -62,7 +62,7 @@ _The following is an enhanced and detailed transcript of the visual and audio me
 
 **Elder [[Solaran]], Keeper of Lore:** "Let us then turn to the legacy of the [[Saurian|Saurians]], our children born not merely of magic and science, but of hope. Crafted from the essence of ancient stars and the nurturing soils of unspoiled worlds, they embody resilience and the capacity for healing far surpassing our own."
 
-**Lead Scientist:** "Encoded within their very LifeThread Matrix are the blueprints for renewal and restoration. They possess a harmonious connection with the natural energies we sought to master. As we face the twilight of our endeavors, it is they who must carry forth the torch of life."
+**Lead Scientist:** "Encoded within their very [[LifeThread Matrix]] are the blueprints for renewal and restoration. They possess a harmonious connection with the natural energies we sought to master. As we face the twilight of our endeavors, it is they who must carry forth the torch of life."
 
 **Elder [[Solaran]], the High Sage:** "When the golden dawn graces the horizon, it shall not only herald the rise of the [[Saurian|Saurians]] but also the activation of our legacy machines—those we once designed as weapons, now repurposed as tools of healing and rebirth. This transition marks their true purpose, awakening with the dawn to repair the cosmos."
 

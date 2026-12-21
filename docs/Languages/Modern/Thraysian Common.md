@@ -21,7 +21,7 @@ updated: '2026-12-06'
 
 # Thraysian
 
-**Thraysian** is a magically inflected dialect of [[Imperial Common]], heavily influenced by [[Valeshi]] and arcane terminology. It is the language of the Thraysian Magocracy, used for magical study, governance, and arcane rituals.
+**Thraysian** is a magically inflected dialect of [[Imperial Common]], heavily influenced by [[Valeshi]] and arcane terminology. It is the language of the [[Thraysian Magocracy]], used for magical study, governance, and arcane rituals.
 
 ---
 

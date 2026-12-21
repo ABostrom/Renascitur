@@ -22,4 +22,4 @@ The air plane is adjacent to the water and earth planes, and the demiplanes betw
 The earth plane is adjacent to the fire and air plane, and the demiplanes between are the elemental plane of sand and the elemental plane of magma. 
  
 
-The City of Gold, Copperton, Silvertania and Bronzegate
+[[The City of Gold]], [[Copperton]], [[Silvertania]] and [[Bronzegate]]

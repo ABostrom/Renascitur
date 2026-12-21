@@ -74,7 +74,7 @@ Sun Speakers often guided them, interpreting omens and preparing them for the ro
 - [[Sun Speaker]]: The spiritual leaders of [[Solaran]] culture, interpreters of the [[Weave]], and keepers of [[soul]] rites.  
 - [[Solartificers]]: Inventors and engineers who blended arcanotechnology with spiritual insight.  
 - Researchers and Scribes: Scholars who preserved the threads of history, genetics, and magic.  
-- Sentinel Orders: Guardians of [[Ab Solara]] sites, [[soul]] sanctums, and aberrant containment zones.
+- [[Sentinel Orders]]: Guardians of [[Ab Solara]] sites, [[soul]] sanctums, and aberrant containment zones.
 
 Status was earned through legacy—one’s contribution to the harmony of the [[soul]] cycle and the refinement of the world.
 

@@ -42,7 +42,7 @@ Saramun's masons carve the pardah-stones of the [[The Pardah|Pardah]] and keep t
 Saramun holds Zahirah's soulglass licence, the most heavily inspected charter in the city. Malik keeps that part of his Khadiyat's work entirely to himself.
 
 ## Public Works
-Malik is young. He inherited the Khadiyat when his mother died in a collapse in the Kaldar quarries, and he has spent every year since rebuilding: new bridges, deeper cisterns, waystones re-carved on schedule. Zahirah's poor quarters like him more than any other Khadi, because his works give them work.
+Malik is young. He inherited the Khadiyat when his mother died in a collapse in the [[Kaldar]] quarries, and he has spent every year since rebuilding: new bridges, deeper cisterns, waystones re-carved on schedule. Zahirah's poor quarters like him more than any other Khadi, because his works give them work.
 
 ## Political Entanglements
 Saramun's biggest client is Eltabarr. Its towers, vaults and tilsim installations eat Saramun stone and glass, and the contracts keep the Khadiyat afloat. Malik is loyal because he can't afford not to be. He resents it, and he hides that badly.

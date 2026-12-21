@@ -14,7 +14,7 @@ updated: '2026-12-06'
 
 ---
 
-In the days before Runehart, when the [[Grundthain]] still knelt at the feet of the elemental gods, [[Muradin]] stood apart. He had seen the pacts unravel. He had watched as [[Phenos]] burned without boundary, as [[Zaratan]] grew still with sorrow, as [[Tempus]] roared with madness, and [[Leviathan]] hungered without end.
+In the days before [[Runehart]], when the [[Grundthain]] still knelt at the feet of the elemental gods, [[Muradin]] stood apart. He had seen the pacts unravel. He had watched as [[Phenos]] burned without boundary, as [[Zaratan]] grew still with sorrow, as [[Tempus]] roared with madness, and [[Leviathan]] hungered without end.
 
 He spoke of change. They called him a heretic. He preached restraint. They called him weak.
 
@@ -98,7 +98,7 @@ Within the deepest chambers of Runehart—where flame met memory, and silence he
 
 He had walked the world. He had listened to the bones of the land. He had carved the truth into stone, and now, with hands shaped by vision and sacrifice, he began to forge a weapon unlike any other.
 
-The **Anvil of Eternity** was not hammered into being—it was summoned. Not by command, but by communion.
+The **[[Anvil of Eternity]]** was not hammered into being—it was summoned. Not by command, but by communion.
 
 [[Muradin]] gathered the Aetherium he had shaped by whisper and will. He did not bend it. He bargained with it. Each piece asked him a question. Each strike answered with meaning.
 

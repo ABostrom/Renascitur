@@ -47,4 +47,4 @@ Azdaham is at odds with the [[Athenaeum of Arcane Arts and Sciences]], and with 
 
 Azdaham is the raw-material end of the Majlis's power. Among the monster parts it brings out of the desert is aberration blood, which goes to the [[Khadiyat-e Nehrun]] to become tilsim-ink (see [[Glyph Magic]]). Azdaham isn't the odd one out among the Khadiyats: it is the supply line.
 
-That is why Eltabarr cares about [[Razan Sharal]]'s route. A second door into the desert is a second source of blood, and a second source of blood is a way for someone outside the Majlis's control to make ink.
+That is why [[Eltabarr]] cares about [[Razan Sharal]]'s route. A second door into the desert is a second source of blood, and a second source of blood is a way for someone outside the Majlis's control to make ink.
