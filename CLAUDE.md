@@ -151,6 +151,11 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
 Before working out how notes relate by reading them one by one, ask the CLI (`lorewright`, or
 `lorewright-cli.exe` on the PC; add `--json` for short machine answers):
 
+`lorewright commands` lists every command (`--json` for usage, options and examples), and
+`lorewright <command> --help` explains one. The Lorewright skill in `.claude/skills/lorewright/`
+(and `.agents/skills/lorewright/` for other agents) has the rules and recipes; refresh it with
+`lorewright agents --write` after Lorewright updates.
+
 - `ties <note>`: every link out and in, by field, plus worked-out kin.
 - `refs <note> [--depth 2] [--where q | --view v]`: who links to it, by field, with the sentence
   behind each text mention; `--depth` follows the references back. The quickest way to find what
