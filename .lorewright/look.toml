@@ -1,0 +1,6 @@
+# How Lorewright looks for this vault (the app and its website). Change it in Settings.
+theme = "Ember Forge"
+font = "Inter"
+heading_font = "Cinzel"
+size = 14.0
+accent = ""

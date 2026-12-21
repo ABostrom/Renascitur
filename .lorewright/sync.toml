@@ -1,0 +1,4 @@
+auto = true
+every_minutes = 5
+commit = true
+push = true

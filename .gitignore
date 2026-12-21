@@ -2,3 +2,21 @@
 /.obsidian
 __pycache__/
 .tmp/
+
+# Backups and leftovers: never part of the lore (Lorewright hides these too)
+.sync-backup*/
+*.orig
+*.rej
+*_BACKUP_*
+*_BASE_*
+*_LOCAL_*
+*_REMOTE_*
+*.tmp
+*~
+*.swp
+~$*
+.~lock.*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
