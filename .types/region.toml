@@ -2,11 +2,13 @@
 name = "region"
 template = "templates/Region.md"
 body = ["Overview", "Geography", "Settlements", "History"]
+place = true
+colour = { dark = "#86CF86", light = "#2A692A" }
 
 [fields]
-continent = { type = "link", to = ["continent"] }
-climate = { type = "text" }
-terrain = { type = "list<text>" }
+continent = { type = "link", to = ["continent"], inherit = true }
+climate = { type = "text", note = "a few words: arid, temperate, humid, frigid, stormy and wet..." }
+terrain = { type = "list<text>", note = "mountains, foothills, hills, plains, coast, river, estuary, forest, jungle, swamp, desert, glacier..." }
 dominant_culture = { type = "text" }
 controlled_by = { type = "link", to = ["character", "faction", "house", "organisation"] }
 settlements = { type = "list<link>", to = ["settlement"] }

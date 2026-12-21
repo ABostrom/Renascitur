@@ -2,6 +2,7 @@
 name = "deity"
 template = "templates/Deity.md"
 body = ["Description", "Domain", "Worship", "History"]
+colour = { dark = "#7FB2E5", light = "#2160A0" }
 
 [fields]
 pantheon = { type = "text", note = "e.g. Luxar | Noxar" }
