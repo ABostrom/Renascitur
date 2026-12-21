@@ -81,7 +81,8 @@ TWO_WAY = [
     ("character", "rivals", "character", "rivals"),
 ]
 
-LINK = re.compile(r"!?\[\[([^\[\]|#^]*)(?:[#^][^\[\]|]*)?(?:\|[^\[\]]*)?\]\]")
+# The display part may start "\|": how a link is written inside a table row.
+LINK = re.compile(r"!?\[\[([^\[\]|#^\\]*)(?:[#^][^\[\]|\\]*)?(?:\\?\|[^\[\]]*)?\]\]")
 CURLY = re.compile("[\u2018\u2019\u201c\u201d]")
 # Kinds that fail the GitHub check. Everything else is reported as a warning: a body link to a note
 # that isn't written yet is a to-do, not a mistake.
