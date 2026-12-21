@@ -23,7 +23,7 @@ Each rite marks the move from one recognised stage to the next:
 
 | Stage | Standing |
 |---|---|
-| **Apprentice** | Learning the foundations of [[Glyph Magic|tilsim]]. The [[The Four Acts|Four Acts]] begin at the second stage of apprenticeship. |
+| **Apprentice** | Learning the foundations of [[Glyph Magic\|tilsim]]. The [[The Four Acts\|Four Acts]] begin at the second stage of apprenticeship. |
 | **Journeyman** | Has shown independent competence. |
 | **Magister** | A recognised authority in one discipline. |
 | **Grand Sorcerer** | Mastery across disciplines, with the institutional and political weight that comes with it. |
