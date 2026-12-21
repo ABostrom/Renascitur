@@ -2,12 +2,13 @@
 name = "house"
 template = "templates/House.md"
 body = ["Domain", "Leadership", "Headquarters", "Political Alignment", "Overview", "History"]
+colour = { dark = "#C495E0", light = "#8635B6" }
 
 [fields]
 parent_faction = { type = "link", to = ["faction", "organisation"] }
 domain = { type = "text" }
 current_head = { type = "text" }
-race = { type = "link", to = ["race"] }
+race = { type = "link", to = ["race"], inherit = true }
 seat_city = { type = "text" }
 primary_seat = { type = "text" }
 allied_houses = { type = "list<text>" }

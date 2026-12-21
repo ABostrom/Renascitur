@@ -17,6 +17,27 @@ OUT = os.path.join(cv.ROOT, ".types")
 COMMON = ["status", "tags", "aliases", "created", "updated"]
 SKIP = {"components"}
 
+# What Lorewright needs to know about the traits, beyond their fields (see its "Traits" manual page).
+# Traits that are places: a note made from one gets it as its `location`.
+PLACES = {"settlement", "landmark", "region", "continent", "feature", "range", "waterway", "realm"}
+# Fields a new note copies from the note it was made from.
+INHERIT = {"realm", "continent", "province", "race", "culture"}
+# The colour links to a trait wear: on dark themes, on light ones. A trait not listed gets its own.
+GREEN, BLUE, PURPLE, TEAL, ORANGE = (
+    ("#86CF86", "#2A692A"),
+    ("#7FB2E5", "#2160A0"),
+    ("#C495E0", "#8635B6"),
+    ("#7CCFB4", "#266853"),
+    ("#E0A070", "#8E4E1F"),
+)
+COLOURS = {
+    **dict.fromkeys(["settlement", "region", "continent", "landmark", "realm"], GREEN),
+    **dict.fromkeys(["character", "deity"], BLUE),
+    **dict.fromkeys(["faction", "house", "organisation", "culture"], PURPLE),
+    **dict.fromkeys(["range", "waterway", "feature"], TEAL),
+    **dict.fromkeys(["event", "era", "chronicle"], ORANGE),
+}
+
 
 def q(s):
     """A TOML basic string."""
@@ -75,6 +96,8 @@ def render_field(key, f):
         parts.append(f"default = {q(f['default'])}")
     if "note" in f:
         parts.append(f"note = {q(f['note'])}")
+    if key in INHERIT:
+        parts.append("inherit = true")
     k = key if re.fullmatch(r"[A-Za-z0-9_-]+", key) else q(key)
     return f"{k} = {{ {', '.join(parts)} }}"
 
@@ -96,9 +119,13 @@ def main():
             f"name = {q(comp)}",
             f"template = {q('templates/' + name)}",
             f"body = {qlist([h[3:].strip() for h in body.split(chr(10)) if h.startswith('## ')])}",
-            "",
-            "[fields]",
         ]
+        if comp in PLACES:
+            lines.append("place = true")
+        if comp in COLOURS:
+            dark, light = COLOURS[comp]
+            lines.append(f"colour = {{ dark = {q(dark)}, light = {q(light)} }}")
+        lines += ["", "[fields]"]
         for key, raw in meta.items():
             if key in SKIP or key in COMMON:
                 continue
