@@ -221,7 +221,7 @@ Table cue: it never hurries until it sees a target, then it charges straight at 
 
 Dusk on the fourth day, on the north bank. The last pardah-stone stands in [[Sang-e Akhar]], a frontier village of water-sellers and salvagers at the edge of the dunes. The stone is older and more worn than the others. Beyond it there is nothing marked: no road, no wards, only the [[Al-Ramal|Dead Sands]].
 
-Someone is waiting inside the ward, at the very edge of the village: **the outcast**, [[Zarai]], a young Rahalan, alone, with a small fire they put out the moment they see the party. The villagers let Rahalan trade at the stone but won't have them under their roofs, so the outcast sleeps beside it. They have been waiting. They saw the Zinnarat seal on the road two days ago, and they know what it means: someone in Zahirah wants to go around Azdaham.
+Someone is waiting inside the ward, at the very edge of the village: **the outcast**, [[Zarai]], a young Rahalan, alone, with a small fire she puts out the moment she sees the party. The villagers let Rahalan trade at the stone but won't have them under their roofs, so the outcast sleeps beside it. She has been waiting. She saw the Zinnarat seal on the road two days ago, and she knows what it means: someone in Zahirah wants to go around Azdaham.
 
 End the session on the outcast's offer, or their first question:
 
