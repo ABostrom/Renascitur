@@ -67,6 +67,10 @@ The Gaia vessels are the fruit of ancient Rahalan magic, a blend of arcane scien
 - **The Serene Wanderer:** Oldest among the active Gaias, its sprawling branches have sheltered countless generations, its roots entwined with the history of the Rahalan people themselves.
 - **The Dawn's Harbinger:** The latest to bloom, symbolizing hope and renewal for the Rahalans, its creation marked by the rare alignment of celestial bodies, imbuing it with potent magical energies.
 
+#### The First Seeds
+
+Every Gaia comes down from the ancient seeds. The first ships grew from them, and each generation since has been born of the last, mother to daughter, down to the ships that sail now. The lineage is clear at its two ends. In the middle it is broken, and there are generations of ships whose names no one can give.
+
 #### The Memory in the Wood
 
 A Gaia remembers. What her mother knew is in her from the seed, and what her mother's mother knew before that, so that even a sapling in its first season is old in some part of itself.
@@ -92,7 +96,7 @@ For the Rahalans, the Gaia vessels are more than architectural marvels; they are
 
 # Behind the Screen
 
-- **The Gaia's lineage.** The Gaia vessels come from the seeds of the World Tree on [[Mokoweri]], [[Mokoruuth]], and the [[Eversoul Grove]] that [[Iris Andras]] discovered there in the [[The First Age|First Age]]. The Sila Trees of the hidden oases are as far back as the Rahalans can trace them. Because of that lineage they cannot be corrupted.
+- **The Gaia's lineage.** The Gaia vessels come from the seeds of the World Tree on [[Mokoweri]], [[Mokoruuth]], and the [[Eversoul Grove]] that [[Iris Andras]] discovered there in the [[The First Age|First Age]]. The Sila Trees of the hidden oases are as far back as the Rahalans can trace them. How the seeds crossed the world to the desert is not known. Because of that lineage they cannot be corrupted.
 - **A science they don't know is one.** The Rahalan are of mixed descent, in part from the [[Solaran|Solarans]], though the trace is faint after so long (see [[Rahalan]]). The Grove Shapers' craft and the rites that sustain the Gaia are ancient Solaran bioscience, practised as spirituality by people who don't know what it is.
 - **Earth Mother.** The title of Earth Mother Soraya, the tribe's healer, echoes [[Irasandra]], the Earth Mother.
 - **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms. Cross that with *Farscape* (a living ship with its people aboard) and *Monster Hunter* (gear made from what you kill). The memory passed from ship to ship owes something to the Bene Gesserit.
