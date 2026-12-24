@@ -1,0 +1,10 @@
+# Village defences in Thraysia.
+values = [
+  "a pardah-stone ward",
+  "two pardah-stones, one of them drifting",
+  "mud-brick walls inside a pardah ring",
+  "a walled caravanserai everyone sleeps in when the ward is weak",
+]
+[weights]
+"a pardah-stone ward" = 5
+"two pardah-stones, one of them drifting" = 2

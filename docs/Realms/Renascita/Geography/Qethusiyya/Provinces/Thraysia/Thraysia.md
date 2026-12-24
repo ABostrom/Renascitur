@@ -11,11 +11,11 @@ terrain:
   - escarpment
   - gorge
 dominant_culture: ''
-controlled_by: ''
+controlled_by: "[[Thraysian Magocracy]]"
 settlements:
   - "[[Eltabarr]]"
 created: '2025-05-17'
-updated: '2026-12-19'
+updated: '2026-12-24'
 ---
 
 %% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%

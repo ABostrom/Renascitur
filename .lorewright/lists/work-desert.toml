@@ -1,0 +1,10 @@
+# What a village in desert country can live on.
+values = [
+  "caravan",
+  "dates",
+  "herding",
+]
+[weights]
+"caravan" = 2
+"dates" = 2
+"herding" = 1

@@ -1,0 +1,10 @@
+# Pasts of the north.
+values = [
+  "went through the ice and was pulled out",
+  "lost toes to the cold",
+  "worked a summer in the hold and learned to be quiet",
+  "ate the dogs in a bad winter",
+  "was the only one of a hunting party to walk in",
+]
+[weights]
+"lost toes to the cold" = 2

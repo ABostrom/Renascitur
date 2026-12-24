@@ -146,6 +146,29 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
   notes are data only; the gaps a run reports (`lorewright gen village --each region`) are lore
   still to be settled, so ask Aaron rather than filling them in.
 
+### The generator pack
+
+`lorewright gen <name> --from "<note>"` drafts; `--seed` picks another, `--lock` writes the notes.
+
+| Start from | Generators |
+|---|---|
+| a region | `village`, `town`, `road` (travellers and a wayside), `ruin`, `wayside`, `company` |
+| a settlement | `household`, `tavern`, `building`, `company`, `weapon`, `keepsake` |
+| a faction, house or order | `member` |
+| a character | `weapon`, `keepsake` |
+
+- A people decides nearly everything: `lists/cultures.toml` says which factions and places count as
+  which people, and lists end in it (`customs-thraysian`, `trades-dwarven`). `holds.toml` sorts the four
+  dwarven holds and `bodies.toml` the kinds of faction `member` takes its posts from
+  (`posts-khadiyat`). A new faction needs adding to these. List files are lower case.
+- To add an entry, edit the list. A list ending in a people, a trade or a terrain is joined to the
+  plain one; it needn't exist.
+- Names come from `names/`, one grammar a people. `mokoweri-places`, `arcturian-places` and
+  `velkhar-places` name places only: how those peoples name themselves isn't settled, so their people
+  come out unnamed and can't be locked in until someone names them.
+- Bands go in the society's `Companies/`; items in `R/Legendarium/Items/`.
+- After editing: `lorewright gen check`, then a few runs from different peoples.
+
 ## Reasoning about connections (Lorewright CLI)
 
 Before working out how notes relate by reading them one by one, ask the CLI (`lorewright`, or

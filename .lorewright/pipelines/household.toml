@@ -27,4 +27,4 @@ chance = 0.25
 id = "workplace"
 generator = "workplace"
 from = "head"
-when = { field = "profession", is = "smith|miller|innkeeper|priest|brewer|baker|potter|tanner|boatwright|merchant|midwife" }
+when = { field = "profession", is = "smith|runesmith|miller|innkeeper|priest|shrine-keeper|brewer|baker|potter|tanner|boatwright|merchant|shopkeeper|apothecary|midwife" }

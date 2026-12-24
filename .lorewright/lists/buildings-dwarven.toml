@@ -1,0 +1,12 @@
+# Shared buildings of the holds.
+values = [
+  "forge-hall",
+  "alehouse",
+  "shrine",
+  "rune-hall",
+]
+[weights]
+"forge-hall" = 2
+"alehouse" = 1.5
+"shrine" = 1
+"rune-hall" = 0.7

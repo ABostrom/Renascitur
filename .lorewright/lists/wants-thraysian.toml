@@ -1,0 +1,12 @@
+# Wants of Thraysia.
+values = [
+  "a tilsimar's licence for their child",
+  "to get back what was taken from their memory",
+  "a Khadiyat's contract",
+  "to know what became of someone who learned sirrat",
+  "a ward of their own over the door",
+  "a share in a caravan",
+  "to be out from under Eltabarr",
+]
+[weights]
+"a tilsimar's licence for their child" = 2

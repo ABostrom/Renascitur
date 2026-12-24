@@ -1,0 +1,20 @@
+# Posts in the Empire's service.
+values = [
+  "legionary",
+  "road-warden",
+  "clerk",
+  "ward-keeper",
+  "tax-collector",
+  "sergeant",
+  "officer",
+  "surgeon",
+]
+[weights]
+"legionary" = 4
+"road-warden" = 2
+"clerk" = 2
+"ward-keeper" = 1.5
+"tax-collector" = 1
+"sergeant" = 1.5
+"officer" = 0.7
+"surgeon" = 0.5

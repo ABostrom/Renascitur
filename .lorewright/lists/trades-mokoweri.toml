@@ -1,0 +1,22 @@
+# Trades of the Mokoweri: farmers, fishers, navigators and carvers.
+values = [
+  "farmer",
+  "fisher",
+  "hunter",
+  "carver",
+  "weaver",
+  "navigator",
+  "boatwright",
+  "herb-gatherer",
+  "saurid",
+]
+[weights]
+"farmer" = 2
+"fisher" = 2
+"hunter" = 2
+"carver" = 1.5
+"weaver" = 1
+"navigator" = 0.8
+"boatwright" = 0.6
+"herb-gatherer" = 1
+"saurid" = 0.1

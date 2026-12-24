@@ -1,0 +1,10 @@
+# What a northern weapon is made of.
+values = [
+  "whalebone",
+  "iron",
+  "walrus ivory",
+]
+[weights]
+"whalebone" = 2
+"iron" = 3
+"walrus ivory" = 1

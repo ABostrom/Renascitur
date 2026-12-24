@@ -1,0 +1,12 @@
+# The offspring of the houses in the Vinculum Juris.
+values = [
+  "initiate",
+  "graduate",
+  "fencing-master",
+  "tutor",
+]
+[weights]
+"initiate" = 4
+"graduate" = 2
+"fencing-master" = 0.6
+"tutor" = 1

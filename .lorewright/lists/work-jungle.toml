@@ -1,0 +1,10 @@
+# What a village in jungle country can live on.
+values = [
+  "gardens",
+  "hunting",
+  "fishing",
+]
+[weights]
+"gardens" = 3
+"hunting" = 2
+"fishing" = 1

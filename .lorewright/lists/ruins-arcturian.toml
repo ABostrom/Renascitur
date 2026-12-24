@@ -1,0 +1,12 @@
+# What an old place was, in Arcturia.
+values = [
+  "Solaran relay",
+  "dwarven outpost",
+  "whaling station",
+  "rune-gate",
+]
+[weights]
+"Solaran relay" = 1
+"dwarven outpost" = 2
+"whaling station" = 1
+"rune-gate" = 1

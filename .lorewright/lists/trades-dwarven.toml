@@ -1,0 +1,22 @@
+# Trades of the holds.
+values = [
+  "smith",
+  "miner",
+  "runesmith",
+  "mason",
+  "brewer",
+  "hold-guard",
+  "engineer",
+  "priest",
+  "lorekeeper",
+]
+[weights]
+"smith" = 3
+"miner" = 2
+"runesmith" = 0.8
+"mason" = 1.5
+"brewer" = 1
+"hold-guard" = 1
+"engineer" = 0.8
+"priest" = 0.4
+"lorekeeper" = 0.3

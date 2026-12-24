@@ -1,0 +1,8 @@
+# What the life of a merchant can leave behind it.
+values = [
+  "was ruined once and climbed back",
+  "was robbed on the road",
+  "sold bad grain in a hungry year",
+]
+[weights]
+"was robbed on the road" = 2

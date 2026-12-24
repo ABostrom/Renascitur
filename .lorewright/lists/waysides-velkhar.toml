@@ -1,0 +1,10 @@
+# Waysides of the Dominion.
+values = [
+  "bell-post",
+  "guide-rope",
+  "boundary stone",
+]
+[weights]
+"bell-post" = 3
+"guide-rope" = 2
+"boundary stone" = 1

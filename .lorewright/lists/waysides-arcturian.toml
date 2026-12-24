@@ -1,0 +1,10 @@
+# Waysides of the north.
+values = [
+  "shelter-hut",
+  "cairn",
+  "sled-post",
+]
+[weights]
+"shelter-hut" = 3
+"cairn" = 2
+"sled-post" = 1

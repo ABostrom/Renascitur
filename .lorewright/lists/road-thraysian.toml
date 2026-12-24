@@ -1,0 +1,18 @@
+# Who is on the Pardah.
+values = [
+  "caravaneer",
+  "relic-seeker",
+  "clerk of the Silsila",
+  "apprentice on an Act",
+  "water-seller",
+  "storyteller",
+  "salvager",
+]
+[weights]
+"caravaneer" = 3
+"relic-seeker" = 1
+"clerk of the Silsila" = 1
+"apprentice on an Act" = 0.8
+"water-seller" = 0.8
+"storyteller" = 0.7
+"salvager" = 1

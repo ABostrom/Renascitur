@@ -1,0 +1,10 @@
+# Pasts of the Dominion.
+values = [
+  "walked into the fog and came out in another season",
+  "gave blood in a dying lord's need, and is honoured for it",
+  "came to Khalgar as a refugee and was never asked to leave",
+  "tried to leave the Dominion and came back",
+  "was offered the long life, and refused",
+]
+[weights]
+"walked into the fog and came out in another season" = 2

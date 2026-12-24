@@ -1,0 +1,12 @@
+# Keepsakes of the Mokoweri.
+values = [
+  "child's mask",
+  "feather",
+  "river-stone",
+  "shed scale",
+]
+[weights]
+"child's mask" = 2
+"feather" = 1.5
+"river-stone" = 1
+"shed scale" = 1

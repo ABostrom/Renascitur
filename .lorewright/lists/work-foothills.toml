@@ -1,0 +1,12 @@
+# What a village in foothills country can live on.
+values = [
+  "herding",
+  "mining",
+  "charcoal",
+  "farming",
+]
+[weights]
+"herding" = 3
+"mining" = 1
+"charcoal" = 1
+"farming" = 1

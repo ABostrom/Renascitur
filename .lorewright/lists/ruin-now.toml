@@ -1,0 +1,17 @@
+# What is there now.
+values = [
+  "a nest of aberrations, quiet by day",
+  "a lone hermit who will not say what they guard",
+  "bandits, badly led",
+  "nothing at all, not even birds",
+  "a salvage crew working fast",
+  "something that copies voices",
+  "a shrine someone still tends",
+  "wolves, or what wolves have become",
+  "a locked door with new scratches on the inside",
+  "a family with nowhere else to go",
+  "old dead who have not finished",
+  "a fire seen from the road some nights, and cold ash by morning",
+]
+[weights]
+"a nest of aberrations, quiet by day" = 3

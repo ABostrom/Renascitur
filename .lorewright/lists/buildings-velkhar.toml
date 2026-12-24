@@ -1,0 +1,10 @@
+# Shared buildings of the Dominion.
+values = [
+  "tithe-hall",
+  "bell-tower",
+  "garden",
+]
+[weights]
+"tithe-hall" = 1.5
+"bell-tower" = 1.5
+"garden" = 1

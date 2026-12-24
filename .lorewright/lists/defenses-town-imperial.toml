@@ -1,0 +1,8 @@
+# Town defences in the Empire.
+values = [
+  "a wall set with Light Wards",
+  "an old castra's walls, with lapis in the gatehouse",
+  "a wall of light on the citizens' side and a palisade on the other",
+]
+[weights]
+"a wall set with Light Wards" = 4

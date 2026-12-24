@@ -1,0 +1,10 @@
+# Who is on the ice.
+values = [
+  "trapper",
+  "sled-driver",
+  "hunter",
+]
+[weights]
+"trapper" = 2
+"sled-driver" = 2
+"hunter" = 2

@@ -1,0 +1,14 @@
+# Weapons of Thraysia.
+values = [
+  "scimitar",
+  "curved dagger",
+  "recurve bow",
+  "long spear",
+  "mace",
+]
+[weights]
+"scimitar" = 2.5
+"curved dagger" = 2
+"recurve bow" = 1.5
+"long spear" = 1
+"mace" = 1

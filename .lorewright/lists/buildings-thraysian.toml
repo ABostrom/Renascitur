@@ -1,0 +1,14 @@
+# Shared buildings of Thraysia.
+values = [
+  "shrine",
+  "bathhouse",
+  "cistern",
+  "teahouse",
+  "healing house",
+]
+[weights]
+"shrine" = 1
+"bathhouse" = 1
+"cistern" = 1.5
+"teahouse" = 1.5
+"healing house" = 0.8

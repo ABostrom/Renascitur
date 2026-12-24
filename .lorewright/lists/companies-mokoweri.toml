@@ -1,0 +1,10 @@
+# Bands of Mokoweri.
+values = [
+  "canoe crew",
+  "hunters",
+  "ruin wardens",
+]
+[weights]
+"canoe crew" = 3
+"hunters" = 1.5
+"ruin wardens" = 1

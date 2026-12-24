@@ -40,6 +40,8 @@ FIELD_TARGETS = {
     "allied_factions": {"faction", "organisation", "house"},
     "rival_factions": {"faction", "organisation", "house", "cosmic-force", "deity"},
     "race": {"race"},
+    "worships": {"deity"},
+    "owner": {"character"},
     "paired_with": {"celestial"},
     "seen_from": {"realm"},
     "titles": {"title"},

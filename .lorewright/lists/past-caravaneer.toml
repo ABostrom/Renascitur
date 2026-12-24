@@ -1,0 +1,8 @@
+# What the life of a caravaneer can leave behind it.
+values = [
+  "crossed the deep desert and came back alone",
+  "was robbed on the road",
+  "has forgotten the name of the first caravan they led",
+]
+[weights]
+"was robbed on the road" = 2

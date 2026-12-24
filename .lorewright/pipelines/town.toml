@@ -1,0 +1,97 @@
+# A town with enough of it to walk around in: who leads it, some households and their workplaces, shared
+# buildings, an inn with its keeper and regulars, and a band with business there.
+description = "A town, its people, buildings, inn and a company passing through"
+
+[[stage]]
+id = "town"
+generator = "town"
+
+[[stage]]
+id = "headperson"
+generator = "headperson"
+from = "town"
+link_back = "leadership"
+
+[[stage]]
+id = "households"
+generator = "householder"
+from = "town"
+n = [4, 7]
+optional = true
+
+[[stage]]
+id = "spouse"
+generator = "spouse"
+from = "households"
+chance = 0.7
+optional = true
+
+[[stage]]
+id = "children"
+generator = "child"
+from = "households"
+n = [0, 4]
+optional = true
+
+[[stage]]
+id = "elder"
+generator = "elder"
+from = "households"
+chance = 0.25
+optional = true
+
+[[stage]]
+id = "workplaces"
+generator = "workplace"
+from = "households"
+when = { field = "profession", is = "smith|runesmith|miller|innkeeper|priest|shrine-keeper|brewer|baker|potter|tanner|boatwright|merchant|shopkeeper|apothecary|midwife" }
+optional = true
+
+[[stage]]
+id = "buildings"
+generator = "building"
+from = "town"
+n = [3, 5]
+optional = true
+
+[[stage]]
+id = "tavern"
+generator = "tavern"
+from = "town"
+optional = true
+
+[[stage]]
+id = "keeper"
+generator = "keeper"
+from = "tavern"
+link_back = "controlled_by"
+optional = true
+
+[[stage]]
+id = "regulars"
+generator = "regular"
+from = "tavern"
+n = [1, 3]
+optional = true
+
+[[stage]]
+id = "company"
+generator = "company"
+from = "town"
+chance = 0.6
+optional = true
+
+[[stage]]
+id = "captain"
+generator = "captain"
+from = "company"
+link_back = "leadership"
+optional = true
+
+# Grudges between households (friendships are already picked person by person).
+[[stage]]
+id = "feuds"
+ties = "rivals"
+among = "households"
+n = [0, 2]
+optional = true

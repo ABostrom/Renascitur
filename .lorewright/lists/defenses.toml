@@ -1,0 +1,9 @@
+# How a village keeps the night out where no people's own list applies.
+values = [
+  "a palisade, and every door barred by dusk",
+  "a ditch and a ring of watch-fires",
+  "a watchtower and a loud bell",
+]
+[weights]
+"a palisade, and every door barred by dusk" = 3
+"a ditch and a ring of watch-fires" = 2

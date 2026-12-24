@@ -1,0 +1,12 @@
+# Shared buildings any place might have.
+values = [
+  "well",
+  "meeting-house",
+  "granary",
+  "watchtower",
+]
+[weights]
+"well" = 2
+"meeting-house" = 1.5
+"granary" = 1
+"watchtower" = 1

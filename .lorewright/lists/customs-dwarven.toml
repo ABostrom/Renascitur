@@ -1,0 +1,13 @@
+# Customs of the dwarven holds.
+values = [
+  "carves each child a rune at birth and a second when they first draw pay for their craft",
+  "strikes the anvil once for every name on the day of the dead",
+  "braids beards and hair with the metal of the wearer's trade",
+  "holds no contract good until both hands have touched the same iron",
+  "lets no apprentice sign work until a master has tried to break it",
+  "keeps a watch over what lies sealed below and tells guests it is habit",
+  "melts down the tools of the dead into one new hinge or nail for their door",
+  "passes a hammer round the table; whoever holds it may speak",
+  "settles feuds by making: the better piece wins and both are hung in the hall",
+  "counts guests in and out by tokens at the gate",
+]

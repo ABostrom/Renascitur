@@ -1,0 +1,12 @@
+# Weapons of the north.
+values = [
+  "harpoon",
+  "ice axe",
+  "skinning knife",
+  "bow",
+]
+[weights]
+"harpoon" = 3
+"ice axe" = 2
+"skinning knife" = 2
+"bow" = 1.5

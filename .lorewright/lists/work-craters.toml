@@ -1,0 +1,8 @@
+# What a village in craters country can live on.
+values = [
+  "salvage",
+  "herding",
+]
+[weights]
+"salvage" = 2
+"herding" = 2

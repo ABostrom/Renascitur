@@ -11,14 +11,14 @@ terrain:
   - foothills
   - coast
 dominant_culture: ''
-controlled_by: ''
+controlled_by: "[[Firebrand Empire]]"
 settlements:
   - "[[Magnus's Rest]]"
   - "[[Old Westgate]]"
   - "[[Ferrowick]]"
   - "[[Port Favilla]]"
 created: '2025-04-21'
-updated: '2026-12-19'
+updated: '2026-12-24'
 ---
 
 ## Overview

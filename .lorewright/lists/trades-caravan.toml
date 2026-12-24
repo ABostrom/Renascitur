@@ -1,0 +1,14 @@
+# Trades of a place that lives on caravan.
+values = [
+  "caravaneer",
+  "merchant",
+  "innkeeper",
+  "herder",
+  "farrier",
+]
+[weights]
+"caravaneer" = 5
+"merchant" = 1.8
+"innkeeper" = 0.7
+"herder" = 1
+"farrier" = 0.5

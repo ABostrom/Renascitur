@@ -1,0 +1,24 @@
+# Who and what a party meets crossing a region: a place beside the road, travellers, and perhaps a band.
+description = "What a party meets on the road through a region"
+
+[[stage]]
+id = "travellers"
+generator = "traveller"
+n = [1, 3]
+
+[[stage]]
+id = "wayside"
+generator = "wayside"
+optional = true
+
+[[stage]]
+id = "ruin"
+generator = "ruin"
+chance = 0.4
+optional = true
+
+[[stage]]
+id = "company"
+generator = "company"
+chance = 0.3
+optional = true

@@ -1,0 +1,15 @@
+# An inn, teahouse or caravanserai, with what marks it out. The tavern pipeline adds its keeper and regulars.
+description = "An inn, teahouse or caravanserai"
+makes = ["landmark"]
+folder = "Realms/Renascita/Geography/{continent}/Locations"
+
+[from.settlement]
+inside = "it"
+province = "its.province"
+continent = "its.continent"
+
+[fields]
+_culture = { group = "cultures", of = ["{inside}", "{inside.controlled_by}", "{inside.province}", "{inside.continent}"], gap = "nobody has said what people live in {inside}" }
+kind = { on = "{_culture}", cases = { Thraysian = { table = { caravanserai = 2, teahouse = 2 } }, Dwarven = "alehouse" }, else = "inn" }
+known_for = { list = "rooms+rooms-{_culture}+rooms-{_culture}", n = [1, 2] }
+name = { names = "{_culture} places|{_culture}", kind = "building", gender = "{kind}", gap = "no naming rules for the people of {inside}" }

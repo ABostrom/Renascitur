@@ -1,0 +1,20 @@
+# What stands beside a road, anywhere.
+values = [
+  "bridge",
+  "ford",
+  "wayside shrine",
+  "milestone",
+  "gallows",
+  "lone grave",
+  "camping ground",
+  "well",
+]
+[weights]
+"bridge" = 1.5
+"ford" = 1
+"wayside shrine" = 1.5
+"milestone" = 0.7
+"gallows" = 0.5
+"lone grave" = 0.7
+"camping ground" = 1
+"well" = 1

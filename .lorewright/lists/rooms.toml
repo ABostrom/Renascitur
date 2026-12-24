@@ -1,0 +1,14 @@
+# What marks out an inn.
+values = [
+  "strangers sleep above the stable whatever they pay",
+  "the fire is never let die, and guests feed it",
+  "the ale is bad and the bread is famous",
+  "a seat by the hearth that no one takes",
+  "a card game that has been going for years",
+  "the keeper hears everything and sells some of it",
+  "the cellar goes further back than the building",
+  "the beds are clean and the locks are new",
+  "musicians eat free if they are good, and pay double if they are not",
+  "notices for hired hands cover one whole wall",
+  "two exits, and everyone knows only one",
+]

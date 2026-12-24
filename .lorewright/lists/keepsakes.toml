@@ -1,0 +1,32 @@
+# Small things that matter to someone.
+values = [
+  "ring",
+  "letter",
+  "coin",
+  "book",
+  "cup",
+  "brooch",
+  "key",
+  "toy",
+  "knife",
+  "flute",
+  "lamp",
+  "cloak",
+  "mirror",
+  "box",
+]
+[weights]
+"ring" = 2
+"letter" = 2
+"coin" = 1.5
+"book" = 1
+"cup" = 1
+"brooch" = 1
+"key" = 1.5
+"toy" = 1
+"knife" = 1
+"flute" = 0.7
+"lamp" = 0.8
+"cloak" = 0.8
+"mirror" = 0.7
+"box" = 1.2

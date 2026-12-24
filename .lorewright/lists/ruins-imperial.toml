@@ -1,0 +1,16 @@
+# What an old place was, in Pyrosia.
+values = [
+  "old-world town",
+  "castra",
+  "orcish hold",
+  "abbey",
+  "library",
+  "ward-post",
+]
+[weights]
+"old-world town" = 1.5
+"castra" = 2
+"orcish hold" = 0.7
+"abbey" = 1
+"library" = 0.3
+"ward-post" = 1

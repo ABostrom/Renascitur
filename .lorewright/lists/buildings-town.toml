@@ -1,0 +1,22 @@
+# Shared buildings that need more than a village.
+values = [
+  "inn",
+  "market",
+  "bathhouse",
+  "gaol",
+  "warehouse",
+  "almshouse",
+  "guildhall",
+  "theatre",
+  "graveyard",
+]
+[weights]
+"inn" = 1.5
+"market" = 1.5
+"bathhouse" = 1
+"gaol" = 0.5
+"warehouse" = 0.7
+"almshouse" = 0.5
+"guildhall" = 0.8
+"theatre" = 0.2
+"graveyard" = 0.7

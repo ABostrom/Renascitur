@@ -7,23 +7,27 @@ folder = "Realms/Renascita/Geography/{continent}/Cities"
 [from.region]
 province = "it"
 continent = "its.continent"
-controlled_by = "its.controlled_by"
 climate = "its.climate"
 
 [fields]
 province = { copy = "here.region", else = { copy = "here.near_region", gap = "no region drawn on the map at {here.x},{here.y}" } }
 continent = { copy = "province.continent", gap = "{province} has no continent" }
-controlled_by = { copy = "province.controlled_by", else = { copy = "continent.controlled_by" }, gap = "{province} has no ruler written (controlled_by)" }
+# Nobody holds the Sundered Coast or the Burnt Reach, so a place there has no ruler to report missing.
+controlled_by = { on = "{province}", cases = { "The Sundered Coast|Burnt Reach" = "blank" }, else = { copy = "province.controlled_by", else = { copy = "continent.controlled_by", gap = "{province} has no ruler written (controlled_by)" } } }
 climate = { copy = "province.climate", gap = "{province} has no climate written" }
-terrain = { copy = "here.kinds" }
-_culture = { group = "cultures", of = ["{controlled_by}", "{continent}"], gap = "nobody has said what people live in {province}" }
+# What the land gives: read off the map at a point, or one of the region's own kinds of country.
+_land = { copy = "here.kinds", one = true, else = { copy = "province.terrain", one = true, gap = "{province} has no terrain written, so its villages farm by default" } }
+terrain = { copy = "here.kinds", else = "{_land}" }
+_culture = { group = "cultures", of = ["{controlled_by}", "{province}", "{continent}"], gap = "nobody has said what people live in {province}" }
 size = { table = { hamlet = 2, village = 3 } }
 population = { on = "{size}", cases = { hamlet = { range = [20, 90] }, village = { range = [90, 450] } } }
-economy = { on = "{here.kinds}", cases = { "mountains" = { table = { mining = 3, quarrying = 2, herding = 1 } }, "foothills" = { table = { herding = 3, mining = 1, charcoal = 1, farming = 1 } }, "coast" = { table = { fishing = 4, salt = 1, trade = 1 } }, "estuary|lake" = { table = { fishing = 3, reeds = 1, farming = 1 } }, "river" = { table = { farming = 3, milling = 2, fishing = 1, trade = 1 } }, "forest|jungle" = { table = { logging = 3, charcoal = 2, hunting = 1 } }, "swamp" = { table = { reeds = 2, fishing = 1, peat = 1 } }, "desert" = { table = { caravan = 2, dates = 2, herding = 1 } }, "plains|grassland" = { table = { farming = 3, herding = 2 } } }, else = { on = "{province.terrain}", cases = { "mountains" = { table = { mining = 3, quarrying = 2, herding = 1 } }, "foothills" = { table = { herding = 3, mining = 1, charcoal = 1, farming = 1 } }, "coast" = { table = { fishing = 4, salt = 1, trade = 1 } }, "estuary|lake" = { table = { fishing = 3, reeds = 1, farming = 1 } }, "river" = { table = { farming = 3, milling = 2, fishing = 1, trade = 1 } }, "forest|jungle" = { table = { logging = 3, charcoal = 2, hunting = 1 } }, "swamp" = { table = { reeds = 2, fishing = 1, peat = 1 } }, "desert" = { table = { caravan = 2, dates = 2, herding = 1 } }, "plains|grassland" = { table = { farming = 3, herding = 2 } } }, gap = "{province} has no terrain written, so its villages farm by default", else = { table = { farming = 3, herding = 2 } } } }
-populated_by = { on = "{_culture}", cases = { Imperial = { pick = { "[[Human]]" = 3, "[[Leonin]]" = 2 }, n = [1, 2] }, Thraysian = "[[Human]]" } }
-defenses = { on = "{province}", cases = { "Frontier's Edge" = { table = { "a palisade and ditch" = 3, "a watchtower" = 2, "the walls of an old castra" = 1 } } }, else = { table = { "none" = 3, "a hedge and ditch" = 2, "a palisade" = 1, "a watchtower" = 1 } } }
-surnames = { table = { trade = 2, family = 1, father = 1, place = 1, none = 0.3 }, chance = 0.35 }
-customs = { list = "customs+customs-{_culture}", n = [1, 2] }
-taboos = { list = "taboos", chance = 0.7 }
-magic = { list = "magic+magic-{_culture}", n = [1, 2] }
-name = { names = "{_culture}|{controlled_by}|{continent}", kind = "place", gap = "no naming rules for the people of {province}" }
+economy = { list = "work-{_land}", else = { table = { farming = 3, herding = 2 } } }
+populated_by = { on = "{_culture}", cases = { Imperial = { pick = { "[[Human]]" = 3, "[[Leonin]]" = 2 }, n = [1, 2] }, Thraysian = "[[Human]]", Velkhar = "[[Human]]", Arcturian = "[[Uftine Human]]", Mokoweri = { pick = { "[[Mokoweri Human]]" = 5, "[[Mokuun]]" = 2, "[[Saurian]]" = 2 }, n = [1, 2] }, Dwarven = "[[Dwarf]]" } }
+defenses = { list = "defenses-{_culture}", else = { list = "defenses" } }
+surnames = { on = "{_culture}", cases = { "Imperial|Thraysian" = { table = { trade = 2, family = 1, father = 1, place = 1, none = 0.3 }, chance = 0.35 } } }
+customs = { list = "customs+customs-{_culture}+customs-{_culture}", n = [1, 2] }
+taboos = { list = "taboos+taboos-{_culture}+taboos-{_culture}", chance = 0.7 }
+magic = { list = "magic-{_culture}", n = [1, 2], else = { list = "magic" } }
+troubles = { list = "troubles+troubles-{_culture}+troubles-{_culture}", n = [1, 2] }
+# Peoples whose own names aren't settled still have place names of their own.
+name = { names = "{_culture} places|{_culture}|{controlled_by}|{continent}", kind = "place", gap = "no naming rules for the people of {province}" }

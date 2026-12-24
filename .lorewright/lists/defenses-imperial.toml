@@ -1,0 +1,11 @@
+# Village defences in the Empire.
+values = [
+  "a Light Ward at the gate and a palisade",
+  "a single Light Ward on a post, and everyone within its reach by dusk",
+  "a watchtower with a lamp of lapis",
+  "the walls of an old castra",
+  "a stockade in reach of the Vialux's light",
+]
+[weights]
+"a Light Ward at the gate and a palisade" = 4
+"a single Light Ward on a post, and everyone within its reach by dusk" = 3

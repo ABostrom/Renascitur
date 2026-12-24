@@ -1,0 +1,16 @@
+# The professions of the Rahalan.
+values = [
+  "sand seeker",
+  "wayfinder",
+  "bone carver",
+  "grove shaper",
+  "rain bringer",
+  "dreamweaver",
+]
+[weights]
+"sand seeker" = 2
+"wayfinder" = 1
+"bone carver" = 1.5
+"grove shaper" = 0.4
+"rain bringer" = 0.3
+"dreamweaver" = 0.4

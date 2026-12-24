@@ -1,0 +1,31 @@
+# A town: bigger than a village, walled, and living on more than one thing
+description = "A town, from a region or a point on the map"
+makes = ["settlement"]
+folder = "Realms/Renascita/Geography/{continent}/Cities"
+
+[from.region]
+province = "it"
+continent = "its.continent"
+climate = "its.climate"
+
+[fields]
+province = { copy = "here.region", else = { copy = "here.near_region", gap = "no region drawn on the map at {here.x},{here.y}" } }
+continent = { copy = "province.continent", gap = "{province} has no continent" }
+# Nobody holds the Sundered Coast or the Burnt Reach, so a place there has no ruler to report missing.
+controlled_by = { on = "{province}", cases = { "The Sundered Coast|Burnt Reach" = "blank" }, else = { copy = "province.controlled_by", else = { copy = "continent.controlled_by", gap = "{province} has no ruler written (controlled_by)" } } }
+climate = { copy = "province.climate", gap = "{province} has no climate written" }
+# What the land gives: read off the map at a point, or one of the region's own kinds of country.
+_land = { copy = "here.kinds", one = true, else = { copy = "province.terrain", one = true, gap = "{province} has no terrain written, so its villages farm by default" } }
+terrain = { copy = "here.kinds", else = "{_land}" }
+_culture = { group = "cultures", of = ["{controlled_by}", "{province}", "{continent}"], gap = "nobody has said what people live in {province}" }
+size = "town"
+population = { range = [900, 6500] }
+economy = { list = "work-{_land}", else = "trade" }
+populated_by = { on = "{_culture}", cases = { Imperial = { pick = { "[[Human]]" = 3, "[[Leonin]]" = 2 }, n = [1, 2] }, Thraysian = "[[Human]]", Velkhar = "[[Human]]", Arcturian = "[[Uftine Human]]", Mokoweri = { pick = { "[[Mokoweri Human]]" = 5, "[[Mokuun]]" = 2, "[[Saurian]]" = 2 }, n = [1, 2] }, Dwarven = "[[Dwarf]]" } }
+defenses = { list = "defenses-town-{_culture}", else = { list = "defenses" } }
+customs = { list = "customs+customs-{_culture}+customs-{_culture}", n = 2 }
+taboos = { list = "taboos+taboos-{_culture}+taboos-{_culture}", chance = 0.7 }
+magic = { list = "magic-{_culture}", n = [1, 2], else = { list = "magic" } }
+troubles = { list = "troubles+troubles-{_culture}+troubles-{_culture}", n = [1, 2] }
+# Peoples whose own names aren't settled still have place names of their own.
+name = { names = "{_culture} places|{_culture}|{controlled_by}|{continent}", kind = "place", gap = "no naming rules for the people of {province}" }

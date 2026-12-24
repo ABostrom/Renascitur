@@ -1,0 +1,8 @@
+# Taboos of the holds.
+values = [
+  "never strikes a cold anvil",
+  "will not speak of what is sealed below to an outsider",
+  "never sells a piece with a flaw unmarked",
+  "will not let another hold's rune be recut",
+  "never lets a forge go dark untended",
+]

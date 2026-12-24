@@ -1,0 +1,6 @@
+# Which dwarves live in or serve what: decides a dwarf's race.
+[groups]
+Flamebound = ["Flamebound of Magnus' Rest", "Magnus's Rest", "Forge Clerics", "Scorchguard", "Magnesium Devouts", "Watch of the Dying Flame"]
+Icebound = ["Icebound of Uftine", "Uftine", "Icebound Sentinels", "Fracturecast"]
+Stormbound = ["Stormbound of Thundrakar", "Thundrakar", "Windscribes"]
+Tidebound = ["Tidebound of Draumhavn", "Draumhavn", "Clan Blackwake", "Clan Brinevein", "Clan Deepforge", "Abysswatch"]

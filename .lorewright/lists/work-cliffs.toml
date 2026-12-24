@@ -1,0 +1,10 @@
+# What a village in cliffs country can live on.
+values = [
+  "quarrying",
+  "fishing",
+  "herding",
+]
+[weights]
+"quarrying" = 2
+"fishing" = 2
+"herding" = 1

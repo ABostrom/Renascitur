@@ -1,0 +1,10 @@
+# Pasts of the Rahalan.
+values = [
+  "came back from the trial with a trophy and a limp",
+  "went out to the trial with a friend and came back alone",
+  "was carried home from the trial and allowed to stay",
+  "traded in the city for a year and could not sleep under a roof",
+  "sat at a Grove Shaper's death",
+]
+[weights]
+"came back from the trial with a trophy and a limp" = 2

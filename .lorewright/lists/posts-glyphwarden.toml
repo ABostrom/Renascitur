@@ -1,0 +1,12 @@
+# What a Glyphwarden answers for.
+values = [
+  "road-warden",
+  "village warden",
+  "examiner of apprentices",
+  "inspector of tilsim",
+]
+[weights]
+"road-warden" = 3
+"village warden" = 3
+"examiner of apprentices" = 1.5
+"inspector of tilsim" = 1.5

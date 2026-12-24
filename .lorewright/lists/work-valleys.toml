@@ -1,0 +1,10 @@
+# What a village in valleys country can live on.
+values = [
+  "herding",
+  "farming",
+  "mining",
+]
+[weights]
+"herding" = 2
+"farming" = 2
+"mining" = 1

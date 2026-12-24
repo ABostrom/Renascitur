@@ -1,0 +1,10 @@
+# Rare stuff of Tidebound weapons.
+values = [
+  "[[Salt Hardened Steel]]",
+  "[[Abyssal Iron]]",
+  "[[Deepsea Coral]]",
+]
+[weights]
+"[[Salt Hardened Steel]]" = 3
+"[[Abyssal Iron]]" = 1
+"[[Deepsea Coral]]" = 1.5

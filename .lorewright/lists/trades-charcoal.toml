@@ -1,0 +1,8 @@
+# Trades of a place that lives on charcoal.
+values = [
+  "charcoal-burner",
+  "woodcutter",
+]
+[weights]
+"charcoal-burner" = 6
+"woodcutter" = 2

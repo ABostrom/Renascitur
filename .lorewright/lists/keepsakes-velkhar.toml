@@ -1,0 +1,10 @@
+# Keepsakes of the Dominion.
+values = [
+  "book of days",
+  "lord's token",
+  "small bell",
+]
+[weights]
+"book of days" = 2
+"lord's token" = 1.5
+"small bell" = 1.5

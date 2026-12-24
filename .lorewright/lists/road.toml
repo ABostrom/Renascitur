@@ -1,0 +1,20 @@
+# Who is on the road, anywhere.
+values = [
+  "merchant",
+  "pilgrim",
+  "tinker",
+  "messenger",
+  "musician",
+  "drover",
+  "fugitive",
+  "hired guard",
+]
+[weights]
+"merchant" = 2
+"pilgrim" = 1.5
+"tinker" = 1
+"messenger" = 1
+"musician" = 0.7
+"drover" = 1
+"fugitive" = 0.7
+"hired guard" = 1.5

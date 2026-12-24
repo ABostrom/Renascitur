@@ -1,0 +1,8 @@
+# Village defences in the Dominion.
+values = [
+  "the lord's own guard, who do not sleep",
+  "a stone wall and a sworn watch",
+  "a beacon to the nearest estate, answered before the fire is hot",
+]
+[weights]
+"the lord's own guard, who do not sleep" = 3

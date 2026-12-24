@@ -1,0 +1,16 @@
+# Keepsakes of Thraysia.
+values = [
+  "blue bead",
+  "lineage scroll",
+  "dry qalam",
+  "tea glass",
+  "water-token",
+  "woven rug",
+]
+[weights]
+"blue bead" = 1.5
+"lineage scroll" = 1.5
+"dry qalam" = 1
+"tea glass" = 1
+"water-token" = 1
+"woven rug" = 1

@@ -1,0 +1,20 @@
+# Posts in a hold.
+values = [
+  "smith",
+  "miner",
+  "mason",
+  "engineer",
+  "brewer",
+  "lorekeeper",
+  "hold-guard",
+  "trader",
+]
+[weights]
+"smith" = 3
+"miner" = 2.5
+"mason" = 1.5
+"engineer" = 1.5
+"brewer" = 1
+"lorekeeper" = 0.7
+"hold-guard" = 1.5
+"trader" = 1

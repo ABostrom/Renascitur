@@ -1,0 +1,52 @@
+# Trades that need a town to live on.
+values = [
+  "shopkeeper",
+  "clerk",
+  "baker",
+  "brewer",
+  "weaver",
+  "tailor",
+  "cobbler",
+  "mason",
+  "cooper",
+  "chandler",
+  "potter",
+  "guard",
+  "porter",
+  "servant",
+  "washer",
+  "butcher",
+  "barber",
+  "moneylender",
+  "apothecary",
+  "musician",
+  "beggar",
+  "thief",
+  "ratcatcher",
+  "physician",
+]
+[weights]
+"shopkeeper" = 2
+"clerk" = 1
+"baker" = 1
+"brewer" = 0.7
+"weaver" = 1
+"tailor" = 0.8
+"cobbler" = 0.8
+"mason" = 0.8
+"cooper" = 0.6
+"chandler" = 0.6
+"potter" = 0.6
+"guard" = 1.2
+"porter" = 1.2
+"servant" = 1.5
+"washer" = 0.7
+"butcher" = 0.7
+"barber" = 0.4
+"moneylender" = 0.3
+"apothecary" = 0.4
+"musician" = 0.4
+"beggar" = 0.5
+"thief" = 0.4
+"ratcatcher" = 0.2
+"physician" = 0.2

@@ -1,0 +1,15 @@
+# Pasts of Thraysia.
+values = [
+  "travelled too long under the pardah, and has gaps",
+  "cannot account for one whole summer",
+  "was apprenticed to a tilsimar and sent home",
+  "lost a sister who had learned sirrat",
+  "dived the reef and came up with someone else's knife",
+  "was a clerk of the Silsila until a ledger went missing",
+  "sold salvage out of the Dead Sands and wishes they had not",
+  "was left behind at a dark stone and lived",
+  "carried a Khadi's message without opening it",
+  "opened a Khadi's message",
+]
+[weights]
+"travelled too long under the pardah, and has gaps" = 2

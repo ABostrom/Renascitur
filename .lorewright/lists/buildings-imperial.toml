@@ -1,0 +1,10 @@
+# Shared buildings of the Empire.
+values = [
+  "shrine",
+  "chapel",
+  "ward-house",
+]
+[weights]
+"shrine" = 1.5
+"chapel" = 1.5
+"ward-house" = 1

@@ -1,0 +1,12 @@
+# Who is on the rivers and trails of Mokoweri.
+values = [
+  "navigator",
+  "hunter",
+  "herb-gatherer",
+  "carver",
+]
+[weights]
+"navigator" = 2
+"hunter" = 2
+"herb-gatherer" = 1
+"carver" = 1

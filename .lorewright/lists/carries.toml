@@ -1,0 +1,22 @@
+# What someone has on them.
+values = [
+  "a knife worn thin with sharpening",
+  "a key that fits nothing they own",
+  "a letter, much folded",
+  "a lucky coin with a hole in it",
+  "a heel of bread in a clean cloth",
+  "a child's shoe",
+  "a tally-stick for a debt",
+  "a ring on a cord round the neck",
+  "a stub of candle",
+  "a pouch of seeds",
+  "a bone comb",
+  "a flask, nearly empty",
+  "a carved animal",
+  "dice",
+  "a whistle",
+  "a lock of hair in waxed paper",
+  "a list of names, two crossed out",
+  "a needle and good thread",
+  "someone else's gloves",
+]

@@ -1,0 +1,14 @@
+# The state of a thing.
+values = [
+  "well kept",
+  "worn",
+  "damaged",
+  "mended",
+  "neglected",
+]
+[weights]
+"well kept" = 3
+"worn" = 4
+"damaged" = 1.5
+"mended" = 2
+"neglected" = 1.5

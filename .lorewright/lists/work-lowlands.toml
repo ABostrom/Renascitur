@@ -1,0 +1,10 @@
+# What a village in lowlands country can live on.
+values = [
+  "farming",
+  "herding",
+  "peat",
+]
+[weights]
+"farming" = 3
+"herding" = 1
+"peat" = 1

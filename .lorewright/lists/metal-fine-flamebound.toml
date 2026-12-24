@@ -1,0 +1,10 @@
+# Rare stuff of Flamebound weapons.
+values = [
+  "[[Everburn Steel]]",
+  "[[Radiant Obsidian]]",
+  "hearth-tempered steel",
+]
+[weights]
+"[[Everburn Steel]]" = 1
+"[[Radiant Obsidian]]" = 2
+"hearth-tempered steel" = 3

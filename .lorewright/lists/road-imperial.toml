@@ -1,0 +1,20 @@
+# Who is on the Vialux.
+values = [
+  "legionary",
+  "courier of House Orien",
+  "road-warden",
+  "yaeger",
+  "preacher",
+  "lapis hauler",
+  "forge-hand",
+  "inquisitor's clerk",
+]
+[weights]
+"legionary" = 2
+"courier of House Orien" = 1.5
+"road-warden" = 1
+"yaeger" = 0.5
+"preacher" = 0.8
+"lapis hauler" = 1
+"forge-hand" = 1
+"inquisitor's clerk" = 0.4

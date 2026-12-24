@@ -1,0 +1,14 @@
+# Keepsakes of the Empire.
+values = [
+  "legion medal",
+  "shrine-token",
+  "citizen's seal",
+  "prayer book",
+  "mane-clasp",
+]
+[weights]
+"legion medal" = 1.5
+"shrine-token" = 1.5
+"citizen's seal" = 1
+"prayer book" = 1
+"mane-clasp" = 1

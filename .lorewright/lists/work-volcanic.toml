@@ -1,0 +1,10 @@
+# What a village in volcanic country can live on.
+values = [
+  "mining",
+  "quarrying",
+  "smithing",
+]
+[weights]
+"mining" = 3
+"quarrying" = 1
+"smithing" = 1

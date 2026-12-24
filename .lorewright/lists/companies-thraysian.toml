@@ -1,0 +1,12 @@
+# Bands of Qethusiyya.
+values = [
+  "caravan",
+  "relic-seekers",
+  "players of the caravanserais",
+  "water-carriers",
+]
+[weights]
+"caravan" = 3
+"relic-seekers" = 1.5
+"players of the caravanserais" = 0.7
+"water-carriers" = 0.7

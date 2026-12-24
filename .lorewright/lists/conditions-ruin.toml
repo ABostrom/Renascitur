@@ -1,0 +1,16 @@
+# How much is left.
+values = [
+  "walls to the knee",
+  "roofless but standing",
+  "whole but for the doors",
+  "cellars only",
+  "half swallowed by the land",
+  "one tower and rubble",
+]
+[weights]
+"walls to the knee" = 2
+"roofless but standing" = 3
+"whole but for the doors" = 1
+"cellars only" = 1.5
+"half swallowed by the land" = 2
+"one tower and rubble" = 1.5

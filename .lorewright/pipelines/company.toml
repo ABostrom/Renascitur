@@ -1,0 +1,26 @@
+# A band with its captain and the members worth naming.
+description = "A company, its captain and crew"
+
+[[stage]]
+id = "company"
+generator = "company"
+
+[[stage]]
+id = "captain"
+generator = "captain"
+from = "company"
+link_back = "leadership"
+
+[[stage]]
+id = "crew"
+generator = "company-member"
+from = "company"
+n = [2, 4]
+optional = true
+
+[[stage]]
+id = "weapon"
+generator = "weapon"
+from = "captain"
+chance = 0.6
+optional = true

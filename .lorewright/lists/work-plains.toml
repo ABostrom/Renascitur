@@ -1,0 +1,8 @@
+# What a village in plains country can live on.
+values = [
+  "farming",
+  "herding",
+]
+[weights]
+"farming" = 3
+"herding" = 2

@@ -1,0 +1,12 @@
+# Waysides of the Pardah.
+values = [
+  "pardah-stone",
+  "caravanserai",
+  "cistern",
+  "ferry landing",
+]
+[weights]
+"pardah-stone" = 3
+"caravanserai" = 2
+"cistern" = 1.5
+"ferry landing" = 1

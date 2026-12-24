@@ -1,0 +1,12 @@
+# Wants of the Empire.
+values = [
+  "citizenship, for themselves or their children",
+  "to see a son or daughter home from the frontier",
+  "a place inside the walls",
+  "to get a name struck from an inquisitor's list",
+  "the notice of a great house",
+  "a chip of Lux Lapis of their own",
+  "an end to the great houses",
+]
+[weights]
+"citizenship, for themselves or their children" = 3

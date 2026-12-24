@@ -1,0 +1,10 @@
+# Trades of a place that lives on reeds.
+values = [
+  "reed-cutter",
+  "fisher",
+  "weaver",
+]
+[weights]
+"reed-cutter" = 5
+"fisher" = 2
+"weaver" = 1

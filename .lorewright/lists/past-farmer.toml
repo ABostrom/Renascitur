@@ -1,0 +1,9 @@
+# What the life of a farmer can leave behind it.
+values = [
+  "lost the family's land in a bad year",
+  "survived the famine winter",
+  "won a boundary dispute that still rankles",
+  "turned up old bones with the plough and buried them again",
+]
+[weights]
+"survived the famine winter" = 2

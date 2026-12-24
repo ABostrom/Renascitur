@@ -1,0 +1,10 @@
+# What a village in lake country can live on.
+values = [
+  "fishing",
+  "reeds",
+  "farming",
+]
+[weights]
+"fishing" = 3
+"reeds" = 1
+"farming" = 1

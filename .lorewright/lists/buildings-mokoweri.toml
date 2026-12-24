@@ -1,0 +1,12 @@
+# Shared buildings of the Mokoweri.
+values = [
+  "carving-house",
+  "canoe-house",
+  "shrine",
+  "story-ground",
+]
+[weights]
+"carving-house" = 1
+"canoe-house" = 1
+"shrine" = 1
+"story-ground" = 1

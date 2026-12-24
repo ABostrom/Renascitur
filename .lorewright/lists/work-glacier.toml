@@ -1,0 +1,8 @@
+# What a village in glacier country can live on.
+values = [
+  "hunting",
+  "fishing",
+]
+[weights]
+"hunting" = 3
+"fishing" = 2

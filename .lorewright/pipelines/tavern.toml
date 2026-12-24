@@ -1,0 +1,19 @@
+# An inn in a town that already exists, with the person who keeps it and who is in tonight.
+description = "An inn, its keeper and tonight's regulars"
+
+[[stage]]
+id = "inn"
+generator = "tavern"
+
+[[stage]]
+id = "keeper"
+generator = "keeper"
+from = "inn"
+link_back = "controlled_by"
+
+[[stage]]
+id = "regulars"
+generator = "regular"
+from = "inn"
+n = [2, 5]
+optional = true

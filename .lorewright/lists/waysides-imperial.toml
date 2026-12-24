@@ -1,0 +1,12 @@
+# Waysides of the Empire.
+values = [
+  "Lantern",
+  "toll-house",
+  "road-warden post",
+  "Kindled shrine",
+]
+[weights]
+"Lantern" = 2
+"toll-house" = 1
+"road-warden post" = 1.5
+"Kindled shrine" = 0.7

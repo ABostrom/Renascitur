@@ -13,7 +13,7 @@ terrain:
   - river
   - coast
 dominant_culture: ''
-controlled_by: ''
+controlled_by: "[[Firebrand Empire]]"
 settlements:
   - "[[Lion's Rest]]"
   - "[[Lux Oescus]]"
@@ -21,7 +21,7 @@ settlements:
   - "[[Leonford]]"
   - "[[Lumenmere]]"
 created: '2025-04-21'
-updated: '2026-12-19'
+updated: '2026-12-24'
 ---
 
 ## Overview

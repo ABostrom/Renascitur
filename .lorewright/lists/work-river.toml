@@ -1,0 +1,14 @@
+# What a village in river country can live on.
+values = [
+  "farming",
+  "milling",
+  "fishing",
+  "ferry",
+  "trade",
+]
+[weights]
+"farming" = 3
+"milling" = 2
+"fishing" = 1
+"ferry" = 1
+"trade" = 1

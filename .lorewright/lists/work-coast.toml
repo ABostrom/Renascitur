@@ -1,0 +1,10 @@
+# What a village in coast country can live on.
+values = [
+  "fishing",
+  "salt",
+  "trade",
+]
+[weights]
+"fishing" = 4
+"salt" = 1
+"trade" = 1
