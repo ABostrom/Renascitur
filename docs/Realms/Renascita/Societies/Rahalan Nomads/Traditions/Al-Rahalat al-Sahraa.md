@@ -21,3 +21,7 @@ The journey is also when the beast in the blood comes awake (see [[Rahalan Nomad
 
 ## Names and Outcasts
 Rahalans are named according to their lineage. Once they succeed in the trial, they gain a second name, from the beast they killed or the profession they have chosen. Rahalans who fail their trial are considered outcasts and must leave the herd.
+
+## Behind the Screen
+- **The beast can win.** Not all of those who never return are dead. In some the beast comes all the way through and stays, and they live on in the desert as animals, or something near it. They aren't aberrant.
+- **Inspiration.** The Wulfen of *Warhammer 40,000*'s Space Wolves.
