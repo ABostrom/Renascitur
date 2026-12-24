@@ -129,7 +129,6 @@ The names are in the old tongue of the Rahalans. The beasts are given above.
 | Asuf | the wild, and the loneliness of it; how much of the beast is in a person |
 | Azar | root |
 | Eblal | stone |
-| Edewi | jerboa, the little desert mouse |
 | Egedi | sand |
 | Ehod | night |
 | Eghas | bone |
