@@ -26,6 +26,8 @@ New clans begin with new ships. When a Gaia bears offspring, the clan swells and
 
 It happens seldom. A Gaia lives a very long time and bears young so rarely that most Rahalans are born, grow old and die without seeing a clan divide. There are about a dozen major clans in the desert, and each has a couple of minor clans that look to it.
 
+The major clans carry gifts in the blood. Each has its own, and can trace it back through at least a few ships of its line.
+
 # Leadership and Governance
 
 Each clan is led by a young, strong female leader, chosen through a sacred ritual involving a small offering of blood. This leader is guided and counseled by a coven of elder women, who have transitioned from their roles as formidable warriors to become revered sources of wisdom and spiritual guidance.
