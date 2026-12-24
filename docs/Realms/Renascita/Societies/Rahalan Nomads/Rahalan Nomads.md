@@ -45,6 +45,16 @@ Each clan is led by a young, strong female leader, chosen through a sacred ritua
 - **Wisewoman Sajida:** Renowned for her prophetic visions that have guided the Rahalans through perilous times.
 
 
+# The Hunt
+
+Everything a Rahalan has was once an animal. The hide is their tent and their coat, the gut is their thread, the bone is their needle and their knife, and the fat is the light they sew by. A clan follows the great beasts of the deep desert the way other peoples follow a river, and when the beasts move on the drum is struck and the ship moves too.
+
+A kill is never just taken. The hunters kneel by it first and speak to the animal it used to be, before the rot had it, and tell it that it was a good one. Then the whole clan comes out with knives, and the work goes on through the night with singing. The old get the first cut and the hunter gets the last. By morning there is only a stain, and the children are sent to turn the sand over it. To leave part of a beast behind is worse than bad luck. It is saying that it died for nothing.
+
+Some are not to be used. When a hunter brings down a twisted beast of their own clan's line, no one draws a knife. It may be kin. It is wrapped, and carried home however far that is, and laid in the bed of the Heartroot with the clan's dead (see [[#Rituals and Traditions]]).
+
+What the clan can spare goes to the edge of the desert to be traded. City folk pay a great deal for a blade of black horn, and hang it on a wall.
+
 # What They Carry
 
 The drum that makes a clan a clan, the ring that comes off on the night of the journey, the key that opens nothing: see [[The Things the Rahalans Carry]].

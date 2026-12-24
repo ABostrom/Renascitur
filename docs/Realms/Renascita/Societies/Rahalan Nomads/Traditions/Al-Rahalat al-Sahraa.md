@@ -14,7 +14,9 @@ updated: '2026-12-24'
 ## Description
 The Al-Rahalat al-Sahraa, the Journey of the Desert Nomads, is the traditional rite of passage of the [[Rahalan Nomads]]. A young Rahalan must venture into the treacherous desert alone and return with a trophy from a fearsome creature: an aberrant beast of the clan's own line. The wolf clans hunt the twisted wolf, the hawk clans the twisted hawk. Many who attempt the rite do not return, for the dangers of the desert and its monstrous inhabitants are many.
 
-Those who do return are celebrated as heroes among their people, and the trophies they bring back are made into powerful magical items and weapons. These are highly sought after by adventurers and warriors, imbued with the magic of the desert and the strength of the monsters that roam it.
+Those who do return are celebrated as heroes among their people. The beast goes back to the ship, and the hunter keeps one piece of it, a tooth or a claw or a splinter of horn, which is made into something they will carry for life. It goes into the Heartroot with them when they die, so that the whole of the beast is home in the end.
+
+The weapons that adventurers and warriors pay so much for are made from other beasts, taken on ordinary hunts (see [[Rahalan Nomads#The Hunt]]). A piece from the journey is never sold. If one turns up in a market, somebody has been robbed or somebody is desperate.
 
 ## The Waking
 The journey is also when the beast in the blood comes awake (see [[Rahalan Nomads#Clans and Motherships]]). The clan's ship stirs it, and the young Rahalan walks out into the sand with it newly roused and nobody near to help. It does not always go well.
