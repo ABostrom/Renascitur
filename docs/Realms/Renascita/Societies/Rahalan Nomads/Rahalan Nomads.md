@@ -24,7 +24,7 @@ The Rahalans are many clans, and each clan lives aboard its own mothership: one 
 
 New clans begin with new ships. When a Gaia bears offspring, the clan swells and raises the young ship together until it is grown. Then the clan splits, and the new Gaia carries a clan of its own into the desert. Every clan can trace itself back to the one its ship came from.
 
-It happens seldom. A Gaia lives a very long time and bears young so rarely that most Rahalans are born, grow old and die without seeing a clan divide. There are about a dozen major clans in the desert, and each has a couple of minor clans that look to it.
+It happens seldom. A Gaia lives a very long time and bears young so rarely that most Rahalans are born, grow old and die without seeing a clan divide. There are about a dozen major clans in the desert, and most have minor clans that look to them. They are not evenly matched. The lion line sails six ships, and the hawk line has one.
 
 The major clans carry gifts in the blood. Each has its own, and can trace it back through at least a few ships of its line. They are the gifts of beasts: a hawk's eyes, a wolf's nose, a lizard's armour.
 
@@ -44,6 +44,10 @@ Each clan is led by a young, strong female leader, chosen through a sacred ritua
 - **Eldress Vashara:** A former Battle Sister whose strategies saved her people from numerous threats.
 - **Wisewoman Sajida:** Renowned for her prophetic visions that have guided the Rahalans through perilous times.
 
+
+# What They Carry
+
+The drum that makes a clan a clan, the ring that comes off on the night of the journey, the key that opens nothing: see [[The Things the Rahalans Carry]].
 
 # Professions and Masters
 
@@ -75,7 +79,7 @@ The Gaia vessels are the fruit of ancient Rahalan magic, a blend of arcane scien
 
 #### The First Seeds
 
-Every Gaia comes down from the ancient seeds. The first ships grew from them, and each generation since has been born of the last, mother to daughter, down to the ships that sail now. The lineage is clear at its two ends. In the middle it is broken, and there are generations of ships whose names no one can give. What is known is set down in [[The Lineage of the Ships]].
+Every Gaia comes down from the ancient seeds. The first ships grew from them, and each generation since has been born of the last, mother to daughter, down to the ships that sail now. The lineage is clear at its two ends. In the middle it is broken, and there are generations of ships whose names no one can give. What is known is set down in [[The Lineage of the Ships]]. What is told to children is [[The Tale of Tin Asuf]].
 
 #### The Memory in the Wood
 
@@ -110,6 +114,8 @@ For the Rahalans, the Gaia vessels are more than architectural marvels; they are
 - **The beast in the blood.** The gifts are ancient Solaran biotech, still running in the blood and the wood. Iris Andras's great work before the tree was the bio-engineering of the [[Saurian|Saurians]], and this is the same science turned about. The Saurians are beasts given minds like a person's. The Rahalans are people with a beast's mind melded into their own.
 - **The ark.** The beasts in the blood are the true beasts of the desert, as they were before the land died and its creatures turned. The Solarans hid them in the seeds, and the Gaia, which cannot be corrupted, have kept them clean ever since. What a hawk clan carries may be the last clean hawk there is.
 - **Why it all works.** It is one thing from root to tip. The World Tree gave the seeds, the Solarans wrote the beasts into them, the ships carry the beasts and the clans carry the ships' blood. A trophy from the rite holds power for a clan because it comes from the same stock: their own beast, and sometimes their own kin (see [[Al-Rahalat al-Sahraa]]).
+- **What the ships were.** The Solarans grew starships, and these are what is left of them: vessels raised from the seeds of the World Tree to carry living things between worlds. The Rahalans sail them over sand because sand is what there was.
+- **What sleeps in the wood.** A Gaia still carries everything her line could ever do. Most of it has lain unused for so long that nobody knows it is there, passed from mother to daughter like any other blood. Now and then a little of it shows. Aharamanar turns to face the Hunter's stars. Ashtimsi's burn has never cooled. Akhoregedi knows what is moving under the ground. The clans call these things her character.
 - **The flood.** What the ark was built to outlast was the fall of [[Solara]] and the unleashing of [[Ishna]], towards the end of the [[The First Age|First Age]] (see [[The Fall of the Endless Sun]] and [[Collapse of Solara]]).
 - **Earth Mother.** The title of Earth Mother Soraya, the tribe's healer, echoes [[Irasandra]], the Earth Mother.
 - **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms. Cross that with *Farscape* (a living ship with its people aboard), *Monster Hunter* (gear made from what you kill) and Aloy of *Horizon* (a hunter among the works of a lost science). The memory passed from ship to ship owes something to the Bene Gesserit. The gifts, handed down a line from a lost founder, owe something to the gene-seed of *Warhammer 40,000*. The Return of the Dead has a little of the burial scene in *Waterworld*.

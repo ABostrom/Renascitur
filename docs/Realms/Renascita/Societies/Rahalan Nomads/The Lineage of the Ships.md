@@ -12,22 +12,105 @@ The first ships had the beast's name and no more. When there was a single wolf i
 
 ## The Lines
 
-| First mother | Beast | Gift of the blood | Major clan's ship | Minor clans' ships |
-|---|---|---|---|---|
-| Aghsi | Wolf | tracks by scent | Aghsehod | Aghsadrar, Aghsegedi |
-| Amayas | Cheetah | killing speed | Amayadu | Amaytinir, Amaytimsi |
-| Elu | Elephant | never forgets | Elutinir | Elaman, Eleblal |
-| Akhorhi | Fennec | hears what moves under the sand | Akhoregedi | Akhoreyor, Akhoreblal |
-| Ashel | Snake | sees heat in the dark | Ashtimsi | Ashegedi, Ashehod |
-| Eghirdem | Scorpion | proof against poison | Eghiradrar | Eghireblal, Eghirtimsi |
-| Tahuri | Hyena | eats anything, bites through bone | Tahureyor | Tahurehod, Tahurtinir |
-| Ahar | Lion | a roar that freezes prey | Aharamanar | Ahartufat, Aharadrar |
-| Ederi | Oryx | barely needs water | Ederaman | Edertet, Ederaghar |
-| Anhil | Ostrich | runs all day | Anhiladu | Anhiltinir, Anhilamanar |
-| Lelul | Hawk | sees a rider a day away | Leltet | Leladu, Leladrar |
-| Agezzar | Lizard | skin that turns to armour | Agezeblal | Agezadrar, Agezegedi |
+![[lineage-of-the-ships.png]]
 
-Elutinir is the oldest ship still sailing, and the people of the cities call her The Serene Wanderer. The youngest is Ahartufat, whom they call The Dawn's Harbinger.
+The lines are not equal, and everybody knows it. A line with many daughters has many clans, and many clans mean more hunters, more trade and a louder voice when the ships meet. A line with one ship left has nobody to marry into and nobody to shelter with. Below the first mothers the names are lost, and each line picks up again at the oldest ship anyone still remembers.
+
+| First mother | Beast | Gift of the blood | Oldest remembered | Major clan's ship | Ships now |
+|---|---|---|---|---|---|
+| Ahar | Lion | a roar that freezes prey | Aharaman | Aharamanar | 6 |
+| Tahuri | Hyena | eats anything, bites through bone | Tahuradrar | Tahureyor | 5 |
+| Aghsi | Wolf | tracks by scent | Aghseyor | Aghsehod | 4 |
+| Elu | Elephant | never forgets | Elutinir, who still sails | Elutinir | 3 |
+| Amayas | Cheetah | killing speed | Amaytufat | Amayadu | 3 |
+| Akhorhi | Fennec | hears what moves under the sand | Akhorehod | Akhoregedi | 3 |
+| Agezzar | Lizard | skin that turns to armour | Agezeblal, who still sails | Agezeblal | 3 |
+| Ashel | Snake | sees heat in the dark | Asheyor | Ashtimsi | 2 |
+| Eghirdem | Scorpion | proof against poison | Eghiregedi | Eghiradrar | 2 |
+| Ederi | Oryx | barely needs water | Ederadu | Ederaman | 2 |
+| Anhil | Ostrich | runs all day | Anhiltet | Anhiladu | 2 |
+| Lelul | Hawk | sees a rider a day away | Lelamanar | Leltet | 1 |
+
+### Mothers and Daughters
+
+A ship in italics is gone.
+
+- *Aharaman* (lion)
+	- **Aharamanar**
+		- Aharadrar
+		- Aharegedi
+		- Ahartufat
+	- *Aharehod*
+		- Ahareyor
+		- Ahartimsi
+- *Tahuradrar* (hyena)
+	- **Tahureyor**
+	- Tahurehod
+	- Tahurtinir
+	- *Tahuraman*
+		- Tahuradu
+		- Tahuregedi
+- *Aghseyor* (wolf)
+	- **Aghsehod**
+		- Aghsadrar
+		- Aghseblal
+	- *Aghsaman*
+		- Aghsegedi
+- **Elutinir** (elephant)
+	- *Eladrar*
+		- Elaman
+	- Eleblal
+- *Amaytufat* (cheetah)
+	- **Amayadu**
+		- Amaytinir
+	- Amaytimsi
+- *Akhorehod* (fennec)
+	- *Akhoradu*
+		- **Akhoregedi**
+		- Akhoreyor
+		- Akhoreblal
+- **Agezeblal** (lizard)
+	- Agezadrar
+		- Agezegedi
+- *Asheyor* (snake)
+	- **Ashtimsi**
+		- *Ashegedi*
+	- Ashehod
+- *Eghiregedi* (scorpion)
+	- **Eghiradrar**
+		- Eghireblal
+		- *Eghirtimsi*
+- *Ederadu* (oryx)
+	- *Edertet*
+		- **Ederaman**
+	- Ederaghar
+- *Anhiltet* (ostrich)
+	- **Anhiladu**
+		- Anhiltinir
+	- *Anhilamanar*
+- *Lelamanar* (hawk)
+	- **Leltet**
+		- *Leladu*
+		- *Leladrar*
+
+Elutinir is the oldest ship still sailing, and the people of the cities call her The Serene Wanderer. The youngest is Ahartufat, whom they call The Dawn's Harbinger. Leltet has borne two daughters and outlived them both. If she goes, there are no more hawks.
+
+## How the Great Ships Got Their Names
+
+A ship isn't named until she has done something. For her first years she is only "the young one".
+
+- **Aghsehod**, the wolf of the night. She wouldn't move by day, and her clan learned to sleep when she did.
+- **Amayadu**, the cheetah of the wind. She outran a sandstorm once and has been unbearable since.
+- **Elutinir**, the elephant of the open plain. She was already old when the oldest song about her was made.
+- **Akhoregedi**, the fennec of the sand. She stops dead when something is moving underneath, and nobody walks ahead of her until she goes on.
+- **Ashtimsi**, the snake of fire. Lightning split her to the root. She grew closed around the burn, and the wood there is still warm.
+- **Eghiradrar**, the scorpion of the mountain. She wintered so long against one cliff that part of it came away with her.
+- **Tahureyor**, the hyena of the moon. She creaks on bright nights, and it sounds a great deal like laughing.
+- **Aharamanar**, the lion of the Hunter's stars. She turns to face them when they rise.
+- **Ederaman**, the oryx of the water. She finds wells, and she has never been wrong, though she once took nine days to be right.
+- **Anhiladu**, the ostrich of the wind. She and Amayadu are always spoken of together, and never within hearing of either clan.
+- **Leltet**, the hawk's eye. There is a knot high on her trunk that looks like one. Children behave better on that side.
+- **Agezeblal**, the lizard of stone. Her bark has gone so hard that an axe rings on it. Someone did try.
 
 ## Glossary
 
@@ -40,14 +123,20 @@ The names are in the old tongue of the Rahalans. The beasts are given above.
 | Adrar | mountain |
 | Adu | wind |
 | Aghahar | valley |
+| Ahni | blood |
 | Aman | water |
 | Amanar | the Hunter's stars |
 | Asuf | the wild, and the loneliness of it; how much of the beast is in a person |
+| Azar | root |
 | Eblal | stone |
+| Edewi | jerboa, the little desert mouse |
 | Egedi | sand |
 | Ehod | night |
+| Eghas | bone |
 | Eor | moon |
 | Timsi | fire |
+| Tin | she of |
 | Tiniri | the open plain |
 | Tet | eye; also a spring |
 | Tufat | morning |
+| Ulh | heart |

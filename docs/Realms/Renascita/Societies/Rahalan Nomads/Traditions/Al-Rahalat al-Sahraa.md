@@ -19,7 +19,7 @@ Those who do return are celebrated as heroes among their people, and the trophie
 ## The Waking
 The journey is also when the beast in the blood comes awake (see [[Rahalan Nomads#Clans and Motherships]]). The clan's ship stirs it, and the young Rahalan walks out into the sand with it newly roused and nobody near to help. It does not always go well.
 
-The Rahalans call it *asuf*, which is their word for the open wild and for the loneliness a person feels in it. They use it too for how much of the beast is in someone. A child has none. A good hunter has enough. Someone with too much goes quiet at the fire and sits facing the dark, and the others start to watch them.
+The Rahalans call it *asuf*, after [[The Tale of Tin Asuf|Tin Asuf]], which is their word for the open wild and for the loneliness a person feels in it. They use it too for how much of the beast is in someone. A child has none. A good hunter has enough. Someone with too much goes quiet at the fire and sits facing the dark, and the others start to watch them.
 
 ## Names and Outcasts
 Rahalans are named according to their lineage. Once they succeed in the trial, they gain a second name, from the beast they killed or the profession they have chosen. Rahalans who fail their trial are considered outcasts and must leave the herd.
