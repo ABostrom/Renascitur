@@ -14,13 +14,17 @@ seats_of_power: []
 allied_factions: []
 rival_factions: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-24'
 ---
 In the heart of the vast deserts surrounding the mystical city of [[Eltabarr]] lies the nomadic and enigmatic culture of the Rahalans. Governed by the principles of matriarchy and reverence for their elders, the Rahalans have cultivated a society deeply rooted in spiritual connections and a harmonious relationship with nature.
 
+# Clans and Motherships
+
+The Rahalans are many clans, and each clan lives aboard its own mothership: one of the great living vessels called [[#The Gaia Vessels|Gaia]]. Its branches shelter them, and they give their blood to its Heartroot.
+
 # Leadership and Governance
 
-The Rahalans are led by a young, strong female leader, chosen through a sacred ritual involving a small offering of blood. This leader is guided and counseled by a coven of elder women, who have transitioned from their roles as formidable warriors to become revered sources of wisdom and spiritual guidance.
+Each clan is led by a young, strong female leader, chosen through a sacred ritual involving a small offering of blood. This leader is guided and counseled by a coven of elder women, who have transitioned from their roles as formidable warriors to become revered sources of wisdom and spiritual guidance.
 
 ## Notable Leaders
 
@@ -85,7 +89,7 @@ For the Rahalans, the Gaia vessels are more than architectural marvels; they are
 - **The Gaia's lineage.** The Gaia vessels come from the seeds of the [[Eversoul Grove]] and the World Trees. Because of that lineage they cannot be corrupted.
 - **A science they don't know is one.** The Rahalan are of mixed descent, in part from the [[Solaran|Solarans]], though the trace is faint after so long (see [[Rahalan]]). The Grove Shapers' craft and the rites that sustain the Gaia are ancient Solaran bioscience, practised as spirituality by people who don't know what it is.
 - **Earth Mother.** The title of Earth Mother Soraya, the tribe's healer, echoes [[Irasandra]], the Earth Mother.
-- **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms.
+- **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms. Cross that with *Farscape* (a living ship with its people aboard) and *Monster Hunter* (gear made from what you kill).
 
 ### The Rahalan and the ink
 
