@@ -28,6 +28,8 @@ It happens seldom. A Gaia lives a very long time and bears young so rarely that 
 
 The major clans carry gifts in the blood. Each has its own, and can trace it back through at least a few ships of its line.
 
+Clan and ship live in symbiosis. The clan's blood feeds the Gaia, the Gaia shapes the blood, and the gift belongs to the two of them together.
+
 # Leadership and Governance
 
 Each clan is led by a young, strong female leader, chosen through a sacred ritual involving a small offering of blood. This leader is guided and counseled by a coven of elder women, who have transitioned from their roles as formidable warriors to become revered sources of wisdom and spiritual guidance.
@@ -102,6 +104,7 @@ For the Rahalans, the Gaia vessels are more than architectural marvels; they are
 
 - **The Gaia's lineage.** The Gaia vessels come from the seeds of the World Tree on [[Mokoweri]], [[Mokoruuth]], and the [[Eversoul Grove]] that [[Iris Andras]] discovered there in the [[The First Age|First Age]]. The Sila Trees of the hidden oases are as far back as the Rahalans can trace them. How the seeds crossed the world to the desert is not known. Because of that lineage they cannot be corrupted.
 - **A science they don't know is one.** The Rahalan are of mixed descent, in part from the [[Solaran|Solarans]], though the trace is faint after so long (see [[Rahalan]]). The Grove Shapers' craft and the rites that sustain the Gaia are ancient Solaran bioscience, practised as spirituality by people who don't know what it is.
+- **The bond has happened before.** What passes between a clan and its Gaia is close kin to what [[Iris Andras]] did when she gave herself to the World Tree and rose as [[Irasandra]]. She too called herself a Grove Shaper.
 - **Earth Mother.** The title of Earth Mother Soraya, the tribe's healer, echoes [[Irasandra]], the Earth Mother.
 - **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms. Cross that with *Farscape* (a living ship with its people aboard) and *Monster Hunter* (gear made from what you kill). The memory passed from ship to ship owes something to the Bene Gesserit.
 
