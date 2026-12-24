@@ -92,7 +92,7 @@ For the Rahalans, the Gaia vessels are more than architectural marvels; they are
 
 # Behind the Screen
 
-- **The Gaia's lineage.** The Gaia vessels come from the seeds of the [[Eversoul Grove]] and the World Trees. Because of that lineage they cannot be corrupted.
+- **The Gaia's lineage.** The Gaia vessels come from the seeds of the World Tree on [[Mokoweri]], [[Mokoruuth]], and the [[Eversoul Grove]] that [[Iris Andras]] discovered there in the [[The First Age|First Age]]. The Sila Trees of the hidden oases are as far back as the Rahalans can trace them. Because of that lineage they cannot be corrupted.
 - **A science they don't know is one.** The Rahalan are of mixed descent, in part from the [[Solaran|Solarans]], though the trace is faint after so long (see [[Rahalan]]). The Grove Shapers' craft and the rites that sustain the Gaia are ancient Solaran bioscience, practised as spirituality by people who don't know what it is.
 - **Earth Mother.** The title of Earth Mother Soraya, the tribe's healer, echoes [[Irasandra]], the Earth Mother.
 - **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms. Cross that with *Farscape* (a living ship with its people aboard) and *Monster Hunter* (gear made from what you kill). The memory passed from ship to ship owes something to the Bene Gesserit.
