@@ -70,12 +70,12 @@ The Gaia vessels are the fruit of ancient Rahalan magic, a blend of arcane scien
 
 **Notable Gaia Vessels:**
 
-- **The Serene Wanderer:** Oldest among the active Gaias, its sprawling branches have sheltered countless generations, its roots entwined with the history of the Rahalan people themselves.
-- **The Dawn's Harbinger:** The latest to bloom, symbolizing hope and renewal for the Rahalans, its creation marked by the rare alignment of celestial bodies, imbuing it with potent magical energies.
+- **Elu n'Tiniri, called The Serene Wanderer:** Oldest among the active Gaias, its sprawling branches have sheltered countless generations, its roots entwined with the history of the Rahalan people themselves.
+- **Ahar n'Tufat, called The Dawn's Harbinger:** The latest to bloom, symbolizing hope and renewal for the Rahalans, its creation marked by the rare alignment of celestial bodies, imbuing it with potent magical energies.
 
 #### The First Seeds
 
-Every Gaia comes down from the ancient seeds. The first ships grew from them, and each generation since has been born of the last, mother to daughter, down to the ships that sail now. The lineage is clear at its two ends. In the middle it is broken, and there are generations of ships whose names no one can give.
+Every Gaia comes down from the ancient seeds. The first ships grew from them, and each generation since has been born of the last, mother to daughter, down to the ships that sail now. The lineage is clear at its two ends. In the middle it is broken, and there are generations of ships whose names no one can give. What is known is set down in [[The Lineage of the Ships]].
 
 #### The Memory in the Wood
 
@@ -109,6 +109,7 @@ For the Rahalans, the Gaia vessels are more than architectural marvels; they are
 - **The bond has happened before.** What passes between a clan and its Gaia is close kin to what [[Iris Andras]] did when she gave herself to the World Tree and rose as [[Irasandra]]. She too called herself a Grove Shaper.
 - **The beast in the blood.** The gifts are ancient Solaran biotech, still running in the blood and the wood. Iris Andras's great work before the tree was the bio-engineering of the [[Saurian|Saurians]], and this is the same science turned about. The Saurians are beasts given minds like a person's. The Rahalans are people with a beast's mind melded into their own.
 - **The ark.** The beasts in the blood are the true beasts of the desert, as they were before the land died and its creatures turned. The Solarans hid them in the seeds, and the Gaia, which cannot be corrupted, have kept them clean ever since. What a hawk clan carries may be the last clean hawk there is.
+- **The flood.** What the ark was built to outlast was the fall of [[Solara]] and the unleashing of [[Ishna]], towards the end of the [[The First Age|First Age]] (see [[The Fall of the Endless Sun]] and [[Collapse of Solara]]).
 - **Earth Mother.** The title of Earth Mother Soraya, the tribe's healer, echoes [[Irasandra]], the Earth Mother.
 - **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms. Cross that with *Farscape* (a living ship with its people aboard), *Monster Hunter* (gear made from what you kill) and Aloy of *Horizon* (a hunter among the works of a lost science). The memory passed from ship to ship owes something to the Bene Gesserit. The gifts, handed down a line from a lost founder, owe something to the gene-seed of *Warhammer 40,000*. The Return of the Dead has a little of the burial scene in *Waterworld*.
 
