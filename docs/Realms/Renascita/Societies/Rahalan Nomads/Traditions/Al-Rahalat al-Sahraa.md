@@ -25,4 +25,5 @@ Rahalans are named according to their lineage. Once they succeed in the trial, t
 ## Behind the Screen
 - **The beast can win.** Not all of those who never return are dead. In some the beast comes all the way through and stays, and out in the open desert, away from the ship, corruption finds them.
 - **What the trophy is.** The aberrant wolf that a young Rahalan is sent to kill may once have been a Rahalan who walked out on the same journey and failed it.
+- **Nobody knows.** The truth of it was lost long ago, and there is no secret being kept. Ask an elder why the wolf clans hunt the wolf and the answer is that they always have.
 - **Inspiration.** The Wulfen of *Warhammer 40,000*'s Space Wolves.
