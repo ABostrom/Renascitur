@@ -24,3 +24,8 @@ created: '2025-04-13'
 updated: '2026-12-06'
 ---
 ## Arachnie, The Matriarch of Pain
+
+> [!note]- Behind the screen: open threads
+> She was once a ship. Arachnie is Eghirdem, first of the scorpion line of the [[Rahalan Nomads]]' Gaia, merged with a [[Divine Soul]] in some aberrant way and shaped into something more. The Rahalans know nothing of it.
+>
+> **Open:** how it was done, and whose soul it was.
