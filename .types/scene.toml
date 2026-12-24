@@ -8,3 +8,8 @@ campaign = { type = "text", note = "the campaign folder under docs/Story/, if it
 location = { type = "text", note = "where it happens", place = true }
 npcs = { type = "list<text>", note = "characters the players meet" }
 factions = { type = "list<text>", note = "factions involved" }
+kind = { type = "text", note = "job, arrival, trial, encounter..." }
+situation = { type = "text", note = "what is happening when the players walk in" }
+twist = { type = "text", note = "what they are not told" }
+choice = { type = "text", note = "the choice at the end of it" }
+stakes = { type = "list<text>", note = "what gets worse if they walk away" }

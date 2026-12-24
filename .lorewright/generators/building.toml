@@ -10,6 +10,8 @@ continent = "its.continent"
 controlled_by = "its.controlled_by"
 
 [fields]
+inside = { copy = "here.settlement" }
+continent = { on = "{inside}", cases = { "*" = { copy = "inside.continent" } } }
 _culture = { group = "cultures", of = ["{inside}", "{inside.controlled_by}", "{inside.province}", "{inside.continent}"], gap = "nobody has said what people live in {inside}" }
 _place = { on = "{inside.size}", cases = { "town|city|great-city|hold" = "town", "hamlet|village" = "village" }, else = { group = "cities", of = ["{inside}"], else = "village" } }
 _town = { on = "{_place}", cases = { "town|city" = "town" }, else = "village" }

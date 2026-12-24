@@ -1,0 +1,10 @@
+# How the faithful of the north gather.
+values = [
+  "hearth congregation",
+  "burial brotherhood",
+  "hidden cult",
+]
+[weights]
+"hearth congregation" = 2
+"burial brotherhood" = 1.5
+"hidden cult" = 1

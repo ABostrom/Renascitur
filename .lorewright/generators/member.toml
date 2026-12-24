@@ -18,7 +18,7 @@ affiliation = "it"
 gender = { table = { male = 1, female = 1 } }
 age = { range = [18, 68] }
 location = { copy = "its.location", else = { copy = "its.seat_city", else = { copy = "affiliation.seats_of_power", one = true, else = { query = 'settlement && controlled_by == "{affiliation}"', else = { copy = "affiliation.parent_faction.seats_of_power", one = true, else = { query = 'settlement && controlled_by == "{affiliation.parent_faction}"', else = { on = "{affiliation}", cases = { "Khadiyat-e *" = "[[Zahirah]]", "The Silsila|The Glyphwardens|The Inscripted Order|Athenaeum of Arcane Arts and Sciences|Majlis of Arcane Sovereignty" = "[[Eltabarr]]" } } } } } } } }
-continent = { copy = "location.continent" }
+continent = { on = "{location}", cases = { "*" = { copy = "location.continent" } } }
 # What sort of body it is (lists/bodies.toml) decides the posts; a faction not listed there has none yet.
 _body = { group = "bodies", of = ["{affiliation}"], gap = "nobody has said what posts there are in {affiliation} (lists/bodies.toml)" }
 _culture = { on = "{_body}", cases = { "*" = { group = "cultures", of = ["{affiliation}", "{affiliation.parent_faction}", "{location}", "{location.controlled_by}", "{location.continent}"], gap = "nobody has said what people live in {location}" } } }

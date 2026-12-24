@@ -1,0 +1,10 @@
+# How people under the lords keep faith. It is owed, not prayed.
+values = [
+  "vigil-keepers",
+  "bell congregation",
+  "hidden cult",
+]
+[weights]
+"vigil-keepers" = 2
+"bell congregation" = 1.5
+"hidden cult" = 1

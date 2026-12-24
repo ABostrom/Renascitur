@@ -1,0 +1,41 @@
+# Names that don't belong to one people: faiths, customs, legends, omens, local factions and jobs.
+# Plain English, as the players hear it. People and places are named by their own people's grammar.
+
+for = ["Common"]
+given = ["place", "what"]
+
+[parts]
+adj = ["Quiet", "Unbroken", "Drowned", "Patient", "Hollow", "Last", "Second", "Open", "Empty", "Pale", "Bitter", "Borrowed", "Nameless", "Sleepless", "Mended", "Unlit", "Barefoot", "Wakeful"]
+thing = ["Lamp", "Hand", "Door", "Bell", "Cup", "Threshold", "Wound", "Candle", "Table", "Veil", "Root", "Tide", "Hammer", "Crown", "Window", "Stair", "Thread", "Coin", "Vigil", "Ember"]
+kin = ["Keepers", "Children", "Bearers", "Servants", "Friends", "Daughters", "Watchers", "Menders", "Followers", "Witnesses"]
+feast = ["Lanterns", "Ashes", "Borrowed Bread", "Shut Doors", "Open Doors", "First Snow", "Long Shadows", "Salt", "Paid Debts", "Straw", "Knives", "Empty Chairs", "Bare Feet", "Two Songs", "Old Names", "Bitter Tea", "Lost Shoes"]
+tale = ["Bell", "Widow", "Lantern", "Well", "Bride", "Judge", "Beast", "Stranger", "Gravedigger", "Child", "Ferryman", "Hangman", "Piper", "Guest", "Miller", "Twin"]
+sign = ["Frost", "Dogs", "Birds", "Milk", "Bread", "Footprints", "Shadows", "Lamps", "Humming", "Stain", "Dream", "Silence"]
+fac = ["Lamp", "Key", "Wheel", "Rope", "Knot", "Barrel", "Ledger", "Crow", "Fox", "Rat", "Shutter", "Hook", "Kettle", "Nail", "Glove", "Spoon", "Thimble", "Candle", "Scale", "Latch"]
+place_of = ["Row", "Street", "Yard", "Steps", "Corner", "Lane", "Bridge", "Cellar", "Gate"]
+job = ["Debt", "Errand", "Door", "Night", "Silence", "Favour", "Witness", "Cart", "Letter", "Grave", "Bargain", "Road", "House", "Alibi", "Lantern"]
+
+[patterns]
+faith = ["{kin} of the {adj} {thing}", "The {adj} {thing}", "{kin} of the {thing}", "The {adj} {kin}"]
+tradition = ["The Night of {feast}", "The Feast of {feast}", "The Day of {feast}", "{place} {what}"]
+legend = ["The {adj} {tale}", "The {tale} of {place}", "The {tale} and the {tale}"]
+omen = ["The {sign} at {place}", "The {adj} {sign}"]
+faction = ["The {fac} and {fac}", "The {adj} {fac}", "The {fac} {place_of} Lot", "Friends of the {fac}"]
+job = ["The {adj} {job}", "The {place} {job}", "One {adj} {job}"]
+
+[lookup.what]
+"harvest feast" = ["Harvest Table", "Gleaning"]
+"funeral rite" = ["Leave-taking", "Last Walk"]
+"coming-of-age trial" = ["Proving", "First Night"]
+"wedding custom" = ["Binding", "Two Cups"]
+"night vigil" = ["Watch-night", "Wake"]
+"day of misrule" = ["Upside-down Day", "Fools' Watch"]
+"mourning fast" = ["Hungry Day", "Fast"]
+"contest" = ["Race", "Wrestle"]
+"oath-taking" = ["Swearing", "Oath-day"]
+"market fair" = ["Fair", "Long Market"]
+
+[rules]
+forbid = ["Lamp.* Lamp", "Bell.* Bell", "Candle.* Candle", "Table.* Table", "Child.* Child", "Lantern.* Lantern", "Ferryman.* Ferryman", "Beast.* Beast", "Judge.* Judge", "Stranger.* Stranger", "Widow.* Widow", "Bride.* Bride", "Well.* Well", "Guest.* Guest", "Twin.* Twin", "Miller.* Miller", "Piper.* Piper", "Hangman.* Hangman", "Gravedigger.* Gravedigger", "Key.* Key", "Wheel.* Wheel", "Rope.* Rope", "Knot.* Knot", "Barrel.* Barrel", "Ledger.* Ledger", "Crow.* Crow", "Fox.* Fox", "Rat.* Rat", "Shutter.* Shutter", "Hook.* Hook", "Kettle.* Kettle", "Nail.* Nail", "Glove.* Glove", "Spoon.* Spoon", "Thimble.* Thimble", "Scale.* Scale", "Latch.* Latch"]
+min = 5
+max = 44

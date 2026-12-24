@@ -13,6 +13,8 @@ location = "its.province"
 continent = "its.continent"
 
 [fields]
+location = { copy = "here.region", else = { copy = "here.near_region" } }
+continent = { on = "{location}", cases = { "*" = { copy = "location.continent" } } }
 gender = { table = { male = 1, female = 1 } }
 age = { range = [17, 70] }
 origin = { query = 'settlement && continent == "{location.continent}"', not = ["{location}", "[[Solara]]", "[[Runehart]]", "[[The City of Gold]]"], chance = 0.85 }

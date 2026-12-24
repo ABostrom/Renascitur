@@ -1,0 +1,13 @@
+# What a town says about a local faction.
+values = [
+  "they look after their widows",
+  "nobody has ever seen them all in one room",
+  "they pay on time, always, which worries people",
+  "their feast is the best night of the year",
+  "you can join, but nobody can tell you how to leave",
+  "they wear something to know each other by, and everyone knows it",
+  "they did right by the town once, and have been spending it since",
+  "their word is good and their patience is not",
+  "they were decent before the present lot",
+  "they never touch children, and will tell you so before you ask",
+]

@@ -43,6 +43,10 @@ parents = { type = "list<link>", to = ["character"] }
 children = { type = "list<link>", to = ["character"] }
 friends = { type = "list<link>", to = ["character"] }
 rivals = { type = "list<link>", to = ["character"] }
+scheme = { type = "text", note = "for a villain: what they are trying to bring about" }
+methods = { type = "list<text>", note = "how they go about it" }
+weakness = { type = "text", note = "where they can be got at" }
+publish = { type = "text", default = "true", note = "false keeps the note off the public site" }
 
 # A child names its parent here; the parent's list is kept in step.
 [relations]

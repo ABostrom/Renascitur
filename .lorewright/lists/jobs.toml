@@ -1,0 +1,24 @@
+# What the players are asked to do.
+values = [
+  "find someone",
+  "fetch something back",
+  "guard a journey",
+  "end a feud",
+  "stop a thing before a certain night",
+  "prove a person innocent",
+  "clear a ruin",
+  "carry a message",
+  "get someone out",
+  "watch a house",
+]
+[weights]
+"find someone" = 2
+"fetch something back" = 1.5
+"guard a journey" = 1.5
+"end a feud" = 1
+"stop a thing before a certain night" = 1.5
+"prove a person innocent" = 1
+"clear a ruin" = 1.2
+"carry a message" = 1
+"get someone out" = 1.2
+"watch a house" = 0.8

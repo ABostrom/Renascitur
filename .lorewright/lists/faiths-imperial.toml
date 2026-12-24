@@ -1,0 +1,14 @@
+# How the faithful of the Empire gather.
+values = [
+  "temple congregation",
+  "lay brotherhood",
+  "soldiers' shrine-circle",
+  "pilgrim order",
+  "hidden cult",
+]
+[weights]
+"temple congregation" = 3
+"lay brotherhood" = 1.5
+"soldiers' shrine-circle" = 1.5
+"pilgrim order" = 1
+"hidden cult" = 2

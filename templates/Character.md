@@ -41,6 +41,10 @@ parents: []
 children: []
 friends: []
 rivals: []
+scheme: ""       # for a villain: what they are trying to bring about
+methods: []      # how they go about it
+weakness: ""     # where they can be got at
+publish: true    # false keeps the note off the public site
 created: <% tp.date.now("YYYY-MM-DD") %>
 updated: <% tp.date.now("YYYY-MM-DD") %>
 ---

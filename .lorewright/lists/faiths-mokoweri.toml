@@ -1,0 +1,10 @@
+# How the faithful of Mokoweri gather.
+values = [
+  "grove-keepers",
+  "river pilgrims",
+  "drum circle",
+]
+[weights]
+"grove-keepers" = 3
+"river pilgrims" = 1.5
+"drum circle" = 1.5

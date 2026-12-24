@@ -1,0 +1,14 @@
+# Who holds what in a Mokoweri town.
+values = [
+  "canoe-makers' circle",
+  "carvers' lodge",
+  "river traders",
+  "hunters' lodge",
+  "elders' council",
+]
+[weights]
+"canoe-makers' circle" = 1.5
+"carvers' lodge" = 1.2
+"river traders" = 1.5
+"hunters' lodge" = 1.2
+"elders' council" = 1.2

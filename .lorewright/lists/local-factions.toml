@@ -1,0 +1,24 @@
+# A body of people with a hold on part of a town, anywhere.
+values = [
+  "craft guild",
+  "merchants' guild",
+  "street gang",
+  "smugglers' ring",
+  "burial society",
+  "neighbourhood watch",
+  "moneylenders' circle",
+  "beggars' fellowship",
+  "reading circle",
+  "porters' brotherhood",
+]
+[weights]
+"craft guild" = 2
+"merchants' guild" = 1.5
+"street gang" = 1.5
+"smugglers' ring" = 1
+"burial society" = 0.7
+"neighbourhood watch" = 1
+"moneylenders' circle" = 0.8
+"beggars' fellowship" = 0.8
+"reading circle" = 0.6
+"porters' brotherhood" = 1

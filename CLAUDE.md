@@ -152,11 +152,22 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
 
 | Start from | Generators |
 |---|---|
-| a region | `village`, `town`, `road` (travellers and a wayside), `ruin`, `wayside`, `company` |
-| a settlement | `household`, `tavern`, `building`, `company`, `weapon`, `keepsake` |
+| a region | `village`, `town`, `road` (travellers and a wayside), `ruin`, `wayside`, `company`, `religion`, `tradition`, `legend`, `omen`, `job` |
+| a settlement | `person`, `household`, `family`, `tavern`, `building`, `local-faction`, `religion`, `company`, `tradition`, `legend`, `omen`, `villain`, `job`, `weapon`, `keepsake`, and `tensions` (two rival factions, a faith, a family, a rumour and a job at once) |
 | a faction, house or order | `member` |
+| a god | `religion` |
 | a character | `weapon`, `keepsake` |
 
+With `--at x,y` in place of `--from`, a run uses the nearest town or the region at that point on the map.
+Locking in there also pins the first note on the map, which is right for a village and wrong for a
+person: start people, faiths and rumours from the town's note.
+
+- A religion is a faction with `scale: religion` (or `cult`). It prays to a god the world already has, or to
+  none. A local faction is an organisation in `Guilds/`. Gods, ages, races and languages have no
+  generator on purpose: those are decided, not rolled.
+- `publish: false` keeps a note off the public site. Villains, hidden cults and their members get it.
+- The lists are also tables to roll on or choose from by hand, in `docs/Story/Tables/`.
+  `scripts/table_notes.py` writes those notes from the lists (a step of `submit.py`): edit the list.
 - A people decides nearly everything: `lists/cultures.toml` says which factions and places count as
   which people, and lists end in it (`customs-thraysian`, `trades-dwarven`). `holds.toml` sorts the four
   dwarven holds and `bodies.toml` the kinds of faction `member` takes its posts from

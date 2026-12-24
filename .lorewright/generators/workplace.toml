@@ -10,9 +10,9 @@ controlled_by = "it"
 continent = "its.continent"
 
 [fields]
-province = { copy = "inside.province" }
+province = { on = "{inside}", cases = { "*" = { copy = "inside.province" } } }
 kind = { on = "{controlled_by.profession}", cases = { "smith|runesmith|farrier|founder" = "smithy", miller = "mill", innkeeper = "inn", priest = { table = { chapel = 2, shrine = 1 } }, "shrine-keeper" = "shrine", "brewer|vintner" = "brewhouse", baker = "bakehouse", potter = "kiln", tanner = "tannery", boatwright = "boatyard", guard = "watchtower", "merchant|shopkeeper|apothecary" = "shop", midwife = "house of birth" }, else = "workshop" }
-_culture = { copy = "controlled_by.culture" }
+_culture = { on = "{controlled_by}", cases = { "*" = { copy = "controlled_by.culture" } } }
 nature = { on = "{kind}", cases = { "chapel|shrine" = "divine" } }
 known_for = { list = "known-for", chance = 0.4 }
 name = { names = "{_culture} places|{_culture}", kind = "workplace|building", gender = "{kind}", parts = { family = "{controlled_by:last}", keeper = "{controlled_by:first}" }, gap = "no naming rules for {_culture} buildings" }

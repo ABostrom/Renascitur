@@ -1,0 +1,10 @@
+# Who holds what on the ice.
+values = [
+  "whalers' company",
+  "sled-drivers' lodge",
+  "store-keepers",
+]
+[weights]
+"whalers' company" = 1.5
+"sled-drivers' lodge" = 1.2
+"store-keepers" = 1.5

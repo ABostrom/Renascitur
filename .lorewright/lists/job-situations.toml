@@ -1,0 +1,13 @@
+# What is happening when the players walk in.
+values = [
+  "a crowd has gathered and nobody wants to be the first to speak",
+  "a cart stands in the road with its lamp still lit and nobody in it",
+  "a funeral has been stopped halfway",
+  "two people are describing the same stranger, and disagreeing about everything",
+  "someone is being thrown out of a place they own",
+  "the gate has been shut early and the watch will not say why",
+  "a child is trying to hire a sword with a jar of buttons",
+  "a door has been nailed up from the outside",
+  "everyone in the room stops talking, then starts again too loudly",
+  "a prisoner is being moved by people who do not know the way",
+]

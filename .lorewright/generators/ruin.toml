@@ -10,7 +10,7 @@ continent = "its.continent"
 
 [fields]
 province = { copy = "here.region", else = { copy = "here.near_region", gap = "no region drawn on the map at {here.x},{here.y}" } }
-continent = { copy = "province.continent" }
+continent = { on = "{province}", cases = { "*" = { copy = "province.continent" } } }
 _culture = { group = "cultures", of = ["{province}", "{province.controlled_by}", "{continent}"], gap = "nobody has said what people live in {province}" }
 nature = "ruin"
 kind = { list = "ruins+ruins-{_culture}+ruins-{_culture}" }

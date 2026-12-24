@@ -1,0 +1,18 @@
+# A sign or shared dream, and the two ways people have read it.
+description = "A sign or bad dream, and what people take it to mean"
+makes = ["prophecy"]
+context = false
+folder = "Realms/Renascita/Legendarium/Prophecies"
+
+[from.settlement]
+seen_in = "it"
+
+[from.region]
+seen_in = "it"
+
+[fields]
+seen_in = { copy = "here.settlement" }
+kind = { table = { omen = 3, portent = 2, dream = 1 } }
+signs = { list = "omen-signs", n = [1, 2] }
+readings = { list = "omen-readings", n = 2 }
+name = { names = "Common", kind = "omen", parts = { place = "{seen_in}" } }

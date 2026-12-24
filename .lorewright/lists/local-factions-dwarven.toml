@@ -1,0 +1,14 @@
+# Who holds what in a hold.
+values = [
+  "forge guild",
+  "delvers' lodge",
+  "oath-council",
+  "tunnel watch",
+  "lorekeepers' bench",
+]
+[weights]
+"forge guild" = 2
+"delvers' lodge" = 1.5
+"oath-council" = 1
+"tunnel watch" = 1.2
+"lorekeepers' bench" = 0.8

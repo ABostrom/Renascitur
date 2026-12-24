@@ -1,0 +1,8 @@
+# How the Rahalan keep faith. They kneel to no god.
+values = [
+  "ancestor circle",
+  "rite-keepers",
+]
+[weights]
+"ancestor circle" = 2
+"rite-keepers" = 2

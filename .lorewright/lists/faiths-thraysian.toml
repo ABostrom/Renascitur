@@ -1,0 +1,14 @@
+# How the faithful of Qethusiyya gather.
+values = [
+  "household devotion",
+  "caravan brotherhood",
+  "shrine-keepers",
+  "contemplative circle",
+  "hidden cult",
+]
+[weights]
+"household devotion" = 2
+"caravan brotherhood" = 1.5
+"shrine-keepers" = 1.5
+"contemplative circle" = 1
+"hidden cult" = 2

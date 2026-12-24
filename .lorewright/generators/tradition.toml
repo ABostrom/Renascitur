@@ -1,0 +1,27 @@
+# A feast, funeral rite, trial or vigil that a place keeps: what is done, when, what people say it is for
+# and what is going wrong with it.
+description = "A feast, funeral rite, trial or vigil that a place keeps"
+makes = ["tradition"]
+context = false
+folder = "{_home}/Traditions"
+
+[from.settlement]
+practised_in = "it"
+
+[from.region]
+practised_in = "it"
+
+[fields]
+practised_in = { copy = "here.settlement" }
+_where = "{practised_in}"
+_culture = { group = "cultures", of = ["{_where}", "{_where.controlled_by}", "{_where.province}", "{_where.continent}"], gap = "nobody has said what people live in {_where}" }
+_hold = { group = "holds", of = ["{_where}", "{_where.controlled_by}"] }
+_home = { group = "homes", of = ["{_where}", "{_where.controlled_by}", "{_where.province}", "{_where.continent}"], else = "Realms/Renascita/Legendarium" }
+culture = "{_culture}"
+society = { on = "{_culture}", cases = { Imperial = "[[Firebrand Empire]]", Thraysian = "[[Thraysian Magocracy]]", Rahalan = "[[Rahalan Nomads]]", Mokoweri = "[[People of Mokoweri]]", Velkhar = "[[Velkhar Dominion]]", Dwarven = { on = "{_hold}", cases = { Flamebound = "[[Flamebound of Magnus' Rest]]", Icebound = "[[Icebound of Uftine]]", Stormbound = "[[Stormbound of Thundrakar]]", Tidebound = "[[Tidebound of Draumhavn]]" } } } }
+kind = { list = "traditions" }
+held = { on = "{kind}", cases = { "funeral rite" = "the morning after a burial", "harvest feast" = "the last day of harvest", "wedding custom" = "at every wedding" }, else = { list = "tradition-when" } }
+rites = { list = "tradition-acts", n = 2 }
+meaning = { list = "tradition-meaning", n = [1, 2] }
+troubles = { list = "tradition-troubles", chance = 0.7 }
+name = { names = "Common", kind = "tradition", parts = { place = "{_where}", what = "{kind}" } }

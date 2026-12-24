@@ -1,0 +1,19 @@
+# A faith or cult with whoever speaks for it, some of the faithful, a rite it keeps and what is said of it.
+description = "A faith or cult, its priest and its faithful"
+
+[[stage]]
+id = "faith"
+generator = "religion"
+
+[[stage]]
+id = "priest"
+generator = "leader"
+from = "faith"
+link_back = "leadership"
+
+[[stage]]
+id = "faithful"
+generator = "follower"
+from = "faith"
+n = [1, 3]
+optional = true

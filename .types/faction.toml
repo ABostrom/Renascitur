@@ -15,3 +15,14 @@ leadership = { type = "list<link>", to = ["character"] }
 seats_of_power = { type = "list<link>", to = ["landmark", "settlement"] }
 allied_factions = { type = "list<link>", to = ["faction", "house", "organisation"] }
 rival_factions = { type = "list<link>", to = ["cosmic-force", "deity", "faction", "house", "organisation"] }
+kind = { type = "text", note = "what sort: temple congregation, hidden cult, tribe..." }
+strength = { type = "text", note = "how many they are" }
+worships = { type = "link", to = ["deity"], note = "for a religion or cult: the god, if it has one" }
+beliefs = { type = "list<text>", note = "what they hold to be true" }
+rites = { type = "list<text>", note = "what they do together" }
+forbids = { type = "list<text>" }
+heresy = { type = "text", note = "what they tear themselves apart over" }
+known_for = { type = "list<text>", note = "what people say of them" }
+wants = { type = "list<text>" }
+troubles = { type = "list<text>" }
+publish = { type = "text", default = "true", note = "false keeps the note off the public site" }

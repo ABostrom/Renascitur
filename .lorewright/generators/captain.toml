@@ -11,7 +11,7 @@ location = "its.location"
 [fields]
 gender = { table = { male = 1, female = 1 } }
 age = { range = [28, 60] }
-continent = { copy = "location.continent" }
+continent = { on = "{location}", cases = { "*" = { copy = "location.continent" } } }
 origin = { query = 'settlement && continent == "{location.continent}"', not = ["{location}", "[[Solara]]", "[[Runehart]]", "[[The City of Gold]]"], chance = 0.6 }
 _culture = { group = "cultures", of = ["{origin}", "{origin.controlled_by}", "{origin.continent}", "{location}", "{location.controlled_by}", "{location.province}", "{location.continent}"], gap = "nobody has said what people live in {location}" }
 culture = "{_culture}"

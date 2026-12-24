@@ -1,0 +1,12 @@
+# Who holds what under the lords.
+values = [
+  "tithe wardens",
+  "bell-ringers' company",
+  "oath-households",
+  "garden wardens",
+]
+[weights]
+"tithe wardens" = 1.5
+"bell-ringers' company" = 1.2
+"oath-households" = 1.5
+"garden wardens" = 1

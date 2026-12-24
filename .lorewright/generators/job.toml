@@ -1,0 +1,23 @@
+# A job for the players: what is happening when they walk in, who is mixed up in it, what they aren't told
+# and the choice at the end. Story notes never reach the public site.
+description = "A job for the players: what is happening, what they aren't told, and the choice at the end"
+makes = ["scene"]
+context = false
+folder = "Story/Jobs"
+
+[from.settlement]
+location = "it"
+
+[from.region]
+location = "it"
+
+[fields]
+location = { copy = "here.settlement" }
+kind = { list = "jobs" }
+situation = { list = "job-situations" }
+twist = { list = "job-twists" }
+choice = { list = "job-choices" }
+stakes = { list = "job-stakes" }
+npcs = { query = 'character && location == "{location}" && living_status != dead', n = [1, 2] }
+factions = { query = '(organisation && location == "{location}") || (faction && seats_of_power contains "{location}")', chance = 0.7, else = { copy = "location.controlled_by", one = true } }
+name = { names = "Common", kind = "job", parts = { place = "{location}" } }

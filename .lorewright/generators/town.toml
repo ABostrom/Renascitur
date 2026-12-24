@@ -28,4 +28,5 @@ taboos = { list = "taboos+taboos-{_culture}+taboos-{_culture}", chance = 0.7 }
 magic = { list = "magic-{_culture}", n = [1, 2], else = { list = "magic" } }
 troubles = { list = "troubles+troubles-{_culture}+troubles-{_culture}", n = [1, 2] }
 # Peoples whose own names aren't settled still have place names of their own.
+known_for = { list = "town-known-for" }
 name = { names = "{_culture} places|{_culture}|{controlled_by}|{continent}", kind = "place", gap = "no naming rules for the people of {province}" }

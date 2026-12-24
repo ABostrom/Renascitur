@@ -8,3 +8,9 @@ culture = { type = "text", inherit = true }
 society = { type = "link", to = ["culture", "faction"], note = "the faction that practises it" }
 realm = { type = "link", to = ["realm"], inherit = true }
 era = { type = "text" }
+kind = { type = "text", note = "feast, funeral rite, trial, vigil..." }
+practised_in = { type = "list<link>", to = ["region", "settlement"], note = "the places that keep it" }
+held = { type = "text", note = "when" }
+rites = { type = "list<text>", note = "what is done" }
+meaning = { type = "list<text>", note = "what people say it is for" }
+troubles = { type = "list<text>", note = "what is going wrong with it" }
