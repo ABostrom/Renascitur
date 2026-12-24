@@ -24,7 +24,7 @@ updated: '2026-12-24'
 ---
 ## Description
 
-Tin Asuf, She of the Wild, is the one who went on walking. The [[Rahalan Nomads|Rahalans]] tell their children how she led twelve daughters out of the flood, gave every one of them a ship, and kept none (see [[The Tale of Tin Asuf]]). No two clans agree on what she looked like. They agree on the stick, and on her feet.
+Tin Asuf, She of the Wild, is the one who went on walking. The [[Rahalan Nomads|Rahalans]] tell their children how she picked up twelve strangers on her way out of the flood, gave every one of them a ship, and kept none (see [[The Tale of Tin Asuf]]). No two clans agree on what she looked like. They agree on the stick, and on her feet.
 
 ## Domain
 
@@ -54,9 +54,9 @@ They had a few minutes. He gave her the lamp from the altar, the old flame of [[
 
 ### The Twelve
 
-She walked out into the basin with whatever would follow her. It was dying as she crossed it. Each morning more of the beasts had turned, and she could do nothing for them except be quick.
+She walked out into the basin with whatever would follow her. It was dying as she crossed it. There were people in it too, field hands and travellers and a few who had run the wrong way, and she stopped for every one she saw. Twelve of them lived, all women, and strangers to each other. Each morning more of the beasts had turned, and she could do nothing for them except be quick.
 
-She had twelve seeds, the last there were. The wood of the World Tree can't be corrupted, so she put the beasts where the rot couldn't reach: one clean creature written into each seed. The twelve women who had walked with her gave their blood to bring the seeds up out of dead sand, and what was in the wood went into them as well. She hadn't planned that. The ships grew, but there was too little in that ground to make a starship. They could sail. They couldn't leave.
+She had twelve seeds, the last there were. The wood of the World Tree can't be corrupted, so she put the beasts where the rot couldn't reach: one clean creature written into each seed. The twelve gave their blood to bring the seeds up out of dead sand, and what was in the wood went into them as well. She hadn't planned that. The ships grew, but there was too little in that ground to make a starship. They could sail. They couldn't leave.
 
 ### The Lamp
 
@@ -79,4 +79,4 @@ It is still behind her. She can't go to the ships without bringing it to them, s
 - **Three who saved something.** Out of the ruin of the First Age, Muradin stood his ground, [[Iris Andras]] put down roots, and Tin Asuf drew the hunter off.
 - **What the clans heard.** She did say both things. The wolf clans and the lion clans are each half right.
 - **Her name.** Tin Asuf is what other people called her. Her own name is lost, though Ketharion knew it, and Ketharion was a [[Divine Soul]] and has been born again.
-- **Open: the twelve.** The tale says they were her daughters.
+- **Husband and wife.** They both went on saving people until the end. She was out where it could be seen from the sky, and he was in a small room with the door shut.

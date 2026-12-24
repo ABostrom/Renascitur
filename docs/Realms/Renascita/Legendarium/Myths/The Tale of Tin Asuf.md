@@ -33,7 +33,9 @@ One of them was set to mind it. He liked to look at it from close to. He was tol
 
 Then the lamp cracked, and what was inside it came down on us. That was the flood. No, it wasn't water. If it had been water we would have drunk it. You can still see the lamp up there, and the black where the oil ran out.
 
-Everyone ran to the wall and shut the gate, except one woman who was outside with her twelve daughters, because she was always outside. Nobody had troubled to give her a proper name. They called her Tin Asuf, She of the Wild, and they didn't mean it kindly. She put her ear to the ground and listened, and then she stood up and started walking. She had twelve seeds under her tongue. Ask her who gave them to her. Everyone did. She couldn't answer with her mouth full.
+Everyone ran to the wall and shut the gate, except one woman who was outside already, because she was always outside. Nobody had troubled to give her a proper name. They called her Tin Asuf, She of the Wild, and they didn't mean it kindly. She put her ear to the ground and listened, and then she stood up and started walking. She had twelve seeds under her tongue. Ask her who gave them to her. Everyone did. She couldn't answer with her mouth full.
+
+There were others outside when the gate shut. She found them as she went. One was sitting by a dry well, and one was up a rock, and one was walking very fast in the wrong direction. She didn't ask who they were. She gave each of them a drink and a push, and by the time she stopped there were twelve women behind her who had never met. Those are your grandmothers. So when somebody tells you their clan is better than yours, you ask them which one was up the rock.
 
 She walked until the garden was behind her, and then until there was no behind. Where she stopped she spat out the first seed and bled on it, because she had no water to give it. That was the first ship. It put out one leaf and then another, and the first thing it ever said was, *Which way is up?* She pointed. It looked for a long time. *No,* it said, *further than that.* Nobody knows what it meant.
 
@@ -41,17 +43,17 @@ The beasts had been following her. The flood was turning them, one after another
 
 *I have no room for paws,* said the ship. *I carry only those who bleed for me.*
 
-So the wolf looked at the eldest daughter, and she looked at the wolf, and she opened her coat to it. It lay down inside her the way you lie down in a tent. Then the hawk, then the snake, and every daughter took one in, until there were twelve daughters and twelve beasts and only twelve to feed. That's what you are. You're the tent. Be polite to whoever is sleeping in you.
+So the wolf looked at the first of the women, and she looked at the wolf, and she opened her coat to it. It lay down inside her the way you lie down in a tent. Then the hawk, then the snake, and every one of them took one in, until there were twelve women and twelve beasts and only twelve to feed. That's what you are. You're the tent. Be polite to whoever is sleeping in you.
 
-In the morning there were twelve daughters and twelve beasts, and nothing left over for Tin Asuf. She didn't seem to mind. She left the eldest the ship, and gave each of the others a seed, and told them all to stop crying because it was a waste of water. Then she took her stick, and the one small lamp that had come out of the garden with her, and went on walking.
+In the morning there were twelve women and twelve beasts, and nothing left over for Tin Asuf. She didn't seem to mind. She left the first of them the ship, and gave each of the others a seed, and told them all to stop crying because it was a waste of water. Then she took her stick, and the one small lamp that had come out of the garden with her, and went on walking.
 
-She never had a ship. She never had a beast. The daughters called after her to ask where she was going, and she said something, but the wind had got up, and each of them heard it differently. We've been arguing about it ever since.
+She never had a ship. She never had a beast. The women called after her to ask where she was going, and she said something, but the wind had got up, and each of them heard it differently. We've been arguing about it ever since.
 
 ## Cultural Meaning
 
 - **Water for the walker.** Every ship leaves a cup of water on the lowest branch at dusk. In the worst drought it is still filled. To drink it is a theft from Tin Asuf, and children are told that she counts.
 - **Never the same sand.** A Rahalan camp doesn't sleep twice in the same place. *The flood knows where you slept.*
-- **The stranger at dusk.** Someone who walks in alone off the open sand is given water before they are asked a name, in case it is her. By morning they are asked a great many things.
+- **The stranger at dusk.** Someone who walks in alone off the open sand is given water before they are asked a name, because that is how all twelve grandmothers were found, and in case it is her. By morning they are asked a great many things.
 - **The word.** *Asuf*, the wild and the loneliness of it, was her name before it was anything else. When the elders say someone has too much of it, there is some fear in the word and some envy.
 - **What they argue about.** What she said. The wolf clans have it as *follow me*, and the lion clans as *don't follow me*. The elephant clan remembers it perfectly and won't say, which has caused fights.
 
