@@ -26,10 +26,10 @@ The lines are not equal, and everybody knows it. A line with many daughters has 
 | Akhorhi | Fennec | hears what moves under the sand | Akhorehod | Akhoregedi | 3 |
 | Agezzar | Lizard | skin that turns to armour | Agezeblal, who still sails | Agezeblal | 3 |
 | Ashel | Snake | sees heat in the dark | Asheyor | Ashtimsi | 2 |
-| Eghirdem | Scorpion | proof against poison | Eghiregedi | Eghiradrar | 2 |
 | Ederi | Oryx | barely needs water | Ederadu | Ederaman | 2 |
 | Anhil | Ostrich | runs all day | Anhiltet | Anhiladu | 2 |
 | Lelul | Hawk | sees a rider a day away | Lelamanar | Leltet | 1 |
+| Eghirdem | Scorpion | proof against poison | none | none | 0 |
 
 ### Mothers and Daughters
 
@@ -76,10 +76,6 @@ A ship in italics is gone.
 	- **Ashtimsi**
 		- *Ashegedi*
 	- Ashehod
-- *Eghiregedi* (scorpion)
-	- **Eghiradrar**
-		- Eghireblal
-		- *Eghirtimsi*
 - *Ederadu* (oryx)
 	- *Edertet*
 		- **Ederaman**
@@ -95,6 +91,8 @@ A ship in italics is gone.
 
 Elutinir is the oldest ship still sailing, and the people of the cities call her The Serene Wanderer. The youngest is Ahartufat, whom they call The Dawn's Harbinger. Leltet has borne two daughters and outlived them both. If she goes, there are no more hawks.
 
+There are no more scorpions. Eghirdem was one of the twelve first mothers, and only her name has come down. No ship of her line sails, and nobody can say when the last one was seen.
+
 ## How the Great Ships Got Their Names
 
 A ship isn't named until she has done something. For her first years she is only "the young one".
@@ -104,7 +102,6 @@ A ship isn't named until she has done something. For her first years she is only
 - **Elutinir**, the elephant of the open plain. She was already old when the oldest song about her was made.
 - **Akhoregedi**, the fennec of the sand. She stops dead when something is moving underneath, and nobody walks ahead of her until she goes on.
 - **Ashtimsi**, the snake of fire. Lightning split her to the root. She grew closed around the burn, and the wood there is still warm.
-- **Eghiradrar**, the scorpion of the mountain. She wintered so long against one cliff that part of it came away with her.
 - **Tahureyor**, the hyena of the moon. She creaks on bright nights, and it sounds a great deal like laughing.
 - **Aharamanar**, the lion of the Hunter's stars. She turns to face them when they rise.
 - **Ederaman**, the oryx of the water. She finds wells, and she has never been wrong, though she once took nine days to be right.

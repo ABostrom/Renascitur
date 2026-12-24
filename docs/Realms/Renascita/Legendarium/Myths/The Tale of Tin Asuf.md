@@ -14,7 +14,7 @@ tellings:
   - The hyena clans say the hyena wasn't asked. It was already aboard, eating.
 traces:
   - Water left out at night for her, on every ship in the desert
-  - Twelve lines of ships
+  - Twelve beasts in the tale, and eleven lines of ships
 cultures_of_origin: []
 related_events: []
 chronicled_in: []
