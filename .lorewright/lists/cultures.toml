@@ -1,5 +1,11 @@
-# Which notes count as which culture, for the `group` picker: a village whose controlled_by is
+# Which notes count as which people, for the `group` picker: a village whose controlled_by is
 # House Orien is Imperial. A continent listed here is the fallback for places with no ruler written.
+# Arcturian means the humans of the north (Uftine Human); the dwarves of the hold of Uftine are Dwarven.
 [groups]
-Imperial = ["Firebrand Empire", "House Cannith", "House Deneith", "House Jorasco", "House Kundarak", "House Lyrandar", "House Medani", "House Orien", "House Phiarlan", "House Silverhand", "House Sivis", "House Tharashk", "House Vadalis", "Pyrosia"]
-Thraysian = ["Thraysian Magocracy", "Sultanate of Zahirah", "Khadiyat-e Azdaham", "Khadiyat-e Nehrun", "Khadiyat-e Saramun", "Khadiyat-e Talvareh", "Khadiyat-e Zinnarat", "Qethusiyya"]
+Imperial = ["Firebrand Empire", "House Cannith", "House Deneith", "House Jorasco", "House Kundarak", "House Lyrandar", "House Medani", "House Orien", "House Phiarlan", "House Silverhand", "House Sivis", "House Tharashk", "House Vadalis", "Lux Faber", "Night Warriors", "Vinculum Juris", "VPVD", "Souls of the Devourer", "Pyrosia"]
+Thraysian = ["Thraysian Magocracy", "Sultanate of Zahirah", "Khadiyat-e Azdaham", "Khadiyat-e Nehrun", "Khadiyat-e Saramun", "Khadiyat-e Talvareh", "Khadiyat-e Zinnarat", "Majlis of Arcane Sovereignty", "The Silsila", "The Glyphwardens", "The Inscripted Order", "Athenaeum of Arcane Arts and Sciences", "Eclipsed Civilisations Initiative", "Qethusiyya"]
+Dwarven = ["Flamebound of Magnus' Rest", "Icebound of Uftine", "Stormbound of Thundrakar", "Tidebound of Draumhavn", "Clan Blackwake", "Clan Brinevein", "Clan Deepforge", "Forge Clerics", "Scorchguard", "Magnesium Devouts", "Watch of the Dying Flame", "Icebound Sentinels", "Fracturecast", "Windscribes", "Abysswatch", "Devouts of Muradin", "Magnus's Rest", "Uftine", "Thundrakar", "Draumhavn"]
+Rahalan = ["Rahalan Nomads"]
+Velkhar = ["Velkhar Dominion", "Khalgar", "Calvereth"]
+Mokoweri = ["People of Mokoweri", "Mokoweri"]
+Arcturian = ["Arcturia", "Uftine Human"]

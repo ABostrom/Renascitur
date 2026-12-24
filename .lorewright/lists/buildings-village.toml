@@ -1,0 +1,10 @@
+# Shared buildings of a village.
+values = [
+  "inn",
+  "graveyard",
+  "bakehouse",
+]
+[weights]
+"inn" = 1
+"graveyard" = 0.7
+"bakehouse" = 0.5

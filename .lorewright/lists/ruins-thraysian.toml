@@ -1,0 +1,18 @@
+# What an old place was, in Qethusiyya.
+values = [
+  "caravanserai",
+  "dark pardah-stone",
+  "Solaran outwork",
+  "necropolis",
+  "qanat",
+  "atelier",
+  "observatory",
+]
+[weights]
+"caravanserai" = 2
+"dark pardah-stone" = 1.5
+"Solaran outwork" = 1
+"necropolis" = 1
+"qanat" = 1
+"atelier" = 0.7
+"observatory" = 0.5

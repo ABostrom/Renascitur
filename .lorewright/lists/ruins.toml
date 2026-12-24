@@ -1,0 +1,22 @@
+# What an old place was, in any land.
+values = [
+  "watchtower",
+  "village",
+  "manor",
+  "shrine",
+  "mine",
+  "bridge",
+  "mill",
+  "tomb",
+  "inn",
+]
+[weights]
+"watchtower" = 1
+"village" = 2
+"manor" = 1
+"shrine" = 1.5
+"mine" = 1
+"bridge" = 0.7
+"mill" = 0.5
+"tomb" = 1
+"inn" = 0.5

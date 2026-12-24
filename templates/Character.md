@@ -27,12 +27,15 @@ rank: ""             # standing within the trade or office: apprentice, journeym
 social_class: ""     # where they stand in their society's order
 wealth: ""           # destitute | poor | modest | comfortable | rich
 faith: ""            # how they hold to their faith: devout, observant, lapsed, doubting...
+worships: ""     # the god they pray to, if any
 origin: ""           # where they were born, if not where they live
 qualities: []
+manner: ""       # how they come across: a habit, a voice
 wants: []
 fears: []
 past: []             # what has happened to them: lost a brother to the mines
 marks: []            # scars, limps, tattoos, and what left them
+carries: []      # what they have on them
 spouse: ""
 parents: []
 children: []

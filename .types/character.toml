@@ -29,12 +29,15 @@ rank = { type = "text", note = "standing within the trade or office: apprentice,
 social_class = { type = "text", note = "where they stand in their society's order" }
 wealth = { type = "enum", values = ["destitute", "poor", "modest", "comfortable", "rich"] }
 faith = { type = "text", note = "how they hold to their faith: devout, observant, lapsed, doubting..." }
+worships = { type = "link", to = ["deity"], note = "the god they pray to, if any" }
 origin = { type = "text", note = "where they were born, if not where they live" }
 qualities = { type = "list<text>" }
+manner = { type = "text", note = "how they come across: a habit, a voice" }
 wants = { type = "list<text>" }
 fears = { type = "list<text>" }
 past = { type = "list<text>", note = "what has happened to them: lost a brother to the mines" }
 marks = { type = "list<text>", note = "scars, limps, tattoos, and what left them" }
+carries = { type = "list<text>", note = "what they have on them" }
 spouse = { type = "link", to = ["character"] }
 parents = { type = "list<link>", to = ["character"] }
 children = { type = "list<link>", to = ["character"] }

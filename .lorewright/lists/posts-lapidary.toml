@@ -1,0 +1,14 @@
+# Posts in the Lux Faber.
+values = [
+  "lapis-cutter",
+  "ward-setter",
+  "assayer",
+  "foreman",
+  "apprentice",
+]
+[weights]
+"lapis-cutter" = 3
+"ward-setter" = 2
+"assayer" = 1
+"foreman" = 1
+"apprentice" = 2

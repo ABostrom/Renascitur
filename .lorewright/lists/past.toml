@@ -1,0 +1,36 @@
+# What life has done to a person past thirty, anywhere.
+values = [
+  "survived the plague year",
+  "buried a child",
+  "was born in another village",
+  "ran away once and came back",
+  "was cheated of an inheritance",
+  "nursed a parent through a long dying",
+  "was jilted at the altar",
+  "was the only child to live",
+  "lost everything in a fire and rebuilt",
+  "was healed of a fever no one else survived",
+  "keeps a lover the village whispers about",
+  "was a foundling, left at the shrine",
+  "spent a night outside the walls and will not speak of it",
+  "saw someone taken by the dark, close enough to touch",
+  "raised a sibling's children as their own",
+  "was accused of a theft they did not commit",
+  "was accused of a theft they did commit",
+  "has outlived two marriages",
+  "taught themselves to read from a single book",
+  "broke a promise to someone who died before they could mend it",
+  "was rich for one year",
+  "won a wager that cost a friend",
+  "walked away from a fight they should have stopped",
+  "was given up for dead and came home to their own wake",
+]
+[weights]
+"survived the plague year" = 2
+"was jilted at the altar" = 0.5
+"was the only child to live" = 0.6
+"lost everything in a fire and rebuilt" = 0.6
+"was healed of a fever no one else survived" = 0.5
+"keeps a lover the village whispers about" = 0.4
+"was a foundling, left at the shrine" = 0.4
+"was accused of a theft they did commit" = 0.7

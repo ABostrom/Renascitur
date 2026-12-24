@@ -1,0 +1,8 @@
+# What a village in reef country can live on.
+values = [
+  "coral",
+  "fishing",
+]
+[weights]
+"coral" = 3
+"fishing" = 2

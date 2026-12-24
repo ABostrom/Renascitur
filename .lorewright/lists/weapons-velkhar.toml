@@ -1,0 +1,12 @@
+# Weapons of the Dominion.
+values = [
+  "long sword",
+  "lance",
+  "halberd",
+  "dagger",
+]
+[weights]
+"long sword" = 2.5
+"lance" = 1.5
+"halberd" = 1.5
+"dagger" = 1

@@ -1,0 +1,14 @@
+# Weapons of the Mokoweri.
+values = [
+  "obsidian blade",
+  "throwing spear",
+  "blowpipe",
+  "war club",
+  "bow",
+]
+[weights]
+"obsidian blade" = 2.5
+"throwing spear" = 2
+"blowpipe" = 1.5
+"war club" = 1.5
+"bow" = 1

@@ -1,0 +1,12 @@
+# What a village in estuary country can live on.
+values = [
+  "fishing",
+  "reeds",
+  "ferry",
+  "salt",
+]
+[weights]
+"fishing" = 3
+"reeds" = 1
+"ferry" = 1
+"salt" = 1

@@ -1,0 +1,10 @@
+# Rare stuff of Icebound weapons.
+values = [
+  "[[Icevein Steel]]",
+  "[[Stillstone Ore]]",
+  "[[Frost Diamond]]",
+]
+[weights]
+"[[Icevein Steel]]" = 3
+"[[Stillstone Ore]]" = 2
+"[[Frost Diamond]]" = 1

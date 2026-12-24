@@ -1,0 +1,8 @@
+# What the life of a herder can leave behind it.
+values = [
+  "lost a flock to wolves",
+  "survived the famine winter",
+  "brought home every beast but the one that mattered",
+]
+[weights]
+"lost a flock to wolves" = 2

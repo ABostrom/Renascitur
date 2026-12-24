@@ -1,0 +1,28 @@
+# A weapon with a past: from the person who carries it, or the place it was made. Most are plain; a
+# few are fine enough to be named, and made of what their people's smiths prize. Data and rumour, no rules.
+description = "A weapon with a past, from its owner or the place it was made"
+makes = ["item"]
+context = false
+folder = "Realms/Renascita/Legendarium/Items"
+
+[from.character]
+owner = "it"
+location = "its.location"
+
+[from.settlement]
+origin = "it"
+location = "it"
+
+[fields]
+_culture = { group = "cultures", of = ["{origin}", "{origin.controlled_by}", "{owner.affiliation}", "{owner.culture}", "{owner.location.controlled_by}", "{location}", "{location.controlled_by}", "{location.province}", "{location.continent}"], gap = "nobody has said whose work it is" }
+_hold = { group = "holds", of = ["{origin}", "{owner.affiliation}", "{location}", "{location.controlled_by}"] }
+rarity = { table = { common = 6, uncommon = 3, rare = 1 } }
+kind = { list = "weapons-{_culture}+weapons-{_culture}", chance = 0.7, else = { list = "weapons" } }
+_plain = { list = "metal-{_culture}", else = { list = "metal" } }
+material = { on = "{rarity}", cases = { "uncommon|rare" = { list = "metal-fine-{_hold}", else = { list = "metal-fine-{_culture}", else = "{_plain}" } } }, else = "{_plain}" }
+condition = { list = "conditions" }
+marks = { list = "weapon-marks" }
+past = { on = "{rarity}", cases = { common = { list = "weapon-past", chance = 0.7 } }, else = { list = "weapon-past", n = 2 } }
+known_for = { on = "{rarity}", cases = { common = "blank" }, else = { list = "weapon-quirks" } }
+_kind = { on = "{rarity}", cases = { common = { on = "{owner}", cases = { "*" = "weapon.owned" }, else = "weapon.plain" } }, else = "weapon.named" }
+name = { names = "{_culture} places|{_culture}", kind = "{_kind}", parts = { place = "{location}", keeper = "{owner:first}", what = "{kind}" }, gap = "no naming rules for the things of {_culture} people" }

@@ -1,0 +1,12 @@
+# Posts in a hold's watch.
+values = [
+  "sentinel",
+  "serjeant",
+  "armourer",
+  "scout",
+]
+[weights]
+"sentinel" = 5
+"serjeant" = 1.5
+"armourer" = 1
+"scout" = 1

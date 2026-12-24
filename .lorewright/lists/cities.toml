@@ -1,0 +1,3 @@
+# Places the lore calls a city or a hold but whose size isn't written: they get city trades.
+[groups]
+city = ["Zahirah", "Eltabarr", "Lion's Rest", "Lux Oescus", "Port Ardere", "Raining Bay", "Ashgatar", "Old Westgate", "Magnus's Rest", "Uftine", "Thundrakar", "Draumhavn", "Calvereth", "Waterfall City", "Aeloria", "Port Zyranzaru"]

@@ -1,0 +1,10 @@
+# What a village in forest country can live on.
+values = [
+  "logging",
+  "charcoal",
+  "hunting",
+]
+[weights]
+"logging" = 3
+"charcoal" = 2
+"hunting" = 1

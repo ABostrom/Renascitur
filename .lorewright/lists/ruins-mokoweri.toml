@@ -1,0 +1,10 @@
+# What an old place was, on Mokoweri.
+values = [
+  "Solaran station",
+  "temple",
+  "step-stones",
+]
+[weights]
+"Solaran station" = 2
+"temple" = 1.5
+"step-stones" = 1

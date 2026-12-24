@@ -1,0 +1,21 @@
+# A ruin: what it was, what ended it and what is there now. Start it from a region or a point on the map.
+description = "A ruin in a region: what it was, what ended it, what is there now"
+makes = ["landmark"]
+context = false
+folder = "Realms/Renascita/Geography/{continent}/Locations"
+
+[from.region]
+province = "it"
+continent = "its.continent"
+
+[fields]
+province = { copy = "here.region", else = { copy = "here.near_region", gap = "no region drawn on the map at {here.x},{here.y}" } }
+continent = { copy = "province.continent" }
+_culture = { group = "cultures", of = ["{province}", "{province.controlled_by}", "{continent}"], gap = "nobody has said what people live in {province}" }
+nature = "ruin"
+kind = { list = "ruins+ruins-{_culture}+ruins-{_culture}" }
+condition = { list = "conditions-ruin" }
+past = { list = "ruin-past" }
+dangers = { list = "ruin-now+ruin-now-{_culture}+ruin-now-{_culture}" }
+known_for = { list = "known-for", chance = 0.2 }
+name = { names = "{_culture} places|{_culture}", kind = "building", gender = "ruin", gap = "no naming rules for the people of {province}" }

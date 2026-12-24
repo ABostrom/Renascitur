@@ -1,0 +1,10 @@
+# Seats on a hold's council.
+values = [
+  "councillor",
+  "seal-bearer",
+  "council clerk",
+]
+[weights]
+"councillor" = 4
+"seal-bearer" = 1
+"council clerk" = 1

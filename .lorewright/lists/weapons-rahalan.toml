@@ -1,0 +1,12 @@
+# Weapons of the Rahalan: they are made from the beasts of the desert.
+values = [
+  "bone blade",
+  "bone spear",
+  "recurve bow",
+  "tooth knife",
+]
+[weights]
+"bone blade" = 3
+"bone spear" = 2
+"recurve bow" = 1.5
+"tooth knife" = 2

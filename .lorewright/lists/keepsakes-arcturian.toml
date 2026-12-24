@@ -1,0 +1,10 @@
+# Keepsakes of the north.
+values = [
+  "carved whale-tooth",
+  "bone goggles",
+  "fur mitten",
+]
+[weights]
+"carved whale-tooth" = 2
+"bone goggles" = 1
+"fur mitten" = 1

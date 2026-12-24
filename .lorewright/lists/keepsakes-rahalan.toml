@@ -1,0 +1,10 @@
+# Keepsakes of the Rahalan.
+values = [
+  "trial trophy",
+  "star-cord",
+  "heartwood charm",
+]
+[weights]
+"trial trophy" = 3
+"star-cord" = 1.5
+"heartwood charm" = 1.5

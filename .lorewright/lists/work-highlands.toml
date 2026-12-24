@@ -1,0 +1,10 @@
+# What a village in highlands country can live on.
+values = [
+  "herding",
+  "quarrying",
+  "peat",
+]
+[weights]
+"herding" = 4
+"quarrying" = 1
+"peat" = 1

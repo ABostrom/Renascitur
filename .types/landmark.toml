@@ -11,4 +11,8 @@ province = { type = "link", to = ["region"], inherit = true, place = true }
 inside = { type = "link", to = ["feature", "landmark", "settlement"], note = "parent settlement, if this is a district/site within a city", place = true }
 nature = { type = "text", note = "e.g. divine, arcane, ruin, natural" }
 kind = { type = "text", note = "what it is: inn, smithy, chapel, mill, watchtower..." }
+condition = { type = "text", note = "for a ruin: how much is left" }
+past = { type = "list<text>", note = "what it has been through: what ended a ruin" }
+known_for = { type = "list<text>", note = "what people say of it" }
+dangers = { type = "list<text>", note = "what is there that shouldn't be" }
 controlled_by = { type = "link", to = ["character", "faction", "house", "organisation"] }

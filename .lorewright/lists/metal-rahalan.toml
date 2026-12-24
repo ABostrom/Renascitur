@@ -1,0 +1,12 @@
+# What a Rahalan weapon is made of.
+values = [
+  "dune-beast bone",
+  "monster tooth",
+  "chitin",
+  "hide and sinew",
+]
+[weights]
+"dune-beast bone" = 3
+"monster tooth" = 2
+"chitin" = 2
+"hide and sinew" = 1

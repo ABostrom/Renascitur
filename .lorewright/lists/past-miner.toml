@@ -1,0 +1,8 @@
+# What the life of a miner can leave behind it.
+values = [
+  "lost a brother to the mines",
+  "was buried for a day in a fall of rock",
+  "found a seam that made someone else rich",
+]
+[weights]
+"lost a brother to the mines" = 2

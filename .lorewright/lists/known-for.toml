@@ -1,0 +1,21 @@
+# What people say of a building or a landmark.
+values = [
+  "the door sticks, and the regulars know how to lift it",
+  "someone was married, robbed and buried here in one year",
+  "it has burned down twice and been rebuilt cheaper",
+  "the best place to hear news, and the worst to repeat it",
+  "it was built for something else",
+  "one room is kept shut",
+  "the view from the roof",
+  "it stays warm in the worst of winter",
+  "a stain that comes back",
+  "its builder is under the threshold",
+  "lovers scratch their names here",
+  "it is quieter inside than it should be",
+  "the food, which is better than it looks",
+  "a bell nobody admits to ringing",
+  "it has never once been locked",
+  "whoever keeps it ends up rich or mad",
+  "deals struck here are held to",
+  "children dare each other to touch the back wall",
+]

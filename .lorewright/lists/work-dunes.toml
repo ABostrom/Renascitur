@@ -1,0 +1,8 @@
+# What a village in dunes country can live on.
+values = [
+  "caravan",
+  "herding",
+]
+[weights]
+"caravan" = 3
+"herding" = 1

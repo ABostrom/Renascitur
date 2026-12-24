@@ -1,0 +1,20 @@
+# A small band with a purpose of its own: hired swords, a caravan, salvagers, players, bandits.
+description = "A band or small company, from a region or a settlement"
+makes = ["organisation"]
+context = false
+folder = "{_home}/Companies"
+
+[from.region]
+location = "it"
+
+[from.settlement]
+location = "it"
+
+[fields]
+_culture = { group = "cultures", of = ["{location}", "{location.controlled_by}", "{location.province}", "{location.continent}"], gap = "nobody has said what people live in {location}" }
+_home = { group = "homes", of = ["{location}", "{location.controlled_by}", "{location.province}", "{location.continent}"], else = "Realms/Renascita/Legendarium" }
+kind = { list = "companies+companies-{_culture}+companies-{_culture}" }
+strength = { on = "{kind}", cases = { "caravan|discharged legionaries|hired swords|forge-hands' union|whalers|pilgrims|refugees" = { range = [12, 60] } }, else = { range = [4, 16] } }
+wants = { list = "company-wants" }
+troubles = { list = "company-troubles", chance = 0.8 }
+name = { names = "{_culture} places|{_culture}", kind = "company", gap = "no naming rules for the people of {location}" }

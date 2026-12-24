@@ -1,0 +1,10 @@
+# Shared buildings of the north.
+values = [
+  "longhouse",
+  "smokehouse",
+  "ice-cellar",
+]
+[weights]
+"longhouse" = 2
+"smokehouse" = 1.5
+"ice-cellar" = 1

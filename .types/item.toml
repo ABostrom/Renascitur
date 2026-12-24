@@ -6,3 +6,11 @@ body = ["Description", "Use"]
 [fields]
 rarity = { type = "text", default = "common" }
 origin = { type = "text" }
+kind = { type = "text", note = "what it is: spear, ring, letter, dry qalam..." }
+material = { type = "list<text>" }
+condition = { type = "text", note = "well kept, worn, mended, damaged" }
+owner = { type = "link", to = ["character"], note = "who has it now" }
+location = { type = "text", note = "where it is now", place = true }
+past = { type = "list<text>", note = "what it has been through" }
+marks = { type = "list<text>", note = "what sets it apart: notches, initials, a repair" }
+known_for = { type = "list<text>", note = "what is said of it, true or not" }

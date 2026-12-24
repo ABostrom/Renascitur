@@ -1,0 +1,10 @@
+# What an old place was, in Khalgar.
+values = [
+  "abandoned village",
+  "estate",
+  "glyph-post",
+]
+[weights]
+"abandoned village" = 3
+"estate" = 1.5
+"glyph-post" = 1

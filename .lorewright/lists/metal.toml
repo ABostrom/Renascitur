@@ -1,0 +1,12 @@
+# What an ordinary weapon is made of.
+values = [
+  "iron",
+  "steel",
+  "bronze",
+  "reforged scrap",
+]
+[weights]
+"iron" = 4
+"steel" = 3
+"bronze" = 0.5
+"reforged scrap" = 1

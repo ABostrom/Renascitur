@@ -1,0 +1,10 @@
+# Bands of the north.
+values = [
+  "hunters",
+  "sled team",
+  "whalers",
+]
+[weights]
+"hunters" = 3
+"sled team" = 2
+"whalers" = 1.5

@@ -25,6 +25,7 @@ id = "spouse"
 generator = "spouse"
 from = "households"
 chance = 0.7
+optional = true
 
 [[stage]]
 id = "children"
@@ -44,8 +45,8 @@ optional = true
 id = "workplaces"
 generator = "workplace"
 from = "households"
+when = { field = "profession", is = "smith|runesmith|miller|innkeeper|priest|shrine-keeper|brewer|baker|potter|tanner|boatwright|merchant|shopkeeper|apothecary|midwife" }
 optional = true
-when = { field = "profession", is = "smith|miller|innkeeper|priest|brewer|baker|potter|tanner|boatwright|merchant|midwife" }
 
 [[stage]]
 id = "buildings"
@@ -61,4 +62,3 @@ ties = "rivals"
 among = "households"
 n = [0, 2]
 optional = true
-

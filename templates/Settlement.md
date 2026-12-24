@@ -24,6 +24,7 @@ surnames: ""        # how its common folk take a family name (family, trade, pla
 customs: []
 taboos: []
 magic: []           # how magic touches daily life here
+troubles: []     # what is going wrong there just now
 created: <% tp.date.now("YYYY-MM-DD") %>
 updated: <% tp.date.now("YYYY-MM-DD") %>
 ---

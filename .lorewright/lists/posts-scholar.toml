@@ -1,0 +1,16 @@
+# Posts at the Athenaeum.
+values = [
+  "student",
+  "lecturer",
+  "librarian",
+  "natural philosopher",
+  "field researcher",
+  "bursar",
+]
+[weights]
+"student" = 3
+"lecturer" = 1.5
+"librarian" = 1
+"natural philosopher" = 1
+"field researcher" = 1.5
+"bursar" = 0.5

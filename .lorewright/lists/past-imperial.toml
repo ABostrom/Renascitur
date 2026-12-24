@@ -1,0 +1,17 @@
+# Pasts of the Empire.
+values = [
+  "fought in the Emperor's wars",
+  "served a hard posting at Ashgatar",
+  "spent a winter in a lord's gaol",
+  "once walked to the capital and back",
+  "earned citizenship, and paid more for it than they say",
+  "was refused citizenship over a signature",
+  "was born among the Stained and hides it",
+  "informed on a neighbour, who did not come back",
+  "was questioned by the inquisitors and released",
+  "worked a season on the Vialux, setting lapis",
+  "carried a spear in the levy and never saw the enemy",
+  "marched with the strikers at the forges",
+]
+[weights]
+"fought in the Emperor's wars" = 2

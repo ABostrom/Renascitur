@@ -1,0 +1,10 @@
+# What a village in gorge country can live on.
+values = [
+  "quarrying",
+  "ferry",
+  "herding",
+]
+[weights]
+"quarrying" = 2
+"ferry" = 1
+"herding" = 1

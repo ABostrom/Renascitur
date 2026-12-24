@@ -1,0 +1,10 @@
+# What a village in ruins country can live on.
+values = [
+  "salvage",
+  "farming",
+  "hunting",
+]
+[weights]
+"salvage" = 2
+"farming" = 1
+"hunting" = 1

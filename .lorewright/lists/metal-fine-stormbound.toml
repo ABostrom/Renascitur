@@ -1,0 +1,10 @@
+# Rare stuff of Stormbound weapons.
+values = [
+  "[[Skyforged Steel]]",
+  "[[Storm Quartz]]",
+  "[[Skyshatter Ore]]",
+]
+[weights]
+"[[Skyforged Steel]]" = 3
+"[[Storm Quartz]]" = 2
+"[[Skyshatter Ore]]" = 1.5

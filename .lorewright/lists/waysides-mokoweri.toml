@@ -1,0 +1,10 @@
+# Waysides on Mokoweri.
+values = [
+  "rope bridge",
+  "canoe landing",
+  "spirit post",
+]
+[weights]
+"rope bridge" = 2
+"canoe landing" = 2
+"spirit post" = 1.5

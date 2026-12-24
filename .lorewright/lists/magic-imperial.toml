@@ -1,0 +1,17 @@
+# Magic is banned in the Empire and a mage is a heretic, so it shows as light, law, fear and what people hide.
+values = [
+  "a Light Ward burns at the gate, and nobody has to call that magic",
+  "a herbwife's cures work a little too well, and the village has agreed not to notice",
+  "a neighbour was taken for heresy and the house still stands empty",
+  "the priest's prayers were answered once; the priest has been frightened ever since",
+  "children who dream too vividly are taught to say they slept well",
+  "the inquisitors' notice is nailed to the moot-hall door, and replaced when it fades",
+  "an outlawed charm is stitched inside half the winter coats",
+  "a dwarven rune holds up the bridge, by licence of House Kundarak",
+  "a Lyrandar pilot once turned a storm from the harvest, and no one asked how",
+  "a chip of Lux Lapis is worn by the watch and buried with none of them",
+  "old war-ground lies outside the ward, and the beasts will not graze it",
+  "a tinker sells dead lapis as holy relics",
+  "nobody here will touch it, and strangers are searched for it",
+  "a book was found in the thatch and burned unread, or so the reeve says",
+]

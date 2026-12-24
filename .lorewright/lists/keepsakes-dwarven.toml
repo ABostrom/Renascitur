@@ -1,0 +1,12 @@
+# Keepsakes of the holds.
+values = [
+  "braid-ring",
+  "maker's punch",
+  "gate-token",
+  "rune-stone",
+]
+[weights]
+"braid-ring" = 2
+"maker's punch" = 1.5
+"gate-token" = 1
+"rune-stone" = 2

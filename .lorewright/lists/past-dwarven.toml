@@ -1,0 +1,12 @@
+# Pasts of the holds.
+values = [
+  "lost kin to a collapse in the deep workings",
+  "broke a masterwork in front of its buyer",
+  "walked the Deep Road end to end",
+  "stood a year's watch below and came up quieter",
+  "left one clan's service for another's",
+  "forged a piece they have never been able to equal",
+  "was struck from a clan's roll and written back in",
+]
+[weights]
+"lost kin to a collapse in the deep workings" = 2

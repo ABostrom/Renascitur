@@ -1,0 +1,10 @@
+# Rare stuff of Imperial weapons.
+values = [
+  "a sliver of [[Lux Lapis]] in the edge",
+  "dwarven steel",
+  "metal fallen in the Schism",
+]
+[weights]
+"a sliver of [[Lux Lapis]] in the edge" = 3
+"dwarven steel" = 2
+"metal fallen in the Schism" = 1

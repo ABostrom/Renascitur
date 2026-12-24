@@ -1,0 +1,16 @@
+# Bands and small companies found anywhere.
+values = [
+  "hired swords",
+  "travelling players",
+  "smugglers",
+  "bandits",
+  "pilgrims",
+  "hunters",
+]
+[weights]
+"hired swords" = 2
+"travelling players" = 1
+"smugglers" = 1
+"bandits" = 1.5
+"pilgrims" = 1
+"hunters" = 1

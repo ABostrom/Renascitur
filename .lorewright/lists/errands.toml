@@ -1,0 +1,17 @@
+# Why a traveller is on the road.
+values = [
+  "to reach {_to} before the next dark",
+  "to find someone last seen in {_to}",
+  "to bring a body home to {_to}",
+  "to sell what they carry in {_to}, no questions asked",
+  "to be anywhere but {_to}",
+  "to deliver a letter to {_to}, unopened",
+  "to deliver a letter to {_to}, opened",
+  "to collect a debt in {_to}",
+  "to see {_to} once before their eyes go",
+  "to take up a post in {_to}",
+  "to be married in {_to} to someone they have never met",
+  "to stand witness at a trial in {_to}",
+  "to get off this road by nightfall",
+  "to buy back a brother from the works at {_to}",
+]

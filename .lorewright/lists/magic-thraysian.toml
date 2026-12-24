@@ -1,10 +1,17 @@
-# In the Magocracy magic is the stuff of rank and law.
+# In Thraysia magic is tilsim: written, licensed and part of the furniture.
 values = [
-  "a licensed mage keeps the qanat flowing and takes a tithe of water for it",
-  "every child is tested for the spark at seven",
-  "the village headman answers to a mage's steward",
-  "spell-lamps light the bazaar, paid for by the mage's family",
-  "the unlicensed caster's punishment is posted at the well",
-  "a mage's lineage owns the village and everything in it",
+  "a licensed tilsimar keeps the qanat flowing and reports the hours to the Silsila",
+  "the pardah-stones are re-inked each spring, and the village feeds whoever comes to do it",
+  "a Glyphwarden walks the wards twice a year and writes everything down",
+  "an apprentice is lodged here to work off one of the Four Acts",
+  "the awnings carry small tilsim against the sun, older than anyone who sits under them",
+  "sealed grain keeps for years under tilsim, and the seal is worth more than the grain",
+  "one ward has drifted, and the letter asking for a carver has not been answered",
   "sand-wards hold back the dunes and fail a little more each year",
+  "someone learned sirrat here, and does not remember it",
+  "a tilsimar's lamp burns in the caravanserai, paid for by the Khadiyat",
+  "the healer wears the kolah and believes in nothing",
+  "ink was stolen last season, and the Inscripted Order has been twice",
+  "the village has petitioned three years for a ward of its own",
+  "old men swear they once saw a caster with a bare head, and are told to hush",
 ]

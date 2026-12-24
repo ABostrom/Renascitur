@@ -1,0 +1,15 @@
+# What ended it.
+values = [
+  "fell in the Psychic Schism and was never reclaimed",
+  "was emptied by plague",
+  "was starved out in a siege",
+  "burned, by the look of it from the inside",
+  "was walked away from in a single night",
+  "was undermined, and dropped into its own cellars",
+  "was robbed for its stone until nobody dared go further",
+  "lost its light and then its people",
+  "was flooded and drained and left",
+  "was sealed from the outside",
+]
+[weights]
+"fell in the Psychic Schism and was never reclaimed" = 4

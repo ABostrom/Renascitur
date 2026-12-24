@@ -1,0 +1,10 @@
+# Bands of Khalgar.
+values = [
+  "sworn company",
+  "fog guides",
+  "refugees",
+]
+[weights]
+"sworn company" = 2
+"fog guides" = 2
+"refugees" = 1

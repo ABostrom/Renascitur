@@ -1,0 +1,22 @@
+# Weapons of any land.
+values = [
+  "knife",
+  "dagger",
+  "spear",
+  "axe",
+  "bow",
+  "staff",
+  "sword",
+  "club",
+  "sling",
+]
+[weights]
+"knife" = 2
+"dagger" = 1.5
+"spear" = 2
+"axe" = 2
+"bow" = 1.5
+"staff" = 1
+"sword" = 1.5
+"club" = 0.7
+"sling" = 0.5

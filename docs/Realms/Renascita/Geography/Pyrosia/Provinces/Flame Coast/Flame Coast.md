@@ -9,11 +9,11 @@ terrain:
   - coast
   - forest
 dominant_culture: ''
-controlled_by: ''
+controlled_by: "[[Firebrand Empire]]"
 settlements:
   - "[[Raining Bay]]"
 created: '2025-04-21'
-updated: '2026-12-19'
+updated: '2026-12-24'
 ---
 
 ## Overview

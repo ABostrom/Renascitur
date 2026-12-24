@@ -1,0 +1,10 @@
+# What a village in swamp country can live on.
+values = [
+  "reeds",
+  "fishing",
+  "peat",
+]
+[weights]
+"reeds" = 2
+"fishing" = 1
+"peat" = 1

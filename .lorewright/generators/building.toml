@@ -1,4 +1,4 @@
-# A building the whole village shares: a well, a shrine, an inn, a watchtower.
+# A building the whole place shares: a well, a shrine, an inn, a watchtower, a market.
 description = "A building in a village or town (from its note)"
 makes = ["landmark"]
 folder = "Realms/Renascita/Geography/{continent}/Locations"
@@ -10,7 +10,10 @@ continent = "its.continent"
 controlled_by = "its.controlled_by"
 
 [fields]
-kind = { on = "{its.size}", cases = { hamlet = { table = { well = 3, shrine = 2, "meeting-house" = 1 } } }, else = { table = { well = 2, shrine = 2, chapel = 2, inn = 2, watchtower = 1, granary = 1, "meeting-house" = 1, bathhouse = 0.5 } } }
-_culture = { group = "cultures", of = ["{its.controlled_by}", "{its.continent}"], gap = "nobody has said what people live in {its.province}" }
+_culture = { group = "cultures", of = ["{inside}", "{inside.controlled_by}", "{inside.province}", "{inside.continent}"], gap = "nobody has said what people live in {inside}" }
+_place = { on = "{inside.size}", cases = { "town|city|great-city|hold" = "town", "hamlet|village" = "village" }, else = { group = "cities", of = ["{inside}"], else = "village" } }
+_town = { on = "{_place}", cases = { "town|city" = "town" }, else = "village" }
+kind = { on = "{inside.size}", cases = { hamlet = { table = { well = 3, shrine = 2, "meeting-house" = 1 } } }, else = { list = "buildings+buildings-{_town}+buildings-{_culture}" } }
 nature = { on = "{kind}", cases = { "chapel|shrine" = "divine" } }
-name = { names = "{_culture}", kind = "building", gender = "{kind}", gap = "no naming rules for the people of {its.province}" }
+known_for = { list = "known-for", chance = 0.7 }
+name = { names = "{_culture} places|{_culture}", kind = "building", gender = "{kind}", gap = "no naming rules for the people of {inside}" }

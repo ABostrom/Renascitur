@@ -1,0 +1,16 @@
+# Weapons of the Empire.
+values = [
+  "short sword",
+  "legion spear",
+  "war hammer",
+  "crossbow",
+  "falchion",
+  "shield",
+]
+[weights]
+"short sword" = 2
+"legion spear" = 2
+"war hammer" = 1
+"crossbow" = 1
+"falchion" = 1
+"shield" = 1

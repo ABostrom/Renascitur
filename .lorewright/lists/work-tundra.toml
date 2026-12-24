@@ -1,0 +1,8 @@
+# What a village in tundra country can live on.
+values = [
+  "herding",
+  "hunting",
+]
+[weights]
+"herding" = 3
+"hunting" = 2

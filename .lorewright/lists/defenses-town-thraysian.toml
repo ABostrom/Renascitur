@@ -1,0 +1,8 @@
+# Town defences in Thraysia.
+values = [
+  "a wall inside a double ring of pardah-stones",
+  "sand-wards, a wall and a Silsila garrison",
+  "warded gates, shut and silent from sunset",
+]
+[weights]
+"a wall inside a double ring of pardah-stones" = 3

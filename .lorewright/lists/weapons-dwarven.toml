@@ -1,0 +1,14 @@
+# Weapons of the holds.
+values = [
+  "war hammer",
+  "axe",
+  "war pick",
+  "shield",
+  "mace",
+]
+[weights]
+"war hammer" = 3
+"axe" = 2
+"war pick" = 2
+"shield" = 1.5
+"mace" = 1

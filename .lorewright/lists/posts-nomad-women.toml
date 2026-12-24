@@ -1,0 +1,8 @@
+# Callings the Rahalan give to women.
+values = [
+  "battle sister",
+  "earth mother",
+]
+[weights]
+"battle sister" = 2
+"earth mother" = 0.5

@@ -1,0 +1,16 @@
+# Bands of the Empire.
+values = [
+  "ruin salvagers",
+  "lapis hauliers",
+  "discharged legionaries",
+  "burial club",
+  "forge-hands' union",
+  "bargemen",
+]
+[weights]
+"ruin salvagers" = 1.5
+"lapis hauliers" = 1
+"discharged legionaries" = 1.5
+"burial club" = 0.7
+"forge-hands' union" = 0.8
+"bargemen" = 1

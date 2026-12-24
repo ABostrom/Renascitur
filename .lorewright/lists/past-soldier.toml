@@ -1,0 +1,10 @@
+# What the life of a soldier can leave behind it.
+values = [
+  "fought in the border wars",
+  "lost an eye in a skirmish",
+  "held a gate for one night and lost everyone else who held it",
+  "was flogged for sleeping on watch",
+  "buried an officer who needed burying",
+]
+[weights]
+"fought in the border wars" = 2

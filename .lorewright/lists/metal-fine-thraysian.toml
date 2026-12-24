@@ -1,0 +1,10 @@
+# Rare stuff of Thraysian weapons.
+values = [
+  "watered steel",
+  "glass-hard obsidian",
+  "steel inlaid with dead tilsim",
+]
+[weights]
+"watered steel" = 3
+"glass-hard obsidian" = 1.5
+"steel inlaid with dead tilsim" = 2

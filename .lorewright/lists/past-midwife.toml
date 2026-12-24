@@ -1,0 +1,8 @@
+# What the life of a midwife can leave behind it.
+values = [
+  "has brought half the village into the world",
+  "was accused of witchcraft and cleared",
+  "knows whose child is whose",
+]
+[weights]
+"has brought half the village into the world" = 2

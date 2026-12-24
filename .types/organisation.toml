@@ -8,3 +8,9 @@ colour = { dark = "#C495E0", light = "#8635B6" }
 parent_faction = { type = "link", to = ["faction", "organisation"] }
 realm = { type = "link", to = ["realm"], inherit = true }
 era_founded = { type = "text" }
+kind = { type = "text", note = "what sort of body: caravan, hired swords, council..." }
+leadership = { type = "list<link>", to = ["character"], note = "who leads it" }
+location = { type = "text", note = "where it is based, or was last seen", place = true }
+strength = { type = "text", note = "how many they are" }
+wants = { type = "list<text>" }
+troubles = { type = "list<text>" }

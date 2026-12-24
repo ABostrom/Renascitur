@@ -1,0 +1,10 @@
+# Wants of the holds.
+values = [
+  "to make one piece worth a place in the hall",
+  "a clan-name restored",
+  "to be told what the watch below is for",
+  "to see another hold before they die",
+  "an apprentice worth the trouble",
+]
+[weights]
+"to make one piece worth a place in the hall" = 2

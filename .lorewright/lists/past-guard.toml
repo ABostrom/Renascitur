@@ -1,0 +1,8 @@
+# What the life of a guard can leave behind it.
+values = [
+  "fought in the border wars",
+  "lost an eye in a skirmish",
+  "let a thief go and never said why",
+]
+[weights]
+"fought in the border wars" = 2

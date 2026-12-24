@@ -1,0 +1,10 @@
+# What a village in wasteland country can live on.
+values = [
+  "salvage",
+  "herding",
+  "mining",
+]
+[weights]
+"salvage" = 2
+"herding" = 2
+"mining" = 1

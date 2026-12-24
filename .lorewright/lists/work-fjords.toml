@@ -1,0 +1,8 @@
+# What a village in fjords country can live on.
+values = [
+  "fishing",
+  "hunting",
+]
+[weights]
+"fishing" = 4
+"hunting" = 1
