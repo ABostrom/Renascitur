@@ -30,6 +30,7 @@ Zarai is a young Rahalan who sleeps beside the last pardah-stone at [[Sang-e Akh
 ## Behind the Screen
 - **The wolf clan.** Zarai was born aboard Aghsehod, among the Kel Aghsi (see [[The Lineage of the Ships]]). She went out to hunt the wolf and failed. The rite is hard, and she is only human.
 - **The tightrope.** The wolf is awake in her, and nobody taught her to live with it. She walks the line between carrying the beast and being carried off by it. Her people would say she has too much *asuf*.
+- **The abomination.** The Rahalans know two ends to the journey: the hunter comes home with the wolf, or the wolf keeps the hunter. Zarai is stuck between them. She slips in and out of herself, sometimes within one conversation, and she can't always say which of them was holding the knife. To her own people she is a bit of an abomination, and on bad nights she agrees with them.
 - **How it shows.** When the wolf comes up it stops halfway: claws, teeth and yellow eyes, on a person's shape. In play she is a barbarian of the beast.
 - **What she wants.** To go home. Her part in the story is in [[The Zahirah Campaign]].
 
