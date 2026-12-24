@@ -26,7 +26,7 @@ New clans begin with new ships. When a Gaia bears offspring, the clan swells and
 
 It happens seldom. A Gaia lives a very long time and bears young so rarely that most Rahalans are born, grow old and die without seeing a clan divide. There are about a dozen major clans in the desert, and each has a couple of minor clans that look to it.
 
-The major clans carry gifts in the blood. Each has its own, and can trace it back through at least a few ships of its line.
+The major clans carry gifts in the blood. Each has its own, and can trace it back through at least a few ships of its line. They are the gifts of beasts: a hawk's eyes, a wolf's nose, a lizard's armour.
 
 Clan and ship live in symbiosis. The clan's blood feeds the Gaia, the Gaia shapes the blood, and the gift belongs to the two of them together. A Rahalan is born with it, but only their own clan's ship can wake it. Those who are cast out carry a gift they cannot use.
 
@@ -105,8 +105,9 @@ For the Rahalans, the Gaia vessels are more than architectural marvels; they are
 - **The Gaia's lineage.** The Gaia vessels come from the seeds of the World Tree on [[Mokoweri]], [[Mokoruuth]], and the [[Eversoul Grove]] that [[Iris Andras]] discovered there in the [[The First Age|First Age]]. The Sila Trees of the hidden oases are as far back as the Rahalans can trace them. How the seeds crossed the world to the desert is not known. Because of that lineage they cannot be corrupted.
 - **A science they don't know is one.** The Rahalan are of mixed descent, in part from the [[Solaran|Solarans]], though the trace is faint after so long (see [[Rahalan]]). The Grove Shapers' craft and the rites that sustain the Gaia are ancient Solaran bioscience, practised as spirituality by people who don't know what it is.
 - **The bond has happened before.** What passes between a clan and its Gaia is close kin to what [[Iris Andras]] did when she gave herself to the World Tree and rose as [[Irasandra]]. She too called herself a Grove Shaper.
+- **The beast in the blood.** The gifts are ancient Solaran biotech, still running in the blood and the wood. Iris Andras's great work before the tree was the bio-engineering of the [[Saurian|Saurians]], and this is the same science.
 - **Earth Mother.** The title of Earth Mother Soraya, the tribe's healer, echoes [[Irasandra]], the Earth Mother.
-- **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms. Cross that with *Farscape* (a living ship with its people aboard) and *Monster Hunter* (gear made from what you kill). The memory passed from ship to ship owes something to the Bene Gesserit.
+- **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms. Cross that with *Farscape* (a living ship with its people aboard), *Monster Hunter* (gear made from what you kill) and Aloy of *Horizon* (a hunter among the works of a lost science). The memory passed from ship to ship owes something to the Bene Gesserit.
 
 ### The Rahalan and the ink
 
