@@ -28,7 +28,7 @@ It happens seldom. A Gaia lives a very long time and bears young so rarely that 
 
 The major clans carry gifts in the blood. Each has its own, and can trace it back through at least a few ships of its line. They are the gifts of beasts: a hawk's eyes, a wolf's nose, a lizard's armour.
 
-Clan and ship live in symbiosis. The clan's blood feeds the Gaia, the Gaia shapes the blood, and the gift belongs to the two of them together. A Rahalan is born with it, but only their own clan's ship can wake it. Those who are cast out carry a gift they cannot use.
+Clan and ship live in symbiosis. The clan's blood feeds the Gaia, the Gaia shapes the blood, and the gift belongs to the two of them together. A Rahalan is born with it, but only their own clan's ship can wake it. Those who are cast out carry a gift with nothing to steady it.
 
 # Leadership and Governance
 

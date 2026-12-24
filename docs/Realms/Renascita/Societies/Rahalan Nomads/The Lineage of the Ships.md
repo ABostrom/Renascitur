@@ -42,6 +42,7 @@ The names are in the old tongue of the Rahalans. The beasts are given above.
 | Aghahar | valley |
 | Aman | water |
 | Amanar | the Hunter's stars |
+| Asuf | the wild, and the loneliness of it; how much of the beast is in a person |
 | Eblal | stone |
 | Egedi | sand |
 | Ehod | night |
