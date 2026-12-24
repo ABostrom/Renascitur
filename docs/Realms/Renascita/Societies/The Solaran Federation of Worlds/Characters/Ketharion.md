@@ -43,6 +43,8 @@ Ketharion signed himself the last of the Solarans, and believed it. Shut away in
 
 When Solara fell he led the people of the city out through the last of the gates. His wife stayed behind for the animals.
 
+There was no ascension for him, and no light. He kept his watch in a few small rooms on [[Mokoweri]], with [[SOL-4R]] for company, writing things down for people he would never meet. When he died nobody outside those rooms knew of it. He had been a good man all his life, and he was one at the end.
+
 > [!note]- Behind the screen
 > One of the player characters is Ketharion reborn, revealed in play. His final journal, written in hope to a future he knew his soul would reach, was a letter to himself.
 >
