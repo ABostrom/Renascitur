@@ -23,7 +23,7 @@ The journey is also when the beast in the blood comes awake (see [[Rahalan Nomad
 Rahalans are named according to their lineage. Once they succeed in the trial, they gain a second name, from the beast they killed or the profession they have chosen. Rahalans who fail their trial are considered outcasts and must leave the herd.
 
 ## Behind the Screen
-- **The beast can win.** Not all of those who never return are dead. In some the beast comes all the way through and stays, and out in the open desert, away from the ship, corruption finds them.
-- **What the trophy is.** The aberrant wolf that a young Rahalan is sent to kill may once have been a Rahalan who walked out on the same journey and failed it.
-- **Nobody knows.** The truth of it was lost long ago, and there is no secret being kept. Ask an elder why the wolf clans hunt the wolf and the answer is that they always have.
+- **The beast can win.** Not all of those who never return are dead. In some the beast comes all the way through and stays, and out in the open desert, away from the ship, corruption finds them. Every Rahalan knows this can happen, and knows it when they walk out.
+- **What the trophy is.** The aberrant wolf that a young Rahalan is sent to kill may once have been a Rahalan who walked out on the same journey and failed it. Killing it and bringing it back is how the lost come home. *The clan must be returned.*
+- **What they don't know.** Nobody can say why it has to go back to the ship. It is a matter of the spirit, and it has always been done. The reason was lost long ago: the ship takes back the beast she gave (see [[Rahalan Nomads#Behind the Screen]]).
 - **Inspiration.** The Wulfen of *Warhammer 40,000*'s Space Wolves.
