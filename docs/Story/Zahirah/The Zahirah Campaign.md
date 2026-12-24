@@ -28,7 +28,7 @@ Tone: grimdark and no-win. The world is broken; the party's wins are small, pers
 ## Arc
 
 ### Act 1: Zahirah to the last stone
-The commission, the city's politics, and the road north. At the north gate two tilsimar join the caravan, posted by [[The Silsila]]: one of them, Joel's cleric of [[Unimus]], hides a god behind his qalam. On the road the pardah is failing, and only the licensed can mend it. Beyond the last pardah-stone waits **the outcast**: a Rahalan who failed their trial, can't go home, and scrapes a living as a go-between at Azdaham's end of the desert trade. The only Rahalan who will talk to outsiders, because they have nothing left to lose.
+The commission, the city's politics, and the road north. At the north gate two tilsimar join the caravan, posted by [[The Silsila]]: one of them, Joel's cleric of [[Unimus]], hides a god behind his qalam. On the road the pardah is failing, and only the licensed can mend it. Beyond the last pardah-stone waits **the outcast**: a Rahalan who failed their trial, can't go home, and scrapes a living as a go-between at Azdaham's end of the desert trade. The only Rahalan who will talk to outsiders, because they have nothing left to lose. They were born to the wolf clan aboard Aghsehod (see [[The Lineage of the Ships]]), and wolves aren't made to be alone: exile is making them ill, and without meaning to they will start treating the party as a pack.
 
 Sessions: [[Session 1 - The Coral Gate]] (the city), [[Session 2 - The North Road]] (the gate and the road). Scenes: [[Two Tilsimar at the Gate]], [[The North Road]].
 
@@ -83,4 +83,4 @@ The data about Solara the party brings back to the Rahalan is the seed of the ma
 - How awake the Eimlaq is, and what waking it would mean. It is an arcanometric program (settled); likely it can talk but not move, and that its memory of the march on Solara is the clue.
 - Later beat: Vecna's remnants in [[Khalgar]] (the [[Velkhar Dominion]] as Vecna's war still being fought).
 - The Rahalan trial the outcast failed. Perhaps bonding with a Gaia heartseed that never woke.
-- The outcast's name and who they were.
+- The outcast's name, and who they were aboard Aghsehod.
