@@ -51,6 +51,10 @@ Everything a Rahalan has was once an animal. The hide is their tent and their co
 
 A kill is never just taken. The hunters kneel by it first and speak to the animal it used to be, before the rot had it, and tell it that it was a good one. Then the whole clan comes out with knives, and the work goes on through the night with singing. The old get the first cut and the hunter gets the last. By morning there is only a stain, and the children are sent to turn the sand over it. To leave part of a beast behind is worse than bad luck. It is saying that it died for nothing.
 
+And they eat it. There is hardly a clean animal left in the Dead Sands, so the meat is tainted and everyone at the fire knows it. It is dark, and it tastes of pennies, and it goes on twitching for a while after it is cut. The worst of it is boiled down for glue, the rest is smoked black, and it is eaten with a great deal of salt and no conversation. A child's first mouthful is an occasion. They are sick, and everyone cheers.
+
+It does something to them. After a big kill the camp doesn't sleep. Eyes catch the firelight that shouldn't, old quarrels come up, and the *asuf* is high in everybody until the morning. Travellers who are offered a bowl should know that it is a great honour, and should think about it carefully.
+
 Some are not to be used. When a hunter brings down a twisted beast of their own clan's line, no one draws a knife. It may be kin. It is wrapped, and carried home however far that is, and laid in the bed of the Heartroot with the clan's dead (see [[#Rituals and Traditions]]).
 
 What the clan can spare goes to the edge of the desert to be traded. City folk pay a great deal for a blade of black horn, and hang it on a wall.
