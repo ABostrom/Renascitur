@@ -29,8 +29,6 @@ The first ships had the beast's name and no more. When there was a single wolf i
 
 Elutinir is the oldest ship still sailing, and the people of the cities call her The Serene Wanderer. The youngest is Ahartufat, whom they call The Dawn's Harbinger.
 
-The wolf is no gift to anyone alone. A Kel Aghsi parted from the clan sickens, slowly at first: the appetite goes, then sleep, then the will to get up.
-
 ## Glossary
 
 The names are in the old tongue of the Rahalans. The beasts are given above.
