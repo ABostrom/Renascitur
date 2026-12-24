@@ -67,6 +67,10 @@ The Gaia vessels are the fruit of ancient Rahalan magic, a blend of arcane scien
 - **The Serene Wanderer:** Oldest among the active Gaias, its sprawling branches have sheltered countless generations, its roots entwined with the history of the Rahalan people themselves.
 - **The Dawn's Harbinger:** The latest to bloom, symbolizing hope and renewal for the Rahalans, its creation marked by the rare alignment of celestial bodies, imbuing it with potent magical energies.
 
+#### The Memory in the Wood
+
+A Gaia remembers. What her mother knew is in her from the seed, and what her mother's mother knew before that, so that even a sapling in its first season is old in some part of itself.
+
 #### The Grove Shapers
 
 At the heart of each Gaia's life and health stands the Grove Shaper, a master of both the mystical and the mundane aspects of the ship's care. From the moment of a Gaia's planting, the Grove Shaper forms a deep, symbiotic bond with the vessel, understanding its needs and guiding its growth. This relationship is lifelong, with many Grove Shapers choosing to merge their essence with their ship as their final act, ensuring its continued vitality and strengthening the bond between ship and tribe.
@@ -91,7 +95,7 @@ For the Rahalans, the Gaia vessels are more than architectural marvels; they are
 - **The Gaia's lineage.** The Gaia vessels come from the seeds of the [[Eversoul Grove]] and the World Trees. Because of that lineage they cannot be corrupted.
 - **A science they don't know is one.** The Rahalan are of mixed descent, in part from the [[Solaran|Solarans]], though the trace is faint after so long (see [[Rahalan]]). The Grove Shapers' craft and the rites that sustain the Gaia are ancient Solaran bioscience, practised as spirituality by people who don't know what it is.
 - **Earth Mother.** The title of Earth Mother Soraya, the tribe's healer, echoes [[Irasandra]], the Earth Mother.
-- **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms. Cross that with *Farscape* (a living ship with its people aboard) and *Monster Hunter* (gear made from what you kill).
+- **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms. Cross that with *Farscape* (a living ship with its people aboard) and *Monster Hunter* (gear made from what you kill). The memory passed from ship to ship owes something to the Bene Gesserit.
 
 ### The Rahalan and the ink
 
