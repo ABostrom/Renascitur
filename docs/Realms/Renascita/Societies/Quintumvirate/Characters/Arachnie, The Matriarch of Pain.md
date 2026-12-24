@@ -28,4 +28,6 @@ updated: '2026-12-06'
 > [!note]- Behind the screen: open threads
 > She was once a ship. Arachnie is Eghirdem, first of the scorpion line of the [[Rahalan Nomads]]' Gaia, merged with a [[Divine Soul]] in some aberrant way and shaped into something more. The Rahalans know nothing of it.
 >
-> **Open:** how it was done, and whose soul it was.
+> It was done by a dark bargain. [[Syuul, The Devourer|Syuul]] had sown the seeds of it long before, when the fall of the [[Solaran|Solarans]] was only beginning.
+>
+> **Open:** whose soul it was, and what she was promised. Divine Souls remember their past lives in pieces, and he may have hidden it there.
