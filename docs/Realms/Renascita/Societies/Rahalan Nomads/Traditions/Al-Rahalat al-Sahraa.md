@@ -21,6 +21,8 @@ The journey is also when the beast in the blood comes awake (see [[Rahalan Nomad
 
 The Rahalans call it *asuf*, which is their word for the open wild and for the loneliness a person feels in it. They use it too for how much of the beast is in someone. A child has none. A good hunter has enough. Someone with too much goes quiet at the fire and sits facing the dark, and the others start to watch them.
 
+To call the beast up on purpose is *essuf*. It is the nearest thing the Rahalans have to a spell, and every use of it leaves a little more asuf behind.
+
 ## Names and Outcasts
 Rahalans are named according to their lineage. Once they succeed in the trial, they gain a second name, from the beast they killed or the profession they have chosen. Rahalans who fail their trial are considered outcasts and must leave the herd.
 

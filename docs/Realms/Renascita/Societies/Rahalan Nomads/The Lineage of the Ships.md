@@ -47,6 +47,7 @@ The names are in the old tongue of the Rahalans. The beasts are given above.
 | Egedi | sand |
 | Ehod | night |
 | Eor | moon |
+| Essuf | the working that calls the beast up |
 | Timsi | fire |
 | Tiniri | the open plain |
 | Tet | eye; also a spring |
