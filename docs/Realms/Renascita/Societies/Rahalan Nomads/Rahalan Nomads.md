@@ -22,6 +22,8 @@ In the heart of the vast deserts surrounding the mystical city of [[Eltabarr]] l
 
 The Rahalans are many clans, and each clan lives aboard its own mothership: one of the great living vessels called [[#The Gaia Vessels|Gaia]]. Its branches shelter them, and they give their blood to its Heartroot.
 
+New clans begin with new ships. When a Gaia bears offspring, the clan swells and raises the young ship together until it is grown. Then the clan splits, and the new Gaia carries a clan of its own into the desert. Every clan can trace itself back to the one its ship came from.
+
 # Leadership and Governance
 
 Each clan is led by a young, strong female leader, chosen through a sacred ritual involving a small offering of blood. This leader is guided and counseled by a coven of elder women, who have transitioned from their roles as formidable warriors to become revered sources of wisdom and spiritual guidance.
@@ -78,7 +80,7 @@ At the heart of each Gaia's life and health stands the Grove Shaper, a master of
 
 The Rahalan people maintain a series of rituals and traditions that reflect their deep respect for and reliance on their Gaia vessels. The most sacred of these is the Moonblood Ceremony, where each member of the tribe offers a token of their blood to the ship's Heartroot, a living nexus of magic at the vessel's core. This ritual not only nourishes the Gaia but reinforces the communal bond between the Rahalans and their ship, each drop of blood a testament to their shared destiny.
 
-**The Blooming Ceremony:** A Gaia's blooming is a rare and momentous occasion, occurring only under specific, auspicious conditions. This event is marked by the Festival of New Roots, a celebration that encompasses both joyous festivities and solemn rites. The emergence of a new heartseed from a Gaia is witnessed by the entire tribe, and the selection of a new Grove Shaper for the nascent ship is a process steeped in ritual and significance.
+**The Blooming Ceremony:** A Gaia's blooming is a rare and momentous occasion, occurring only under specific, auspicious conditions. This event is marked by the Festival of New Roots, a celebration that encompasses both joyous festivities and solemn rites. The emergence of a new heartseed from a Gaia is witnessed by the entire tribe, and the selection of a new Grove Shaper for the nascent ship is a process steeped in ritual and significance. It is also the first sign that the clan will one day divide (see [[#Clans and Motherships]]).
 
 #### Cultural and Spiritual Significance
 
