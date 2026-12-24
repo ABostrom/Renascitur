@@ -2,9 +2,7 @@
 components: [myth]
 status: draft
 tags: []
-aliases:
-  - Tin Asuf
-  - She of the Wild
+aliases: []
 era: ''
 kind: legend
 subject: Where the Rahalans came from
@@ -66,5 +64,5 @@ She never had a ship. She never had a beast. The daughters called after her to a
 	- The one who looked too closely is [[Syuul, The Devourer|Syuul]].
 	- The flood is what [[Ishna]] let loose.
 	- The first ship was asking for the stars. The rest is in [[Rahalan Nomads#Behind the Screen]].
-- **What nobody knows.** Whether Tin Asuf ever lived, and where she was going.
+- **She was real.** [[Tin Asuf]] was a Solaran, and somewhere on that walk she became a god. Nobody knows where she was going.
 - **Inspiration.** The wandering peoples of *Dune*, and Tin Hinan, the ancestress of the Tuareg.
