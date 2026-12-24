@@ -1,5 +1,5 @@
 ---
-components: [deity]
+components: [deity, character]
 status: draft
 tags: []
 aliases:
@@ -13,6 +13,12 @@ residence: ''
 era_of_emergence: "[[The Second Age]]"
 worshipped_by:
   - "[[Rahalan Nomads]]"
+race: "[[Solaran]]"
+living_status: ascended
+nature: divine
+importance: major
+gender: female
+spouse: "[[Ketharion]]"
 created: '2026-12-24'
 updated: '2026-12-24'
 ---
@@ -36,8 +42,41 @@ She has not answered in a very long while. The oldest songs speak of her as some
 
 ## Behind the Screen
 
-- **Who she was.** A [[Solaran]], one of those who grew the starships. Her own name is lost, and Tin Asuf is only what other people called her. When [[Solara]] fell she took the last seeds and the last clean beasts of the land and carried them out into the sand (see [[Rahalan Nomads#Behind the Screen]]).
-- **How she rose.** The same way as [[Muradin]]: she gathered enough [[Luminis]] in one life to outshine the wheel. Nobody saw it happen, and it is possible she didn't notice. She was busy walking.
-- **Three who saved something.** Out of the ruin of the First Age, Muradin stood his ground, [[Iris Andras]] put down roots, and Tin Asuf left.
-- **Why she is silent.** The murder of [[Vecna]] at the end of [[The Second Age]] cut the world's last link to divine intervention, and she was on the far side of it.
-- **Open: [[Aelion]].** He is the light her people followed, and there is a tie between them that is not settled.
+### The Keeper of the Beasts
+
+She was a [[Solaran]], and she grew ships. When the starships went out to empty worlds they carried living things with them, two of this and a dozen of that, and somebody had to raise the hulls from seed and somebody had to know what a frightened oryx will do in the dark. She did both. She came to temple festivals with straw on her robe. Her husband was [[Ketharion]], the high priest of [[Solara]], nine feet tall and the gentlest man in the city, and he used to pick it off her during the hymns.
+
+### The Fall of Solara
+
+When the [[Endless Sun]] broke, Ketharion had a city to empty. The gates of the [[Ab Solara]] were failing one after another, and he stood at the last of them and sent his people through. There was no room for animals. She had known there wouldn't be. She was already in the beast houses, opening doors.
+
+They had a few minutes. He gave her the lamp from the altar, the old flame of [[Aelion]] that had burned in that temple since before there was a city around it. She told him his people would need it. He said that he knew the way, and she didn't. Then he went through the gate with the last of them and it closed, and neither ever learned that the other had lived.
+
+### The Twelve
+
+She walked out into the basin with whatever would follow her. It was dying as she crossed it. Each morning more of the beasts had turned, and she could do nothing for them except be quick.
+
+She had twelve seeds, the last there were. The wood of the World Tree can't be corrupted, so she put the beasts where the rot couldn't reach: one clean creature written into each seed. The twelve women who had walked with her gave their blood to bring the seeds up out of dead sand, and what was in the wood went into them as well. She hadn't planned that. The ships grew, but there was too little in that ground to make a starship. They could sail. They couldn't leave.
+
+### The Lamp
+
+What had come out of Solara was following them. It was a hunger, and it had been made from a sun, and it wanted light.
+
+There is a bird that nests on open ground. When something comes hunting, she runs out in front of it, dragging a wing as if it were broken, and lets it chase her until it is a long way from the nest. Tin Asuf had raised a great many of them.
+
+She sent the ships out by night with every fire covered. Then she uncovered the lamp, held it up where it could be seen for miles, and walked back the way they had come. She called out twice. *Don't follow me*, to the ships. Then she turned round, and said to the thing in the dark, *Follow me.*
+
+### The Ascension
+
+It followed her. It is not known how long she walked. She was old when she started, and she had no water. On the way she met others who had been left behind, people and beasts, and she sent each of them the way the ships had gone. Every one of those lives was a weight of [[Luminis]] on a soul that already carried a great deal of it, and somewhere out there, in the same night or a hundred years on, it was enough. She outshone the wheel, as [[Muradin]] did. She didn't stop to look.
+
+### Why She Doesn't Come
+
+It is still behind her. She can't go to the ships without bringing it to them, so she keeps walking and keeps the lamp up. The goddess of everyone who can't go home is one of them.
+
+### Threads
+
+- **Three who saved something.** Out of the ruin of the First Age, Muradin stood his ground, [[Iris Andras]] put down roots, and Tin Asuf drew the hunter off.
+- **What the clans heard.** She did say both things. The wolf clans and the lion clans are each half right.
+- **Her name.** Tin Asuf is what other people called her. Her own name is lost, though Ketharion knew it, and Ketharion was a [[Divine Soul]] and has been born again.
+- **Open: the twelve.** The tale says they were her daughters.

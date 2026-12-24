@@ -43,7 +43,7 @@ The beasts had been following her. The flood was turning them, one after another
 
 So the wolf looked at the eldest daughter, and she looked at the wolf, and she opened her coat to it. It lay down inside her the way you lie down in a tent. Then the hawk, then the snake, and every daughter took one in, until there were twelve daughters and twelve beasts and only twelve to feed. That's what you are. You're the tent. Be polite to whoever is sleeping in you.
 
-In the morning there were twelve daughters and twelve beasts, and nothing left over for Tin Asuf. She didn't seem to mind. She left the eldest the ship, and gave each of the others a seed, and told them all to stop crying because it was a waste of water. Then she took her stick and went on walking.
+In the morning there were twelve daughters and twelve beasts, and nothing left over for Tin Asuf. She didn't seem to mind. She left the eldest the ship, and gave each of the others a seed, and told them all to stop crying because it was a waste of water. Then she took her stick, and the one small lamp that had come out of the garden with her, and went on walking.
 
 She never had a ship. She never had a beast. The daughters called after her to ask where she was going, and she said something, but the wind had got up, and each of them heard it differently. We've been arguing about it ever since.
 
@@ -64,5 +64,5 @@ She never had a ship. She never had a beast. The daughters called after her to a
 	- The one who looked too closely is [[Syuul, The Devourer|Syuul]].
 	- The flood is what [[Ishna]] let loose.
 	- The first ship was asking for the stars. The rest is in [[Rahalan Nomads#Behind the Screen]].
-- **She was real.** [[Tin Asuf]] was a Solaran, and somewhere on that walk she became a god. Nobody knows where she was going.
+- **She was real.** [[Tin Asuf]] was a Solaran, and somewhere on that walk she became a god. She was leading the flood away from the ships.
 - **Inspiration.** The wandering peoples of *Dune*, and Tin Hinan, the ancestress of the Tuareg.
