@@ -70,8 +70,8 @@ The Gaia vessels are the fruit of ancient Rahalan magic, a blend of arcane scien
 
 **Notable Gaia Vessels:**
 
-- **Elu n'Tiniri, called The Serene Wanderer:** Oldest among the active Gaias, its sprawling branches have sheltered countless generations, its roots entwined with the history of the Rahalan people themselves.
-- **Ahar n'Tufat, called The Dawn's Harbinger:** The latest to bloom, symbolizing hope and renewal for the Rahalans, its creation marked by the rare alignment of celestial bodies, imbuing it with potent magical energies.
+- **Elutinir, called The Serene Wanderer:** Oldest among the active Gaias, its sprawling branches have sheltered countless generations, its roots entwined with the history of the Rahalan people themselves.
+- **Ahartufat, called The Dawn's Harbinger:** The latest to bloom, symbolizing hope and renewal for the Rahalans, its creation marked by the rare alignment of celestial bodies, imbuing it with potent magical energies.
 
 #### The First Seeds
 
