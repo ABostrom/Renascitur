@@ -96,6 +96,8 @@ The Rahalan people maintain a series of rituals and traditions that reflect thei
 
 **The Blooming Ceremony:** A Gaia's blooming is a rare and momentous occasion, occurring only under specific, auspicious conditions. This event is marked by the Festival of New Roots, a celebration that encompasses both joyous festivities and solemn rites. The emergence of a new heartseed from a Gaia is witnessed by the entire tribe, and the selection of a new Grove Shaper for the nascent ship is a process steeped in ritual and significance. It is also the first sign that the clan will one day divide (see [[#Clans and Motherships]]).
 
+**The Return of the Dead:** The dead go back to the ship. The body is laid in the black, wet bed around the Heartroot, among the leaf-fall and the bones of everyone who went before, and the Gaia takes it. In a season it is soil. In a few years it is wood, and there is a little more shade on the deck than there was. The beast goes back with the body, to wait for a child not yet born, so to leave one of the clan lying in the sand is the worst thing a Rahalan can do.
+
 #### Cultural and Spiritual Significance
 
 For the Rahalans, the Gaia vessels are more than architectural marvels; they are a living symbol of the tribe's identity, resilience, and unity. The ships embody the Rahalan's reverence for their ancestors, the natural world, and the mystical forces that govern their existence. The care and nurturing of these vessels represent a covenant between the Rahalans and the land they traverse, a promise of mutual respect and protection.
@@ -108,7 +110,7 @@ For the Rahalans, the Gaia vessels are more than architectural marvels; they are
 - **The beast in the blood.** The gifts are ancient Solaran biotech, still running in the blood and the wood. Iris Andras's great work before the tree was the bio-engineering of the [[Saurian|Saurians]], and this is the same science turned about. The Saurians are beasts given minds like a person's. The Rahalans are people with a beast's mind melded into their own.
 - **The ark.** The beasts in the blood are the true beasts of the desert, as they were before the land died and its creatures turned. The Solarans hid them in the seeds, and the Gaia, which cannot be corrupted, have kept them clean ever since. What a hawk clan carries may be the last clean hawk there is.
 - **Earth Mother.** The title of Earth Mother Soraya, the tribe's healer, echoes [[Irasandra]], the Earth Mother.
-- **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms. Cross that with *Farscape* (a living ship with its people aboard), *Monster Hunter* (gear made from what you kill) and Aloy of *Horizon* (a hunter among the works of a lost science). The memory passed from ship to ship owes something to the Bene Gesserit. The gifts, handed down a line from a lost founder, owe something to the gene-seed of *Warhammer 40,000*.
+- **Inspiration.** The Rahalan are close to the Fremen of *Dune*, and the Gaia fill the role of the sandworms. Cross that with *Farscape* (a living ship with its people aboard), *Monster Hunter* (gear made from what you kill) and Aloy of *Horizon* (a hunter among the works of a lost science). The memory passed from ship to ship owes something to the Bene Gesserit. The gifts, handed down a line from a lost founder, owe something to the gene-seed of *Warhammer 40,000*. The Return of the Dead has a little of the burial scene in *Waterworld*.
 
 ### The Rahalan and the ink
 
