@@ -7,5 +7,8 @@ body = ["The Text / Vision", "Interpretation", "Status"]
 kind = { type = "enum", values = ["prophecy", "omen", "dream", "portent"], default = "prophecy" }
 attributed_to = { type = "text" }
 era = { type = "text" }
+seen_in = { type = "link", to = ["region", "settlement"], note = "where", place = true }
+signs = { type = "list<text>", note = "what was seen" }
+readings = { type = "list<text>", note = "what people take it to mean" }
 foretold_in = { type = "text" }
 fulfilled_by = { type = "list<text>" }

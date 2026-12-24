@@ -5,6 +5,11 @@ body = ["The Myth", "Cultural Meaning", "Sources"]
 
 [fields]
 era = { type = "text" }
+kind = { type = "text", note = "legend, rumour, song, warning..." }
+subject = { type = "text", note = "what it is about" }
+told_in = { type = "list<link>", to = ["region", "settlement"], note = "where it is told" }
+tellings = { type = "list<text>", note = "how different people tell it" }
+traces = { type = "list<text>", note = "what there is to find for anyone who looks" }
 cultures_of_origin = { type = "list<text>" }
 related_events = { type = "list<text>" }
 chronicled_in = { type = "list<text>" }

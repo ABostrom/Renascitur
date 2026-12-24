@@ -28,6 +28,7 @@ customs = { type = "list<text>" }
 taboos = { type = "list<text>" }
 magic = { type = "list<text>", note = "how magic touches daily life here" }
 troubles = { type = "list<text>", note = "what is going wrong there just now" }
+known_for = { type = "list<text>", note = "what people elsewhere say of it" }
 
 # A child names its parent here; the parent's list is kept in step.
 [relations]

@@ -1,0 +1,19 @@
+# A family worth knowing in a town: its head and a few of the kin.
+description = "A noble or notable family, its head and its kin"
+
+[[stage]]
+id = "family"
+generator = "family"
+
+[[stage]]
+id = "head"
+generator = "family-head"
+from = "family"
+link_back = "current_head"
+
+[[stage]]
+id = "kin"
+generator = "family-member"
+from = "family"
+n = [1, 4]
+optional = true

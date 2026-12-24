@@ -1,0 +1,10 @@
+# Who holds what in a Rahalan camp.
+values = [
+  "hunting party",
+  "elders' circle",
+  "trail-keepers",
+]
+[weights]
+"hunting party" = 2
+"elders' circle" = 1.5
+"trail-keepers" = 1

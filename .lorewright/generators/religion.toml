@@ -1,0 +1,40 @@
+# A faith, sect or hidden cult: who it prays to, what it holds true, what it does and forbids, and the
+# heresy it is splitting over. Start it from a town, a region or a god. It prays to gods the world already
+# has, or to none; it never makes a new one.
+description = "A faith, sect or cult: its god, beliefs, rites, what it forbids and its heresy"
+makes = ["faction"]
+context = false
+folder = "{_home}/Religions"
+
+[from.settlement]
+seats_of_power = "it"
+
+[from.region]
+continent = "its.continent"
+
+[from.deity]
+worships = "it"
+
+[fields]
+seats_of_power = "{_seat}"
+_seat = { query = 'settlement && province == "{it}"', not = ["[[Solara]]", "[[Runehart]]", "[[The City of Gold]]"], else = { on = "{it.terrain}", cases = { "*" = "blank" }, else = { on = "{here.settlement}", cases = { "*" = "[[{here.settlement}]]" }, else = { query = 'settlement && controlled_by', not = ["[[Solara]]", "[[Runehart]]", "[[The City of Gold]]"] } } } }
+_where = { on = "{seats_of_power}", cases = { "*" = "{seats_of_power}" }, else = "{it}" }
+_culture = { group = "cultures", of = ["{_where}", "{_where.controlled_by}", "{_where.province}", "{_where.continent}"], gap = "nobody has said what people live in {_where}" }
+_hold = { group = "holds", of = ["{_where}", "{_where.controlled_by}"] }
+_home = { group = "homes", of = ["{_where}", "{_where.controlled_by}", "{_where.province}", "{_where.continent}"], else = "Realms/Renascita/Legendarium" }
+continent = { on = "{_where}", cases = { "*" = { copy = "_where.continent" } } }
+kind = { on = "{worships}", cases = { "Vecna|Bael|Moloch|Tiamat|Isolde|Lillith|Morbus" = "hidden cult" }, else = { list = "faiths-{_culture}" } }
+scale = { on = "{kind}", cases = { "hidden cult" = "cult" }, else = "religion" }
+worships = { on = "{kind}", cases = { "hidden cult" = { table = { "[[Vecna]]" = 1, "[[Bael]]" = 1, "[[Moloch]]" = 1.2, "[[Tiamat]]" = 1, "[[Isolde]]" = 1, "[[Lillith]]" = 1, "[[Morbus]]" = 1 } }, "soldiers' shrine-circle" = "[[Unimus]]", "caravan brotherhood" = { table = { "[[Aubrek]]" = 3, "[[Fernando]]" = 1 } } }, else = { on = "{_culture}", cases = { "Rahalan|Velkhar" = "blank", Mokoweri = "[[Irasandra]]", Arcturian = "[[Muradin]]", Dwarven = { on = "{_hold}", cases = { Tidebound = "blank", Flamebound = { table = { "[[Magnus]]" = 3, "[[Muradin]]" = 2 } } }, else = "[[Muradin]]" }, Imperial = { table = { "[[Unimus]]" = 5, "[[Magnus]]" = 2, "[[Bahamut]]" = 1, "[[Sune]]" = 1, "[[Fernando]]" = 1, "[[Dorian]]" = 0.7, "[[Saul]]" = 1 } }, Thraysian = { table = { "[[Aubrek]]" = 4, "[[Fernando]]" = 1.5, "[[Sune]]" = 1.5, "[[Dorian]]" = 1, "[[Saul]]" = 1 } } } } }
+_creed = { on = "{_culture}/{_hold}", cases = { "Dwarven/Tidebound" = "Tidebound" }, else = "{_culture}" }
+beliefs = { on = "{worships}", cases = { "*" = { list = "beliefs-{worships}+beliefs-{worships}+beliefs", n = 2 } }, else = { list = "beliefs-{_creed}+beliefs-{_creed}+beliefs", n = 2 } }
+rites = { on = "{kind}", cases = { "hidden cult" = { list = "rites+rites-hidden+rites-hidden", n = 2 } }, else = { list = "rites", n = 2 } }
+forbids = { list = "forbids" }
+heresy = { list = "heresies" }
+strength = { on = "{kind}", cases = { "hidden cult" = { range = [5, 25] } }, else = { range = [15, 200] } }
+known_for = { on = "{kind}", cases = { "hidden cult" = "blank" }, else = { list = "faction-known-for", chance = 0.7 } }
+wants = { list = "faith-wants" }
+troubles = { list = "faith-troubles" }
+# A cult nobody knows about stays off the public site.
+publish = { on = "{kind}", cases = { "hidden cult" = "false" } }
+name = { names = "Common", kind = "faith", parts = { place = "{_where}" } }

@@ -1,0 +1,20 @@
+# A noble or notable family of a town: a minor house in the Empire, a lineage in Thraysia, a clan in the holds.
+description = "A noble or notable family, lineage or clan of a town"
+makes = ["house"]
+context = false
+folder = "{_home}/Families"
+
+[from.settlement]
+seat_city = "it"
+
+[fields]
+seat_city = { copy = "here.settlement" }
+_culture = { group = "cultures", of = ["{seat_city}", "{seat_city.controlled_by}", "{seat_city.province}", "{seat_city.continent}"], gap = "nobody has said what people live in {seat_city}" }
+_hold = { group = "holds", of = ["{seat_city}", "{seat_city.controlled_by}"] }
+_home = { group = "homes", of = ["{seat_city}", "{seat_city.controlled_by}", "{seat_city.province}", "{seat_city.continent}"], else = "Realms/Renascita/Legendarium" }
+race = { on = "{_culture}", cases = { Imperial = { table = { "[[Human]]" = 1, "[[Leonin]]" = 1 } }, Thraysian = "[[Human]]", Dwarven = { value = "[[{_hold}]]" } } }
+parent_faction = { on = "{_culture}", cases = { Imperial = "[[Firebrand Empire]]", Thraysian = "[[Thraysian Magocracy]]", Rahalan = "[[Rahalan Nomads]]", Velkhar = "[[Velkhar Dominion]]", Dwarven = { on = "{_hold}", cases = { Flamebound = "[[Flamebound of Magnus' Rest]]", Icebound = "[[Icebound of Uftine]]", Stormbound = "[[Stormbound of Thundrakar]]", Tidebound = "[[Tidebound of Draumhavn]]" } } } }
+known_for = { list = "family-known-for" }
+wants = { list = "family-wants" }
+troubles = { list = "family-troubles" }
+name = { names = "{_culture}", kind = "house", gap = "no naming rules for {_culture} families" }

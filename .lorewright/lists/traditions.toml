@@ -1,0 +1,24 @@
+# Kinds of custom with a name of their own.
+values = [
+  "harvest feast",
+  "funeral rite",
+  "coming-of-age trial",
+  "wedding custom",
+  "night vigil",
+  "day of misrule",
+  "mourning fast",
+  "contest",
+  "oath-taking",
+  "market fair",
+]
+[weights]
+"harvest feast" = 2
+"funeral rite" = 2
+"coming-of-age trial" = 1.5
+"wedding custom" = 1.5
+"night vigil" = 1.5
+"day of misrule" = 1
+"mourning fast" = 1
+"contest" = 1.5
+"oath-taking" = 1
+"market fair" = 1

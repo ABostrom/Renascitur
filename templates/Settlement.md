@@ -25,6 +25,7 @@ customs: []
 taboos: []
 magic: []           # how magic touches daily life here
 troubles: []     # what is going wrong there just now
+known_for: []    # what people elsewhere say of it
 created: <% tp.date.now("YYYY-MM-DD") %>
 updated: <% tp.date.now("YYYY-MM-DD") %>
 ---

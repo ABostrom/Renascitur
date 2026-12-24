@@ -1,0 +1,18 @@
+# Who holds what in a Thraysian town.
+values = [
+  "water court",
+  "caravan syndicate",
+  "letter-writers' circle",
+  "unlicensed scribes",
+  "pardah wardens",
+  "relic buyers",
+  "lineage council",
+]
+[weights]
+"water court" = 1.5
+"caravan syndicate" = 1.5
+"letter-writers' circle" = 0.8
+"unlicensed scribes" = 1
+"pardah wardens" = 1
+"relic buyers" = 1
+"lineage council" = 1.2

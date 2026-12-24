@@ -1,0 +1,18 @@
+# Who holds what in an Imperial town.
+values = [
+  "citizens' league",
+  "Stained mutual aid",
+  "veterans' lodge",
+  "shrine congregation",
+  "informers' club",
+  "lamplighters' guild",
+  "workhouse committee",
+]
+[weights]
+"citizens' league" = 1.5
+"Stained mutual aid" = 1.5
+"veterans' lodge" = 1.5
+"shrine congregation" = 1
+"informers' club" = 0.7
+"lamplighters' guild" = 1.2
+"workhouse committee" = 0.7

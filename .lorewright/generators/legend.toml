@@ -1,0 +1,21 @@
+# A legend or rumour of a place, told three ways by three people, with something to find for anyone who
+# goes looking. It never says which telling is true.
+description = "A legend or rumour, told three ways by three people"
+makes = ["myth"]
+context = false
+folder = "Realms/Renascita/Legendarium/Legends"
+
+[from.settlement]
+told_in = "it"
+
+[from.region]
+told_in = "it"
+
+[fields]
+told_in = { copy = "here.settlement" }
+_where = "{told_in}"
+kind = { table = { legend = 2, rumour = 3, song = 1, warning = 1 } }
+subject = { list = "legend-subjects" }
+tellings = { list = "legend-tellings", n = 3 }
+traces = { list = "legend-truths" }
+name = { names = "Common", kind = "legend", parts = { place = "{_where}" } }

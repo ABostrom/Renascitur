@@ -55,6 +55,8 @@ co = ["Company", "Lanterns", "Hands", "Hounds", "Crows", "Wardens", "Irregulars"
 wn = ["Ashbite", "Cinderkiss", "Last Word", "Patience", "Widowlight", "Emberwake", "Gravewick", "Sootfang", "Kindling", "Quenchless", "The Reeve's Answer", "Morningstroke", "Tallowknife", "Penance", "Warm Welcome", "Greywake", "Coalheart", "Lampbreaker", "Second Vigil", "Ashen Oath", "The Long Argument", "Mercy's Edge"]
 
 [patterns]
+# A family with a name worth knowing.
+house = ["House {family}", "House {fam_a}{fam_b}"]
 "person.male" = ["{m} {family}", "{m} {fam_a}{fam_b}", "{m} {trade}"]
 "person.female" = ["{f} {family}", "{f} {fam_a}{fam_b}", "{f} {trade}"]
 person = ["{m} {family}", "{f} {family}", "{m} {fam_a}{fam_b}"]

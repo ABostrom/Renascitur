@@ -23,6 +23,8 @@ co = ["Shift", "Hammers", "Rope", "Lamps", "Picks", "Oathmen"]
 wn = ["Oathkeeper's Due", "Stonewake", "Deepsong", "Ringbreaker", "Quiet Maul", "The Third Blow", "Runebite", "Anvil's Debt", "Holdfast", "Undertone", "Graniteword", "Tongs-and-Temper", "Last Shift", "Doorwarden"]
 
 [patterns]
+# A family with a name worth knowing.
+house = ["Clan {fa}{fb}"]
 "person.male" = ["{m} {fa}{fb}"]
 "person.female" = ["{f} {fa}{fb}"]
 person = ["{m} {fa}{fb}", "{f} {fa}{fb}"]

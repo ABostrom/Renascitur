@@ -1,0 +1,12 @@
+# How the faithful of the holds gather.
+values = [
+  "forge congregation",
+  "burial brotherhood",
+  "oath-circle",
+  "hidden cult",
+]
+[weights]
+"forge congregation" = 3
+"burial brotherhood" = 1
+"oath-circle" = 1.5
+"hidden cult" = 1

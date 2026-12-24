@@ -14,3 +14,8 @@ location = { type = "text", note = "where it is based, or was last seen", place 
 strength = { type = "text", note = "how many they are" }
 wants = { type = "list<text>" }
 troubles = { type = "list<text>" }
+holds = { type = "list<text>", note = "what it has its hand on" }
+methods = { type = "list<text>", note = "how it gets its way" }
+known_for = { type = "list<text>", note = "what people say of it" }
+rival_factions = { type = "list<link>", to = ["cosmic-force", "deity", "faction", "house", "organisation"] }
+publish = { type = "text", default = "true", note = "false keeps the note off the public site" }

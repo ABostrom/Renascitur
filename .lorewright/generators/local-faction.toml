@@ -1,0 +1,26 @@
+# A guild, gang, league or council with a hold on part of a town: what it has its hand on, how it gets
+# its way, what it wants and what is wrong inside it.
+description = "A guild, gang, league or council with a hold on part of a town"
+makes = ["organisation"]
+context = false
+folder = "{_home}/Guilds"
+
+[from.settlement]
+location = "it"
+
+[fields]
+location = { copy = "here.settlement" }
+_culture = { group = "cultures", of = ["{location}", "{location.controlled_by}", "{location.province}", "{location.continent}"], gap = "nobody has said what people live in {location}" }
+_hold = { group = "holds", of = ["{location}", "{location.controlled_by}"] }
+_home = { group = "homes", of = ["{location}", "{location.controlled_by}", "{location.province}", "{location.continent}"], else = "Realms/Renascita/Legendarium" }
+kind = { list = "local-factions+local-factions-{_culture}+local-factions-{_culture}" }
+# Only a body the authorities own up to belongs to the state around it.
+parent_faction = { on = "{kind}", cases = { "*gang|smugglers*|moneylenders*|beggars*|reading circle|unlicensed*|Stained*|*informers*" = "blank" }, else = { on = "{_culture}", cases = { Imperial = "[[Firebrand Empire]]", Thraysian = "[[Thraysian Magocracy]]", Rahalan = "[[Rahalan Nomads]]", Velkhar = "[[Velkhar Dominion]]", Dwarven = { on = "{_hold}", cases = { Flamebound = "[[Flamebound of Magnus' Rest]]", Icebound = "[[Icebound of Uftine]]", Stormbound = "[[Stormbound of Thundrakar]]", Tidebound = "[[Tidebound of Draumhavn]]" } } } } }
+strength = { on = "{kind}", cases = { "*council|*court|*bench|*committee|reading circle|moneylenders*" = { range = [5, 14] } }, else = { range = [12, 90] } }
+holds = { list = "faction-holds" }
+methods = { list = "faction-methods", n = [1, 2] }
+wants = { list = "faction-wants" }
+troubles = { list = "faction-troubles" }
+known_for = { list = "faction-known-for" }
+rival_factions = { query = 'organisation && location == "{location}"', one = true, chance = 0.6 }
+name = { names = "Common", kind = "faction", parts = { place = "{location}" } }

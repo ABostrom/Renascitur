@@ -1,0 +1,68 @@
+# What a town is really about: two factions that want different things, a faith, a family, a rumour and
+# a job that has grown out of it.
+description = "A town's tensions: two factions, a faith, a family, a rumour and a job"
+
+[[stage]]
+id = "factions"
+generator = "local-faction"
+n = 2
+
+[[stage]]
+id = "leaders"
+generator = "leader"
+from = "factions"
+link_back = "leadership"
+
+[[stage]]
+id = "feud"
+ties = "rival_factions"
+among = "factions"
+n = 1
+
+[[stage]]
+id = "faith"
+generator = "religion"
+chance = 0.7
+optional = true
+
+[[stage]]
+id = "priest"
+generator = "leader"
+from = "faith"
+link_back = "leadership"
+optional = true
+
+[[stage]]
+id = "family"
+generator = "family"
+chance = 0.6
+optional = true
+
+[[stage]]
+id = "head"
+generator = "family-head"
+from = "family"
+link_back = "current_head"
+optional = true
+
+[[stage]]
+id = "rumour"
+generator = "legend"
+optional = true
+
+[[stage]]
+id = "tradition"
+generator = "tradition"
+chance = 0.5
+optional = true
+
+[[stage]]
+id = "villain"
+generator = "villain"
+chance = 0.4
+optional = true
+
+[[stage]]
+id = "job"
+generator = "job"
+optional = true

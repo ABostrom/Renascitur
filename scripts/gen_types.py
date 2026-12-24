@@ -23,7 +23,7 @@ PLACES = {"settlement", "landmark", "region", "continent", "feature", "range", "
 # Fields a new note copies from the note it was made from.
 INHERIT = {"realm", "continent", "province", "race", "culture"}
 # Fields that say where a note is: the map shows a note that isn't on it at the place they name.
-PLACE_FIELDS = {"location", "inside", "province"}
+PLACE_FIELDS = {"location", "inside", "province", "seen_in"}
 # The colour links to a trait wear: on dark themes, on light ones. A trait not listed gets its own.
 GREEN, BLUE, PURPLE, TEAL, ORANGE = (
     ("#86CF86", "#2A692A"),

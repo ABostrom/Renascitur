@@ -41,6 +41,10 @@ co = ["Riders", "Lamps", "Wheels", "Cousins", "Hands", "Bells", "Walkers", "Nint
 wn = ["Shabgir", "Zahr-e Mar", "Tir-e Mah", "Atash-dam", "Khamsin", "Sayeh", "Barq", "Zabaneh", "Nish-e Aghrab", "Simorgh's Quill", "The Pomegranate Knife", "Ab-e Siyah", "Sepideh", "Bad-e Garm", "The Tenth Night", "Khar-e Gol", "Mirror-of-Salt"]
 
 [patterns]
+# A family with a name worth knowing.
+house = ["Lineage of {root}"]
+"noble.male" = ["{m} al-{family}"]
+"noble.female" = ["{f} al-{family}"]
 "person.male" = ["{m} al-{root}", "{m} {root}{suffix}", "{m} {root}{suffix}"]
 "person.female" = ["{f} al-{root}", "{f} {root}{suffix}"]
 person = ["{m} al-{root}", "{f} {root}{suffix}"]

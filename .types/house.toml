@@ -13,5 +13,8 @@ seat_city = { type = "text" }
 primary_seat = { type = "text" }
 allied_houses = { type = "list<text>" }
 rival_houses = { type = "list<text>" }
+known_for = { type = "list<text>", note = "what people say of them" }
+wants = { type = "list<text>" }
+troubles = { type = "list<text>", note = "what they are hiding or failing at" }
 era_founded = { type = "text" }
 era_extinct = { type = "text" }
