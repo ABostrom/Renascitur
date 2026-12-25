@@ -38,7 +38,7 @@ location = { on = "{kind}/{_says}", cases = { "true/place" = "{_place}", "mistak
 
 # A lie is best told by somebody who is after it, or belongs to those who are.
 _seeker = { on = "{kind}", cases = { lie = { query = 'character && !living_status == deceased && !importance == major && affiliation == "{about.sought_by}"' } } }
-_teller = { copy = "_self", else = { copy = "_seeker", else = { query = 'character && !living_status == deceased && !importance == major && location == "{_place}"', not = ["{_holder}"], else = { query = 'character && !living_status == deceased && !importance == major && location', not = ["{_holder}"] } } } }
+_teller = { copy = "_self", else = { copy = "_seeker", else = { query = 'character && !living_status == deceased && !importance == major && location == "{_place}"', not = ["{_holder}"], chance = 0.6, else = { query = 'character && !living_status == deceased && !importance == major && location', not = ["{_holder}"] } } } }
 told_by = { on = "{kind}", cases = { lie = "{_teller} (lie)" }, else = "{_teller}" }
 heard = { list = "rumour-sources" }
 name = { on = "{_says}", cases = { place = "{about.name} is in {location.name}, says {_teller.name}" }, else = "{owner.name} has {about.name}, says {_teller.name}" }
