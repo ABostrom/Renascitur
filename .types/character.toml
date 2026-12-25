@@ -43,6 +43,10 @@ parents = { type = "list<link>", to = ["character"] }
 children = { type = "list<link>", to = ["character"] }
 friends = { type = "list<link>", to = ["character"] }
 rivals = { type = "list<link>", to = ["character"] }
+aim = { type = "text", note = "what they are set on now, where wants are what they have always wanted" }
+aim_about = { type = "link", to = ["artifact", "character", "faction", "house", "item", "landmark", "organisation", "settlement"], note = "who or what the aim is about" }
+blocked_by = { type = "list<link>", to = ["character"], note = "who stands in the way of it" }
+blocks = { type = "list<link>", to = ["character"], note = "whose aims they stand in the way of" }
 scheme = { type = "text", note = "for a villain: what they are trying to bring about" }
 methods = { type = "list<text>", note = "how they go about it" }
 weakness = { type = "text", note = "where they can be got at" }
@@ -55,3 +59,4 @@ spouse = { inverse = "character.spouse" }
 parents = { inverse = "character.children" }
 friends = { inverse = "character.friends" }
 rivals = { inverse = "character.rivals" }
+blocked_by = { inverse = "character.blocks" }

@@ -1,0 +1,9 @@
+# Somebody set on something, and whoever is in the way.
+name = "Blocked aims"
+from = ["settlement"]
+query = 'character && location == "{it}" && living_status != dead'
+each = "blocked_by"
+says = "{it} wants {its.aim}, and {other} is in the way"
+run = "job"
+start_from = "{its.location}"
+set = { npcs = ["{it}", "{other}"] }

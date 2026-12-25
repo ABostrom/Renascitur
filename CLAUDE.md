@@ -142,6 +142,8 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
   culture and by what the role is of. Don't write titles into `role`.
 - Kin are links and go both ways: `spouse` with `spouse`, `parents` with `children`, `friends` and
   `rivals` with themselves. The checker flags one-way pairs.
+- An aim is what somebody is set on now (`aim`, `aim_about`), with whoever is in the way in `blocked_by`
+  (their `blocks` answers it). `wants` are what they have always wanted.
 - `.lorewright/` holds the generator pack (generators, pipelines, lists, name grammars). Generated
   notes are data only; the gaps a run reports (`lorewright gen village --each region`) are lore
   still to be settled, so ask Aaron rather than filling them in.
@@ -172,6 +174,10 @@ person: start people, faiths and rumours from the town's note.
   which people, and lists end in it (`customs-thraysian`, `trades-dwarven`). `holds.toml` sorts the four
   dwarven holds and `bodies.toml` the kinds of faction `member` takes its posts from
   (`posts-khadiyat`). A new faction needs adding to these. List files are lower case.
+- Started from a place or person that is there, a run adds only what is missing: `existing` on a stage says how to
+  find what is there. The `aims` stage gives some of the people made an aim against a real neighbour.
+- `threads/` says what counts as unsettled round a place (blocked aims, rivals, an inn nobody keeps).
+  `lorewright gen threads --from "<town>"` lists them, each with the command that makes a job of it.
 - To add an entry, edit the list. A list ending in a people, a trade or a terrain is joined to the
   plain one; it needn't exist.
 - Names come from `names/`, one grammar a people. `mokoweri-places`, `arcturian-places` and

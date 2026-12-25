@@ -65,6 +65,9 @@ FIELD_TARGETS = {
     "children": {"character"},
     "friends": {"character"},
     "rivals": {"character"},
+    "aim_about": {"character", "settlement", "landmark", "faction", "house", "organisation", "item", "artifact"},
+    "blocked_by": {"character"},
+    "blocks": {"character"},
 }
 
 # (child component, child field, parent component, parent list field): a child naming a parent
@@ -84,6 +87,7 @@ TWO_WAY = [
     ("character", "parents", "character", "children"),
     ("character", "friends", "character", "friends"),
     ("character", "rivals", "character", "rivals"),
+    ("character", "blocked_by", "character", "blocks"),
 ]
 
 # The display part may start "\|": how a link is written inside a table row.
