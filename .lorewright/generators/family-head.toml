@@ -22,6 +22,8 @@ _home = { group = "homes", of = ["{affiliation}", "{location}", "{location.contr
 _work = { on = "{location.economy}", cases = { "farming|herding|mining|quarrying|fishing|salt|trade|milling|logging|charcoal|hunting|reeds|peat|caravan|dates|coral|ferry|salvage|garrison|smithing|gardens" = "{location.economy}", "*oral*" = "coral", "*erry*" = "ferry", "*alvage*" = "salvage", "*ish*" = "fishing", "*oat*" = "herding", "*rain*" = "farming", "*aravan*" = "caravan" } }
 _place = { on = "{location.size}", cases = { "town|city|great-city|hold" = "city", "hamlet|village" = "village" }, else = { group = "cities", of = ["{location}"] } }
 profession = "head of the family"
+# The hold's own smithing. Radiant Forging takes a rite, so nobody is given it here.
+craft = { on = "{profession}/{rank}/{_hold}", cases = { "smith/journeyman/stormbound|smith/master/stormbound" = "[[Stormforging]]", "smith/journeyman/icebound|smith/master/icebound" = "[[Iceforging]]", "smith/journeyman/tidebound|smith/master/tidebound" = "[[Tideforging]]" } }
 rank = "head of the family"
 social_class = "gentry"
 wealth = { on = "{profession}", cases = { "beggar" = "destitute", "moneylender" = { table = { comfortable = 2, rich = 1 } } }, else = { on = "{social_class}", cases = { common = { table = { destitute = 1, poor = 4, modest = 2 } }, middling = { table = { poor = 1, modest = 3, comfortable = 2 } }, gentry = { table = { comfortable = 2, rich = 1 } } } } }

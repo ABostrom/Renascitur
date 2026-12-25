@@ -30,6 +30,8 @@ _home = { group = "homes", of = ["{affiliation}", "{location}", "{location.contr
 # What the place lives on: the generator's own words, or read out of a hand-written economy.
 _work = { on = "{location.economy}", cases = { "farming|herding|mining|quarrying|fishing|salt|trade|milling|logging|charcoal|hunting|reeds|peat|caravan|dates|coral|ferry|salvage|garrison|smithing|gardens" = "{location.economy}", "*oral*" = "coral", "*erry*" = "ferry", "*alvage*" = "salvage", "*ish*" = "fishing", "*oat*" = "herding", "*rain*" = "farming", "*aravan*" = "caravan" } }
 _place = { on = "{location.size}", cases = { "town|city|great-city|hold" = "city", "hamlet|village" = "village" }, else = { group = "cities", of = ["{location}"] } }
+# The hold's own smithing. Radiant Forging takes a rite, so nobody is given it here.
+craft = { on = "{profession}/{rank}/{_hold}", cases = { "smith/journeyman/stormbound|smith/master/stormbound" = "[[Stormforging]]", "smith/journeyman/icebound|smith/master/icebound" = "[[Iceforging]]", "smith/journeyman/tidebound|smith/master/tidebound" = "[[Tideforging]]" } }
 rank = { on = "{_body}", cases = { "tilsimar|glyphwarden|scholar" = { on = "{age}", cases = { "<24" = "apprentice", "24-45" = "journeyman", ">45" = { table = { magister = 2, journeyman = 2 } } } }, "legion|hold-guard|rebel|devourer|night-warrior" = { on = "{age}", cases = { "<24" = "recruit", ">=24" = { table = { "in the ranks" = 4, veteran = 2 } } } } }, else = { on = "{age}", cases = { "<22" = "junior", "22-45" = { table = { "in good standing" = 4, trusted = 1 } }, ">45" = { table = { senior = 2, "in good standing" = 2 } } } } }
 # The Magocracy's casters are licensed: tilsim, written with a qalam.
 magic = { on = "{_body}", cases = { "tilsimar|glyphwarden" = "tilsim" } }

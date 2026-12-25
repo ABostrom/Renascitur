@@ -2,15 +2,15 @@
 values = [
   "[[Hunter]]",
   "[[Fisher]]",
-  "[[Trapper]]",
-  "[[Furrier]]",
-  "[[Carver]]",
-  "[[Sled-driver]]",
+  "trapper",
+  "furrier",
+  "carver",
+  "sled-driver",
 ]
 [weights]
 "[[Hunter]]" = 3
 "[[Fisher]]" = 2.5
-"[[Trapper]]" = 1.5
-"[[Furrier]]" = 1
-"[[Carver]]" = 0.8
-"[[Sled-driver]]" = 0.8
+"trapper" = 1.5
+"furrier" = 1
+"carver" = 0.8
+"sled-driver" = 0.8

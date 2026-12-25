@@ -2,13 +2,13 @@
 values = [
   "[[Priest]]",
   "[[Soldier]]",
-  "[[Lampwright]]",
-  "[[Road-warden]]",
-  "[[Herald]]",
+  "lampwright",
+  "road-warden",
+  "herald",
 ]
 [weights]
 "[[Priest]]" = 0.4
 "[[Soldier]]" = 0.4
-"[[Lampwright]]" = 0.4
-"[[Road-warden]]" = 0.3
-"[[Herald]]" = 0.05
+"lampwright" = 0.4
+"road-warden" = 0.3
+"herald" = 0.05

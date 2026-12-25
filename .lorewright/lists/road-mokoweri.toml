@@ -2,11 +2,11 @@
 values = [
   "[[Navigator]]",
   "[[Hunter]]",
-  "[[Herb-gatherer]]",
-  "[[Carver]]",
+  "herb-gatherer",
+  "carver",
 ]
 [weights]
 "[[Navigator]]" = 2
 "[[Hunter]]" = 2
-"[[Herb-gatherer]]" = 1
-"[[Carver]]" = 1
+"herb-gatherer" = 1
+"carver" = 1

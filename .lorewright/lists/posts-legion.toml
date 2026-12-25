@@ -1,20 +1,20 @@
 # Posts in the Empire's service.
 values = [
-  "[[Legionary]]",
-  "[[Road-warden]]",
-  "[[Clerk]]",
-  "[[Ward-keeper]]",
-  "[[Tax-collector]]",
-  "[[Sergeant]]",
-  "[[Officer]]",
-  "[[Surgeon]]",
+  "legionary",
+  "road-warden",
+  "clerk",
+  "ward-keeper",
+  "tax-collector",
+  "sergeant",
+  "officer",
+  "surgeon",
 ]
 [weights]
-"[[Legionary]]" = 4
-"[[Road-warden]]" = 2
-"[[Clerk]]" = 2
-"[[Ward-keeper]]" = 1.5
-"[[Tax-collector]]" = 1
-"[[Sergeant]]" = 1.5
-"[[Officer]]" = 0.7
-"[[Surgeon]]" = 0.5
+"legionary" = 4
+"road-warden" = 2
+"clerk" = 2
+"ward-keeper" = 1.5
+"tax-collector" = 1
+"sergeant" = 1.5
+"officer" = 0.7
+"surgeon" = 0.5

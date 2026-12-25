@@ -2,11 +2,11 @@
 values = [
   "[[Salvager]]",
   "[[Merchant]]",
-  "[[Labourer]]",
+  "labourer",
   "[[Guard]]",
 ]
 [weights]
 "[[Salvager]]" = 4
 "[[Merchant]]" = 1
-"[[Labourer]]" = 1
+"labourer" = 1
 "[[Guard]]" = 1

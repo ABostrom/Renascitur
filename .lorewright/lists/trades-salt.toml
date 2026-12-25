@@ -1,8 +1,8 @@
 # Trades of a place that lives on salt.
 values = [
-  "[[Saltworker]]",
+  "saltworker",
   "[[Fisher]]",
 ]
 [weights]
-"[[Saltworker]]" = 6
+"saltworker" = 6
 "[[Fisher]]" = 2

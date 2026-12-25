@@ -2,19 +2,19 @@
 values = [
   "[[Smith]]",
   "[[Miner]]",
-  "[[Mason]]",
-  "[[Engineer]]",
-  "[[Brewer]]",
-  "[[Lorekeeper]]",
-  "[[Hold-guard]]",
-  "[[Trader]]",
+  "mason",
+  "engineer",
+  "brewer",
+  "lorekeeper",
+  "hold-guard",
+  "trader",
 ]
 [weights]
 "[[Smith]]" = 3
 "[[Miner]]" = 2.5
-"[[Mason]]" = 1.5
-"[[Engineer]]" = 1.5
-"[[Brewer]]" = 1
-"[[Lorekeeper]]" = 0.7
-"[[Hold-guard]]" = 1.5
-"[[Trader]]" = 1
+"mason" = 1.5
+"engineer" = 1.5
+"brewer" = 1
+"lorekeeper" = 0.7
+"hold-guard" = 1.5
+"trader" = 1

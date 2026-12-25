@@ -8,6 +8,7 @@ cultures:
   - "[[People of Mokoweri]]"
 work: []
 serves: []
+traditions: []
 created: '2026-12-25'
 updated: '2026-12-25'
 ---

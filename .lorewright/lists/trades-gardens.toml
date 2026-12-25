@@ -1,14 +1,14 @@
 # Trades of a place that lives on gardens.
 values = [
-  "[[Gardener]]",
+  "gardener",
   "[[Fisher]]",
   "[[Weaver]]",
-  "[[Carver]]",
+  "carver",
   "[[Hunter]]",
 ]
 [weights]
-"[[Gardener]]" = 4
+"gardener" = 4
 "[[Fisher]]" = 2
 "[[Weaver]]" = 1
-"[[Carver]]" = 1.5
+"carver" = 1.5
 "[[Hunter]]" = 1

@@ -3,20 +3,20 @@ values = [
   "[[Farmer]]",
   "[[Fisher]]",
   "[[Hunter]]",
-  "[[Carver]]",
+  "carver",
   "[[Weaver]]",
   "[[Navigator]]",
-  "[[Boatwright]]",
-  "[[Herb-gatherer]]",
+  "boatwright",
+  "herb-gatherer",
   "[[Saurids|saurid]]",
 ]
 [weights]
 "[[Farmer]]" = 2
 "[[Fisher]]" = 2
 "[[Hunter]]" = 2
-"[[Carver]]" = 1.5
+"carver" = 1.5
 "[[Weaver]]" = 1
 "[[Navigator]]" = 0.8
-"[[Boatwright]]" = 0.6
-"[[Herb-gatherer]]" = 1
+"boatwright" = 0.6
+"herb-gatherer" = 1
 "[[Saurids|saurid]]" = 0.1

@@ -25,6 +25,7 @@ titles = { type = "list<link>", to = ["title"], note = "titles held, e.g. Forgeb
 magic = { type = "list<text>" }
 age = { type = "text" }
 profession = { type = "text", note = "a profession note, or plain words for a standing that is no trade" }
+craft = { type = "link", to = ["tradition"], note = "their people's own way of the trade, if they were taught it: a tradition" }
 rank = { type = "text", note = "standing within the trade or office: apprentice, journeyman, master..." }
 social_class = { type = "text", note = "where they stand in their society's order" }
 wealth = { type = "enum", values = ["destitute", "poor", "modest", "comfortable", "rich"] }

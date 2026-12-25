@@ -27,6 +27,8 @@ _work = { on = "{location.economy}", cases = { "farming|herding|mining|quarrying
 _place = { on = "{location.size}", cases = { "town|city|great-city|hold" = "city", "hamlet|village" = "village" }, else = { group = "cities", of = ["{location}"] } }
 _faith = { on = "{affiliation.scale}", cases = { "religion|cult" = "yes" } }
 profession = { list = "trades+trades-{_work}+trades-{_place}+trades-{_culture}" }
+# The hold's own smithing. Radiant Forging takes a rite, so nobody is given it here.
+craft = { on = "{profession}/{rank}/{_hold}", cases = { "smith/journeyman/stormbound|smith/master/stormbound" = "[[Stormforging]]", "smith/journeyman/icebound|smith/master/icebound" = "[[Iceforging]]", "smith/journeyman/tidebound|smith/master/tidebound" = "[[Tideforging]]" } }
 rank = { table = { "in good standing" = 3, trusted = 1, "new blood" = 1, doubting = 0.7 } }
 social_class = { on = "{rank}", cases = { "hand|apprentice|acolyte" = "common", "tenant|journeyman" = { table = { common = 3, middling = 1 } }, "freeholder|master|priest" = { table = { middling = 3, common = 1 } } }, else = { on = "{profession}", cases = { "merchant|innkeeper|midwife|healer|shopkeeper|clerk|moneylender|physician|steward|shrine-keeper|navigator|reef-pilot" = "middling" }, else = "common" } }
 wealth = { on = "{profession}", cases = { "beggar" = "destitute", "moneylender" = { table = { comfortable = 2, rich = 1 } } }, else = { on = "{social_class}", cases = { common = { table = { destitute = 1, poor = 4, modest = 2 } }, middling = { table = { poor = 1, modest = 3, comfortable = 2 } }, gentry = { table = { comfortable = 2, rich = 1 } } } } }

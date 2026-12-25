@@ -1,12 +1,12 @@
 # Trades of a place that lives on fishing.
 values = [
   "[[Fisher]]",
-  "[[Boatwright]]",
-  "[[Saltworker]]",
-  "[[Netmaker]]",
+  "boatwright",
+  "saltworker",
+  "netmaker",
 ]
 [weights]
 "[[Fisher]]" = 7
-"[[Boatwright]]" = 1
-"[[Saltworker]]" = 0.5
-"[[Netmaker]]" = 0.6
+"boatwright" = 1
+"saltworker" = 0.5
+"netmaker" = 0.6

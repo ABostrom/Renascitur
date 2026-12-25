@@ -1,20 +1,20 @@
 # Trades of the living under the Dominion.
 values = [
   "[[Farmer]]",
-  "[[Gardener]]",
-  "[[Groom]]",
-  "[[Mason]]",
-  "[[Vintner]]",
-  "[[Sworn Guard]]",
-  "[[Steward]]",
+  "gardener",
+  "groom",
+  "mason",
+  "vintner",
+  "sworn guard",
+  "steward",
   "[[Weaver]]",
 ]
 [weights]
 "[[Farmer]]" = 3
-"[[Gardener]]" = 1
-"[[Groom]]" = 0.8
-"[[Mason]]" = 0.8
-"[[Vintner]]" = 0.6
-"[[Sworn Guard]]" = 1
-"[[Steward]]" = 0.4
+"gardener" = 1
+"groom" = 0.8
+"mason" = 0.8
+"vintner" = 0.6
+"sworn guard" = 1
+"steward" = 0.4
 "[[Weaver]]" = 0.8

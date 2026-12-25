@@ -2,13 +2,13 @@
 values = [
   "[[Soldier]]",
   "[[Smith]]",
-  "[[Farrier]]",
-  "[[Carter]]",
+  "farrier",
+  "carter",
   "[[Innkeeper]]",
 ]
 [weights]
 "[[Soldier]]" = 5
 "[[Smith]]" = 1
-"[[Farrier]]" = 0.6
-"[[Carter]]" = 1
+"farrier" = 0.6
+"carter" = 1
 "[[Innkeeper]]" = 0.4

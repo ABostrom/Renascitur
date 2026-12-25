@@ -3,12 +3,14 @@ components: [tradition]
 status: draft
 tags: []
 aliases: []
-culture: ''
+culture: "[[Dwarven Clans]]"
 realm: "[[Renascita]]"
 era: ''
 society: "[[Flamebound of Magnus' Rest]]"
+professions:
+  - "[[Smith]]"
 created: '2025-04-19'
-updated: '2026-12-07'
+updated: '2026-12-25'
 ---
 > *"The flame does not shape metal. It shapes the [[soul]]. The steel is just what survives the truth."*  
 > — [[Maerra Vulkess]], High Devout of the [[Watch of the Dying Flame]]

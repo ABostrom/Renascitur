@@ -90,6 +90,7 @@ parent's list in the same change. `scripts/check_vault.py` flags any pair that o
 | celestial `paired_with:` | celestial `paired_with:` |
 | cosmic-force `part_of:` | cosmic-force `members:` |
 | profession `cultures:` | culture `professions:` |
+| tradition `professions:` | profession `traditions:` |
 
 These links are one-way by design, but always set them:
 
@@ -181,9 +182,11 @@ person: start people, faiths and rumours from the town's note.
 - Names come from `names/`, one grammar a people. `mokoweri-places`, `arcturian-places` and
   `velkhar-places` name places only: how those peoples name themselves isn't settled, so their people
   come out unnamed and can't be locked in until someone names them.
-- A person's `culture` and `profession` link to notes. A new trade in a `trades-`, `road-` or `posts-` list is
-  written `"[[Cooper]]"` and needs its note in `Professions/`, listed by its culture too. A posting of an
-  ordinary trade shows its own words: `"[[Guard|city guard]]"`. A standing that is no trade (`scion`) stays plain.
+- A person's `culture` links to its note. So does a `profession` that has one: only everyday trades (Smith, Weaver)
+  and the ones a people is known for (Yaeger, Bone Carver) get a note, written `"[[Smith]]"` in the `trades-`,
+  `road-` and `posts-` lists. The rest are plain words. Don't make a note for a trade with nothing to say of it.
+- How one people goes about a trade is a tradition, not another profession: Stormforging has `professions:`
+  Smith, and a Stormbound smith has it as their `craft`.
 - Shops: a town is never given a kind of shop it has, and somebody living there with the right trade and no
   shop becomes the keeper before anyone new is made. What a keeper hides is a scene in `Story/Secrets/`,
   which is never public; a secret master's hidden piece is an item with `publish: false`. Never put the

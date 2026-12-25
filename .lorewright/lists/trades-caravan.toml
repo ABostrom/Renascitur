@@ -1,14 +1,14 @@
 # Trades of a place that lives on caravan.
 values = [
-  "[[Caravaneer]]",
+  "caravaneer",
   "[[Merchant]]",
   "[[Innkeeper]]",
-  "[[Herder]]",
-  "[[Farrier]]",
+  "herder",
+  "farrier",
 ]
 [weights]
-"[[Caravaneer]]" = 5
+"caravaneer" = 5
 "[[Merchant]]" = 1.8
 "[[Innkeeper]]" = 0.7
-"[[Herder]]" = 1
-"[[Farrier]]" = 0.5
+"herder" = 1
+"farrier" = 0.5

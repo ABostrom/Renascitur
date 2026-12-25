@@ -9,6 +9,7 @@ shared = { type = "text", default = "false", note = "true when every culture has
 cultures = { type = "list<link>", to = ["culture"], note = "the cultures it is particular to, or known for" }
 work = { type = "list<text>", note = "what a place lives on that brings it: fishing, mining, salt" }
 serves = { type = "list<link>", to = ["faction", "house", "organisation"], note = "the factions, houses or orders that have it as a post" }
+traditions = { type = "list<link>", to = ["tradition"], note = "how particular peoples go about it: Stormforging for a smith" }
 
 # A child names its parent here; the parent's list is kept in step.
 [relations]

@@ -1,10 +1,10 @@
 # Trades of a place that lives on peat.
 values = [
-  "[[Labourer]]",
-  "[[Reed-cutter]]",
+  "labourer",
+  "reed-cutter",
   "[[Fisher]]",
 ]
 [weights]
-"[[Labourer]]" = 3
-"[[Reed-cutter]]" = 2
+"labourer" = 3
+"reed-cutter" = 2
 "[[Fisher]]" = 1

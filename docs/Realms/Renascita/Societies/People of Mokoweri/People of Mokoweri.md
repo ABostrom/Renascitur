@@ -7,16 +7,7 @@ races:
   - "[[Human]]"
 homeland: "[[Mokoweri]]"
 professions:
-  - "[[Boatwright]]"
-  - "[[Carver]]"
-  - "[[Farmer]]"
-  - "[[Fisher]]"
-  - "[[Healer]]"
-  - "[[Herb-gatherer]]"
-  - "[[Hunter]]"
   - "[[Navigator]]"
-  - "[[Storyteller]]"
-  - "[[Weaver]]"
   - "[[Saurids]]"
 era_bloom: ''
 era_decline: ''

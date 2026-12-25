@@ -1,18 +1,18 @@
 # Posts of a licensed tilsimar.
 values = [
   "[[Healer]]",
-  "[[Ward-carver]]",
-  "[[Registrar]]",
-  "[[Cistern-keeper]]",
-  "[[Caravan-sealer]]",
-  "[[Clerk|ink clerk]]",
-  "[[Judge of Petitions]]",
+  "ward-carver",
+  "registrar",
+  "cistern-keeper",
+  "caravan-sealer",
+  "ink clerk",
+  "judge of petitions",
 ]
 [weights]
 "[[Healer]]" = 2
-"[[Ward-carver]]" = 2
-"[[Registrar]]" = 1.5
-"[[Cistern-keeper]]" = 1
-"[[Caravan-sealer]]" = 1.5
-"[[Clerk|ink clerk]]" = 1
-"[[Judge of Petitions]]" = 0.5
+"ward-carver" = 2
+"registrar" = 1.5
+"cistern-keeper" = 1
+"caravan-sealer" = 1.5
+"ink clerk" = 1
+"judge of petitions" = 0.5

@@ -1,12 +1,12 @@
 # Posts in the Inscripted Order that anyone may know of.
 values = [
-  "[[Inspector]]",
-  "[[Ink Auditor]]",
-  "[[Warrant-bearer]]",
-  "[[Archivist]]",
+  "inspector",
+  "ink auditor",
+  "warrant-bearer",
+  "archivist",
 ]
 [weights]
-"[[Inspector]]" = 4
-"[[Ink Auditor]]" = 2
-"[[Warrant-bearer]]" = 1.5
-"[[Archivist]]" = 1
+"inspector" = 4
+"ink auditor" = 2
+"warrant-bearer" = 1.5
+"archivist" = 1

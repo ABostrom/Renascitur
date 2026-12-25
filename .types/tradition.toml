@@ -8,9 +8,14 @@ culture = { type = "link", to = ["culture", "faction"], inherit = true }
 society = { type = "link", to = ["culture", "faction"], note = "the faction that practises it" }
 realm = { type = "link", to = ["realm"], inherit = true }
 era = { type = "text" }
+professions = { type = "list<link>", to = ["profession", "tradition"], note = "for a craft: the trades it is a people's own way of" }
 kind = { type = "text", note = "feast, funeral rite, trial, vigil..." }
 practised_in = { type = "list<link>", to = ["region", "settlement"], note = "the places that keep it" }
 held = { type = "text", note = "when" }
 rites = { type = "list<text>", note = "what is done" }
 meaning = { type = "list<text>", note = "what people say it is for" }
 troubles = { type = "list<text>", note = "what is going wrong with it" }
+
+# A child names its parent here; the parent's list is kept in step.
+[relations]
+professions = { inverse = "profession.traditions" }

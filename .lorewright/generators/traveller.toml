@@ -25,7 +25,7 @@ _hold = { group = "holds", of = ["{origin}", "{affiliation}", "{location}", "{lo
 race = { on = "{_culture}", cases = { Imperial = { copy = "location.populated_by", one = true, else = { table = { "[[Human]]" = 6, "[[Leonin]]" = 4, "[[Orc]]" = 0.5, "[[Gnome]]" = 0.3 } } }, Thraysian = { table = { "[[Human]]" = 14, "[[Tiefling]]" = 1 } }, Dwarven = { on = "{_hold}", cases = { "*" = "[[{_hold}]]" }, else = "[[Dwarf]]" }, Rahalan = "[[Rahalan]]", Mokoweri = { copy = "location.populated_by", one = true, else = { table = { "[[Mokoweri Human]]" = 5, "[[Mokuun]]" = 2, "[[Saurian]]" = 2 } } }, Arcturian = "[[Uftine Human]]", Velkhar = "[[Human]]" } }
 _home = { group = "homes", of = ["{affiliation}", "{location}", "{location.controlled_by}", "{location.province}", "{location.continent}"], else = "Realms/Renascita/Legendarium" }
 profession = { list = "road+road-{_culture}+road-{_culture}" }
-social_class = { on = "{profession}", cases = { "merchant|clerk|courier|preacher" = "middling" }, else = "common" }
+social_class = { on = "{profession}", cases = { "merchant|clerk of the Silsila|courier of House Orien|preacher" = "middling" }, else = "common" }
 wealth = { on = "{profession}", cases = { "beggar" = "destitute", "moneylender" = { table = { comfortable = 2, rich = 1 } } }, else = { on = "{social_class}", cases = { common = { table = { destitute = 1, poor = 4, modest = 2 } }, middling = { table = { poor = 1, modest = 3, comfortable = 2 } }, gentry = { table = { comfortable = 2, rich = 1 } } } } }
 qualities = { list = "qualities", n = [2, 3] }
 manner = { on = "{age}", cases = { "<6" = "blank" }, else = { list = "manners" } }
