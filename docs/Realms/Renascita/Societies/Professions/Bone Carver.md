@@ -9,7 +9,9 @@ cultures:
 work: []
 serves:
   - "[[Rahalan Nomads]]"
-form_of: []
+form_of:
+  - "[[Butcher]]"
+  - "[[Craftsperson]]"
 forms: []
 traditions: []
 created: '2026-12-25'
