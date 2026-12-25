@@ -24,21 +24,21 @@ updated: '2026-12-24'
 ---
 ## Description
 
-Tin Asuf, She of the Wild, is the one who went on walking. The [[Rahalan Nomads|Rahalans]] tell their children how she picked up twelve strangers on her way out of the flood, gave every one of them a ship, and kept none (see [[The Tale of Tin Asuf]]). No two clans agree on what she looked like. They agree on the stick, and on her feet.
+Tin Asuf, She of the Wild, is the wanderer the [[Rahalan Nomads|Rahalans]] say led them out of the flood and gave them their ships (see [[The Tale of Tin Asuf]]). Every clan describes her differently, but she always carries a walking stick and a small lamp.
 
 ## Domain
 
-She belongs to anyone who can't go home: the exile, the outcast, the child who let go of a hand in the market, the last of a people. She isn't asked to end the road. She is asked for company on it.
+She watches over the lost, the exiled and anyone who can't go home.
 
 ## Worship
 
-There are no temples and no priests, and a Rahalan would be puzzled to hear her called a god. She is family, and she is late.
+She has no temples or priests. The Rahalans think of her as an ancestor and would be surprised to hear her called a god.
 
-A cup of water is left out for her on the lowest branch of every ship at dusk. A stranger who comes in alone off the sand is given water before a name is asked. People who are truly lost say her name out loud, once, and then choose a direction. It is thought rude to say it twice, since she heard you the first time.
+At dusk each ship leaves a cup of water out for her on its lowest branch. Strangers who come in alone from the desert are given water before they are asked their name, in case one of them is her. Rahalans who are lost say her name aloud before choosing a direction.
 
 ## History
 
-She has not answered in a very long while. The oldest songs speak of her as someone who might come round the next dune, and somewhere in the middle of them, without remark, that stops.
+Nobody has seen her in living memory. The oldest songs expect her to return, and the later ones don't mention it.
 
 ## Behind the Screen
 

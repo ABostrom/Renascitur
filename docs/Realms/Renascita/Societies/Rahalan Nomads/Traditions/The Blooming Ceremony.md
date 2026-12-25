@@ -25,7 +25,7 @@ When the seed is ready the clan stops in a sheltered place, and the Tin Ulh is p
 The Tin Ulh does not come back from this. The sapling is the start of the new ship, and they are its Heartroot.
 
 ## The Growing
-A sapling is far too small to carry anyone. For the first few years it is hauled on a sledge behind its mother and guarded like a child. It feeds on the clan's blood at every Moonblood and grows a little faster in good years. Once it is the size of a cart it begins to pull itself along.
+A sapling is far too small to carry anyone. Its roots spread into a small keel, and for the first few years it sails on a line in its mother's wake, where the sand is already broken and easier to cut. It feeds on the clan's blood at every Moonblood and grows a little faster in good years. When its keel is strong enough to cut sand of its own, the line comes off and it sails beside her.
 
 After about twenty years there is room on the deck for a few families, and the first of them move across. Another Grove Shaper tends the branches as they spread, training them into shelter, walkways and masts. It takes two generations before the ship can support a full clan. When it can, the clan divides, and the new ship sails under a leader of its own.
 

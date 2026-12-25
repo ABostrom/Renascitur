@@ -91,6 +91,10 @@ The Gaia vessels are the fruit of ancient Rahalan magic, a blend of arcane scien
 - **Elutinir, called The Serene Wanderer:** Oldest among the active Gaias, its sprawling branches have sheltered countless generations, its roots entwined with the history of the Rahalan people themselves.
 - **Ahartufat, called The Dawn's Harbinger:** The latest to bloom, symbolizing hope and renewal for the Rahalans, its creation marked by the rare alignment of celestial bodies, imbuing it with potent magical energies.
 
+#### Sailing the Sand
+
+A Gaia sails the desert as other ships sail the sea. Her roots have grown together into a keel, and she drives herself forward by moving them. The sand parts at her bow, rolls away on both sides like waves and closes again behind her. From a distance the clan's ship is a stand of trees with a plume of dust behind it.
+
 #### The First Seeds
 
 Every Gaia comes down from the ancient seeds. The first ships grew from them, and each generation since has been born of the last, mother to daughter, down to the ships that sail now. The lineage is clear at its two ends. In the middle it is broken, and there are generations of ships whose names no one can give. What is known is set down in [[The Lineage of the Ships]]. What is told to children is [[The Tale of Tin Asuf]].
