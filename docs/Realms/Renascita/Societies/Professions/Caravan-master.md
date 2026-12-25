@@ -6,10 +6,6 @@ aliases: []
 shared: false
 cultures:
   - "[[Thraysian]]"
-  - "[[Thraysian]]"
-  - "[[Thraysian]]"
-  - "[[Thraysian]]"
-  - "[[Thraysian]]"
 work: []
 serves:
   - "[[Khadiyat-e Azdaham]]"

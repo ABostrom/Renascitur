@@ -7,17 +7,6 @@ shared: false
 cultures:
   - "[[Thraysian]]"
   - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
 work: []
 serves:
   - "[[Sultanate of Zahirah]]"

@@ -6,10 +6,6 @@ aliases: []
 shared: true
 cultures:
   - "[[Thraysian]]"
-  - "[[Thraysian]]"
-  - "[[Thraysian]]"
-  - "[[Thraysian]]"
-  - "[[Thraysian]]"
 work:
   - "ferry"
   - "trade"

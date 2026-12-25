@@ -7,8 +7,6 @@ shared: true
 cultures:
   - "[[People of Mokoweri]]"
   - "[[Thraysian]]"
-  - "[[Thraysian]]"
-  - "[[Thraysian]]"
 work: []
 serves:
   - "[[Thraysian Magocracy]]"

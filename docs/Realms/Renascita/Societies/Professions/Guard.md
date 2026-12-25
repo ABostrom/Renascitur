@@ -7,17 +7,6 @@ shared: true
 cultures:
   - "[[Thraysian]]"
   - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
 work:
   - "salvage"
 serves:

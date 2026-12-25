@@ -6,12 +6,6 @@ aliases: []
 shared: false
 cultures:
   - "[[Dwarven Clans]]"
-  - "[[Dwarven Clans]]"
-  - "[[Dwarven Clans]]"
-  - "[[Dwarven Clans]]"
-  - "[[Dwarven Clans]]"
-  - "[[Dwarven Clans]]"
-  - "[[Dwarven Clans]]"
 work:
   - "mining"
 serves:

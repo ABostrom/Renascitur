@@ -6,21 +6,6 @@ aliases: []
 shared: false
 cultures:
   - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Thraysian]]"
-  - "[[Thraysian]]"
-  - "[[Thraysian]]"
-  - "[[Thraysian]]"
   - "[[Thraysian]]"
 work: []
 serves:

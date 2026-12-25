@@ -6,17 +6,6 @@ aliases: []
 shared: true
 cultures:
   - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
-  - "[[Imperial]]"
 work: []
 serves:
   - "[[House Cannith]]"

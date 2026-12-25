@@ -6,7 +6,6 @@ aliases: []
 shared: false
 cultures:
   - "[[Thraysian]]"
-  - "[[Thraysian]]"
 work: []
 serves:
   - "[[Athenaeum of Arcane Arts and Sciences]]"

@@ -6,12 +6,6 @@ aliases: []
 shared: true
 cultures:
   - "[[Dwarven Clans]]"
-  - "[[Dwarven Clans]]"
-  - "[[Dwarven Clans]]"
-  - "[[Dwarven Clans]]"
-  - "[[Dwarven Clans]]"
-  - "[[Dwarven Clans]]"
-  - "[[Dwarven Clans]]"
   - "[[Velkhar]]"
 work:
   - "quarrying"
