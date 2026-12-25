@@ -15,7 +15,7 @@ values = [
   "porter",
   "servant",
   "washer",
-  "butcher",
+  "[[Butcher]]",
   "barber",
   "moneylender",
   "apothecary",
@@ -41,7 +41,7 @@ values = [
 "porter" = 1.2
 "servant" = 1.5
 "washer" = 0.7
-"butcher" = 0.7
+"[[Butcher]]" = 0.7
 "barber" = 0.4
 "moneylender" = 0.3
 "apothecary" = 0.4

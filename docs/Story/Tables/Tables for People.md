@@ -154,7 +154,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 56-61 | Porter |
 | 62-69 | Servant |
 | 70-72 | Washer |
-| 73-75 | Butcher |
+| 73-75 | [[Butcher]] |
 | 76-77 | Barber |
 | 78 | Moneylender |
 | 79-80 | Apothecary |
