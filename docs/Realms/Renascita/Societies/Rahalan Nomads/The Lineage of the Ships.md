@@ -91,7 +91,7 @@ A ship in italics is gone.
 
 Elutinir is the oldest ship still sailing, and the people of the cities call her The Serene Wanderer. The youngest is Ahartufat, whom they call The Dawn's Harbinger. Leltet has borne two daughters and outlived them both. If she goes, there are no more hawks.
 
-There are no more scorpions. Eghirdem was one of the twelve first mothers, and only her name has come down. No ship of her line sails, and nobody can say when the last one was seen.
+There is no scorpion clan, and as far as anyone knows there never was. Eghirdem was one of the twelve first mothers, and only her name has come down.
 
 ## How the Great Ships Got Their Names
 

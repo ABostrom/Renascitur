@@ -54,9 +54,15 @@ They had a few minutes. He gave her the lamp from the altar, the old flame of [[
 
 ### The Twelve
 
-She walked out into the basin with whatever would follow her. It was dying as she crossed it. There were people in it too, field hands and travellers and a few who had run the wrong way, and she stopped for every one she saw. Twelve of them lived, all women, and strangers to each other. Each morning more of the beasts had turned, and she could do nothing for them except be quick.
+She walked out into the basin with whatever would follow her. It was dying as she crossed it. There were people in it too, field hands and travellers and whole families who had run the wrong way, and she stopped for every one she saw. Before long there were hundreds behind her, and no shade, and no water. Each morning more of the beasts had turned, and she could do nothing for them except be quick.
 
-She had twelve seeds, the last there were. The seed of the World Tree can't be corrupted, so she put the beasts where the rot couldn't reach: one clean creature written into each seed. The twelve gave their blood to bring the seeds up out of dead sand, and what was in the wood went into them as well. She hadn't planned that. The ships grew, but there was too little in that ground to make a starship. They could sail. They couldn't leave.
+She had twelve seeds, the last there were. The seed of the World Tree can't be corrupted, so she put the beasts where the rot couldn't reach: one clean creature written into each seed. But a seed needs ground, and there was no clean ground left between there and the sea. She knew of one other way. [[Iris Andras]] had done it on [[Mokoweri]], with the great tree.
+
+Twelve women stepped forward. They were strangers to her and to each other, and [[Solaran|Solarans]] every one. A seed was set under the skin of each, close to the heart. For a while it only made them strong. One stopped needing water. One could hear what was coming under the sand. They carried children on their backs for days. Then, one after another, they asked the others to stop, and stood still, and took root.
+
+They were the first mothers. Everyone else climbed up into their branches and was saved, and those people's children are the Rahalans. There was too little in that ground to make a starship. The twelve could sail. They couldn't leave.
+
+One of the twelve was already listening to somebody else (see [[Arachnie, The Matriarch of Pain]]).
 
 ### The Lamp
 
