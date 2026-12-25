@@ -1,0 +1,75 @@
+# A magic item, for somebody, some body, or a place to hold. Common to rare ones are borrowed from the books as
+# they are. Very rare and above are the world's own: a new name, look and history over a book item's rules.
+# The rarer it is, the more past it has. `rules` names the book item's note, which is only on the PC.
+description = "A magic item: borrowed from the books up to rare, the world's own above that"
+makes = ["item"]
+context = false
+folder = "Realms/Renascita/Legendarium/Items"
+
+[from.character]
+owner = "it"
+
+[from.faction]
+owner = "it"
+
+[from.house]
+owner = "it"
+
+[from.organisation]
+owner = "it"
+
+[from.settlement]
+location = "it"
+
+[from.landmark]
+location = "it"
+
+[from.region]
+location = "it"
+
+[fields]
+location = { on = "={owner}", cases = { "=" = { copy = "here.settlement" }, _ = "blank" } }
+rarity = { table = { common = 4, uncommon = 4, rare = 3, "very rare" = 1.5, legendary = 0.7 } }
+# One of each: a second borrowed one would have the same name.
+_have = { query = 'item || artifact', field = "name", n = 9999 }
+_item = { on = "{rarity}", cases = { common = { list = "magic-items-common", not = ["{_have}"] }, uncommon = { list = "magic-items-uncommon", not = ["{_have}"] }, rare = { list = "magic-items-rare", not = ["{_have}"] }, "very rare" = { list = "magic-items-very-rare" }, legendary = { list = "magic-items-legendary" }, artifact = { list = "magic-items-artifact" } } }
+_own = { on = "{rarity}", cases = { "very rare|legendary|artifact" = "yes" } }
+_tier = { on = "{rarity}", cases = { "legendary|artifact" = "legendary", "very rare" = "very-rare", rare = "rare", uncommon = "uncommon" }, else = "common" }
+kind = { group = "magic-item-kinds", of = ["{_item}"] }
+rules = "{_item} (rules)"
+book = { group = "magic-item-books", of = ["{_item}"] }
+attunement = { group = "magic-item-attunement", of = ["{_item}"] }
+
+# Where it belongs: the place it is in, or its holder's.
+_place = { on = "={location}", cases = { "=" = { copy = "owner.location", else = { copy = "owner.seats_of_power", one = true } }, _ = "{location}" } }
+_region = { on = "{_place.components}", cases = { "*region*" = "{_place}" }, else = { copy = "_place.province" } }
+_culture = { group = "cultures", of = ["{owner}", "{owner.affiliation}", "{owner.culture}", "{_place}", "{_place.controlled_by}", "{_region}", "{_place.continent}", "{_region.continent}"] }
+_hold = { group = "holds", of = ["{owner}", "{owner.affiliation}", "{_place}", "{_place.controlled_by}"] }
+
+condition = { on = "{_tier}", cases = { "common|uncommon" = { on = "{kind}", cases = { "potion|scroll|*powder|*dust|oil|*paste|*salve|*ointment|*bead*" = "blank" }, else = { list = "conditions" } } } }
+material = { on = "{_own}/{kind}", cases = { "yes/potion|yes/scroll|yes/tattoo" = "blank", "yes/*" = { list = "metal-fine-{_hold}", else = { list = "metal-fine-{_culture}", else = { list = "metal" } } } } }
+properties = { on = "{_own}", cases = { yes = { list = "magic-signs" } } }
+curse = { on = "{_tier}", cases = { rare = { list = "magic-curses", chance = 0.08 }, very-rare = { list = "magic-curses", chance = 0.25 }, legendary = { list = "magic-curses", chance = 0.4 } } }
+known_for = { on = "{_tier}", cases = { common = "blank" }, else = { list = "weapon-quirks" } }
+
+# Its past. A house or a body with a name in the wiki, first near by and then anywhere on the same continent.
+_bodies = '(components == house || components == organisation || components == faction) && !publish == false && !scale == cult && !scale == hamlet'
+_continent = { copy = "_place.continent", else = { copy = "_region.continent" } }
+maker = { on = "{_tier}", cases = { "common|uncommon" = "blank" }, else = { query = '{_bodies} && links_to == "{_region}"', not = ["{owner}"], chance = 0.4, else = { query = '{_bodies} && links_to == "{_continent}"', not = ["{owner}"] } } }
+_near = { on = "{_tier}", cases = { "common|uncommon" = "blank" }, else = { query = '{_bodies} && links_to == "{_continent}"', not = ["{owner}", "{maker}"], else = { query = '{_bodies}', not = ["{owner}", "{maker}"] } } }
+_far = { on = "{_tier}", cases = { "very-rare|legendary" = { query = '{_bodies}', not = ["{owner}", "{maker}", "{_near}"] } } }
+_dead = { on = "{_tier}", cases = { legendary = { query = 'character && living_status == deceased', not = ["{owner}"], chance = 0.7 } } }
+bearers = { on = "{_tier}", cases = { rare = { pick = ["{_near}"], chance = 0.6 }, very-rare = { pick = ["{_near}", "{_far}"], n = [1, 2] }, legendary = { pick = ["{_near}", "{_far}", "{_dead}"], n = 3 } } }
+past = { on = "{_tier}", cases = { "common|uncommon" = "blank", legendary = { list = "magic-bearers", n = 2 } }, else = { list = "magic-bearers" } }
+seen_at = { on = "{_tier}", cases = { "very-rare" = { list = "magic-events", chance = 0.7 }, legendary = { list = "magic-events" } } }
+# Only one nobody has can be lost.
+lost_in = { on = "{_tier}/{owner}", cases = { "legendary/" = { list = "magic-events", not = ["{seen_at}"] }, "very-rare/" = { list = "magic-events", not = ["{seen_at}"], chance = 0.4 } } }
+sought_by = { on = "{_tier}", cases = { very-rare = { query = '{_bodies}', chance = 0.4, not = ["{owner}", "{maker}", "{bearers}"] }, legendary = { query = '{_bodies}', n = [1, 2], not = ["{owner}", "{maker}", "{bearers}"] } } }
+
+# Where a lost one lies is for the GM, and so is a curse.
+_secret = { on = "={lost_in}", cases = { "=" = "blank", _ = { on = "={location}", cases = { "=" = "blank", _ = "yes" } } } }
+hidden_fields = { on = "{_secret}={curse}", cases = { "=" = "blank", "yes=" = "location", "yes=*" = { list = "hidden-place-curse", n = 2 }, _ = "curse" } }
+
+# A lost one is never named for the secret place it lies in.
+_named_for = { on = "{_secret}", cases = { yes = "blank" }, else = "{_place}" }
+name = { on = "{_own}={_named_for}", cases = { "yes=" = { names = "Common", kind = "relic", parts = { what = "{kind}" } }, "yes=*" = { names = "Common", kind = "relic-placed", parts = { place = "{_named_for}", what = "{kind}" } }, _ = "{_item}" } }

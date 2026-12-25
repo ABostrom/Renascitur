@@ -1,0 +1,14 @@
+# Events an old magic item can have been at, or been lost in: wars, falls and sealings with somebody there.
+values = [
+  "[[Battle of Eternal Night]]",
+  "[[Betrayal of Vecna]]",
+  "[[Collapse of Runehart]]",
+  "[[Collapse of Solara]]",
+  "[[Founding of Runehart]]",
+  "[[Night War]]",
+  "[[Sealing of Ishna]]",
+  "[[The Fall of the Endless Sun]]",
+  "[[The Forge Wars]]",
+  "[[The Forgeborn Legions March]]",
+  "[[The Kyojin War]]",
+]

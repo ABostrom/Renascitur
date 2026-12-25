@@ -1,0 +1,44 @@
+# What somebody says about an item: who has it, or where it is. It may be true, out of date (it was so once),
+# mistaken or a lie. Which, and why, is for the GM: rumours are kept in Story/, off the public site.
+# Where the wiki doesn't say who has an item or where it is, a rumour of it is `unsettled`: that is lore to decide.
+description = "What somebody says about an item: true, out of date, mistaken or a lie"
+makes = ["account"]
+context = false
+folder = "Story/Rumours"
+
+[from.item]
+about = "it"
+
+[from.artifact]
+about = "it"
+
+[from.character]
+
+[from.settlement]
+
+[fields]
+publish = "false"
+_self = { on = "{its.components}", cases = { "*character*" = "[[{its.name}]]" } }
+_near = { copy = "here.settlement", else = { copy = "_self.location" } }
+about = { query = '(item || artifact) && !rarity == common && (location == "{_near}" || owner.location == "{_near}")', chance = 0.5, else = { query = '(item || artifact) && (owner || location) && !rarity == common', chance = 0.7, else = { query = 'item && (rarity == rare || rarity == "very rare" || rarity == legendary)', else = { query = 'artifact || item' } } } }
+# As it is, and as it was.
+_holder = { copy = "about.owner", one = true }
+_place = { copy = "about.location", one = true }
+_was = { copy = "about.bearers", one = true }
+_wish = { table = { true = 3, "out of date" = 3, mistaken = 2, lie = 2 } }
+_known = { on = "={_holder}{_place}", cases = { "=" = "blank", _ = "known" } }
+kind = { on = "{_wish}/{_known}/{_was}", cases = { "true//*|out of date//*|mistaken//*" = "unsettled", "out of date/known/" = "mistaken", _ = "{_wish}" } }
+truth = { on = "{kind}", cases = { true = "true", unsettled = "open" }, else = "false" }
+
+_bodies = '(components == house || components == organisation || components == faction) && !publish == false && !scale == hamlet'
+_says = { on = "{kind}/{_holder}", cases = { "true/" = "place", "true/*" = "holder", "out of date/*" = "holder" }, else = { pick = ["place", "holder"] } }
+owner = { on = "{kind}/{_says}", cases = { "true/holder" = "{_holder}", "out of date/*" = "{_was}", "mistaken/holder|lie/holder|unsettled/holder" = { query = '{_bodies}', not = ["{_holder}", "{about.bearers}", "{about.sought_by}"] } } }
+_continent = { copy = "_place.continent", else = { copy = "_near.continent" } }
+location = { on = "{kind}/{_says}", cases = { "true/place" = "{_place}", "mistaken/place|lie/place|unsettled/place" = { query = 'landmark || settlement', not = ["{_place}", "{_holder.location}"] } } }
+
+# A lie is best told by somebody who is after it, or belongs to those who are.
+_seeker = { on = "{kind}", cases = { lie = { query = 'character && !living_status == deceased && !importance == major && affiliation == "{about.sought_by}"' } } }
+_teller = { copy = "_self", else = { copy = "_seeker", else = { query = 'character && !living_status == deceased && !importance == major && location == "{_place}"', not = ["{_holder}"], else = { query = 'character && !living_status == deceased && !importance == major && location', not = ["{_holder}"] } } } }
+told_by = { on = "{kind}", cases = { lie = "{_teller} (lie)" }, else = "{_teller}" }
+heard = { list = "rumour-sources" }
+name = { on = "{_says}", cases = { place = "{about.name} is in {location.name}, says {_teller.name}" }, else = "{owner.name} has {about.name}, says {_teller.name}" }

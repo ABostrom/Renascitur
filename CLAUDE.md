@@ -57,13 +57,15 @@ components instead.
 | celestial | a sun, black sun, moon, star, constellation or remnant in the sky (`kind`, `remembers`) | `R/Sky/` (constellations in `R/Sky/Constellations/`) |
 | title | a title that passes between holders: Forgeborn Prime, Emperor (`holders` in order) | beside what it belongs to |
 | tradition | a craft, rite or custom | `R/Societies/<Faction>/Traditions/` |
+| item | a thing somebody can hold: `owner` or `location` says where it is, `rules` which book item it plays like (its history: `maker`, `bearers`, `seen_at`, `lost_in`, `sought_by`) | `R/Legendarium/Items/` |
+| account | what somebody says about a note, which may not be so (`about`, `kind`, `told_by`) | `Story/Rumours/` |
 | campaign | a campaign's premise, theme and arc (`setting`, `leads_to`, `follows`) | `Story/<Campaign>/<Campaign>.md` |
 | handout | something the players are given in play: a letter, notice, map or contract (`campaign`, `from`, `reveals`) | `Story/<Campaign>/Handouts/` |
 | session | a plan for one session of a campaign, and notes after play (`campaign`, `session`, `played_on`) | `Story/<Campaign>/Sessions/` |
 | scene | a standalone piece of play a session can use: an arrival, encounter or trial (`location`, `npcs`, `factions`) | `Story/<Campaign or setting>/` |
 | culture | a people as a culture (`professions` are its own trades) | beside the faction it describes |
 | profession | a trade or office people hold (`shared` when every culture has it, `cultures`, `work`, `serves`) | `R/Societies/Professions/` |
-| race, language, deity, cosmic-force, era, event, myth, prophecy, chronicle, artifact, item, resource, technology, essay | see the template | `Races/`, `Languages/`, `Cosmology/`, `History/`, `R/Legendarium/` |
+| race, language, deity, cosmic-force, era, event, myth, prophecy, chronicle, artifact, resource, technology, essay | see the template | `Races/`, `Languages/`, `Cosmology/`, `History/`, `R/Legendarium/` |
 
 A country is its society note: the Firebrand Empire is `components: [faction]`, `scale: nation`. Land
 belongs to it through `controlled_by` on regions and settlements.
@@ -162,6 +164,9 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
 | a character | `weapon`, `keepsake`, and `shop` (the shop they keep) |
 | a shop | `ware` (one more special piece), `shop-secret` |
 
+Any of a region, settlement, landmark, faction, house, organisation or character also starts `magic-item` and
+`hoard` (a few items and what is said of the best). An item or a character starts `rumour`, and an item `rumours`.
+
 With `--at x,y` in place of `--from`, a run uses the nearest town or the region at that point on the map.
 Locking in there also pins the first note on the map, which is right for a village and wrong for a
 person: start people, faiths and rumours from the town's note.
@@ -189,6 +194,13 @@ person: start people, faiths and rumours from the town's note.
   which is never public; a secret master's hidden piece is an item with `publish: false`. Never put the
   secret in the shop's or the keeper's own note. Prices in lists are for a fair shop: `{8-12*} sp` is rolled, and
   `*` makes it follow the shop's `prices`.
+- **Magic items.** Common to rare ones are the books' own, by name. Very rare and above are this world's: a new name,
+  look and past, with `rules` naming the book item they play like. The rarer, the longer the past. `scripts/magic_items.py
+  --from <5etools folder>` writes the lists (`magic-items-*`), and the rules as notes in `docs/Rulebooks/`, which Git
+  ignores. **Never commit rules text**: this repo is public. `rules` is plain text, not a link, because only the PC has the note.
+- `hidden_fields: [curse, location]` on a note keeps those fields off the public site. The repo still shows them.
+- A rumour's `kind` is true, out of date, mistaken or a lie, by what the item's own note says. `unsettled` means the
+  item's note doesn't say who has it or where it is: that is Aaron's to decide.
 - Bands go in the society's `Companies/`; items in `R/Legendarium/Items/`.
 - After editing: `lorewright gen check`, then a few runs from different peoples.
 

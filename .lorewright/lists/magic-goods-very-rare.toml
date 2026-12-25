@@ -1,0 +1,24 @@
+# Potions, scrolls and the like from the books: very rare.
+# Written by scripts/magic_items.py: names and pages only. Don't edit it.
+values = [
+  "+3 Ammunition",
+  "Ammunition of Slaying",
+  "Bloodseeker Ammunition",
+  "Flask of the Titans",
+  "Oil of Sharpness",
+  "Potion of Cloud Giant Strength",
+  "Potion of Flying",
+  "Potion of Greater Invisibility",
+  "Potion of Longevity",
+  "Potion of Mind Control (monster)",
+  "Potion of Possibility",
+  "Potion of Rejuvenation (Superior)",
+  "Potion of Speed",
+  "Potion of Supreme Healing",
+  "Potion of Vitality",
+  "Sling Bullets of Althemone",
+  "Spell Scroll (Level 6)",
+  "Spell Scroll (Level 7)",
+  "Spell Scroll (Level 8)",
+  "Troll's Blood Elixir (Superior)",
+]
