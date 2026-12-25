@@ -3,10 +3,10 @@ values = [
   "woodcutter",
   "carpenter",
   "charcoal-burner",
-  "hunter",
+  "[[Hunter]]",
 ]
 [weights]
 "woodcutter" = 6
 "carpenter" = 1
 "charcoal-burner" = 1
-"hunter" = 1
+"[[Hunter]]" = 1

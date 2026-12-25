@@ -1,0 +1,8 @@
+# Shops of the north.
+values = [
+  "fur-shop",
+  "trading-post",
+]
+[weights]
+"fur-shop" = 2
+"trading-post" = 2

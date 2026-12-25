@@ -6,7 +6,7 @@ values = [
   "apprentice on an Act",
   "water-seller",
   "storyteller",
-  "salvager",
+  "[[Salvager]]",
 ]
 [weights]
 "caravaneer" = 3
@@ -15,4 +15,4 @@ values = [
 "apprentice on an Act" = 0.8
 "water-seller" = 0.8
 "storyteller" = 0.7
-"salvager" = 1
+"[[Salvager]]" = 1

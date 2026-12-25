@@ -1,6 +1,6 @@
 # Posts of a licensed tilsimar.
 values = [
-  "healer",
+  "[[Healer]]",
   "ward-carver",
   "registrar",
   "cistern-keeper",
@@ -9,7 +9,7 @@ values = [
   "judge of petitions",
 ]
 [weights]
-"healer" = 2
+"[[Healer]]" = 2
 "ward-carver" = 2
 "registrar" = 1.5
 "cistern-keeper" = 1

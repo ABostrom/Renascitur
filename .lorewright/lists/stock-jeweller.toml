@@ -1,0 +1,15 @@
+# On the shelves of a jeweller. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "silver ring, {8-14*} gp",
+  "gold ring, {40-65*} gp",
+  "wedding band, {18-30*} gp",
+  "brooch, {12-25*} gp",
+  "locket, {15-28*} gp",
+  "hairpin, {5-9*} gp",
+  "string of river pearls, {90-130*} gp",
+  "loose garnets, {45-55*} gp each",
+  "signet, cut to order, {14-20*} gp",
+  "paste gems, sold as paste, {4-8*} sp each",
+  "valuing, {1-2*} gp",
+  "chains mended, {4-8*} sp",
+]

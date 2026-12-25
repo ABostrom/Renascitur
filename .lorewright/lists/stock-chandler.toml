@@ -1,0 +1,14 @@
+# On the shelves of a chandler. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "tallow candles, {1-2*} cp each",
+  "beeswax candles, {1-2*} sp each",
+  "lamp oil, {8-12*} cp the flask",
+  "soap, {2-3*} cp the cake",
+  "sealing wax, {4-6*} sp the stick",
+  "hooded lantern, {4-6*} gp",
+  "torches, {8-12*} cp for ten",
+  "marked hour-candles, {4-6*} sp each",
+  "wicks, {1-2*} cp the hank",
+  "pitch, {4-6*} sp the pot",
+  "grave-lights, {4-8*} cp each",
+]

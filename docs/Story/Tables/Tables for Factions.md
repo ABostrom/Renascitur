@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-24'
+updated: '2026-12-25'
 ---
 # Tables for Factions
 
@@ -225,7 +225,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | d11 | |
 |---|---|
 | 1-3 | Clerk |
-| 4-7 | City guard |
+| 4-7 | [[Guard\|city guard]] |
 | 8 | Chamberlain |
 | 9 | Tax assessor |
 | 10 | Envoy |
@@ -245,9 +245,9 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d4 | |
 |---|---|
-| 1 | Flamecaller |
-| 2 | Ashwarden |
-| 3 | Emberkeeper |
+| 1 | [[Flamecaller]] |
+| 2 | [[Ashwarden]] |
+| 3 | [[Emberkeeper]] |
 | 4 | Acolyte |
 
 ### Posts in the world's own factions: dominion
@@ -278,7 +278,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 3-4 | Cousin |
 | 5-6 | Steward |
 | 7-8 | Factor |
-| 9-10 | House guard |
+| 9-10 | [[Guard\|house guard]] |
 | 11 | Envoy |
 | 12 | Bookkeeper |
 | 13-14 | Servant |
@@ -287,8 +287,8 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d17 | |
 |---|---|
-| 1-4 | Smith |
-| 5-8 | Miner |
+| 1-4 | [[Smith]] |
+| 5-8 | [[Miner]] |
 | 9-10 | Mason |
 | 11-12 | Engineer |
 | 13 | Brewer |
@@ -335,24 +335,24 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d10 | |
 |---|---|
-| 1-2 | Navigator |
+| 1-2 | [[Navigator]] |
 | 3-4 | Carver |
-| 5-6 | Hunter |
-| 7 | Saurid |
+| 5-6 | [[Hunter]] |
+| 7 | [[Saurids\|saurid]] |
 | 8 | Storyteller |
-| 9-10 | Healer |
+| 9-10 | [[Healer]] |
 
 ### Posts in the world's own factions: khadiyat
 
 | d14 | |
 |---|---|
 | 1-2 | Factor |
-| 3-4 | Scribe |
+| 3-4 | [[Scribe]] |
 | 5-6 | Caravan-master |
 | 7-8 | Warehouse-keeper |
 | 9 | Assessor |
 | 10 | Cousin of the Khadi |
-| 11-12 | House guard |
+| 11-12 | [[Guard\|house guard]] |
 | 13-14 | Porter |
 
 ### Posts in the world's own factions: lapidary
@@ -382,7 +382,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d13 | |
 |---|---|
-| 1-8 | Yaeger |
+| 1-8 | [[Yaeger]] |
 | 9-10 | Tracker |
 | 11 | Scholar of the night |
 | 12-13 | Ex-legionary |
@@ -391,19 +391,19 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d18 | |
 |---|---|
-| 1-7 | Sand seeker |
-| 8-10 | Wayfinder |
-| 11-15 | Bone carver |
-| 16 | Grove shaper |
-| 17 | Rain bringer |
-| 18 | Dreamweaver |
+| 1-7 | [[Sand Seeker]] |
+| 8-10 | [[Wayfinder]] |
+| 11-15 | [[Bone Carver]] |
+| 16 | [[Grove Shaper]] |
+| 17 | [[Rain Bringer]] |
+| 18 | [[Dreamweaver]] |
 
 ### Posts in the world's own factions: nomad women
 
 | d5 | |
 |---|---|
-| 1-4 | Battle sister |
-| 5 | Earth mother |
+| 1-4 | [[Battle Sister]] |
+| 5 | [[Earth Mother]] |
 
 ### Posts in the world's own factions: rebel
 
@@ -432,7 +432,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d19 | |
 |---|---|
-| 1-4 | Healer |
+| 1-4 | [[Healer]] |
 | 5-8 | Ward-carver |
 | 9-11 | Registrar |
 | 12-13 | Cistern-keeper |

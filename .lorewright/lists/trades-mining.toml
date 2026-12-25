@@ -1,10 +1,10 @@
 # Trades of a place that lives on mining.
 values = [
-  "miner",
+  "[[Miner]]",
   "charcoal-burner",
   "assayer",
 ]
 [weights]
-"miner" = 7
+"[[Miner]]" = 7
 "charcoal-burner" = 1
 "assayer" = 0.2

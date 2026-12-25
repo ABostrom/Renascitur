@@ -7,6 +7,7 @@ culture: ""
 society: ""    # the faction that practises it
 realm: ""
 era: ""
+professions: []  # for a craft: the trades it is a people's own way of
 kind: ""         # feast, funeral rite, trial, vigil...
 practised_in: [] # the places that keep it
 held: ""         # when

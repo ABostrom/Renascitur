@@ -1,0 +1,15 @@
+# On the shelves of a spice shop. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "black pepper, {18-24*} sp the pound",
+  "saffron, {13-17*} gp the pinch-box",
+  "cinnamon, {18-24*} sp the pound",
+  "cardamom, {3-5*} gp the pound",
+  "dried limes, {2-4*} sp the bag",
+  "rose petals, {4-8*} sp the bag",
+  "tea, {3-6*} sp the brick",
+  "smoked tea, {8-14*} sp the brick",
+  "sumac, {3-6*} sp the pouch",
+  "incense, {4-8*} sp the bundle",
+  "dates, {2-4*} sp the string",
+  "the house blend, never explained, {8-14*} sp the pouch",
+]

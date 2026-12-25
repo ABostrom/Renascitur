@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-24'
+updated: '2026-12-25'
 ---
 # Tables for People
 
@@ -17,23 +17,23 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d36 | |
 |---|---|
-| 1-6 | Smith |
+| 1-6 | [[Smith]] |
 | 7-11 | Carpenter |
-| 12-14 | Innkeeper |
+| 12-14 | [[Innkeeper]] |
 | 15-16 | Midwife |
 | 17-19 | Carter |
-| 20-22 | Guard |
-| 23-24 | Merchant |
+| 20-22 | [[Guard]] |
+| 23-24 | [[Merchant]] |
 | 25-34 | Labourer |
-| 35 | Healer |
+| 35 | [[Healer]] |
 | 36 | Gravedigger |
 
 ### What they do: the Empire
 
 | d31 | |
 |---|---|
-| 1-8 | Priest |
-| 9-16 | Soldier |
+| 1-8 | [[Priest]] |
+| 9-16 | [[Soldier]] |
 | 17-24 | Lampwright |
 | 25-30 | Road-warden |
 | 31 | Herald |
@@ -45,7 +45,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 1-2 | Shrine-keeper |
 | 3-5 | Qanat-digger |
 | 6-8 | Dyer |
-| 9-11 | Scribe |
+| 9-11 | [[Scribe]] |
 | 12 | Ink-seller |
 | 13-15 | Water-seller |
 | 16-17 | Glassblower |
@@ -55,51 +55,51 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d36 | |
 |---|---|
-| 1-10 | Smith |
-| 11-17 | Miner |
-| 18-20 | Runesmith |
+| 1-10 | [[Smith]] |
+| 11-17 | [[Miner]] |
+| 18-20 | [[Runesmith]] |
 | 21-25 | Mason |
 | 26-28 | Brewer |
 | 29-31 | Hold-guard |
 | 32-34 | Engineer |
-| 35 | Priest |
+| 35 | [[Priest]] |
 | 36 | Lorekeeper |
 
 ### What they do: the Rahalan
 
 | d40 | |
 |---|---|
-| 1-7 | Sand seeker |
-| 8-10 | Wayfinder |
-| 11-15 | Bone carver |
-| 16 | Grove shaper |
-| 17 | Rain bringer |
-| 18 | Dreamweaver |
-| 19-20 | Earth mother |
-| 21-30 | Hunter |
+| 1-7 | [[Sand Seeker]] |
+| 8-10 | [[Wayfinder]] |
+| 11-15 | [[Bone Carver]] |
+| 16 | [[Grove Shaper]] |
+| 17 | [[Rain Bringer]] |
+| 18 | [[Dreamweaver]] |
+| 19-20 | [[Earth Mother]] |
+| 21-30 | [[Hunter]] |
 | 31-37 | Herder |
-| 38-40 | Weaver |
+| 38-40 | [[Weaver]] |
 
 ### What they do: Mokoweri
 
 | d99 | |
 |---|---|
-| 1-18 | Farmer |
-| 19-36 | Fisher |
-| 37-54 | Hunter |
+| 1-18 | [[Farmer]] |
+| 19-36 | [[Fisher]] |
+| 37-54 | [[Hunter]] |
 | 55-68 | Carver |
-| 69-77 | Weaver |
-| 78-84 | Navigator |
+| 69-77 | [[Weaver]] |
+| 78-84 | [[Navigator]] |
 | 85-89 | Boatwright |
 | 90-98 | Herb-gatherer |
-| 99 | Saurid |
+| 99 | [[Saurids\|saurid]] |
 
 ### What they do: the human north
 
 | d12 | |
 |---|---|
-| 1-4 | Hunter |
-| 5-7 | Fisher |
+| 1-4 | [[Hunter]] |
+| 5-7 | [[Fisher]] |
 | 8-9 | Trapper |
 | 10 | Furrier |
 | 11 | Carver |
@@ -109,22 +109,22 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d20 | |
 |---|---|
-| 1-8 | Farmer |
+| 1-8 | [[Farmer]] |
 | 9-10 | Gardener |
 | 11-12 | Groom |
 | 13-14 | Mason |
 | 15 | Vintner |
 | 16-17 | Sworn guard |
 | 18 | Steward |
-| 19-20 | Weaver |
+| 19-20 | [[Weaver]] |
 
 ### What they do: caravan
 
 | d18 | |
 |---|---|
 | 1-10 | Caravaneer |
-| 11-14 | Merchant |
-| 15 | Innkeeper |
+| 11-14 | [[Merchant]] |
+| 15 | [[Innkeeper]] |
 | 16-17 | Herder |
 | 18 | Farrier |
 
@@ -143,14 +143,14 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 11-15 | Clerk |
 | 16-20 | Baker |
 | 21-23 | Brewer |
-| 24-28 | Weaver |
+| 24-28 | [[Weaver]] |
 | 29-32 | Tailor |
 | 33-36 | Cobbler |
 | 37-40 | Mason |
 | 41-43 | Cooper |
 | 44-46 | Chandler |
 | 47-49 | Potter |
-| 50-55 | Guard |
+| 50-55 | [[Guard]] |
 | 56-61 | Porter |
 | 62-69 | Servant |
 | 70-72 | Washer |
@@ -166,18 +166,19 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 ### What they do: coral
 
-| d14 | |
+| d16 | |
 |---|---|
 | 1-8 | Coral-diver |
-| 9-11 | Fisher |
-| 12-13 | Reef-pilot |
-| 14 | Boatwright |
+| 9-11 | [[Fisher]] |
+| 12-13 | [[Reef-pilot]] |
+| 14-15 | [[Sailor]] |
+| 16 | Boatwright |
 
 ### What they do: dates
 
 | d11 | |
 |---|---|
-| 1-8 | Farmer |
+| 1-8 | [[Farmer]] |
 | 9-10 | Qanat-digger |
 | 11 | Potter |
 
@@ -185,7 +186,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d45 | |
 |---|---|
-| 1-35 | Farmer |
+| 1-35 | [[Farmer]] |
 | 36-40 | Herder |
 | 41-42 | Miller |
 | 43-44 | Brewer |
@@ -196,54 +197,55 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | d8 | |
 |---|---|
 | 1-4 | Ferryman |
-| 5-6 | Fisher |
+| 5-6 | [[Fisher]] |
 | 7 | Carter |
 | 8 | Porter |
 
 ### What they do: fishing
 
-| d18 | |
+| d20 | |
 |---|---|
-| 1-14 | Fisher |
-| 15-16 | Boatwright |
-| 17 | Saltworker |
-| 18 | Netmaker |
+| 1-14 | [[Fisher]] |
+| 15-16 | [[Sailor]] |
+| 17-18 | Boatwright |
+| 19 | Saltworker |
+| 20 | Netmaker |
 
 ### What they do: gardens
 
 | d10 | |
 |---|---|
 | 1-4 | Gardener |
-| 5-6 | Fisher |
-| 7 | Weaver |
+| 5-6 | [[Fisher]] |
+| 7 | [[Weaver]] |
 | 8-9 | Carver |
-| 10 | Hunter |
+| 10 | [[Hunter]] |
 
 ### What they do: garrison
 
 | d18 | |
 |---|---|
-| 1-12 | Soldier |
-| 13-14 | Smith |
+| 1-12 | [[Soldier]] |
+| 13-14 | [[Smith]] |
 | 15 | Farrier |
 | 16-17 | Carter |
-| 18 | Innkeeper |
+| 18 | [[Innkeeper]] |
 
 ### What they do: herding
 
 | d19 | |
 |---|---|
 | 1-12 | Herder |
-| 13-16 | Farmer |
+| 13-16 | [[Farmer]] |
 | 17 | Tanner |
-| 18 | Weaver |
+| 18 | [[Weaver]] |
 | 19 | Cheesemaker |
 
 ### What they do: hunting
 
 | d9 | |
 |---|---|
-| 1-5 | Hunter |
+| 1-5 | [[Hunter]] |
 | 6 | Tanner |
 | 7-8 | Woodcutter |
 | 9 | Trapper |
@@ -255,14 +257,14 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 1-6 | Woodcutter |
 | 7 | Carpenter |
 | 8 | Charcoal-burner |
-| 9 | Hunter |
+| 9 | [[Hunter]] |
 
 ### What they do: milling
 
 | d19 | |
 |---|---|
 | 1-6 | Miller |
-| 7-16 | Farmer |
+| 7-16 | [[Farmer]] |
 | 17-18 | Baker |
 | 19 | Brewer |
 
@@ -270,7 +272,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d41 | |
 |---|---|
-| 1-35 | Miner |
+| 1-35 | [[Miner]] |
 | 36-40 | Charcoal-burner |
 | 41 | Assayer |
 
@@ -280,7 +282,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 |---|---|
 | 1-3 | Labourer |
 | 4-5 | Reed-cutter |
-| 6 | Fisher |
+| 6 | [[Fisher]] |
 
 ### What they do: quarrying
 
@@ -294,30 +296,30 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | d8 | |
 |---|---|
 | 1-5 | Reed-cutter |
-| 6-7 | Fisher |
-| 8 | Weaver |
+| 6-7 | [[Fisher]] |
+| 8 | [[Weaver]] |
 
 ### What they do: salt
 
 | d4 | |
 |---|---|
 | 1-3 | Saltworker |
-| 4 | Fisher |
+| 4 | [[Fisher]] |
 
 ### What they do: salvage
 
 | d7 | |
 |---|---|
-| 1-4 | Salvager |
-| 5 | Merchant |
+| 1-4 | [[Salvager]] |
+| 5 | [[Merchant]] |
 | 6 | Labourer |
-| 7 | Guard |
+| 7 | [[Guard]] |
 
 ### What they do: smithing
 
 | d12 | |
 |---|---|
-| 1-6 | Smith |
+| 1-6 | [[Smith]] |
 | 7-8 | Charcoal-burner |
 | 9-10 | Founder |
 | 11 | Carter |
@@ -327,9 +329,9 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d10 | |
 |---|---|
-| 1-4 | Merchant |
+| 1-4 | [[Merchant]] |
 | 5-6 | Carter |
-| 7 | Innkeeper |
+| 7 | [[Innkeeper]] |
 | 8 | Chandler |
 | 9 | Cooper |
 | 10 | Porter |

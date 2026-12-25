@@ -3,12 +3,14 @@ components: [tradition]
 status: draft
 tags: []
 aliases: []
-culture: ''
+culture: "[[Dwarven Clans]]"
 realm: "[[Renascita]]"
 era: ''
 society: "[[Icebound of Uftine]]"
+professions:
+  - "[[Smith]]"
 created: '2025-04-19'
-updated: '2026-12-06'
+updated: '2026-12-25'
 ---
 ## Overview  
 [[Iceforging]] is the signature smithing tradition of the [[Icebound|Icebound Dwarves]] of [[Uftine Human]], a slow and deliberate craft that uses **cold, pressure, and resonance** rather than flame. Where other [[Dwarf|dwarves]] strike with fire and fury, the [[Icebound]] whisper to the metal — teaching it to hold, endure, and remember.

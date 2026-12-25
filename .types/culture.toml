@@ -7,5 +7,6 @@ colour = { dark = "#C495E0", light = "#8635B6" }
 [fields]
 races = { type = "list<text>" }
 homeland = { type = "text" }
+professions = { type = "list<link>", to = ["profession", "tradition"], note = "trades and offices that are this culture's own" }
 era_bloom = { type = "text" }
 era_decline = { type = "text" }

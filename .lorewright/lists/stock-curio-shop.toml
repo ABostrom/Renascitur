@@ -1,0 +1,16 @@
+# On the shelves of a curio shop. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "a stuffed animal nobody can name, {4-9*} gp",
+  "a chess set, one piece carved later, {6-12*} gp",
+  "a music box that skips, {15-30*} gp",
+  "masks from somewhere south, {2-5*} gp each",
+  "a jar of teeth, {3-8*} sp",
+  "a spyglass with a cracked lens, {180-260*} gp",
+  "old coins, {2-6*} sp each",
+  "a ship in a bottle, {3-6*} gp",
+  "a compass that is nearly right, {12-22*} gp",
+  "painted miniatures of strangers, {8-15*} sp each",
+  "a clock with one hand, {25-45*} gp",
+  "a hat with a story, {5-12*} sp",
+  "foreign lace, {6-12*} sp the yard",
+]

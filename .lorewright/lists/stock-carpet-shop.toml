@@ -1,0 +1,14 @@
+# On the shelves of a carpet shop. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "prayer rug, {6-12*} gp",
+  "hall runner, {20-35*} gp",
+  "a great carpet, {150-280*} gp",
+  "saddle blanket, {2-4*} gp",
+  "cushions, {8-15*} sp each",
+  "camel bags, {4-8*} gp the pair",
+  "felt, {4-8*} sp the yard",
+  "a carpet with a mistake in it, {25-40*} gp",
+  "wool, dyed, {3-6*} sp the skein",
+  "repairs, {5-12*} sp the hand's width",
+  "a tent wall, {10-18*} gp",
+]

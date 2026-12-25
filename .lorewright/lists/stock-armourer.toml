@@ -1,0 +1,17 @@
+# On the shelves of a armourer. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "leather armour, {9-12*} gp",
+  "studded leather, {42-50*} gp",
+  "chain shirt, {48-55*} gp",
+  "scale mail, {48-55*} gp",
+  "chain mail, {70-85*} gp",
+  "breastplate, {380-440*} gp",
+  "ring mail, {28-34*} gp",
+  "splint, made to measure, {190-220*} gp",
+  "shield, {9-12*} gp",
+  "helmet, {8-14*} gp",
+  "gauntlets, {5-9*} gp",
+  "padded coat, {4-6*} gp",
+  "a barrel of odd plates, {6-12*} gp for any that fit",
+  "oil and wire wool, {4-6*} sp",
+]

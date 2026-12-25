@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-24'
+updated: '2026-12-25'
 ---
 # Tables for Villains and Jobs
 
@@ -21,9 +21,9 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 3-4 | Moneylender |
 | 5-6 | Captain of the watch |
 | 7-8 | Physician |
-| 9-10 | Priest |
-| 11-13 | Merchant |
-| 14-15 | Scribe |
+| 9-10 | [[Priest]] |
+| 11-13 | [[Merchant]] |
+| 14-15 | [[Scribe]] |
 | 16-18 | Gang leader |
 | 19-20 | Scholar |
 | 21 | Midwife |

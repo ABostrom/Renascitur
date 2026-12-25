@@ -1,0 +1,7 @@
+# What a bookshop does besides sell.
+values = [
+  "copies, {4-8*} sp the page",
+  "reads letters aloud, and forgets them, {1-3*} sp",
+  "finds a book, given a month",
+  "buys libraries whole",
+]

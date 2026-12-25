@@ -1,0 +1,5 @@
+# What a shop says ties a second-hand piece to a house the wiki already has (`_lore`). Hearsay, true or not.
+values = [
+  "sold off quietly by somebody at {_lore}",
+  "carries the crest of {_lore}, filed almost flat",
+]

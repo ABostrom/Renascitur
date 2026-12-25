@@ -1,0 +1,16 @@
+# On the shelves of a pawnshop. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "wedding rings, {5-12*} gp each, {2-9} in the tray",
+  "a fiddle, {12-20*} gp",
+  "a soldier's sword, {7-11*} gp",
+  "a good winter coat, {8-15*} sp",
+  "a carpenter's tools, the whole box, {5-8*} gp",
+  "silver spoons, {6-10*} sp each",
+  "a pair of boots, {4-8*} sp",
+  "a prayer book with a name cut out, {3-6*} sp",
+  "dice, {1-3*} sp the pair",
+  "a cradle, {8-14*} sp",
+  "a mirror, {3-6*} gp",
+  "someone's medals, {2-5*} gp",
+  "a lute with no strings, {10-16*} gp",
+]

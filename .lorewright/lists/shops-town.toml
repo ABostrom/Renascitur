@@ -1,0 +1,17 @@
+# Shops that need a town to live on.
+values = [
+  "armourer",
+  "bowyer",
+  "bookshop",
+  "jeweller",
+  "curio-shop",
+  "pawnshop",
+  "stable",
+]
+[weights]
+"bowyer" = 0.8
+"bookshop" = 0.6
+"jeweller" = 0.6
+"curio-shop" = 0.6
+"pawnshop" = 0.7
+"stable" = 0.8

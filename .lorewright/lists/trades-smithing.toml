@@ -1,13 +1,13 @@
 # Trades of a place that lives on smithing.
 values = [
-  "smith",
+  "[[Smith]]",
   "charcoal-burner",
   "founder",
   "carter",
   "tool-grinder",
 ]
 [weights]
-"smith" = 6
+"[[Smith]]" = 6
 "charcoal-burner" = 1.5
 "founder" = 1.5
 "carter" = 1

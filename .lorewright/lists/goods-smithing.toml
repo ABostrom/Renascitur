@@ -1,0 +1,5 @@
+# What a place that lives on this has more of than it needs. General stores and provisioners sell it.
+values = [
+  "scrap iron, {4-7*} cp the pound",
+  "seconds from the forges, {4-8*} sp each",
+]

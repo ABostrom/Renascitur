@@ -1,0 +1,14 @@
+# On the shelves of a rune shop. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "a door-rune, cut to order, {30-60*} gp",
+  "hearth-rune, {15-28*} gp",
+  "maker's marks, cut on a customer's tools, {4-8*} sp each",
+  "warming stone, {20-35*} gp",
+  "glow-stone, {25-45*} gp",
+  "a whetstone that keeps its edge, {12-20*} gp",
+  "rune-chalk, {8-14*} sp the stick",
+  "name-runes for a child, {5-9*} gp",
+  "grave-runes, {12-20*} gp",
+  "an old rune recut, {8-16*} gp",
+  "practice slabs, {1-3*} sp each",
+]
