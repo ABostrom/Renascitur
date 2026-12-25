@@ -123,14 +123,22 @@ The names are in the old tongue of the Rahalans. The beasts are given above.
 | Ahni | blood |
 | Aman | water |
 | Amanar | the Hunter's stars |
+| Arawen | the fruits; the birth of a new ship |
+| Asshak | honour, self-control |
 | Asuf | the wild, and the loneliness of it; how much of the beast is in a person |
 | Azar | root |
+| Ebawel | shelter, the inside; the ship, her people and the mother's line |
 | Eblal | stone |
 | Egedi | sand |
 | Ehod | night |
 | Eghas | bone |
 | Eor | moon |
 | Timsi | fire |
+| Tadwat | a bride's journey; the parting of a clan |
+| Takarakit | reserve |
+| Tamerawt | foremother; the person a ship grows from |
+| Tedis | belly; the bed around the Heartroot where the dead are laid |
+| Tende | a night of drums |
 | Tin | she of |
 | Tiniri | the open plain |
 | Tet | eye; also a spring |
