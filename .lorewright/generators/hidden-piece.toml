@@ -24,8 +24,9 @@ material = { on = "{_shop}/{rarity}", cases = { "smithy/common|armourer/common" 
 condition = "unfinished"
 marks = { list = "ware-marks" }
 # The local lore: something the wiki already has that is linked to the town, or failing that to its province.
+# Half the time from the town itself, else from its province, so a town with one landmark isn't all that landmark.
 _near = '(landmark || event || tradition || house || faction || organisation || waterway || range || feature || (character && living_status == deceased)) && !shop && !publish == false && !scale == cult'
-_lore = { query = '{_near} && links_to == "{_town}"', not = ["{_town}", "{_town.province}"], else = { query = '{_near} && links_to == "{_town.province}"', not = ["{_town}", "{_town.province}"] } }
+_lore = { query = '{_near} && links_to == "{_town}"', not = ["{_town}", "{_town.province}"], chance = 0.5, else = { query = '{_near} && links_to == "{_town.province}"', not = ["{_town}", "{_town.province}"], else = { query = '{_near} && links_to == "{_town}"', not = ["{_town}", "{_town.province}"] } } }
 # A piece the shop bought in has a past of its own; one made there hasn't.
 _old = { on = "{maker}", cases = { "*" = "blank" }, else = "-old" }
 _sort = { on = "{_lore.components}", cases = { landmark = "place", "waterway|range|feature" = "land", event = "event", house = "house", "faction|organisation" = "body", tradition = "custom", character = "person" } }

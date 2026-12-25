@@ -1263,7 +1263,7 @@ Only one: peat, 2-4 cp the sack.
 | 5 | Initials that aren't the maker's |
 | 6 | A small repair, better than new |
 | 7 | Numbered, and it isn't number one |
-| 8 | A lining nobody would see unless told |
+| 8 | A detail on the inside nobody would see unless told |
 | 9 | Unsigned, which is unusual here |
 | 10 | Wrapped in cloth and kept off the shelf |
 
