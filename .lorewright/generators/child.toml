@@ -14,7 +14,7 @@ race = "its.race"
 gender = { table = { male = 1, female = 1 } }
 age = { range = [0, "min({its.age}, {its.spouse.age}) - 16"], max = 30 }
 _culture = { group = "cultures", of = ["{its.culture}", "{location}", "{location.controlled_by}", "{location.continent}"], gap = "nobody has said what people live in {location}" }
-culture = "{_culture}"
+culture = { on = "{_culture}", cases = { Dwarven = "[[Dwarven Clans]]", Mokoweri = "[[People of Mokoweri]]", Rahalan = "[[Rahalan Nomads]]" }, else = "[[{_culture}]]" }
 _hold = { group = "holds", of = ["{origin}", "{affiliation}", "{location}", "{location.controlled_by}"] }
 # What the place lives on: the generator's own words, or read out of a hand-written economy.
 _work = { on = "{location.economy}", cases = { "farming|herding|mining|quarrying|fishing|salt|trade|milling|logging|charcoal|hunting|reeds|peat|caravan|dates|coral|ferry|salvage|garrison|smithing|gardens" = "{location.economy}", "*oral*" = "coral", "*erry*" = "ferry", "*alvage*" = "salvage", "*ish*" = "fishing", "*oat*" = "herding", "*rain*" = "farming", "*aravan*" = "caravan" } }

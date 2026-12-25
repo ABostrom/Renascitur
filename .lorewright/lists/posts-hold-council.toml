@@ -1,10 +1,10 @@
 # Seats on a hold's council.
 values = [
   "councillor",
-  "seal-bearer",
-  "council clerk",
+  "[[Seal-bearer]]",
+  "[[Clerk|council clerk]]",
 ]
 [weights]
 "councillor" = 4
-"seal-bearer" = 1
-"council clerk" = 1
+"[[Seal-bearer]]" = 1
+"[[Clerk|council clerk]]" = 1

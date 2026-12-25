@@ -6,7 +6,7 @@ colour = { dark = "#7FB2E5", light = "#2160A0" }
 
 [fields]
 race = { type = "link", to = ["race"], inherit = true }
-culture = { type = "text", inherit = true }
+culture = { type = "link", to = ["culture", "faction"], inherit = true }
 affiliation = { type = "list<link>", to = ["faction", "house", "organisation"] }
 house = { type = "text" }
 location = { type = "text", place = true }
@@ -24,7 +24,7 @@ role_of = { type = "link", to = ["faction", "house", "organisation", "region", "
 titles = { type = "list<link>", to = ["title"], note = "titles held, e.g. Forgeborn Prime" }
 magic = { type = "list<text>" }
 age = { type = "text" }
-profession = { type = "text" }
+profession = { type = "text", note = "a profession note, or plain words for a standing that is no trade" }
 rank = { type = "text", note = "standing within the trade or office: apprentice, journeyman, master..." }
 social_class = { type = "text", note = "where they stand in their society's order" }
 wealth = { type = "enum", values = ["destitute", "poor", "modest", "comfortable", "rich"] }

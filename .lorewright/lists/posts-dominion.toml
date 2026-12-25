@@ -1,16 +1,16 @@
 # The living who serve the Dominion.
 values = [
-  "sworn guard",
-  "steward",
-  "groom",
-  "gardener",
-  "tithe-keeper",
-  "messenger",
+  "[[Sworn Guard]]",
+  "[[Steward]]",
+  "[[Groom]]",
+  "[[Gardener]]",
+  "[[Tithe-keeper]]",
+  "[[Messenger]]",
 ]
 [weights]
-"sworn guard" = 3
-"steward" = 1.5
-"groom" = 1
-"gardener" = 1
-"tithe-keeper" = 1
-"messenger" = 1
+"[[Sworn Guard]]" = 3
+"[[Steward]]" = 1.5
+"[[Groom]]" = 1
+"[[Gardener]]" = 1
+"[[Tithe-keeper]]" = 1
+"[[Messenger]]" = 1

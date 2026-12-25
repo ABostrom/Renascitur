@@ -61,7 +61,8 @@ components instead.
 | handout | something the players are given in play: a letter, notice, map or contract (`campaign`, `from`, `reveals`) | `Story/<Campaign>/Handouts/` |
 | session | a plan for one session of a campaign, and notes after play (`campaign`, `session`, `played_on`) | `Story/<Campaign>/Sessions/` |
 | scene | a standalone piece of play a session can use: an arrival, encounter or trial (`location`, `npcs`, `factions`) | `Story/<Campaign or setting>/` |
-| culture | a people as a culture | beside the faction it describes |
+| culture | a people as a culture (`professions` are its own trades) | beside the faction it describes |
+| profession | a trade or office people hold (`shared` when every culture has it, `cultures`, `work`, `serves`) | `R/Societies/Professions/` |
 | race, language, deity, cosmic-force, era, event, myth, prophecy, chronicle, artifact, item, resource, technology, essay | see the template | `Races/`, `Languages/`, `Cosmology/`, `History/`, `R/Legendarium/` |
 
 A country is its society note: the Firebrand Empire is `components: [faction]`, `scale: nation`. Land
@@ -88,6 +89,7 @@ parent's list in the same change. `scripts/check_vault.py` flags any pair that o
 | character `titles:` | title `holders:` |
 | celestial `paired_with:` | celestial `paired_with:` |
 | cosmic-force `part_of:` | cosmic-force `members:` |
+| profession `cultures:` | culture `professions:` |
 
 These links are one-way by design, but always set them:
 
@@ -179,6 +181,9 @@ person: start people, faiths and rumours from the town's note.
 - Names come from `names/`, one grammar a people. `mokoweri-places`, `arcturian-places` and
   `velkhar-places` name places only: how those peoples name themselves isn't settled, so their people
   come out unnamed and can't be locked in until someone names them.
+- A person's `culture` and `profession` link to notes. A new trade in a `trades-`, `road-` or `posts-` list is
+  written `"[[Cooper]]"` and needs its note in `Professions/`, listed by its culture too. A posting of an
+  ordinary trade shows its own words: `"[[Guard|city guard]]"`. A standing that is no trade (`scion`) stays plain.
 - Shops: a town is never given a kind of shop it has, and somebody living there with the right trade and no
   shop becomes the keeper before anyone new is made. What a keeper hides is a scene in `Story/Secrets/`,
   which is never public; a secret master's hidden piece is an item with `publish: false`. Never put the

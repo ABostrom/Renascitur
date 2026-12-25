@@ -1,20 +1,20 @@
 # Who is on the road, anywhere.
 values = [
-  "merchant",
+  "[[Merchant]]",
   "pilgrim",
-  "tinker",
-  "messenger",
-  "musician",
-  "drover",
+  "[[Tinker]]",
+  "[[Messenger]]",
+  "[[Musician]]",
+  "[[Drover]]",
   "fugitive",
-  "hired guard",
+  "[[Guard|hired guard]]",
 ]
 [weights]
-"merchant" = 2
+"[[Merchant]]" = 2
 "pilgrim" = 1.5
-"tinker" = 1
-"messenger" = 1
-"musician" = 0.7
-"drover" = 1
+"[[Tinker]]" = 1
+"[[Messenger]]" = 1
+"[[Musician]]" = 0.7
+"[[Drover]]" = 1
 "fugitive" = 0.7
-"hired guard" = 1.5
+"[[Guard|hired guard]]" = 1.5

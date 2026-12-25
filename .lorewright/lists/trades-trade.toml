@@ -1,16 +1,16 @@
 # Trades of a place that lives on trade.
 values = [
-  "merchant",
-  "carter",
-  "innkeeper",
-  "chandler",
-  "cooper",
-  "porter",
+  "[[Merchant]]",
+  "[[Carter]]",
+  "[[Innkeeper]]",
+  "[[Chandler]]",
+  "[[Cooper]]",
+  "[[Porter]]",
 ]
 [weights]
-"merchant" = 2.8
-"carter" = 1.7
-"innkeeper" = 0.7
-"chandler" = 1
-"cooper" = 1
-"porter" = 1
+"[[Merchant]]" = 2.8
+"[[Carter]]" = 1.7
+"[[Innkeeper]]" = 0.7
+"[[Chandler]]" = 1
+"[[Cooper]]" = 1
+"[[Porter]]" = 1

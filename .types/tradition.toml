@@ -4,7 +4,7 @@ template = "templates/Tradition.md"
 body = ["Description", "Significance"]
 
 [fields]
-culture = { type = "text", inherit = true }
+culture = { type = "link", to = ["culture", "faction"], inherit = true }
 society = { type = "link", to = ["culture", "faction"], note = "the faction that practises it" }
 realm = { type = "link", to = ["realm"], inherit = true }
 era = { type = "text" }

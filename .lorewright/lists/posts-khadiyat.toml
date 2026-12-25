@@ -1,20 +1,20 @@
 # Posts in a Khadiyat.
 values = [
-  "factor",
-  "scribe",
-  "caravan-master",
-  "warehouse-keeper",
-  "assessor",
+  "[[Factor]]",
+  "[[Scribe]]",
+  "[[Caravan-master]]",
+  "[[Warehouse-keeper]]",
+  "[[Assessor]]",
   "cousin of the Khadi",
-  "house guard",
-  "porter",
+  "[[Guard|house guard]]",
+  "[[Porter]]",
 ]
 [weights]
-"factor" = 2
-"scribe" = 2
-"caravan-master" = 1.5
-"warehouse-keeper" = 1.5
-"assessor" = 1
+"[[Factor]]" = 2
+"[[Scribe]]" = 2
+"[[Caravan-master]]" = 1.5
+"[[Warehouse-keeper]]" = 1.5
+"[[Assessor]]" = 1
 "cousin of the Khadi" = 1
-"house guard" = 2
-"porter" = 1.5
+"[[Guard|house guard]]" = 2
+"[[Porter]]" = 1.5

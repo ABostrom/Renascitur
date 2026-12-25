@@ -1,14 +1,14 @@
 # Trades of a place that lives on herding.
 values = [
-  "herder",
-  "farmer",
-  "tanner",
-  "weaver",
-  "cheesemaker",
+  "[[Herder]]",
+  "[[Farmer]]",
+  "[[Tanner]]",
+  "[[Weaver]]",
+  "[[Cheesemaker]]",
 ]
 [weights]
-"herder" = 6
-"farmer" = 2
-"tanner" = 0.5
-"weaver" = 0.6
-"cheesemaker" = 0.5
+"[[Herder]]" = 6
+"[[Farmer]]" = 2
+"[[Tanner]]" = 0.5
+"[[Weaver]]" = 0.6
+"[[Cheesemaker]]" = 0.5

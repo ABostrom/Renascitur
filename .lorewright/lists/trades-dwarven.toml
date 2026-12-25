@@ -1,22 +1,22 @@
 # Trades of the holds.
 values = [
-  "smith",
-  "miner",
-  "runesmith",
-  "mason",
-  "brewer",
-  "hold-guard",
-  "engineer",
-  "priest",
-  "lorekeeper",
+  "[[Smith]]",
+  "[[Miner]]",
+  "[[Runesmith]]",
+  "[[Mason]]",
+  "[[Brewer]]",
+  "[[Hold-guard]]",
+  "[[Engineer]]",
+  "[[Priest]]",
+  "[[Lorekeeper]]",
 ]
 [weights]
-"smith" = 3
-"miner" = 2
-"runesmith" = 0.8
-"mason" = 1.5
-"brewer" = 1
-"hold-guard" = 1
-"engineer" = 0.8
-"priest" = 0.4
-"lorekeeper" = 0.3
+"[[Smith]]" = 3
+"[[Miner]]" = 2
+"[[Runesmith]]" = 0.8
+"[[Mason]]" = 1.5
+"[[Brewer]]" = 1
+"[[Hold-guard]]" = 1
+"[[Engineer]]" = 0.8
+"[[Priest]]" = 0.4
+"[[Lorekeeper]]" = 0.3

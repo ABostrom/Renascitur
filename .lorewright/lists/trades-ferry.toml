@@ -1,12 +1,12 @@
 # Trades of a place that lives on ferry.
 values = [
-  "ferryman",
-  "fisher",
-  "carter",
-  "porter",
+  "[[Ferryman]]",
+  "[[Fisher]]",
+  "[[Carter]]",
+  "[[Porter]]",
 ]
 [weights]
-"ferryman" = 4
-"fisher" = 2
-"carter" = 1
-"porter" = 1
+"[[Ferryman]]" = 4
+"[[Fisher]]" = 2
+"[[Carter]]" = 1
+"[[Porter]]" = 1

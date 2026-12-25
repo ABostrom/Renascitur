@@ -1,8 +1,8 @@
 # Trades of a place that lives on quarrying.
 values = [
-  "quarrier",
-  "mason",
+  "[[Quarrier]]",
+  "[[Mason]]",
 ]
 [weights]
-"quarrier" = 6
-"mason" = 2
+"[[Quarrier]]" = 6
+"[[Mason]]" = 2

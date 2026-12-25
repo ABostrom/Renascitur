@@ -2,11 +2,11 @@
 values = [
   "initiate",
   "graduate",
-  "fencing-master",
-  "tutor",
+  "[[Fencing-master]]",
+  "[[Tutor]]",
 ]
 [weights]
 "initiate" = 4
 "graduate" = 2
-"fencing-master" = 0.6
-"tutor" = 1
+"[[Fencing-master]]" = 0.6
+"[[Tutor]]" = 1

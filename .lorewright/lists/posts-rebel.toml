@@ -1,18 +1,18 @@
 # Who joins the VPVD.
 values = [
-  "agitator",
-  "printer",
-  "runner",
-  "dockhand",
-  "forge-hand",
-  "saboteur",
+  "[[Agitator]]",
+  "[[Printer]]",
+  "[[Runner]]",
+  "[[Dockhand]]",
+  "[[Forge-hand]]",
+  "[[Saboteur]]",
   "deserter",
 ]
 [weights]
-"agitator" = 2
-"printer" = 1
-"runner" = 2
-"dockhand" = 2
-"forge-hand" = 2
-"saboteur" = 1
+"[[Agitator]]" = 2
+"[[Printer]]" = 1
+"[[Runner]]" = 2
+"[[Dockhand]]" = 2
+"[[Forge-hand]]" = 2
+"[[Saboteur]]" = 1
 "deserter" = 1

@@ -6,10 +6,22 @@ aliases: []
 races:
   - "[[Human]]"
 homeland: "[[Mokoweri]]"
+professions:
+  - "[[Boatwright]]"
+  - "[[Carver]]"
+  - "[[Farmer]]"
+  - "[[Fisher]]"
+  - "[[Healer]]"
+  - "[[Herb-gatherer]]"
+  - "[[Hunter]]"
+  - "[[Navigator]]"
+  - "[[Storyteller]]"
+  - "[[Weaver]]"
+  - "[[Saurids]]"
 era_bloom: ''
 era_decline: ''
 created: '2023-06-18'
-updated: '2026-07-22'
+updated: '2026-12-25'
 ---
 The [[Mokoweri|Mokoweri]] people are an ancient civilization with a rich and complex history. According to legend, their ancestors were among the first to inhabit the islands that now make up their homeland. They lived in harmony with the native [[Saurian]], developing a symbiotic relationship that would endure for centuries.
 

@@ -1,12 +1,12 @@
 # Who is on the misty roads of Khalgar.
 values = [
-  "sworn guard",
-  "messenger",
+  "[[Sworn Guard]]",
+  "[[Messenger]]",
   "refugee",
-  "grower going to market",
+  "[[Farmer|grower going to market]]",
 ]
 [weights]
-"sworn guard" = 2
-"messenger" = 1.5
+"[[Sworn Guard]]" = 2
+"[[Messenger]]" = 1.5
 "refugee" = 1.5
-"grower going to market" = 2
+"[[Farmer|grower going to market]]" = 2

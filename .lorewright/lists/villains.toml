@@ -1,28 +1,28 @@
 # What sort of person it is that a story turns against.
 values = [
-  "magistrate",
-  "moneylender",
-  "captain of the watch",
-  "physician",
-  "priest",
-  "merchant",
-  "scribe",
+  "[[Magistrate]]",
+  "[[Moneylender]]",
+  "[[Captain of the Watch]]",
+  "[[Physician]]",
+  "[[Priest]]",
+  "[[Merchant]]",
+  "[[Scribe]]",
   "gang leader",
-  "scholar",
-  "midwife",
+  "[[Scholar]]",
+  "[[Midwife]]",
   "landowner",
   "veteran",
 ]
 [weights]
-"magistrate" = 1
-"moneylender" = 1.2
-"captain of the watch" = 1.2
-"physician" = 1
-"priest" = 1
-"merchant" = 1.5
-"scribe" = 0.8
+"[[Magistrate]]" = 1
+"[[Moneylender]]" = 1.2
+"[[Captain of the Watch]]" = 1.2
+"[[Physician]]" = 1
+"[[Priest]]" = 1
+"[[Merchant]]" = 1.5
+"[[Scribe]]" = 0.8
 "gang leader" = 1.5
-"scholar" = 1
-"midwife" = 0.5
+"[[Scholar]]" = 1
+"[[Midwife]]" = 0.5
 "landowner" = 1.2
 "veteran" = 1.2

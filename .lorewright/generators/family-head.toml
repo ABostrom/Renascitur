@@ -14,7 +14,7 @@ gender = { table = { male = 1, female = 1 } }
 age = { range = [40, 78] }
 continent = { on = "{location}", cases = { "*" = { copy = "location.continent" } } }
 _culture = { group = "cultures", of = ["{location}", "{location.controlled_by}", "{location.province}", "{location.continent}"], gap = "nobody has said what people live in {location}" }
-culture = "{_culture}"
+culture = { on = "{_culture}", cases = { Dwarven = "[[Dwarven Clans]]", Mokoweri = "[[People of Mokoweri]]", Rahalan = "[[Rahalan Nomads]]" }, else = "[[{_culture}]]" }
 _hold = { group = "holds", of = ["{origin}", "{affiliation}", "{location}", "{location.controlled_by}"] }
 race = { copy = "house.race", else = { on = "{_culture}", cases = { Imperial = { copy = "location.populated_by", one = true, else = { table = { "[[Human]]" = 6, "[[Leonin]]" = 4, "[[Orc]]" = 0.5, "[[Gnome]]" = 0.3 } } }, Thraysian = { table = { "[[Human]]" = 14, "[[Tiefling]]" = 1 } }, Dwarven = { on = "{_hold}", cases = { "*" = "[[{_hold}]]" }, else = "[[Dwarf]]" }, Rahalan = "[[Rahalan]]", Mokoweri = { copy = "location.populated_by", one = true, else = { table = { "[[Mokoweri Human]]" = 5, "[[Mokuun]]" = 2, "[[Saurian]]" = 2 } } }, Arcturian = "[[Uftine Human]]", Velkhar = "[[Human]]" } } }
 _home = { group = "homes", of = ["{affiliation}", "{location}", "{location.controlled_by}", "{location.province}", "{location.continent}"], else = "Realms/Renascita/Legendarium" }

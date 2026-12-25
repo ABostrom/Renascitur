@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-24'
+updated: '2026-12-25'
 ---
 # Tables for Factions
 
@@ -224,51 +224,51 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d11 | |
 |---|---|
-| 1-3 | Clerk |
-| 4-7 | City guard |
-| 8 | Chamberlain |
-| 9 | Tax assessor |
-| 10 | Envoy |
-| 11 | Cook |
+| 1-3 | [[Clerk]] |
+| 4-7 | [[Guard\|city guard]] |
+| 8 | [[Chamberlain]] |
+| 9 | [[Tax Assessor]] |
+| 10 | [[Envoy]] |
+| 11 | [[Cook]] |
 
 ### Posts in the world's own factions: devourer
 
 | d8 | |
 |---|---|
-| 1-3 | Striker |
-| 4-5 | Forge-hand |
-| 6 | Recruiter |
-| 7 | Courier |
-| 8 | Saboteur |
+| 1-3 | [[Striker]] |
+| 4-5 | [[Forge-hand]] |
+| 6 | [[Recruiter]] |
+| 7 | [[Courier]] |
+| 8 | [[Saboteur]] |
 
 ### Posts in the world's own factions: devout
 
 | d4 | |
 |---|---|
-| 1 | Flamecaller |
-| 2 | Ashwarden |
-| 3 | Emberkeeper |
+| 1 | [[Flamecaller]] |
+| 2 | [[Ashwarden]] |
+| 3 | [[Emberkeeper]] |
 | 4 | Acolyte |
 
 ### Posts in the world's own factions: dominion
 
 | d9 | |
 |---|---|
-| 1-3 | Sworn guard |
-| 4-5 | Steward |
-| 6 | Groom |
-| 7 | Gardener |
-| 8 | Tithe-keeper |
-| 9 | Messenger |
+| 1-3 | [[Sworn Guard]] |
+| 4-5 | [[Steward]] |
+| 6 | [[Groom]] |
+| 7 | [[Gardener]] |
+| 8 | [[Tithe-keeper]] |
+| 9 | [[Messenger]] |
 
 ### Posts in the world's own factions: glyphwarden
 
 | d6 | |
 |---|---|
-| 1-2 | Road-warden |
-| 3-4 | Village warden |
-| 5 | Examiner of apprentices |
-| 6 | Inspector of tilsim |
+| 1-2 | [[Road-warden]] |
+| 3-4 | [[Village Warden]] |
+| 5 | [[Examiner of Apprentices]] |
+| 6 | [[Inspector of Tilsim]] |
 
 ### Posts in the world's own factions: great house
 
@@ -276,42 +276,42 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 |---|---|
 | 1-2 | Scion |
 | 3-4 | Cousin |
-| 5-6 | Steward |
-| 7-8 | Factor |
-| 9-10 | House guard |
-| 11 | Envoy |
-| 12 | Bookkeeper |
-| 13-14 | Servant |
+| 5-6 | [[Steward]] |
+| 7-8 | [[Factor]] |
+| 9-10 | [[Guard\|house guard]] |
+| 11 | [[Envoy]] |
+| 12 | [[Bookkeeper]] |
+| 13-14 | [[Servant]] |
 
 ### Posts in the world's own factions: hold
 
 | d17 | |
 |---|---|
-| 1-4 | Smith |
-| 5-8 | Miner |
-| 9-10 | Mason |
-| 11-12 | Engineer |
-| 13 | Brewer |
-| 14 | Lorekeeper |
-| 15-16 | Hold-guard |
-| 17 | Trader |
+| 1-4 | [[Smith]] |
+| 5-8 | [[Miner]] |
+| 9-10 | [[Mason]] |
+| 11-12 | [[Engineer]] |
+| 13 | [[Brewer]] |
+| 14 | [[Lorekeeper]] |
+| 15-16 | [[Hold-guard]] |
+| 17 | [[Trader]] |
 
 ### Posts in the world's own factions: hold council
 
 | d6 | |
 |---|---|
 | 1-4 | Councillor |
-| 5 | Seal-bearer |
-| 6 | Council clerk |
+| 5 | [[Seal-bearer]] |
+| 6 | [[Clerk\|council clerk]] |
 
 ### Posts in the world's own factions: hold guard
 
 | d9 | |
 |---|---|
-| 1-5 | Sentinel |
-| 6-7 | Serjeant |
-| 8 | Armourer |
-| 9 | Scout |
+| 1-5 | [[Sentinel]] |
+| 6-7 | [[Sergeant\|serjeant]] |
+| 8 | [[Armourer]] |
+| 9 | [[Scout]] |
 
 ### Posts in the world's own factions: honourbound
 
@@ -319,71 +319,71 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 |---|---|
 | 1-7 | Initiate |
 | 8-10 | Graduate |
-| 11 | Fencing-master |
-| 12-13 | Tutor |
+| 11 | [[Fencing-master]] |
+| 12-13 | [[Tutor]] |
 
 ### Posts in the world's own factions: inscripted
 
 | d9 | |
 |---|---|
-| 1-4 | Inspector |
-| 5-6 | Ink auditor |
-| 7-8 | Warrant-bearer |
-| 9 | Archivist |
+| 1-4 | [[Inspector]] |
+| 5-6 | [[Ink Auditor]] |
+| 7-8 | [[Warrant-bearer]] |
+| 9 | [[Archivist]] |
 
 ### Posts in the world's own factions: islander
 
 | d10 | |
 |---|---|
-| 1-2 | Navigator |
-| 3-4 | Carver |
-| 5-6 | Hunter |
-| 7 | Saurid |
-| 8 | Storyteller |
-| 9-10 | Healer |
+| 1-2 | [[Navigator]] |
+| 3-4 | [[Carver]] |
+| 5-6 | [[Hunter]] |
+| 7 | [[Saurids\|saurid]] |
+| 8 | [[Storyteller]] |
+| 9-10 | [[Healer]] |
 
 ### Posts in the world's own factions: khadiyat
 
 | d14 | |
 |---|---|
-| 1-2 | Factor |
-| 3-4 | Scribe |
-| 5-6 | Caravan-master |
-| 7-8 | Warehouse-keeper |
-| 9 | Assessor |
+| 1-2 | [[Factor]] |
+| 3-4 | [[Scribe]] |
+| 5-6 | [[Caravan-master]] |
+| 7-8 | [[Warehouse-keeper]] |
+| 9 | [[Assessor]] |
 | 10 | Cousin of the Khadi |
-| 11-12 | House guard |
-| 13-14 | Porter |
+| 11-12 | [[Guard\|house guard]] |
+| 13-14 | [[Porter]] |
 
 ### Posts in the world's own factions: lapidary
 
 | d9 | |
 |---|---|
-| 1-3 | Lapis-cutter |
-| 4-5 | Ward-setter |
-| 6 | Assayer |
-| 7 | Foreman |
+| 1-3 | [[Lapis-cutter]] |
+| 4-5 | [[Ward-setter]] |
+| 6 | [[Assayer]] |
+| 7 | [[Foreman]] |
 | 8-9 | Apprentice |
 
 ### Posts in the world's own factions: legion
 
 | d26 | |
 |---|---|
-| 1-8 | Legionary |
-| 9-12 | Road-warden |
-| 13-16 | Clerk |
-| 17-19 | Ward-keeper |
-| 20-21 | Tax-collector |
-| 22-24 | Sergeant |
-| 25 | Officer |
-| 26 | Surgeon |
+| 1-8 | [[Legionary]] |
+| 9-12 | [[Road-warden]] |
+| 13-16 | [[Clerk]] |
+| 17-19 | [[Ward-keeper]] |
+| 20-21 | [[Tax-collector]] |
+| 22-24 | [[Sergeant]] |
+| 25 | [[Officer]] |
+| 26 | [[Surgeon]] |
 
 ### Posts in the world's own factions: night warrior
 
 | d13 | |
 |---|---|
-| 1-8 | Yaeger |
-| 9-10 | Tracker |
+| 1-8 | [[Yaeger]] |
+| 9-10 | [[Tracker]] |
 | 11 | Scholar of the night |
 | 12-13 | Ex-legionary |
 
@@ -391,30 +391,30 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d18 | |
 |---|---|
-| 1-7 | Sand seeker |
-| 8-10 | Wayfinder |
-| 11-15 | Bone carver |
-| 16 | Grove shaper |
-| 17 | Rain bringer |
-| 18 | Dreamweaver |
+| 1-7 | [[Sand Seeker]] |
+| 8-10 | [[Wayfinder]] |
+| 11-15 | [[Bone Carver]] |
+| 16 | [[Grove Shaper]] |
+| 17 | [[Rain Bringer]] |
+| 18 | [[Dreamweaver]] |
 
 ### Posts in the world's own factions: nomad women
 
 | d5 | |
 |---|---|
-| 1-4 | Battle sister |
-| 5 | Earth mother |
+| 1-4 | [[Battle Sister]] |
+| 5 | [[Earth Mother]] |
 
 ### Posts in the world's own factions: rebel
 
 | d11 | |
 |---|---|
-| 1-2 | Agitator |
-| 3 | Printer |
-| 4-5 | Runner |
-| 6-7 | Dockhand |
-| 8-9 | Forge-hand |
-| 10 | Saboteur |
+| 1-2 | [[Agitator]] |
+| 3 | [[Printer]] |
+| 4-5 | [[Runner]] |
+| 6-7 | [[Dockhand]] |
+| 8-9 | [[Forge-hand]] |
+| 10 | [[Saboteur]] |
 | 11 | Deserter |
 
 ### Posts in the world's own factions: scholar
@@ -422,29 +422,29 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | d17 | |
 |---|---|
 | 1-6 | Student |
-| 7-9 | Lecturer |
-| 10-11 | Librarian |
-| 12-13 | Natural philosopher |
-| 14-16 | Field researcher |
-| 17 | Bursar |
+| 7-9 | [[Lecturer]] |
+| 10-11 | [[Librarian]] |
+| 12-13 | [[Natural Philosopher]] |
+| 14-16 | [[Field Researcher]] |
+| 17 | [[Bursar]] |
 
 ### Posts in the world's own factions: tilsimar
 
 | d19 | |
 |---|---|
-| 1-4 | Healer |
-| 5-8 | Ward-carver |
-| 9-11 | Registrar |
-| 12-13 | Cistern-keeper |
-| 14-16 | Caravan-sealer |
-| 17-18 | Ink clerk |
-| 19 | Judge of petitions |
+| 1-4 | [[Healer]] |
+| 5-8 | [[Ward-carver]] |
+| 9-11 | [[Registrar]] |
+| 12-13 | [[Cistern-keeper]] |
+| 14-16 | [[Caravan-sealer]] |
+| 17-18 | [[Clerk\|ink clerk]] |
+| 19 | [[Judge of Petitions]] |
 
 ### Posts in the world's own factions: windscribe
 
 | d4 | |
 |---|---|
-| 1 | Storm-chanter |
-| 2 | Echo-reader |
-| 3 | Lightning-scribe |
-| 4 | Pylon-tuner |
+| 1 | [[Storm-chanter]] |
+| 2 | [[Echo-reader]] |
+| 3 | [[Lightning-scribe]] |
+| 4 | [[Pylon-tuner]] |

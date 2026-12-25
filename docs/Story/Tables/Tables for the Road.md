@@ -17,65 +17,65 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d12 | |
 |---|---|
-| 1-3 | Merchant |
+| 1-3 | [[Merchant]] |
 | 4-5 | Pilgrim |
-| 6 | Tinker |
-| 7 | Messenger |
-| 8 | Musician |
-| 9 | Drover |
+| 6 | [[Tinker]] |
+| 7 | [[Messenger]] |
+| 8 | [[Musician]] |
+| 9 | [[Drover]] |
 | 10 | Fugitive |
-| 11-12 | Hired guard |
+| 11-12 | [[Guard\|hired guard]] |
 
 ### Who is on the road: the Empire
 
 | d19 | |
 |---|---|
-| 1-5 | Legionary |
-| 6-9 | Courier of House Orien |
-| 10-11 | Road-warden |
-| 12 | Yaeger |
-| 13-14 | Preacher |
-| 15-16 | Lapis hauler |
-| 17-18 | Forge-hand |
-| 19 | Inquisitor's clerk |
+| 1-5 | [[Legionary]] |
+| 6-9 | [[Courier\|courier of House Orien]] |
+| 10-11 | [[Road-warden]] |
+| 12 | [[Yaeger]] |
+| 13-14 | [[Preacher]] |
+| 15-16 | [[Lapis Hauler]] |
+| 17-18 | [[Forge-hand]] |
+| 19 | [[Clerk\|inquisitor's clerk]] |
 
 ### Who is on the road: Qethusiyya
 
 | d10 | |
 |---|---|
-| 1-4 | Caravaneer |
-| 5 | Relic-seeker |
-| 6 | Clerk of the Silsila |
+| 1-4 | [[Caravaneer]] |
+| 5 | [[Relic-seeker]] |
+| 6 | [[Clerk\|clerk of the Silsila]] |
 | 7 | Apprentice on an Act |
-| 8 | Water-seller |
-| 9 | Storyteller |
-| 10 | Salvager |
+| 8 | [[Water-seller]] |
+| 9 | [[Storyteller]] |
+| 10 | [[Salvager]] |
 
 ### Who is on the road: Mokoweri
 
 | d6 | |
 |---|---|
-| 1-2 | Navigator |
-| 3-4 | Hunter |
-| 5 | Herb-gatherer |
-| 6 | Carver |
+| 1-2 | [[Navigator]] |
+| 3-4 | [[Hunter]] |
+| 5 | [[Herb-gatherer]] |
+| 6 | [[Carver]] |
 
 ### Who is on the road: the human north
 
 | d3 | |
 |---|---|
-| 1 | Trapper |
-| 2 | Sled-driver |
-| 3 | Hunter |
+| 1 | [[Trapper]] |
+| 2 | [[Sled-driver]] |
+| 3 | [[Hunter]] |
 
 ### Who is on the road: Khalgar
 
 | d4 | |
 |---|---|
-| 1 | Sworn guard |
-| 2 | Messenger |
+| 1 | [[Sworn Guard]] |
+| 2 | [[Messenger]] |
 | 3 | Refugee |
-| 4 | Grower going to market |
+| 4 | [[Farmer\|grower going to market]] |
 
 ## Why
 

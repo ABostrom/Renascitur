@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-24'
+updated: '2026-12-25'
 ---
 # Tables for People
 
@@ -17,322 +17,322 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d36 | |
 |---|---|
-| 1-6 | Smith |
-| 7-11 | Carpenter |
-| 12-14 | Innkeeper |
-| 15-16 | Midwife |
-| 17-19 | Carter |
-| 20-22 | Guard |
-| 23-24 | Merchant |
-| 25-34 | Labourer |
-| 35 | Healer |
-| 36 | Gravedigger |
+| 1-6 | [[Smith]] |
+| 7-11 | [[Carpenter]] |
+| 12-14 | [[Innkeeper]] |
+| 15-16 | [[Midwife]] |
+| 17-19 | [[Carter]] |
+| 20-22 | [[Guard]] |
+| 23-24 | [[Merchant]] |
+| 25-34 | [[Labourer]] |
+| 35 | [[Healer]] |
+| 36 | [[Gravedigger]] |
 
 ### What they do: the Empire
 
 | d31 | |
 |---|---|
-| 1-8 | Priest |
-| 9-16 | Soldier |
-| 17-24 | Lampwright |
-| 25-30 | Road-warden |
-| 31 | Herald |
+| 1-8 | [[Priest]] |
+| 9-16 | [[Soldier]] |
+| 17-24 | [[Lampwright]] |
+| 25-30 | [[Road-warden]] |
+| 31 | [[Herald]] |
 
 ### What they do: Qethusiyya
 
 | d18 | |
 |---|---|
-| 1-2 | Shrine-keeper |
-| 3-5 | Qanat-digger |
-| 6-8 | Dyer |
-| 9-11 | Scribe |
-| 12 | Ink-seller |
-| 13-15 | Water-seller |
-| 16-17 | Glassblower |
-| 18 | Storyteller |
+| 1-2 | [[Shrine-keeper]] |
+| 3-5 | [[Qanat-digger]] |
+| 6-8 | [[Dyer]] |
+| 9-11 | [[Scribe]] |
+| 12 | [[Ink-seller]] |
+| 13-15 | [[Water-seller]] |
+| 16-17 | [[Glassblower]] |
+| 18 | [[Storyteller]] |
 
 ### What they do: the holds
 
 | d36 | |
 |---|---|
-| 1-10 | Smith |
-| 11-17 | Miner |
-| 18-20 | Runesmith |
-| 21-25 | Mason |
-| 26-28 | Brewer |
-| 29-31 | Hold-guard |
-| 32-34 | Engineer |
-| 35 | Priest |
-| 36 | Lorekeeper |
+| 1-10 | [[Smith]] |
+| 11-17 | [[Miner]] |
+| 18-20 | [[Runesmith]] |
+| 21-25 | [[Mason]] |
+| 26-28 | [[Brewer]] |
+| 29-31 | [[Hold-guard]] |
+| 32-34 | [[Engineer]] |
+| 35 | [[Priest]] |
+| 36 | [[Lorekeeper]] |
 
 ### What they do: the Rahalan
 
 | d40 | |
 |---|---|
-| 1-7 | Sand seeker |
-| 8-10 | Wayfinder |
-| 11-15 | Bone carver |
-| 16 | Grove shaper |
-| 17 | Rain bringer |
-| 18 | Dreamweaver |
-| 19-20 | Earth mother |
-| 21-30 | Hunter |
-| 31-37 | Herder |
-| 38-40 | Weaver |
+| 1-7 | [[Sand Seeker]] |
+| 8-10 | [[Wayfinder]] |
+| 11-15 | [[Bone Carver]] |
+| 16 | [[Grove Shaper]] |
+| 17 | [[Rain Bringer]] |
+| 18 | [[Dreamweaver]] |
+| 19-20 | [[Earth Mother]] |
+| 21-30 | [[Hunter]] |
+| 31-37 | [[Herder]] |
+| 38-40 | [[Weaver]] |
 
 ### What they do: Mokoweri
 
 | d99 | |
 |---|---|
-| 1-18 | Farmer |
-| 19-36 | Fisher |
-| 37-54 | Hunter |
-| 55-68 | Carver |
-| 69-77 | Weaver |
-| 78-84 | Navigator |
-| 85-89 | Boatwright |
-| 90-98 | Herb-gatherer |
-| 99 | Saurid |
+| 1-18 | [[Farmer]] |
+| 19-36 | [[Fisher]] |
+| 37-54 | [[Hunter]] |
+| 55-68 | [[Carver]] |
+| 69-77 | [[Weaver]] |
+| 78-84 | [[Navigator]] |
+| 85-89 | [[Boatwright]] |
+| 90-98 | [[Herb-gatherer]] |
+| 99 | [[Saurids\|saurid]] |
 
 ### What they do: the human north
 
 | d12 | |
 |---|---|
-| 1-4 | Hunter |
-| 5-7 | Fisher |
-| 8-9 | Trapper |
-| 10 | Furrier |
-| 11 | Carver |
-| 12 | Sled-driver |
+| 1-4 | [[Hunter]] |
+| 5-7 | [[Fisher]] |
+| 8-9 | [[Trapper]] |
+| 10 | [[Furrier]] |
+| 11 | [[Carver]] |
+| 12 | [[Sled-driver]] |
 
 ### What they do: Khalgar
 
 | d20 | |
 |---|---|
-| 1-8 | Farmer |
-| 9-10 | Gardener |
-| 11-12 | Groom |
-| 13-14 | Mason |
-| 15 | Vintner |
-| 16-17 | Sworn guard |
-| 18 | Steward |
-| 19-20 | Weaver |
+| 1-8 | [[Farmer]] |
+| 9-10 | [[Gardener]] |
+| 11-12 | [[Groom]] |
+| 13-14 | [[Mason]] |
+| 15 | [[Vintner]] |
+| 16-17 | [[Sworn Guard]] |
+| 18 | [[Steward]] |
+| 19-20 | [[Weaver]] |
 
 ### What they do: caravan
 
 | d18 | |
 |---|---|
-| 1-10 | Caravaneer |
-| 11-14 | Merchant |
-| 15 | Innkeeper |
-| 16-17 | Herder |
-| 18 | Farrier |
+| 1-10 | [[Caravaneer]] |
+| 11-14 | [[Merchant]] |
+| 15 | [[Innkeeper]] |
+| 16-17 | [[Herder]] |
+| 18 | [[Farrier]] |
 
 ### What they do: charcoal
 
 | d4 | |
 |---|---|
-| 1-3 | Charcoal-burner |
-| 4 | Woodcutter |
+| 1-3 | [[Charcoal-burner]] |
+| 4 | [[Woodcutter]] |
 
 ### What they do: city
 
 | d88 | |
 |---|---|
-| 1-10 | Shopkeeper |
-| 11-15 | Clerk |
-| 16-20 | Baker |
-| 21-23 | Brewer |
-| 24-28 | Weaver |
-| 29-32 | Tailor |
-| 33-36 | Cobbler |
-| 37-40 | Mason |
-| 41-43 | Cooper |
-| 44-46 | Chandler |
-| 47-49 | Potter |
-| 50-55 | Guard |
-| 56-61 | Porter |
-| 62-69 | Servant |
-| 70-72 | Washer |
-| 73-75 | Butcher |
-| 76-77 | Barber |
-| 78 | Moneylender |
-| 79-80 | Apothecary |
-| 81-82 | Musician |
-| 83-84 | Beggar |
-| 85-86 | Thief |
-| 87 | Ratcatcher |
-| 88 | Physician |
+| 1-10 | [[Shopkeeper]] |
+| 11-15 | [[Clerk]] |
+| 16-20 | [[Baker]] |
+| 21-23 | [[Brewer]] |
+| 24-28 | [[Weaver]] |
+| 29-32 | [[Tailor]] |
+| 33-36 | [[Cobbler]] |
+| 37-40 | [[Mason]] |
+| 41-43 | [[Cooper]] |
+| 44-46 | [[Chandler]] |
+| 47-49 | [[Potter]] |
+| 50-55 | [[Guard]] |
+| 56-61 | [[Porter]] |
+| 62-69 | [[Servant]] |
+| 70-72 | [[Washer]] |
+| 73-75 | [[Butcher]] |
+| 76-77 | [[Barber]] |
+| 78 | [[Moneylender]] |
+| 79-80 | [[Apothecary]] |
+| 81-82 | [[Musician]] |
+| 83-84 | [[Beggar]] |
+| 85-86 | [[Thief]] |
+| 87 | [[Ratcatcher]] |
+| 88 | [[Physician]] |
 
 ### What they do: coral
 
 | d14 | |
 |---|---|
-| 1-8 | Coral-diver |
-| 9-11 | Fisher |
-| 12-13 | Reef-pilot |
-| 14 | Boatwright |
+| 1-8 | [[Coral-diver]] |
+| 9-11 | [[Fisher]] |
+| 12-13 | [[Reef-pilot]] |
+| 14 | [[Boatwright]] |
 
 ### What they do: dates
 
 | d11 | |
 |---|---|
-| 1-8 | Farmer |
-| 9-10 | Qanat-digger |
-| 11 | Potter |
+| 1-8 | [[Farmer]] |
+| 9-10 | [[Qanat-digger]] |
+| 11 | [[Potter]] |
 
 ### What they do: farming
 
 | d45 | |
 |---|---|
-| 1-35 | Farmer |
-| 36-40 | Herder |
-| 41-42 | Miller |
-| 43-44 | Brewer |
-| 45 | Beekeeper |
+| 1-35 | [[Farmer]] |
+| 36-40 | [[Herder]] |
+| 41-42 | [[Miller]] |
+| 43-44 | [[Brewer]] |
+| 45 | [[Beekeeper]] |
 
 ### What they do: ferry
 
 | d8 | |
 |---|---|
-| 1-4 | Ferryman |
-| 5-6 | Fisher |
-| 7 | Carter |
-| 8 | Porter |
+| 1-4 | [[Ferryman]] |
+| 5-6 | [[Fisher]] |
+| 7 | [[Carter]] |
+| 8 | [[Porter]] |
 
 ### What they do: fishing
 
 | d18 | |
 |---|---|
-| 1-14 | Fisher |
-| 15-16 | Boatwright |
-| 17 | Saltworker |
-| 18 | Netmaker |
+| 1-14 | [[Fisher]] |
+| 15-16 | [[Boatwright]] |
+| 17 | [[Saltworker]] |
+| 18 | [[Netmaker]] |
 
 ### What they do: gardens
 
 | d10 | |
 |---|---|
-| 1-4 | Gardener |
-| 5-6 | Fisher |
-| 7 | Weaver |
-| 8-9 | Carver |
-| 10 | Hunter |
+| 1-4 | [[Gardener]] |
+| 5-6 | [[Fisher]] |
+| 7 | [[Weaver]] |
+| 8-9 | [[Carver]] |
+| 10 | [[Hunter]] |
 
 ### What they do: garrison
 
 | d18 | |
 |---|---|
-| 1-12 | Soldier |
-| 13-14 | Smith |
-| 15 | Farrier |
-| 16-17 | Carter |
-| 18 | Innkeeper |
+| 1-12 | [[Soldier]] |
+| 13-14 | [[Smith]] |
+| 15 | [[Farrier]] |
+| 16-17 | [[Carter]] |
+| 18 | [[Innkeeper]] |
 
 ### What they do: herding
 
 | d19 | |
 |---|---|
-| 1-12 | Herder |
-| 13-16 | Farmer |
-| 17 | Tanner |
-| 18 | Weaver |
-| 19 | Cheesemaker |
+| 1-12 | [[Herder]] |
+| 13-16 | [[Farmer]] |
+| 17 | [[Tanner]] |
+| 18 | [[Weaver]] |
+| 19 | [[Cheesemaker]] |
 
 ### What they do: hunting
 
 | d9 | |
 |---|---|
-| 1-5 | Hunter |
-| 6 | Tanner |
-| 7-8 | Woodcutter |
-| 9 | Trapper |
+| 1-5 | [[Hunter]] |
+| 6 | [[Tanner]] |
+| 7-8 | [[Woodcutter]] |
+| 9 | [[Trapper]] |
 
 ### What they do: logging
 
 | d9 | |
 |---|---|
-| 1-6 | Woodcutter |
-| 7 | Carpenter |
-| 8 | Charcoal-burner |
-| 9 | Hunter |
+| 1-6 | [[Woodcutter]] |
+| 7 | [[Carpenter]] |
+| 8 | [[Charcoal-burner]] |
+| 9 | [[Hunter]] |
 
 ### What they do: milling
 
 | d19 | |
 |---|---|
-| 1-6 | Miller |
-| 7-16 | Farmer |
-| 17-18 | Baker |
-| 19 | Brewer |
+| 1-6 | [[Miller]] |
+| 7-16 | [[Farmer]] |
+| 17-18 | [[Baker]] |
+| 19 | [[Brewer]] |
 
 ### What they do: mining
 
 | d41 | |
 |---|---|
-| 1-35 | Miner |
-| 36-40 | Charcoal-burner |
-| 41 | Assayer |
+| 1-35 | [[Miner]] |
+| 36-40 | [[Charcoal-burner]] |
+| 41 | [[Assayer]] |
 
 ### What they do: peat
 
 | d6 | |
 |---|---|
-| 1-3 | Labourer |
-| 4-5 | Reed-cutter |
-| 6 | Fisher |
+| 1-3 | [[Labourer]] |
+| 4-5 | [[Reed-cutter]] |
+| 6 | [[Fisher]] |
 
 ### What they do: quarrying
 
 | d4 | |
 |---|---|
-| 1-3 | Quarrier |
-| 4 | Mason |
+| 1-3 | [[Quarrier]] |
+| 4 | [[Mason]] |
 
 ### What they do: reeds
 
 | d8 | |
 |---|---|
-| 1-5 | Reed-cutter |
-| 6-7 | Fisher |
-| 8 | Weaver |
+| 1-5 | [[Reed-cutter]] |
+| 6-7 | [[Fisher]] |
+| 8 | [[Weaver]] |
 
 ### What they do: salt
 
 | d4 | |
 |---|---|
-| 1-3 | Saltworker |
-| 4 | Fisher |
+| 1-3 | [[Saltworker]] |
+| 4 | [[Fisher]] |
 
 ### What they do: salvage
 
 | d7 | |
 |---|---|
-| 1-4 | Salvager |
-| 5 | Merchant |
-| 6 | Labourer |
-| 7 | Guard |
+| 1-4 | [[Salvager]] |
+| 5 | [[Merchant]] |
+| 6 | [[Labourer]] |
+| 7 | [[Guard]] |
 
 ### What they do: smithing
 
 | d12 | |
 |---|---|
-| 1-6 | Smith |
-| 7-8 | Charcoal-burner |
-| 9-10 | Founder |
-| 11 | Carter |
-| 12 | Tool-grinder |
+| 1-6 | [[Smith]] |
+| 7-8 | [[Charcoal-burner]] |
+| 9-10 | [[Founder]] |
+| 11 | [[Carter]] |
+| 12 | [[Tool-grinder]] |
 
 ### What they do: trade
 
 | d10 | |
 |---|---|
-| 1-4 | Merchant |
-| 5-6 | Carter |
-| 7 | Innkeeper |
-| 8 | Chandler |
-| 9 | Cooper |
-| 10 | Porter |
+| 1-4 | [[Merchant]] |
+| 5-6 | [[Carter]] |
+| 7 | [[Innkeeper]] |
+| 8 | [[Chandler]] |
+| 9 | [[Cooper]] |
+| 10 | [[Porter]] |
 
 ## What they are like
 

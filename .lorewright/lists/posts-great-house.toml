@@ -2,19 +2,19 @@
 values = [
   "scion",
   "cousin",
-  "steward",
-  "factor",
-  "house guard",
-  "envoy",
-  "bookkeeper",
-  "servant",
+  "[[Steward]]",
+  "[[Factor]]",
+  "[[Guard|house guard]]",
+  "[[Envoy]]",
+  "[[Bookkeeper]]",
+  "[[Servant]]",
 ]
 [weights]
 "scion" = 2
 "cousin" = 2
-"steward" = 1.5
-"factor" = 1.5
-"house guard" = 2
-"envoy" = 1
-"bookkeeper" = 1
-"servant" = 1.5
+"[[Steward]]" = 1.5
+"[[Factor]]" = 1.5
+"[[Guard|house guard]]" = 2
+"[[Envoy]]" = 1
+"[[Bookkeeper]]" = 1
+"[[Servant]]" = 1.5

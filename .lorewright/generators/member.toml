@@ -22,7 +22,7 @@ continent = { on = "{location}", cases = { "*" = { copy = "location.continent" }
 # What sort of body it is (lists/bodies.toml) decides the posts; a faction not listed there has none yet.
 _body = { group = "bodies", of = ["{affiliation}"], gap = "nobody has said what posts there are in {affiliation} (lists/bodies.toml)" }
 _culture = { on = "{_body}", cases = { "*" = { group = "cultures", of = ["{affiliation}", "{affiliation.parent_faction}", "{location}", "{location.controlled_by}", "{location.continent}"], gap = "nobody has said what people live in {location}" } } }
-culture = "{_culture}"
+culture = { on = "{_culture}", cases = { Dwarven = "[[Dwarven Clans]]", Mokoweri = "[[People of Mokoweri]]", Rahalan = "[[Rahalan Nomads]]" }, else = "[[{_culture}]]" }
 _hold = { group = "holds", of = ["{origin}", "{affiliation}", "{location}", "{location.controlled_by}"] }
 profession = { on = "{_body}/{gender}", cases = { "nomad/female" = { list = "posts-nomad+posts-nomad-women" } }, else = { list = "posts-{_body}" } }
 race = { on = "{_body}", cases = { "great-house" = { on = "{profession}", cases = { "scion|cousin" = { copy = "affiliation.race" } }, else = { table = { "[[Human]]" = 6, "[[Leonin]]" = 4, "[[Orc]]" = 0.5, "[[Gnome]]" = 0.3 } } } }, else = { on = "{_culture}", cases = { Imperial = { copy = "location.populated_by", one = true, else = { table = { "[[Human]]" = 6, "[[Leonin]]" = 4, "[[Orc]]" = 0.5, "[[Gnome]]" = 0.3 } } }, Thraysian = { table = { "[[Human]]" = 14, "[[Tiefling]]" = 1 } }, Dwarven = { on = "{_hold}", cases = { "*" = "[[{_hold}]]" }, else = "[[Dwarf]]" }, Rahalan = "[[Rahalan]]", Mokoweri = { copy = "location.populated_by", one = true, else = { table = { "[[Mokoweri Human]]" = 5, "[[Mokuun]]" = 2, "[[Saurian]]" = 2 } } }, Arcturian = "[[Uftine Human]]", Velkhar = "[[Human]]" } } }
@@ -34,7 +34,7 @@ rank = { on = "{_body}", cases = { "tilsimar|glyphwarden|scholar" = { on = "{age
 # The Magocracy's casters are licensed: tilsim, written with a qalam.
 magic = { on = "{_body}", cases = { "tilsimar|glyphwarden" = "tilsim" } }
 house = { on = "{_body}", cases = { "great-house" = "{affiliation}" } }
-social_class = { on = "{profession}", cases = { "scion|cousin|cousin of the Khadi|graduate|initiate|chamberlain|officer" = "gentry", "servant|porter|dockhand|striker|forge-hand|legionary|runner|house guard|apprentice|lapis-cutter|groom" = "common" }, else = "middling" }
+social_class = { on = "{profession}", cases = { "scion|cousin|cousin of the Khadi|graduate|initiate|chamberlain|officer" = "gentry", "servant|porter|dockhand|striker|forge-hand|legionary|runner|guard|apprentice|lapis-cutter|groom" = "common" }, else = "middling" }
 wealth = { on = "{profession}", cases = { "beggar" = "destitute", "moneylender" = { table = { comfortable = 2, rich = 1 } } }, else = { on = "{social_class}", cases = { common = { table = { destitute = 1, poor = 4, modest = 2 } }, middling = { table = { poor = 1, modest = 3, comfortable = 2 } }, gentry = { table = { comfortable = 2, rich = 1 } } } } }
 qualities = { list = "qualities", n = [2, 3] }
 manner = { on = "{age}", cases = { "<6" = "blank" }, else = { list = "manners" } }

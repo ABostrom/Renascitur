@@ -1,16 +1,16 @@
 # Callings of the Mokoweri.
 values = [
-  "navigator",
-  "carver",
-  "hunter",
-  "saurid",
-  "storyteller",
-  "healer",
+  "[[Navigator]]",
+  "[[Carver]]",
+  "[[Hunter]]",
+  "[[Saurids|saurid]]",
+  "[[Storyteller]]",
+  "[[Healer]]",
 ]
 [weights]
-"navigator" = 2
-"carver" = 2
-"hunter" = 2
-"saurid" = 1
-"storyteller" = 1
-"healer" = 1.5
+"[[Navigator]]" = 2
+"[[Carver]]" = 2
+"[[Hunter]]" = 2
+"[[Saurids|saurid]]" = 1
+"[[Storyteller]]" = 1
+"[[Healer]]" = 1.5

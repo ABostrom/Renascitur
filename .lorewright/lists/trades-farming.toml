@@ -1,14 +1,14 @@
 # Trades of a place that lives on farming.
 values = [
-  "farmer",
-  "herder",
-  "miller",
-  "brewer",
-  "beekeeper",
+  "[[Farmer]]",
+  "[[Herder]]",
+  "[[Miller]]",
+  "[[Brewer]]",
+  "[[Beekeeper]]",
 ]
 [weights]
-"farmer" = 7
-"herder" = 1
-"miller" = 0.5
-"brewer" = 0.4
-"beekeeper" = 0.2
+"[[Farmer]]" = 7
+"[[Herder]]" = 1
+"[[Miller]]" = 0.5
+"[[Brewer]]" = 0.4
+"[[Beekeeper]]" = 0.2

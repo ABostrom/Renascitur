@@ -1,12 +1,12 @@
 # Posts among the Windscribes.
 values = [
-  "storm-chanter",
-  "echo-reader",
-  "lightning-scribe",
-  "pylon-tuner",
+  "[[Storm-chanter]]",
+  "[[Echo-reader]]",
+  "[[Lightning-scribe]]",
+  "[[Pylon-tuner]]",
 ]
 [weights]
-"storm-chanter" = 2
-"echo-reader" = 2
-"lightning-scribe" = 2
-"pylon-tuner" = 1.5
+"[[Storm-chanter]]" = 2
+"[[Echo-reader]]" = 2
+"[[Lightning-scribe]]" = 2
+"[[Pylon-tuner]]" = 1.5

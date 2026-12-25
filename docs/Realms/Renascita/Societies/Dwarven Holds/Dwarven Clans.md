@@ -6,10 +6,34 @@ aliases: []
 races:
   - "[[Dwarf]]"
 homeland: ''
+professions:
+  - "[[Armourer]]"
+  - "[[Ashwarden]]"
+  - "[[Brewer]]"
+  - "[[Clerk]]"
+  - "[[Echo-reader]]"
+  - "[[Emberkeeper]]"
+  - "[[Engineer]]"
+  - "[[Flamecaller]]"
+  - "[[Hold-guard]]"
+  - "[[Lightning-scribe]]"
+  - "[[Lorekeeper]]"
+  - "[[Mason]]"
+  - "[[Miner]]"
+  - "[[Priest]]"
+  - "[[Pylon-tuner]]"
+  - "[[Runesmith]]"
+  - "[[Scout]]"
+  - "[[Seal-bearer]]"
+  - "[[Sentinel]]"
+  - "[[Sergeant]]"
+  - "[[Smith]]"
+  - "[[Storm-chanter]]"
+  - "[[Trader]]"
 era_bloom: ''
 era_decline: ''
 created: '2025-04-18'
-updated: '2026-07-20'
+updated: '2026-12-25'
 ---
 ## Overview
 Each dwarven city is descended from the ancient [[Grundthain]] and shaped by an elemental tradition tied unknowingly to a Great Elemental:
