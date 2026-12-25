@@ -11,7 +11,7 @@ setting:
 leads_to: ''
 follows: ''
 created: '2026-12-06'
-updated: '2026-12-13'
+updated: '2026-12-24'
 ---
 # The Zahirah Campaign
 
@@ -23,12 +23,12 @@ A mini campaign, and the prologue to the main campaign: the search for [[Solara]
 Tone: grimdark and no-win. The world is broken; the party's wins are small, personal and costly.
 
 ## Theme
-**Every door has a price.** Razan wants a second door into the desert. The outcast wants a door back to their people. The party opens a door towards Solara. Each one lets something through.
+**Every door has a price.** Razan wants a second door into the desert. The outcast wants a door back to her people. The party opens a door towards Solara. Each one lets something through.
 
 ## Arc
 
 ### Act 1: Zahirah to the last stone
-The commission, the city's politics, and the road north. At the north gate two tilsimar join the caravan, posted by [[The Silsila]]: one of them, Joel's cleric of [[Unimus]], hides a god behind his qalam. On the road the pardah is failing, and only the licensed can mend it. Beyond the last pardah-stone waits **the outcast**: a Rahalan who failed their trial, can't go home, and scrapes a living as a go-between at Azdaham's end of the desert trade. The only Rahalan who will talk to outsiders, because they have nothing left to lose.
+The commission, the city's politics, and the road north. At the north gate two tilsimar join the caravan, posted by [[The Silsila]]: one of them, Joel's cleric of [[Unimus]], hides a god behind his qalam. On the road the pardah is failing, and only the licensed can mend it. Beyond the last pardah-stone waits **the outcast**, [[Zarai]]: a Rahalan who failed her trial, can't go home, and scrapes a living as a go-between at Azdaham's end of the desert trade. The only Rahalan who will talk to outsiders, because she has nothing left to lose. She was born to the wolf clan aboard Aghsehod (see [[The Lineage of the Ships]]). She went out on the [[Al-Rahalat al-Sahraa]] to hunt the wolf and failed. There is no secret behind it: the rite is hard, and she is only human. But the wolf is awake in her now, and nobody taught her to live with it. She walks a tightrope between carrying the beast and being carried off by it.
 
 Sessions: [[Session 1 - The Coral Gate]] (the city), [[Session 2 - The North Road]] (the gate and the road). Scenes: [[Two Tilsimar at the Gate]], [[The North Road]].
 
@@ -41,7 +41,7 @@ The outcast's way home is to do something no Rahalan has done: find a clue to So
 > The Eimlaq fell in the Forge Wars while marching on Solara against the aberrant Solaran remnants, and its fallen face still glares the way it was going: the bearing the outcast carries home. It feeds on the souls of the slain. The sand around it is littered with the dead who came to test it over the years, and failed. It is dormant for want of power. Every death near it, at the dig or in a fight, feeds it.
 
 ### Act 3: the deal
-The outcast brings the clue to the matriarchs and wins back their place, and the Rahalan grant the trade agreement. The small win: the outcast goes home, and the Rahalan hold the first real knowledge of Solara in ages. The cost: the route now exists, and the Athenaeum, Azdaham and the Majlis all have a door.
+The outcast brings the clue to the matriarchs and wins back her place, and the Rahalan grant the trade agreement. The small win: the outcast goes home, and the Rahalan hold the first real knowledge of Solara in ages. The cost: the route now exists, and the Athenaeum, Azdaham and the Majlis all have a door.
 
 ## Player Handouts
 - [[Magic in Thraysia]]: casting rules for this campaign, given at character creation.
@@ -82,5 +82,4 @@ The data about Solara the party brings back to the Rahalan is the seed of the ma
 ## Open Questions
 - How awake the Eimlaq is, and what waking it would mean. It is an arcanometric program (settled); likely it can talk but not move, and that its memory of the march on Solara is the clue.
 - Later beat: Vecna's remnants in [[Khalgar]] (the [[Velkhar Dominion]] as Vecna's war still being fought).
-- The Rahalan trial the outcast failed. Perhaps bonding with a Gaia heartseed that never woke.
-- The outcast's name and who they were.
+- Who [[Zarai]] was aboard Aghsehod before the rite.
