@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-24'
+updated: '2026-12-25'
 ---
 # Tables for the Road
 
@@ -224,13 +224,13 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 |---|---|
 | 1-3 | Shelter-hut |
 | 4-5 | Cairn |
-| 6 | Sled-post |
+| 6 | Sled post |
 
 ### What is beside the road: Khalgar
 
 | d6 | |
 |---|---|
-| 1-3 | Bell-post |
+| 1-3 | Bell post |
 | 4-5 | Guide-rope |
 | 6 | Boundary stone |
 
@@ -257,7 +257,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 13-14 | Orcish hold |
 | 15-17 | Abbey |
 | 18 | Library |
-| 19-21 | Ward-post |
+| 19-21 | Ward post |
 
 ### What the ruin was: Qethusiyya
 
@@ -294,7 +294,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 |---|---|
 | 1-3 | Abandoned village |
 | 4-5 | Estate |
-| 6 | Glyph-post |
+| 6 | Glyph post |
 
 ## What ended it
 

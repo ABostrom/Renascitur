@@ -1,0 +1,14 @@
+# On the shelves of a carving shop. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "mask, {2-6*} gp",
+  "paddle, {8-14*} sp",
+  "bowl, {2-5*} sp",
+  "child's animal, {1-3*} sp",
+  "fishing spear, {8-14*} sp",
+  "blowpipe, {8-12*} gp",
+  "house post, carved to order, {20-40*} gp",
+  "stool, {5-9*} sp",
+  "flute, {1-3*} gp",
+  "obsidian blade, {2-4*} gp",
+  "a figure no one has asked for, {3-8*} gp",
+]

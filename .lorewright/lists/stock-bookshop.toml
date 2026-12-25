@@ -1,0 +1,17 @@
+# On the shelves of a bookshop. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "blank book, {18-28*} gp",
+  "paper, {2-3*} sp the sheet",
+  "parchment, {8-12*} cp the sheet",
+  "ink, {8-12*} gp the bottle",
+  "pens, {2-3*} cp each",
+  "an almanac, {2-4*} gp",
+  "a herbal, with somebody's corrections, {20-30*} gp",
+  "a bestiary, half of it wrong, {22-32*} gp",
+  "sermons, {3-6*} gp the volume",
+  "ballad sheets, {2-4*} cp each",
+  "a history in {2-5} volumes, one missing, {30-45*} gp",
+  "a local map, {8-14*} gp",
+  "letters written or read, {1-3*} sp",
+  "second-hand romances, {8-14*} sp each",
+]

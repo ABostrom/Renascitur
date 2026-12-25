@@ -1,0 +1,6 @@
+# What a shop says ties a piece to a tradition the wiki already has (`_lore`). Hearsay, true or not.
+values = [
+  "made for {_lore}",
+  "not to be sold in the days before {_lore}",
+  "the maker says {_lore} isn't done properly without one",
+]

@@ -46,6 +46,7 @@ components instead.
 | region | a province or region of a continent | `R/Geography/<Continent>/Provinces/<Region>.md` (or `Provinces/<Region>/<Region>.md` when it has sites of its own) |
 | settlement | hamlet to great city, or a hold | `R/Geography/<Continent>/Cities/<Name>.md` (or `Cities/<Name>/<Name>.md` with a `Locations/` folder) |
 | landmark | a site: building, ruin, district, shrine | `.../Cities/<City>/Locations/`, `.../Provinces/<Region>/`, `R/Geography/<Continent>/Locations/`, or a society's `Locations/` |
+| shop | added to a landmark that sells things: `components: [landmark, shop]` (`kind`, `renown`, `prices`, `stock`, `short_of`, `supplied_by`) | with its landmark |
 | range | mountains, ridge, single peak (`kind`) | `R/Geography/<Continent>/Mountains/` |
 | waterway | river, lake, sea, coast, estuary (`kind`) | `R/Geography/<Continent>/Rivers/` |
 | feature | forest, jungle, desert, swamp, plains, tundra, glacier, cavern, reef, volcano (`kind`) | `R/Geography/<Continent>/Features/` |
@@ -153,10 +154,11 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
 | Start from | Generators |
 |---|---|
 | a region | `village`, `town`, `road` (travellers and a wayside), `ruin`, `wayside`, `company`, `religion`, `tradition`, `legend`, `omen`, `job` |
-| a settlement | `person`, `household`, `family`, `tavern`, `building`, `local-faction`, `religion`, `company`, `tradition`, `legend`, `omen`, `villain`, `job`, `weapon`, `keepsake`, and `tensions` (two rival factions, a faith, a family, a rumour and a job at once) |
+| a settlement | `person`, `household`, `family`, `tavern`, `building`, `local-faction`, `religion`, `company`, `tradition`, `legend`, `omen`, `villain`, `job`, `weapon`, `keepsake`, `shop` (its keeper, priced stock, special pieces, customers and perhaps a secret), and `tensions` (two rival factions, a faith, a family, a rumour and a job at once) |
 | a faction, house or order | `member` |
 | a god | `religion` |
-| a character | `weapon`, `keepsake` |
+| a character | `weapon`, `keepsake`, and `shop` (the shop they keep) |
+| a shop | `ware` (one more special piece), `shop-secret` |
 
 With `--at x,y` in place of `--from`, a run uses the nearest town or the region at that point on the map.
 Locking in there also pins the first note on the map, which is right for a village and wrong for a
@@ -177,6 +179,11 @@ person: start people, faiths and rumours from the town's note.
 - Names come from `names/`, one grammar a people. `mokoweri-places`, `arcturian-places` and
   `velkhar-places` name places only: how those peoples name themselves isn't settled, so their people
   come out unnamed and can't be locked in until someone names them.
+- Shops: a town is never given a kind of shop it has, and somebody living there with the right trade and no
+  shop becomes the keeper before anyone new is made. What a keeper hides is a scene in `Story/Secrets/`,
+  which is never public; a secret master's hidden piece is an item with `publish: false`. Never put the
+  secret in the shop's or the keeper's own note. Prices in lists are for a fair shop: `{8-12*} sp` is rolled, and
+  `*` makes it follow the shop's `prices`.
 - Bands go in the society's `Companies/`; items in `R/Legendarium/Items/`.
 - After editing: `lorewright gen check`, then a few runs from different peoples.
 

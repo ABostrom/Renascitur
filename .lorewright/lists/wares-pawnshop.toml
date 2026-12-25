@@ -1,0 +1,13 @@
+# The one piece worth asking about in a pawnshop.
+values = [
+  "sword",
+  "ring",
+  "medal",
+  "locket",
+  "fiddle",
+  "toolbox",
+]
+[weights]
+"sword" = 2
+"ring" = 2
+"medal" = 2

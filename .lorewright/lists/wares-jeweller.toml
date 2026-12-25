@@ -1,0 +1,14 @@
+# The one piece worth asking about in a jeweller.
+values = [
+  "ring",
+  "necklace",
+  "brooch",
+  "circlet",
+  "signet",
+  "locket",
+]
+[weights]
+"ring" = 3
+"necklace" = 2
+"brooch" = 2
+"locket" = 2

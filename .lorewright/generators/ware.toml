@@ -1,0 +1,41 @@
+# A piece worth asking about in a shop: who made it, what it costs and what is said of it. How fine it is
+# follows how far the shop's name has gone. What is said of it leans on places, houses, events and people
+# the wiki already ties to the town: hearsay, never settled fact.
+description = "A piece worth asking about in a shop, with its price and a bit of local lore"
+makes = ["item"]
+context = false
+folder = "Realms/Renascita/Legendarium/Items"
+
+[from.shop]
+location = "it"
+origin = "its.inside"
+
+[fields]
+_town = { copy = "location.inside" }
+_culture = { group = "cultures", of = ["{_town}", "{_town.controlled_by}", "{_town.province}", "{_town.continent}"], gap = "nobody has said whose work it is" }
+_hold = { group = "holds", of = ["{_town}", "{_town.controlled_by}"] }
+_shop = "{its.kind}"
+_owner = { copy = "its.controlled_by", one = true }
+_had = { query = 'item && location == "{location}"', field = "kind", n = 99 }
+# Only somebody who makes such things made it. Others bought it in.
+maker = { on = "{_shop}", cases = { "smithy|armourer|bowyer|tailor|leatherworker|apothecary|chandler|jeweller|lamp-shop|glass-shop|carpet-shop|rune-shop|bone-shop|carving-shop|fur-shop|bell-shop" = { on = "{_owner.components}", cases = { character = "{_owner}" } } } }
+rarity = { on = "{its.renown}", cases = { famous = { table = { uncommon = 2, rare = 5, "very rare" = 1 } }, regional = { table = { common = 1, uncommon = 5, rare = 2 } }, local = { table = { common = 5, uncommon = 3, rare = 0.3 } } }, else = { table = { common = 7, uncommon = 1 } } }
+_rate = { on = "{its.prices}", cases = { low = "0.8", high = "1.35" }, else = "1" }
+price = { on = "{rarity}", cases = { uncommon = { value = "{90-400*} gp", times = "{_rate}" }, rare = { value = "{600-3500*} gp", times = "{_rate}" }, "very rare" = { value = "{6000-14000*} gp, and not to just anyone", times = "{_rate}" } }, else = { value = "{15-60*} gp", times = "{_rate}" } }
+kind = { on = "{_shop}", cases = { "smithy" = { list = "weapons-{_culture}+weapons-{_culture}", not = ["{_had}"], chance = 0.7, else = { list = "weapons", not = ["{_had}"] } } }, else = { list = "wares-{_shop}", not = ["{_had}"], else = { list = "keepsakes", not = ["{_had}"] } } }
+_plain = { list = "metal-{_culture}", else = { list = "metal" } }
+material = { on = "{_shop}/{rarity}", cases = { "smithy/common|armourer/common" = "{_plain}", "smithy/*|armourer/*|rune-shop/*" = { list = "metal-fine-{_hold}", else = { list = "metal-fine-{_culture}", else = "{_plain}" } } } }
+condition = { on = "{_shop}", cases = { "pawnshop|curio-shop" = { list = "conditions" } }, else = "well kept" }
+past = { on = "{_shop}", cases = { "pawnshop|curio-shop" = { list = "keepsake-past" } } }
+marks = { list = "ware-marks" }
+# The local lore: something the wiki already has that is linked to the town, or failing that to its province.
+_near = '(landmark || event || tradition || house || faction || organisation || waterway || range || feature || (character && living_status == deceased)) && !shop && !publish == false && !scale == cult'
+_lore = { query = '{_near} && links_to == "{_town}"', not = ["{_town}", "{_town.province}"], else = { query = '{_near} && links_to == "{_town.province}"', not = ["{_town}", "{_town.province}"] } }
+# A piece the shop bought in has a past of its own; one made there hasn't.
+_old = { on = "{maker}", cases = { "*" = "blank" }, else = "-old" }
+_sort = { on = "{_lore.components}", cases = { landmark = "place", "waterway|range|feature" = "land", event = "event", house = "house", "faction|organisation" = "body", tradition = "custom", character = "person" } }
+known_for = { on = "{_sort}", cases = { "*" = { list = "ware-lore-{_sort}{_old}" } }, else = { list = "ware-said" } }
+_first = { on = "{_owner}", cases = { "*" = "ware.kept" }, else = "ware" }
+_kind = { on = "{_shop}/{rarity}", cases = { "smithy/rare|smithy/very rare" = "weapon.named" }, else = "{_first}" }
+_names = { on = "{_kind}", cases = { "weapon.named" = "{_culture}" }, else = "Common" }
+name = { names = "{_names} places|{_names}", kind = "{_kind}", parts = { place = "{_town}", keeper = "{_owner:first}", what = "{kind}" }, gap = "no naming rules for the things of {_culture} people" }

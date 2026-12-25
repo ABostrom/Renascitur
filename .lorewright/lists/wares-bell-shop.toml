@@ -1,0 +1,10 @@
+# The one piece worth asking about in a bell shop.
+values = [
+  "mourning bell",
+  "hand bell",
+  "clock",
+  "book of days",
+]
+[weights]
+"mourning bell" = 3
+"hand bell" = 2

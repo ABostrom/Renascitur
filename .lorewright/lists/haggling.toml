@@ -1,0 +1,15 @@
+# How a shop is bargained with.
+values = [
+  "the price is the price, and asking twice raises it",
+  "comes down a tenth for anyone polite",
+  "will take trade, and enjoys it more than coin",
+  "cheaper for neighbours, and says so in front of strangers",
+  "gives credit once",
+  "asks what you'd pay, then looks hurt",
+  "rounds down if you bring news from the road",
+  "adds something small to the parcel instead of lowering the price",
+  "won't talk money until tea or beer has been poured",
+  "charges armed people more",
+  "lets the customer win, having started high",
+  "sells for less near closing time",
+]

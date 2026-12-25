@@ -1,0 +1,10 @@
+# The one piece worth asking about in a trading post.
+values = [
+  "knife",
+  "cloak",
+  "drinking horn",
+  "compass",
+  "carved pipe",
+]
+[weights]
+"knife" = 2

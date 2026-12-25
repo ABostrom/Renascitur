@@ -1,0 +1,15 @@
+# On the shelves of a leatherworker. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "boots, {8-14*} sp",
+  "riding boots, {3-5*} gp",
+  "belt, {3-6*} sp",
+  "satchel, {8-14*} sp",
+  "saddle, {9-12*} gp",
+  "saddlebags, {3-5*} gp",
+  "sheath, cut to fit, {4-8*} sp",
+  "leather armour, {9-12*} gp",
+  "gloves, {4-8*} sp",
+  "harness and reins, {18-24*} sp",
+  "map case, {9-12*} sp",
+  "resoling, {2-4*} sp",
+]

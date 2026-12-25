@@ -1,0 +1,11 @@
+# The one piece worth asking about in a bowyer.
+values = [
+  "bow",
+  "crossbow",
+  "quiver",
+  "hunting horn",
+]
+[weights]
+"bow" = 3
+"crossbow" = 2
+"hunting horn" = 0.5

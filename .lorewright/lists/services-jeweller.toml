@@ -1,0 +1,6 @@
+# What a jeweller does besides sell.
+values = [
+  "values stones, {1-2*} gp",
+  "sets a stone, {5-10*} gp",
+  "holds things in the strongbox, {1-2*} gp the month",
+]

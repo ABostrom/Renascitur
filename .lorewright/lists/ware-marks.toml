@@ -1,0 +1,13 @@
+# What sets apart a piece in a shop.
+values = [
+  "a maker's mark the size of a fingernail",
+  "one flaw, left in on purpose",
+  "finer inside than out",
+  "the same pattern as the shop's own sign",
+  "initials that aren't the maker's",
+  "a small repair, better than new",
+  "numbered, and it isn't number one",
+  "a lining nobody would see unless told",
+  "unsigned, which is unusual here",
+  "wrapped in cloth and kept off the shelf",
+]

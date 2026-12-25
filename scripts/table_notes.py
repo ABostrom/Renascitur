@@ -56,6 +56,12 @@ NOTES = {
         ("Who is on the road", "road"), ("Why", "errands"), ("What sort of band", "companies"), ("What a band is after", "company-wants"),
         ("What is wrong inside a band", "company-troubles"), ("What is beside the road", "waysides"), ("What the ruin was", "ruins"),
         ("What ended it", "ruin-past"), ("What is there now", "ruin-now"), ("What people say of the place", "known-for")]),
+    "Tables for Shops": ("A door with a bell on it. Prices are for a fair shop: take a fifth off a cheap one, add a third at a dear one.", [
+        ("What sort of shop", "shops"), ("How it bargains", "haggling"), ("What it can't get", "shortages"), ("What people say of it", "shop-known-for"),
+        ("On the shelves", "stock"), ("What the place lives on, and sells too much of", "goods"), ("What it does besides sell", "services"),
+        ("The piece worth asking about", "wares"), ("What sets the piece apart", "ware-marks"), ("What the shop says of the piece", "ware-said"),
+        ("How the piece is tied to local lore", "ware-lore"), ("What the keeper is hiding", "shop-secrets"), ("What there is to notice", "secret-signs"),
+        ("What is true", "secret-truths"), ("The choice at the end", "secret-choices"), ("If they leave it alone", "secret-stakes")]),
     "Tables for Things": ("What is in the pocket, the chest or the grave.", [
         ("Weapons", "weapons"), ("What it is made of", "metal"), ("What sets it apart", "weapon-marks"), ("What it has been through", "weapon-past"),
         ("What is said of a fine one", "weapon-quirks"), ("Keepsakes", "keepsakes"), ("What sets a keepsake apart", "keepsake-marks"),
@@ -92,9 +98,14 @@ def table(values: list[str], weights: dict[str, float]) -> list[str]:
         size = [1] * len(values)
     rows, at = [f"| d{sum(size)} | |", "|---|---|"], 1
     for value, n in zip(values, size):
-        said = re.sub(r"\{\w[^}]*\}", "the next town", value).replace("|", "\\|")
+        said = re.sub(r"\{([\d-]+)\*?\}", r"\1", value)  # a number left to the dice shows as its range
+        said = re.sub(r"\{_lore\}", "a place or a name nearby", said)
+        said = re.sub(r"\{\w[^}]*\}", "the next town", said).replace("|", "\\|")
+        said = re.sub(r"^([a-z]+)-(shop|store|post)$", r"\1 \2", said)
         rows.append(f"| {at if n == 1 else f'{at}-{at + n - 1}'} | {said[:1].upper() + said[1:]} |")
         at += n
+    if len(values) == 1:
+        return [f"Only one: {said}."]  # nothing to roll
     return rows
 
 

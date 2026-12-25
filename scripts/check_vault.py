@@ -45,6 +45,8 @@ FIELD_TARGETS = {
     "told_in": {"settlement", "region"},
     "seen_in": {"settlement", "region"},
     "owner": {"character"},
+    "maker": {"character"},
+    "supplied_by": {"settlement"},
     "paired_with": {"celestial"},
     "seen_from": {"realm"},
     "titles": {"title"},

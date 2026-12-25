@@ -1,0 +1,6 @@
+# What a shop says ties a second-hand piece to a building or a site the wiki already has (`_lore`). Hearsay, true or not.
+values = [
+  "found near {_lore}, and cleaned up",
+  "said to have hung at {_lore}",
+  "sold to the shop by somebody leaving {_lore} in a hurry",
+]

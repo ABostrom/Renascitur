@@ -1,0 +1,5 @@
+# What a shop says ties a second-hand piece to a tradition the wiki already has (`_lore`). Hearsay, true or not.
+values = [
+  "used once, for {_lore}",
+  "not to be sold in the days before {_lore}",
+]

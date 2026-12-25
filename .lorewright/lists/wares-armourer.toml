@@ -1,0 +1,13 @@
+# The one piece worth asking about in a armourer.
+values = [
+  "breastplate",
+  "gorget",
+  "helmet",
+  "shield",
+  "gauntlets",
+  "mail shirt",
+]
+[weights]
+"breastplate" = 2
+"helmet" = 2
+"shield" = 2

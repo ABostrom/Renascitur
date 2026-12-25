@@ -1,0 +1,15 @@
+# On the shelves of a tailor. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "common clothes, {4-6*} sp",
+  "traveller's clothes, {18-24*} sp",
+  "fine clothes, made to order, {14-18*} gp",
+  "winter cloak, {3-5*} gp",
+  "gloves, {4-8*} sp",
+  "work apron, {3-5*} sp",
+  "hat, {4-9*} sp",
+  "thread and needles, {4-6*} sp",
+  "linen, {5-9*} sp the yard",
+  "mourning clothes, for hire, {8-12*} sp the day",
+  "a wedding outfit nobody collected, {6-10*} gp",
+  "patching and mending, {1-3*} sp",
+]
