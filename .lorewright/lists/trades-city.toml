@@ -4,14 +4,14 @@ values = [
   "clerk",
   "baker",
   "brewer",
-  "weaver",
+  "[[Weaver]]",
   "tailor",
   "cobbler",
   "mason",
   "cooper",
   "chandler",
   "potter",
-  "guard",
+  "[[Guard]]",
   "porter",
   "servant",
   "washer",
@@ -30,14 +30,14 @@ values = [
 "clerk" = 1
 "baker" = 1
 "brewer" = 0.7
-"weaver" = 1
+"[[Weaver]]" = 1
 "tailor" = 0.8
 "cobbler" = 0.8
 "mason" = 0.8
 "cooper" = 0.6
 "chandler" = 0.6
 "potter" = 0.6
-"guard" = 1.2
+"[[Guard]]" = 1.2
 "porter" = 1.2
 "servant" = 1.5
 "washer" = 0.7

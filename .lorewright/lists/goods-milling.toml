@@ -1,0 +1,5 @@
+# What a place that lives on this has more of than it needs. General stores and provisioners sell it.
+values = [
+  "fresh flour, {1-2*} cp the pound",
+  "bran, {1*} cp the bag",
+]

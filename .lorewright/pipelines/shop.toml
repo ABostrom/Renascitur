@@ -1,0 +1,52 @@
+# A shop to walk into, from a town or from the person who keeps it: the shop and its stock, somebody to keep it
+# if nobody in town fits, the pieces worth asking about, who else is in, and what the keeper is hiding.
+description = "A shop: its keeper, stock, best pieces, customers and a secret"
+
+[[stage]]
+id = "shop"
+generator = "shop"
+
+# Only where nobody already living there keeps it.
+[[stage]]
+id = "keeper"
+generator = "shopkeeper"
+from = "shop"
+when = { field = "controlled_by", is = "*", not = true }
+link_back = "controlled_by"
+
+[[stage]]
+id = "pieces"
+generator = "ware"
+from = "shop"
+n = [1, 2]
+optional = true
+
+# A name that has travelled has more to show for it.
+[[stage]]
+id = "finest"
+generator = "ware"
+from = "shop"
+when = { field = "renown", is = "regional|famous" }
+optional = true
+
+[[stage]]
+id = "customers"
+generator = "regular"
+from = "shop"
+n = [0, 2]
+optional = true
+
+# Kept in Story/, off the public site.
+[[stage]]
+id = "secret"
+generator = "shop-secret"
+from = "shop"
+chance = 0.6
+optional = true
+
+[[stage]]
+id = "hidden-piece"
+generator = "hidden-piece"
+from = "secret"
+when = { field = "kind", is = "secret master" }
+optional = true

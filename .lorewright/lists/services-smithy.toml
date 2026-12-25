@@ -1,0 +1,7 @@
+# What a smithy does besides sell.
+values = [
+  "sharpening, {1-2*} sp",
+  "mending, {3-8*} sp",
+  "work to order, a week or more, half paid first",
+  "shoeing, {4-7*} sp",
+]

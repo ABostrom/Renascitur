@@ -1,0 +1,11 @@
+# The one piece worth asking about in a bone shop.
+values = [
+  "tooth knife",
+  "bone comb",
+  "drinking horn",
+  "bone flute",
+  "chitin mask",
+]
+[weights]
+"tooth knife" = 2
+"chitin mask" = 2

@@ -1,12 +1,14 @@
 # Trades of a place that lives on coral.
 values = [
   "coral-diver",
-  "fisher",
-  "reef-pilot",
+  "[[Fisher]]",
+  "[[Reef-pilot]]",
+  "[[Sailor]]",
   "boatwright",
 ]
 [weights]
 "coral-diver" = 5
-"fisher" = 2
-"reef-pilot" = 1
+"[[Fisher]]" = 2
+"[[Reef-pilot]]" = 1
+"[[Sailor]]" = 1
 "boatwright" = 0.6

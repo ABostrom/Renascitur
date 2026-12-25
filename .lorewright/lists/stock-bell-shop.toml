@@ -1,0 +1,13 @@
+# On the shelves of a bell shop. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "door bell, {8-14*} sp",
+  "hand bell, {9-12*} sp",
+  "a mourning bell, {5-9*} gp",
+  "harness bells, {4-8*} sp the string",
+  "a cat's bell, {5-9*} cp",
+  "bell rope, {2-4*} sp the yard",
+  "black ribbon, {3-6*} cp the yard",
+  "lamp oil, {8-12*} cp the flask",
+  "clappers mended, {4-8*} sp",
+  "a bell with no clapper, not discounted, {8-14*} gp",
+]

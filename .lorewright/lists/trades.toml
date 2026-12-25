@@ -1,25 +1,25 @@
 # What people do anywhere. A person's trade is drawn from this, trades-<work> (what the place lives
 # on), trades-city (in towns and cities) and trades-<people>, all together. Weights are likelihoods.
 values = [
-  "smith",
+  "[[Smith]]",
   "carpenter",
-  "innkeeper",
+  "[[Innkeeper]]",
   "midwife",
   "carter",
-  "guard",
-  "merchant",
+  "[[Guard]]",
+  "[[Merchant]]",
   "labourer",
-  "healer",
+  "[[Healer]]",
   "gravedigger",
 ]
 [weights]
-"smith" = 0.6
+"[[Smith]]" = 0.6
 "carpenter" = 0.5
-"innkeeper" = 0.3
+"[[Innkeeper]]" = 0.3
 "midwife" = 0.25
 "carter" = 0.3
-"guard" = 0.3
-"merchant" = 0.2
+"[[Guard]]" = 0.3
+"[[Merchant]]" = 0.2
 "labourer" = 1
-"healer" = 0.15
+"[[Healer]]" = 0.15
 "gravedigger" = 0.1

@@ -22,7 +22,8 @@ role_of: ""          # what the role is of: a village, a house, a nation
 titles: []           # titles held, e.g. Forgeborn Prime
 magic: []
 age: ""
-profession: ""
+profession: ""   # a profession note, or plain words for a standing that is no trade
+craft: ""        # their people's own way of the trade, if they were taught it: a tradition
 rank: ""             # standing within the trade or office: apprentice, journeyman, master...
 social_class: ""     # where they stand in their society's order
 wealth: ""           # destitute | poor | modest | comfortable | rich

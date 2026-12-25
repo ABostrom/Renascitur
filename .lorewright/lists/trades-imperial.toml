@@ -1,14 +1,14 @@
 # Trades of the Empire: its temples, its roads of light and its ban on magic.
 values = [
-  "priest",
-  "soldier",
+  "[[Priest]]",
+  "[[Soldier]]",
   "lampwright",
   "road-warden",
   "herald",
 ]
 [weights]
-"priest" = 0.4
-"soldier" = 0.4
+"[[Priest]]" = 0.4
+"[[Soldier]]" = 0.4
 "lampwright" = 0.4
 "road-warden" = 0.3
 "herald" = 0.05

@@ -3,7 +3,7 @@ values = [
   "shrine-keeper",
   "qanat-digger",
   "dyer",
-  "scribe",
+  "[[Scribe]]",
   "ink-seller",
   "water-seller",
   "glassblower",
@@ -13,7 +13,7 @@ values = [
 "shrine-keeper" = 0.2
 "qanat-digger" = 0.3
 "dyer" = 0.3
-"scribe" = 0.3
+"[[Scribe]]" = 0.3
 "ink-seller" = 0.1
 "water-seller" = 0.3
 "glassblower" = 0.2

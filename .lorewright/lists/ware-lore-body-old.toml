@@ -1,0 +1,5 @@
+# What a shop says ties a second-hand piece to a faction or an order the wiki already has (`_lore`). Hearsay, true or not.
+values = [
+  "the sort {_lore} gives its own, so somebody has left or died",
+  "someone from {_lore} has been in to look at it, twice",
+]

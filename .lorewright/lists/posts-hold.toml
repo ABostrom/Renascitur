@@ -1,7 +1,7 @@
 # Posts in a hold.
 values = [
-  "smith",
-  "miner",
+  "[[Smith]]",
+  "[[Miner]]",
   "mason",
   "engineer",
   "brewer",
@@ -10,8 +10,8 @@ values = [
   "trader",
 ]
 [weights]
-"smith" = 3
-"miner" = 2.5
+"[[Smith]]" = 3
+"[[Miner]]" = 2.5
 "mason" = 1.5
 "engineer" = 1.5
 "brewer" = 1

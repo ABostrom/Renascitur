@@ -1,0 +1,17 @@
+# On the shelves of a provisioner. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "trail rations, {4-6*} sp the day",
+  "hard cheese, {8-12*} cp the wedge",
+  "smoked sausage, {2-4*} cp each",
+  "flour, {2-3*} cp the pound",
+  "salt, {4-6*} cp the pound",
+  "dried apples, {3-5*} cp the bag",
+  "beans, {2-3*} cp the pound",
+  "bread, yesterday's, {1-2*} cp the loaf",
+  "honey, {2-4*} sp the jar",
+  "small beer, {4-6*} cp the gallon",
+  "salt fish, {4-8*} cp the pound",
+  "onions, {1-2*} cp the string",
+  "eggs, {1-2*} cp each, {6-30} left",
+  "animal feed, {4-6*} cp the day",
+]

@@ -1,0 +1,7 @@
+# What a apothecary does besides sell.
+values = [
+  "looks at wounds, {5-10*} sp",
+  "makes up a receipt, no questions after the first",
+  "buys herbs, {2-6} sp the good bunch",
+  "visits the sick, {8-14*} sp",
+]

@@ -1,0 +1,9 @@
+# The one piece worth asking about in a stable.
+values = [
+  "saddle",
+  "bridle",
+  "set of horse brasses",
+  "riding whip",
+]
+[weights]
+"saddle" = 2

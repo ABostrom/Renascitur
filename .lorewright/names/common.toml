@@ -2,7 +2,7 @@
 # Plain English, as the players hear it. People and places are named by their own people's grammar.
 
 for = ["Common"]
-given = ["place", "what"]
+given = ["place", "what", "keeper"]
 
 [parts]
 adj = ["Quiet", "Unbroken", "Drowned", "Patient", "Hollow", "Last", "Second", "Open", "Empty", "Pale", "Bitter", "Borrowed", "Nameless", "Sleepless", "Mended", "Unlit", "Barefoot", "Wakeful"]
@@ -21,9 +21,24 @@ tradition = ["The Night of {feast}", "The Feast of {feast}", "The Day of {feast}
 legend = ["The {adj} {tale}", "The {tale} of {place}", "The {tale} and the {tale}"]
 omen = ["The {sign} at {place}", "The {adj} {sign}"]
 faction = ["The {fac} and {fac}", "The {adj} {fac}", "The {fac} {place_of} Lot", "Friends of the {fac}"]
+# A piece in a shop, and what a shopkeeper is hiding.
+ware = ["The {adj} {what}", "The {place} {what}"]
+"ware.kept" = ["{keeper}'s {what}", "The {adj} {what}", "{keeper}'s {adj} {what}", "The {place} {what}"]
+secret = ["What {keeper} Knows", "{keeper}'s {adj} {thing}", "The {place} {thing}", "{keeper}'s Other {thing}"]
 job = ["The {adj} {job}", "The {place} {job}", "One {adj} {job}"]
 
 [lookup.what]
+"pair of boots" = ["Boots"]
+"pair of gloves" = ["Gloves"]
+"pair of mittens" = ["Mittens"]
+"cask of brandy" = ["Brandy"]
+"wheel of old cheese" = ["Cheese"]
+"jar of honey" = ["Honey"]
+"bottle of the good vintage" = ["Vintage"]
+"sheaf of letters" = ["Letters"]
+"book with cut pages" = ["Cut Book"]
+"set of horse brasses" = ["Brasses"]
+"book of days" = ["Book of Days"]
 "harvest feast" = ["Harvest Table", "Gleaning"]
 "funeral rite" = ["Leave-taking", "Last Walk"]
 "coming-of-age trial" = ["Proving", "First Night"]

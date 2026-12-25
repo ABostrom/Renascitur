@@ -1,0 +1,5 @@
+# What a lamp shop does besides sell.
+values = [
+  "trims and refills, {1-2*} sp",
+  "lights the street on contract",
+]

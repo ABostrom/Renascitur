@@ -1,0 +1,21 @@
+# On the shelves of a general store. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "rope, fifty feet, {8-12*} sp",
+  "lantern, hooded, {4-6*} gp",
+  "lamp oil, {8-12*} cp the flask",
+  "torches, {8-12*} cp for ten",
+  "bedroll, {8-12*} sp",
+  "pack, {18-24*} sp",
+  "waterskin, {2-3*} sp",
+  "tinderbox, {4-6*} sp",
+  "two-man tent, {18-24*} sp",
+  "blanket, {4-6*} sp",
+  "soap, {2-3*} cp the cake",
+  "shovel, {18-24*} sp",
+  "fishing line and hooks, {8-12*} sp",
+  "bucket, {4-6*} cp",
+  "chalk, {1-2*} cp the stick",
+  "lock with {1-2} keys, {9-12*} gp",
+  "sacks, {1-2*} cp each",
+  "mess kit, {2-3*} sp",
+]

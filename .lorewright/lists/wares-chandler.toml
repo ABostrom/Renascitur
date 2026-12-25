@@ -1,0 +1,10 @@
+# The one piece worth asking about in a chandler.
+values = [
+  "great candle",
+  "lantern",
+  "scented candle",
+  "seal",
+]
+[weights]
+"great candle" = 2
+"lantern" = 2

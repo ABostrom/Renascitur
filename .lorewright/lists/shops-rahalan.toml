@@ -1,0 +1,8 @@
+# Shops of the Rahalan.
+values = [
+  "bone-shop",
+  "trading-post",
+]
+[weights]
+"bone-shop" = 2
+"trading-post" = 2

@@ -1,0 +1,15 @@
+# The one piece worth asking about in a curio shop.
+values = [
+  "clock",
+  "mask",
+  "music box",
+  "mirror",
+  "chess set",
+  "puzzle box",
+  "compass",
+]
+[weights]
+"clock" = 2
+"mask" = 2
+"music box" = 2
+"puzzle box" = 2

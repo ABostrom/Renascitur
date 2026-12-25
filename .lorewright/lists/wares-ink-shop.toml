@@ -1,0 +1,12 @@
+# The one piece worth asking about in a ink shop.
+values = [
+  "qalam",
+  "ink-stone",
+  "pen case",
+  "seal",
+  "illustrated scroll",
+]
+[weights]
+"qalam" = 3
+"ink-stone" = 2
+"pen case" = 2
