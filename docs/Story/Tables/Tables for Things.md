@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-24'
+updated: '2026-12-25'
 ---
 # Tables for Things
 
@@ -359,3 +359,224 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 7-8 | Cellars only |
 | 9-10 | Half swallowed by the land |
 | 11-12 | One tower and rubble |
+
+## What a powerful magic item does to a room
+
+| d16 | |
+|---|---|
+| 1 | Lamps burn blue within a few paces of it |
+| 2 | It is always the temperature of a living hand |
+| 3 | It hums, very low, when somebody nearby is about to die |
+| 4 | Frost gathers on it at noon and is gone by dusk |
+| 5 | It leaves no reflection, though the hand that holds it does |
+| 6 | Water stands very still around it |
+| 7 | It weighs nothing to its bearer and too much for anybody else |
+| 8 | Old scars ache when it is unwrapped |
+| 9 | Its shadow arrives a moment late |
+| 10 | Small birds gather where it is kept |
+| 11 | The smell of rain comes off it before it is used |
+| 12 | It is heard to sigh when put away |
+| 13 | Script moves on it, in an alphabet nobody has placed |
+| 14 | It is brighter in memory than in the hand |
+| 15 | Iron nearby turns slowly to point at it |
+| 16 | A second heartbeat can be felt through the grip |
+
+## What a magic item has been through
+
+| d12 | |
+|---|---|
+| 1 | Was carried by a pilgrim who never gave a name |
+| 2 | Was in a debt-collector's strongbox for eleven years |
+| 3 | Was pledged at a pawnshop by somebody who never came back |
+| 4 | Was found in the wall of a house being pulled down |
+| 5 | Came up in a fisherman's net |
+| 6 | Was buried with its owner, and dug up within the year |
+| 7 | Was split between two heirs who never spoke again |
+| 8 | Was given to a temple, which sold it |
+| 9 | Was won at dice by somebody who didn't know what it was |
+| 10 | Was carried by a deserter as far as the coast |
+| 11 | Was used to prop a door for a generation |
+| 12 | Changed hands three times in one night |
+
+## What is wrong with a magic item
+
+| d14 | |
+|---|---|
+| 1 | It can't be given away, only stolen or taken from the dead |
+| 2 | Whoever carries it is remembered wrongly, a little more each month |
+| 3 | It wants its last bearer back, and pulls towards the grave |
+| 4 | Its bearer can't sleep under the same roof two nights running |
+| 5 | Every use costs a day that somebody else remembers and the bearer doesn't |
+| 6 | Candles go out around it, one more each week |
+| 7 | It tells whoever made it where it is |
+| 8 | Wounds it closes open again on somebody the bearer loves |
+| 9 | The bearer can no longer say the name of the last person they harmed |
+| 10 | It answers to anybody who knows its true name, and a few do |
+| 11 | It works a little less for each lie its bearer tells |
+| 12 | The bearer casts the shadow of the one before |
+| 13 | It was made to be used once, and is counting |
+| 14 | Nothing planted by its bearer comes up |
+
+## Where an old one was seen, or lost
+
+| d11 | |
+|---|---|
+| 1 | [[Battle of Eternal Night]] |
+| 2 | [[Betrayal of Vecna]] |
+| 3 | [[Collapse of Runehart]] |
+| 4 | [[Collapse of Solara]] |
+| 5 | [[Founding of Runehart]] |
+| 6 | [[Night War]] |
+| 7 | [[Sealing of Ishna]] |
+| 8 | [[The Fall of the Endless Sun]] |
+| 9 | [[The Forge Wars]] |
+| 10 | [[The Forgeborn Legions March]] |
+| 11 | [[The Kyojin War]] |
+
+## Potions, scrolls and ammunition
+
+### Potions, scrolls and ammunition: common
+
+| d9 | |
+|---|---|
+| 1 | Potion of Climbing |
+| 2 | Potion of Comprehension |
+| 3 | Potion of Healing |
+| 4 | Potion of Mana |
+| 5 | Potion of Watchful Rest |
+| 6 | Spell Scroll (Cantrip) |
+| 7 | Spell Scroll (Level 1) |
+| 8 | Unbreakable Arrow |
+| 9 | Walloping Ammunition |
+
+### Potions, scrolls and ammunition: legendary
+
+| d14 | |
+|---|---|
+| 1 | Nether Scroll of Azumar |
+| 2 | Potion of Dragon's Majesty |
+| 3 | Potion of Giant Size |
+| 4 | Potion of Storm Giant Strength |
+| 5 | Scroll of the Comet |
+| 6 | Scroll of Titan Summoning (Animal Lord) |
+| 7 | Scroll of Titan Summoning (Blob of Annihilation) |
+| 8 | Scroll of Titan Summoning (Colossus) |
+| 9 | Scroll of Titan Summoning (Elemental Cataclysm) |
+| 10 | Scroll of Titan Summoning (Empyrean) |
+| 11 | Scroll of Titan Summoning (Kraken) |
+| 12 | Scroll of Titan Summoning (Tarrasque) |
+| 13 | Spell Scroll (Level 9) |
+| 14 | Troll's Blood Elixir (Supreme) |
+
+### Potions, scrolls and ammunition: rare
+
+| d38 | |
+|---|---|
+| 1 | +2 Ammunition |
+| 2 | Elixir of Health |
+| 3 | Noggenfogger Elixir |
+| 4 | Oil of Etherealness |
+| 5 | Potion of Aqueous Form |
+| 6 | Potion of Clairvoyance |
+| 7 | Potion of Diminution |
+| 8 | Potion of Fire Giant Strength |
+| 9 | Potion of Frost Giant Strength |
+| 10 | Potion of Gaseous Form |
+| 11 | Potion of Heroism |
+| 12 | Potion of Invisibility |
+| 13 | Potion of Invulnerability |
+| 14 | Potion of Mana (Superior) |
+| 15 | Potion of Maximum Power |
+| 16 | Potion of Mind Control (beast) |
+| 17 | Potion of Mind Control (humanoid) |
+| 18 | Potion of Mind Reading |
+| 19 | Potion of Rejuvenation (Greater) |
+| 20 | Potion of Stone Giant Strength |
+| 21 | Potion of Superior Healing |
+| 22 | Scroll of Protection (Aberrations) |
+| 23 | Scroll of Protection (Beasts) |
+| 24 | Scroll of Protection (Celestials) |
+| 25 | Scroll of Protection (Constructs) |
+| 26 | Scroll of Protection (Dragons) |
+| 27 | Scroll of Protection (Elementals) |
+| 28 | Scroll of Protection (Fey) |
+| 29 | Scroll of Protection (Fiends) |
+| 30 | Scroll of Protection (Giants) |
+| 31 | Scroll of Protection (Humanoids) |
+| 32 | Scroll of Protection (Monstrosities) |
+| 33 | Scroll of Protection (Oozes) |
+| 34 | Scroll of Protection (Plants) |
+| 35 | Scroll of Protection (Undead) |
+| 36 | Spell Scroll (Level 4) |
+| 37 | Spell Scroll (Level 5) |
+| 38 | Troll's Blood Elixir (Greater) |
+
+### Potions, scrolls and ammunition: uncommon
+
+| d40 | |
+|---|---|
+| 1 | +1 Ammunition |
+| 2 | Adamantine Weapon |
+| 3 | Blood of the Lycanthrope Antidote |
+| 4 | Bottled Breath |
+| 5 | Dispelling Ammunition |
+| 6 | Dried Leech |
+| 7 | Goading Ammunition |
+| 8 | Mummy Rot Antidote |
+| 9 | Oil of Slipperiness |
+| 10 | Philter of Love |
+| 11 | Potion of Acid Resistance |
+| 12 | Potion of Advantage |
+| 13 | Potion of Animal Friendship |
+| 14 | Potion of Cold Resistance |
+| 15 | Potion of Dragon's Breath |
+| 16 | Potion of Fire Breath |
+| 17 | Potion of Fire Resistance |
+| 18 | Potion of Force Resistance |
+| 19 | Potion of Greater Healing |
+| 20 | Potion of Growth |
+| 21 | Potion of Hill Giant Strength |
+| 22 | Potion of Lightning Resistance |
+| 23 | Potion of Mana (Greater) |
+| 24 | Potion of Necrotic Resistance |
+| 25 | Potion of Poison |
+| 26 | Potion of Poison Resistance |
+| 27 | Potion of Polychromy |
+| 28 | Potion of Psionic Fortitude |
+| 29 | Potion of Psychic Resistance |
+| 30 | Potion of Pugilism |
+| 31 | Potion of Radiant Resistance |
+| 32 | Potion of Rejuvenation |
+| 33 | Potion of Thunder Resistance |
+| 34 | Potion of Tirelessness |
+| 35 | Potion of Water Breathing |
+| 36 | Spell Scroll (Level 2) |
+| 37 | Spell Scroll (Level 3) |
+| 38 | Thessaltoxin Antidote |
+| 39 | Troll's Blood Elixir |
+| 40 | Winged Ammunition |
+
+### Potions, scrolls and ammunition: very rare
+
+| d20 | |
+|---|---|
+| 1 | +3 Ammunition |
+| 2 | Ammunition of Slaying |
+| 3 | Bloodseeker Ammunition |
+| 4 | Flask of the Titans |
+| 5 | Oil of Sharpness |
+| 6 | Potion of Cloud Giant Strength |
+| 7 | Potion of Flying |
+| 8 | Potion of Greater Invisibility |
+| 9 | Potion of Longevity |
+| 10 | Potion of Mind Control (monster) |
+| 11 | Potion of Possibility |
+| 12 | Potion of Rejuvenation (Superior) |
+| 13 | Potion of Speed |
+| 14 | Potion of Supreme Healing |
+| 15 | Potion of Vitality |
+| 16 | Sling Bullets of Althemone |
+| 17 | Spell Scroll (Level 6) |
+| 18 | Spell Scroll (Level 7) |
+| 19 | Spell Scroll (Level 8) |
+| 20 | Troll's Blood Elixir (Superior) |

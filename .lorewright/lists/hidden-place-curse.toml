@@ -1,0 +1,2 @@
+# The fields kept off the public site for an item that is cursed and in a secret place. Both, always.
+values = ["location", "curse"]

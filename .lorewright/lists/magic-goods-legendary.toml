@@ -1,0 +1,18 @@
+# Potions, scrolls and the like from the books: legendary.
+# Written by scripts/magic_items.py: names and pages only. Don't edit it.
+values = [
+  "Nether Scroll of Azumar",
+  "Potion of Dragon's Majesty",
+  "Potion of Giant Size",
+  "Potion of Storm Giant Strength",
+  "Scroll of the Comet",
+  "Scroll of Titan Summoning (Animal Lord)",
+  "Scroll of Titan Summoning (Blob of Annihilation)",
+  "Scroll of Titan Summoning (Colossus)",
+  "Scroll of Titan Summoning (Elemental Cataclysm)",
+  "Scroll of Titan Summoning (Empyrean)",
+  "Scroll of Titan Summoning (Kraken)",
+  "Scroll of Titan Summoning (Tarrasque)",
+  "Spell Scroll (Level 9)",
+  "Troll's Blood Elixir (Supreme)",
+]

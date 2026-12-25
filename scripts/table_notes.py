@@ -47,7 +47,7 @@ NOTES = {
         ("What sort of custom", "traditions"), ("When it is kept", "tradition-when"), ("What is done", "tradition-acts"),
         ("What people say it is for", "tradition-meaning"), ("What is going wrong with it", "tradition-troubles"),
         ("What the story is about", "legend-subjects"), ("How somebody tells it", "legend-tellings"),
-        ("What there is to find", "legend-truths"), ("What was seen", "omen-signs"), ("What people take it to mean", "omen-readings")]),
+        ("How they came to hear of it", "rumour-sources"), ("What there is to find", "legend-truths"), ("What was seen", "omen-signs"), ("What people take it to mean", "omen-readings")]),
     "Tables for Villains and Jobs": ("Something to do, and someone to blame.", [
         ("Who the villain is", "villains"), ("What they are trying to do", "villain-schemes"), ("How they work", "villain-methods"),
         ("Where they can be got at", "villain-weaknesses"), ("The job", "jobs"), ("What is happening", "job-situations"),
@@ -65,7 +65,10 @@ NOTES = {
     "Tables for Things": ("What is in the pocket, the chest or the grave.", [
         ("Weapons", "weapons"), ("What it is made of", "metal"), ("What sets it apart", "weapon-marks"), ("What it has been through", "weapon-past"),
         ("What is said of a fine one", "weapon-quirks"), ("Keepsakes", "keepsakes"), ("What sets a keepsake apart", "keepsake-marks"),
-        ("Where a keepsake has been", "keepsake-past"), ("What state it is in", "conditions")]),
+        ("Where a keepsake has been", "keepsake-past"), ("What state it is in", "conditions"),
+        ("What a powerful magic item does to a room", "magic-signs"), ("What a magic item has been through", "magic-bearers"),
+        ("What is wrong with a magic item", "magic-curses"), ("Where an old one was seen, or lost", "magic-events"),
+        ("Potions, scrolls and ammunition", "magic-goods")]),
 }
 
 
@@ -75,14 +78,16 @@ def lists() -> dict[str, tuple[list[str], dict[str, float]]]:
     for path in glob.glob(os.path.join(LISTS, "*.toml")):
         with open(path, "rb") as f:
             data = tomllib.load(f)
-        if data.get("values"):
+        # The books' magic items by the hundred are for generators, not for a die.
+        if data.get("values") and not os.path.basename(path).startswith(("magic-item-", "magic-items-")):
             found[os.path.basename(path)[:-5]] = (data["values"], data.get("weights", {}))
     return found
 
 
 def variants(base: str, names, headed: set[str]) -> list[str]:
     """`fears` -> fears-imperial, fears-dwarven...: peoples first, in order, leaving out lists with a heading of their own."""
-    ends = [n for n in names if n.startswith(base + "-") and n not in headed]
+    ends = [n for n in names if n.startswith(base + "-") and n not in headed
+            and not any(n.startswith(h + "-") and h.startswith(base + "-") for h in headed)]
     end = lambda n: n[len(base) + 1:]
     return sorted(ends, key=lambda n: (PEOPLES.index(end(n)) if end(n) in PEOPLES else len(PEOPLES), end(n)))
 
@@ -110,7 +115,7 @@ def table(values: list[str], weights: dict[str, float]) -> list[str]:
 
 
 def body(title: str, about: str, tables, found) -> str:
-    headed = {name for _, name in tables}
+    headed = {name for _, ts in NOTES.values() for _, name in ts}
     out = [f"# {title}", "", about, "", "Roll the die named at the top of a table, or read down it and take what fits. "
            "Where a people has a table of its own, use either that or the general one.", ""]
     for heading, base in tables:

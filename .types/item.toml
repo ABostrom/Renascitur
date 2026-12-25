@@ -9,11 +9,22 @@ origin = { type = "text" }
 kind = { type = "text", note = "what it is: spear, ring, letter, dry qalam..." }
 material = { type = "list<text>" }
 condition = { type = "text", note = "well kept, worn, mended, damaged" }
-maker = { type = "link", to = ["character"], note = "who made it, if that is known" }
+maker = { type = "link", to = ["character", "faction", "house", "organisation"], note = "who made it, if that is known" }
 price = { type = "text", note = "what a shop asks for it" }
-owner = { type = "link", to = ["character"], note = "who has it now" }
+owner = { type = "link", to = ["character", "faction", "house", "organisation"], note = "who has it now" }
 location = { type = "text", note = "where it is now", place = true }
 past = { type = "list<text>", note = "what it has been through" }
 marks = { type = "list<text>", note = "what sets it apart: notches, initials, a repair" }
 known_for = { type = "list<text>", note = "what is said of it, true or not" }
+properties = { type = "list<text>", note = "what it does" }
+attunement = { type = "text", note = "needed, and by whom, if it is" }
+curse = { type = "text", note = "what is wrong with it: name it in hidden_fields too" }
+rules = { type = "text", note = "the note with its rules, on the PC only: Flame Tongue (rules)" }
+book = { type = "text", note = "where its rules are printed" }
+made_at = { type = "link", to = ["landmark", "region", "settlement"], note = "where it was made" }
+seen_at = { type = "list<link>", to = ["event"], note = "events it was there for" }
+bearers = { type = "list<link>", to = ["character", "faction", "house", "organisation"], note = "who had it before, the earliest first" }
+lost_in = { type = "link", to = ["event", "landmark", "region", "settlement"], note = "the event it was lost in, or where" }
+sought_by = { type = "list<link>", to = ["character", "faction", "house", "organisation"], note = "who is looking for it" }
+hidden_fields = { type = "list<text>", note = "fields kept off the public site: curse, location" }
 publish = { type = "text", default = "true", note = "false keeps the note off the public site" }

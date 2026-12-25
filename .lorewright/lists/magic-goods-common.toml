@@ -1,0 +1,13 @@
+# Potions, scrolls and the like from the books: common.
+# Written by scripts/magic_items.py: names and pages only. Don't edit it.
+values = [
+  "Potion of Climbing",
+  "Potion of Comprehension",
+  "Potion of Healing",
+  "Potion of Mana",
+  "Potion of Watchful Rest",
+  "Spell Scroll (Cantrip)",
+  "Spell Scroll (Level 1)",
+  "Unbreakable Arrow",
+  "Walloping Ammunition",
+]
