@@ -2,19 +2,19 @@
 values = [
   "[[Merchant]]",
   "pilgrim",
-  "[[Tinker]]",
-  "[[Messenger]]",
-  "[[Musician]]",
-  "[[Drover]]",
+  "tinker",
+  "messenger",
+  "musician",
+  "drover",
   "fugitive",
   "[[Guard|hired guard]]",
 ]
 [weights]
 "[[Merchant]]" = 2
 "pilgrim" = 1.5
-"[[Tinker]]" = 1
-"[[Messenger]]" = 1
-"[[Musician]]" = 0.7
-"[[Drover]]" = 1
+"tinker" = 1
+"messenger" = 1
+"musician" = 0.7
+"drover" = 1
 "fugitive" = 0.7
 "[[Guard|hired guard]]" = 1.5

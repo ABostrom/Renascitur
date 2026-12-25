@@ -1,20 +1,20 @@
 # Who is on the Vialux.
 values = [
-  "[[Legionary]]",
-  "[[Courier|courier of House Orien]]",
-  "[[Road-warden]]",
+  "legionary",
+  "courier of House Orien",
+  "road-warden",
   "[[Yaeger]]",
-  "[[Preacher]]",
-  "[[Lapis Hauler]]",
-  "[[Forge-hand]]",
-  "[[Clerk|inquisitor's clerk]]",
+  "preacher",
+  "lapis hauler",
+  "forge-hand",
+  "inquisitor's clerk",
 ]
 [weights]
-"[[Legionary]]" = 2
-"[[Courier|courier of House Orien]]" = 1.5
-"[[Road-warden]]" = 1
+"legionary" = 2
+"courier of House Orien" = 1.5
+"road-warden" = 1
 "[[Yaeger]]" = 0.5
-"[[Preacher]]" = 0.8
-"[[Lapis Hauler]]" = 1
-"[[Forge-hand]]" = 1
-"[[Clerk|inquisitor's clerk]]" = 0.4
+"preacher" = 0.8
+"lapis hauler" = 1
+"forge-hand" = 1
+"inquisitor's clerk" = 0.4

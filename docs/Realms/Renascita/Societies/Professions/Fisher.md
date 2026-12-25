@@ -3,19 +3,13 @@ components: [profession]
 status: stub
 tags: []
 aliases: []
-shared: false
-cultures:
-  - "[[Arcturian]]"
-  - "[[People of Mokoweri]]"
-work:
-  - "coral"
-  - "ferry"
-  - "fishing"
-  - "gardens"
-  - "peat"
-  - "reeds"
-  - "salt"
+shared: true
+cultures: []
+work: []
 serves: []
+form_of: []
+forms: []
+traditions: []
 created: '2026-12-25'
 updated: '2026-12-25'
 ---

@@ -1,0 +1,7 @@
+# Whoever keeps an inn that has nobody.
+description = "The keeper of an inn that has none"
+
+[[stage]]
+id = "keeper"
+generator = "keeper"
+link_back = "controlled_by"

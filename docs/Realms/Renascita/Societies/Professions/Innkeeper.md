@@ -5,11 +5,11 @@ tags: []
 aliases: []
 shared: true
 cultures: []
-work:
-  - "caravan"
-  - "garrison"
-  - "trade"
+work: []
 serves: []
+form_of: []
+forms: []
+traditions: []
 created: '2026-12-25'
 updated: '2026-12-25'
 ---

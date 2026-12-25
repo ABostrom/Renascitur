@@ -2,24 +2,24 @@
 # on), trades-city (in towns and cities) and trades-<people>, all together. Weights are likelihoods.
 values = [
   "[[Smith]]",
-  "[[Carpenter]]",
+  "carpenter",
   "[[Innkeeper]]",
-  "[[Midwife]]",
-  "[[Carter]]",
+  "midwife",
+  "carter",
   "[[Guard]]",
   "[[Merchant]]",
-  "[[Labourer]]",
+  "labourer",
   "[[Healer]]",
-  "[[Gravedigger]]",
+  "gravedigger",
 ]
 [weights]
 "[[Smith]]" = 0.6
-"[[Carpenter]]" = 0.5
+"carpenter" = 0.5
 "[[Innkeeper]]" = 0.3
-"[[Midwife]]" = 0.25
-"[[Carter]]" = 0.3
+"midwife" = 0.25
+"carter" = 0.3
 "[[Guard]]" = 0.3
 "[[Merchant]]" = 0.2
-"[[Labourer]]" = 1
+"labourer" = 1
 "[[Healer]]" = 0.15
-"[[Gravedigger]]" = 0.1
+"gravedigger" = 0.1

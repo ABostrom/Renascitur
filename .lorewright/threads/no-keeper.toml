@@ -1,0 +1,6 @@
+# An inn nobody keeps.
+name = "No keeper"
+from = ["settlement"]
+query = 'landmark && inside == "{it}" && (kind == inn || kind == alehouse || kind == teahouse || kind == caravanserai) && controlled_by == ""'
+says = "Nobody keeps {it}"
+run = "innkeeper"

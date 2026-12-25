@@ -3,11 +3,15 @@ components: [profession]
 status: stub
 tags: []
 aliases: []
-shared: false
+shared: true
 cultures:
   - "[[People of Mokoweri]]"
 work: []
 serves: []
+form_of: []
+forms:
+  - "[[Wayfinder]]"
+traditions: []
 created: '2026-12-25'
 updated: '2026-12-25'
 ---

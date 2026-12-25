@@ -1,12 +1,12 @@
 # Trades of a place that lives on logging.
 values = [
-  "[[Woodcutter]]",
-  "[[Carpenter]]",
-  "[[Charcoal-burner]]",
+  "woodcutter",
+  "carpenter",
+  "charcoal-burner",
   "[[Hunter]]",
 ]
 [weights]
-"[[Woodcutter]]" = 6
-"[[Carpenter]]" = 1
-"[[Charcoal-burner]]" = 1
+"woodcutter" = 6
+"carpenter" = 1
+"charcoal-burner" = 1
 "[[Hunter]]" = 1

@@ -5,17 +5,7 @@ tags: []
 aliases: []
 races: []
 homeland: ''
-professions:
-  - "[[Farmer]]"
-  - "[[Gardener]]"
-  - "[[Groom]]"
-  - "[[Mason]]"
-  - "[[Messenger]]"
-  - "[[Steward]]"
-  - "[[Sworn Guard]]"
-  - "[[Tithe-keeper]]"
-  - "[[Vintner]]"
-  - "[[Weaver]]"
+professions: []
 era_bloom: ''
 era_decline: ''
 created: '2026-12-25'

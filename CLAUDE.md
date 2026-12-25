@@ -92,6 +92,8 @@ parent's list in the same change. `scripts/check_vault.py` flags any pair that o
 | celestial `paired_with:` | celestial `paired_with:` |
 | cosmic-force `part_of:` | cosmic-force `members:` |
 | profession `cultures:` | culture `professions:` |
+| tradition `professions:` | profession `traditions:` |
+| profession `form_of:` | profession `forms:` |
 
 These links are one-way by design, but always set them:
 
@@ -147,6 +149,8 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
   culture and by what the role is of. Don't write titles into `role`.
 - Kin are links and go both ways: `spouse` with `spouse`, `parents` with `children`, `friends` and
   `rivals` with themselves. The checker flags one-way pairs.
+- An aim is what somebody is set on now (`aim`, `aim_about`), with whoever is in the way in `blocked_by`
+  (their `blocks` answers it). `wants` are what they have always wanted.
 - `.lorewright/` holds the generator pack (generators, pipelines, lists, name grammars). Generated
   notes are data only; the gaps a run reports (`lorewright gen village --each region`) are lore
   still to be settled, so ask Aaron rather than filling them in.
@@ -181,14 +185,22 @@ person: start people, faiths and rumours from the town's note.
   which people, and lists end in it (`customs-thraysian`, `trades-dwarven`). `holds.toml` sorts the four
   dwarven holds and `bodies.toml` the kinds of faction `member` takes its posts from
   (`posts-khadiyat`). A new faction needs adding to these. List files are lower case.
+- Started from a place or person that is there, a run adds only what is missing: `existing` on a stage says how to
+  find what is there. The `aims` stage gives some of the people made an aim against a real neighbour.
+- `threads/` says what counts as unsettled round a place (blocked aims, rivals, an inn nobody keeps).
+  `lorewright gen threads --from "<town>"` lists them, each with the command that makes a job of it.
 - To add an entry, edit the list. A list ending in a people, a trade or a terrain is joined to the
   plain one; it needn't exist.
 - Names come from `names/`, one grammar a people. `mokoweri-places`, `arcturian-places` and
   `velkhar-places` name places only: how those peoples name themselves isn't settled, so their people
   come out unnamed and can't be locked in until someone names them.
-- A person's `culture` and `profession` link to notes. A new trade in a `trades-`, `road-` or `posts-` list is
-  written `"[[Cooper]]"` and needs its note in `Professions/`, listed by its culture too. A posting of an
-  ordinary trade shows its own words: `"[[Guard|city guard]]"`. A standing that is no trade (`scion`) stays plain.
+- A person's `culture` links to its note. So does a `profession` that has one: only everyday trades (Smith, Weaver)
+  and the ones a people is known for (Yaeger, Bone Carver) get a note, written `"[[Smith]]"` in the `trades-`,
+  `road-` and `posts-` lists. The rest are plain words. Don't make a note for a trade with nothing to say of it.
+- A regular trade under a people's or a place's own significant name has `form_of:` that trade: Reef-pilot is a
+  Sailor, Earth Mother a Healer. Fill it only where the lore or Aaron says so.
+- How one people goes about a trade is a tradition, not another profession: Stormforging has `professions:`
+  Smith, and a Stormbound smith has it as their `craft`.
 - Shops: a town is never given a kind of shop it has, and somebody living there with the right trade and no
   shop becomes the keeper before anyone new is made. What a keeper hides is a scene in `Story/Secrets/`,
   which is never public; a secret master's hidden piece is an item with `publish: false`. Never put the

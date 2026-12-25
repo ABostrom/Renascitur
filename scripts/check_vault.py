@@ -53,6 +53,10 @@ FIELD_TARGETS = {
     "made_at": {"settlement", "landmark", "region"},
     "profession": {"profession", "tradition"},
     "professions": {"profession", "tradition"},
+    "craft": {"tradition"},
+    "form_of": {"profession"},
+    "forms": {"profession"},
+    "traditions": {"tradition"},
     "culture": {"culture", "faction"},
     "cultures": {"culture"},
     "serves": {"faction", "house", "organisation"},
@@ -77,6 +81,9 @@ FIELD_TARGETS = {
     "children": {"character"},
     "friends": {"character"},
     "rivals": {"character"},
+    "aim_about": {"character", "settlement", "landmark", "faction", "house", "organisation", "item", "artifact"},
+    "blocked_by": {"character"},
+    "blocks": {"character"},
 }
 
 # (child component, child field, parent component, parent list field): a child naming a parent
@@ -91,12 +98,15 @@ TWO_WAY = [
     ("feature", "province", "region", "features"),
     ("cosmic-force", "part_of", "cosmic-force", "members"),
     ("profession", "cultures", "culture", "professions"),
+    ("tradition", "professions", "profession", "traditions"),
+    ("profession", "form_of", "profession", "forms"),
     ("character", "titles", "title", "holders"),
     ("celestial", "paired_with", "celestial", "paired_with"),
     ("character", "spouse", "character", "spouse"),
     ("character", "parents", "character", "children"),
     ("character", "friends", "character", "friends"),
     ("character", "rivals", "character", "rivals"),
+    ("character", "blocked_by", "character", "blocks"),
 ]
 
 # The display part may start "\|": how a link is written inside a table row.

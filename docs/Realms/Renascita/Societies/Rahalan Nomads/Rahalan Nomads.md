@@ -24,12 +24,9 @@ professions:
   - "[[Dreamweaver]]"
   - "[[Earth Mother]]"
   - "[[Grove Shaper]]"
-  - "[[Herder]]"
-  - "[[Hunter]]"
   - "[[Rain Bringer]]"
   - "[[Sand Seeker]]"
   - "[[Wayfinder]]"
-  - "[[Weaver]]"
 era_bloom: ''
 era_decline: ''
 ---

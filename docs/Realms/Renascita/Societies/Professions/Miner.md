@@ -3,19 +3,13 @@ components: [profession]
 status: stub
 tags: []
 aliases: []
-shared: false
-cultures:
-  - "[[Dwarven Clans]]"
-work:
-  - "mining"
-serves:
-  - "[[Flamebound of Magnus' Rest]]"
-  - "[[Icebound of Uftine]]"
-  - "[[Stormbound of Thundrakar]]"
-  - "[[Tidebound of Draumhavn]]"
-  - "[[Clan Blackwake]]"
-  - "[[Clan Brinevein]]"
-  - "[[Clan Deepforge]]"
+shared: true
+cultures: []
+work: []
+serves: []
+form_of: []
+forms: []
+traditions: []
 created: '2026-12-25'
 updated: '2026-12-25'
 ---

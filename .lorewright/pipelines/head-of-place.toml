@@ -1,0 +1,7 @@
+# Whoever speaks for a village that has nobody.
+description = "The head of a village that has none"
+
+[[stage]]
+id = "head"
+generator = "headperson"
+link_back = "leadership"

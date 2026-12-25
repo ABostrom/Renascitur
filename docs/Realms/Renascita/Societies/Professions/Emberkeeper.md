@@ -12,6 +12,10 @@ serves:
   - "[[Forge Clerics]]"
   - "[[Watch of the Dying Flame]]"
   - "[[Devouts of Muradin]]"
+form_of:
+  - "[[Scholar]]"
+forms: []
+traditions: []
 created: '2026-12-25'
 updated: '2026-12-25'
 ---

@@ -1,16 +1,16 @@
 # Posts at the Sultan's court.
 values = [
-  "[[Clerk]]",
+  "clerk",
   "[[Guard|city guard]]",
-  "[[Chamberlain]]",
-  "[[Tax Assessor]]",
-  "[[Envoy]]",
-  "[[Cook]]",
+  "chamberlain",
+  "tax assessor",
+  "envoy",
+  "cook",
 ]
 [weights]
-"[[Clerk]]" = 2
+"clerk" = 2
 "[[Guard|city guard]]" = 3
-"[[Chamberlain]]" = 0.7
-"[[Tax Assessor]]" = 1
-"[[Envoy]]" = 1
-"[[Cook]]" = 1
+"chamberlain" = 0.7
+"tax assessor" = 1
+"envoy" = 1
+"cook" = 1

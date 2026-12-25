@@ -8,7 +8,7 @@ values = [
   "[[Dreamweaver]]",
   "[[Earth Mother]]",
   "[[Hunter]]",
-  "[[Herder]]",
+  "herder",
   "[[Weaver]]",
 ]
 [weights]
@@ -20,5 +20,5 @@ values = [
 "[[Dreamweaver]]" = 0.4
 "[[Earth Mother]]" = 0.5
 "[[Hunter]]" = 3
-"[[Herder]]" = 2
+"herder" = 2
 "[[Weaver]]" = 1

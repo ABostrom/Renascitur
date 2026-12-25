@@ -1,0 +1,6 @@
+# A hamlet or village nobody speaks for. In a town or city that is a question for the lore.
+name = "No head"
+from = ["settlement"]
+query = 'settlement && name == "{it}" && leadership == "" && (size == hamlet || size == village)'
+says = "Nobody speaks for {it}"
+run = "head-of-place"

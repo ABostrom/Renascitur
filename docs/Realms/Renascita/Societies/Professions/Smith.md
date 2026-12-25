@@ -6,17 +6,16 @@ aliases: []
 shared: true
 cultures:
   - "[[Dwarven Clans]]"
-work:
-  - "garrison"
-  - "smithing"
-serves:
-  - "[[Flamebound of Magnus' Rest]]"
-  - "[[Icebound of Uftine]]"
-  - "[[Stormbound of Thundrakar]]"
-  - "[[Tidebound of Draumhavn]]"
-  - "[[Clan Blackwake]]"
-  - "[[Clan Brinevein]]"
-  - "[[Clan Deepforge]]"
+work: []
+serves: []
+form_of: []
+forms: []
+traditions:
+  - "[[Radiant Forging]]"
+  - "[[Flameforging]]"
+  - "[[Iceforging]]"
+  - "[[Stormforging]]"
+  - "[[Tideforging]]"
 created: '2026-12-25'
 updated: '2026-12-25'
 ---

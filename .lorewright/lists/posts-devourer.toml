@@ -1,14 +1,14 @@
 # Who the Souls of the Devourer have recruited: the angry, who were not told what they joined.
 values = [
-  "[[Striker]]",
-  "[[Forge-hand]]",
-  "[[Recruiter]]",
-  "[[Courier]]",
-  "[[Saboteur]]",
+  "striker",
+  "forge-hand",
+  "recruiter",
+  "courier",
+  "saboteur",
 ]
 [weights]
-"[[Striker]]" = 3
-"[[Forge-hand]]" = 2
-"[[Recruiter]]" = 1
-"[[Courier]]" = 1
-"[[Saboteur]]" = 1
+"striker" = 3
+"forge-hand" = 2
+"recruiter" = 1
+"courier" = 1
+"saboteur" = 1

@@ -1,12 +1,12 @@
 # What a Glyphwarden answers for.
 values = [
-  "[[Road-warden]]",
-  "[[Village Warden]]",
-  "[[Examiner of Apprentices]]",
-  "[[Inspector of Tilsim]]",
+  "road-warden",
+  "village warden",
+  "examiner of apprentices",
+  "inspector of tilsim",
 ]
 [weights]
-"[[Road-warden]]" = 3
-"[[Village Warden]]" = 3
-"[[Examiner of Apprentices]]" = 1.5
-"[[Inspector of Tilsim]]" = 1.5
+"road-warden" = 3
+"village warden" = 3
+"examiner of apprentices" = 1.5
+"inspector of tilsim" = 1.5

@@ -1,10 +1,10 @@
 # Trades of a place that lives on dates.
 values = [
   "[[Farmer]]",
-  "[[Qanat-digger]]",
-  "[[Potter]]",
+  "qanat-digger",
+  "potter",
 ]
 [weights]
 "[[Farmer]]" = 5
-"[[Qanat-digger]]" = 1
-"[[Potter]]" = 0.6
+"qanat-digger" = 1
+"potter" = 0.6

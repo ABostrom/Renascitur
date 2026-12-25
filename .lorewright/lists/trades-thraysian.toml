@@ -1,20 +1,20 @@
 # Trades of the Magocracy. Its healers and clerks are licensed tilsimar: use `tilsimar` for those.
 values = [
-  "[[Shrine-keeper]]",
-  "[[Qanat-digger]]",
-  "[[Dyer]]",
+  "shrine-keeper",
+  "qanat-digger",
+  "dyer",
   "[[Scribe]]",
-  "[[Ink-seller]]",
-  "[[Water-seller]]",
-  "[[Glassblower]]",
-  "[[Storyteller]]",
+  "ink-seller",
+  "water-seller",
+  "glassblower",
+  "storyteller",
 ]
 [weights]
-"[[Shrine-keeper]]" = 0.2
-"[[Qanat-digger]]" = 0.3
-"[[Dyer]]" = 0.3
+"shrine-keeper" = 0.2
+"qanat-digger" = 0.3
+"dyer" = 0.3
 "[[Scribe]]" = 0.3
-"[[Ink-seller]]" = 0.1
-"[[Water-seller]]" = 0.3
-"[[Glassblower]]" = 0.2
-"[[Storyteller]]" = 0.15
+"ink-seller" = 0.1
+"water-seller" = 0.3
+"glassblower" = 0.2
+"storyteller" = 0.15
