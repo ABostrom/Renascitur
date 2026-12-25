@@ -26,7 +26,7 @@ updated: '2026-12-06'
 ## Arachnie, The Matriarch of Pain
 
 > [!note]- Behind the screen: open threads
-> She was once a woman, and then a ship. Arachnie is Eghirdem, one of the twelve [[Solaran|Solarans]] who became the first Gaia of the [[Rahalan Nomads]] to save the others (see [[Tin Asuf]]). Hers was the scorpion. She was merged with a [[Divine Soul]] in some aberrant way and shaped into something more. It happened at the very beginning, and she never had a clan. The Rahalans know nothing of this, only that no scorpion ship sails.
+> She was once a woman, and then a ship. Arachnie is Eghirdem, one of the twelve [[Solaran|Solarans]] who became the first Gaia of the [[Rahalan Nomads]] to save the others (see [[Tin Asuf]]). Hers was the scorpion. [[Ishna]] corrupted her, and what came out the other side was neither woman nor ship. She was merged with a [[Divine Soul]] in some aberrant way and shaped into something more. It happened at the very beginning, and she never had a clan. The Rahalans know nothing of this, only that no scorpion ship sails.
 >
 > It was done by a dark bargain, before the [[The First Age|First Age]] was out. [[Syuul, The Devourer|Syuul]] had sown the seeds of it when the fall of the [[Solaran|Solarans]] was only beginning.
 >

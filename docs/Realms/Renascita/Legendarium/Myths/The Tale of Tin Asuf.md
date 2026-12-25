@@ -67,5 +67,5 @@ She never had a ship. She never had a beast. The women called after her to ask w
 	- The flood is what [[Ishna]] let loose.
 	- The twelve women weren't given ships. They became them. The grandmothers in the story are also the first mothers of the ships. Those twelve are long gone, and the ship the children are sitting in is a distant granddaughter of one of them.
 	- The first ship was asking for the stars. She had been up there, and had come down. The rest is in [[Rahalan Nomads#Behind the Screen]].
-- **She was real.** [[Tin Asuf]] was a Solaran, and somewhere on that walk she became a god. She was leading the flood away from the ships.
+- **She was real.** [[Tin Asuf]] was a Solaran, and the first ship of all, before the twelve. The tale says she never had a ship, because she was one. She became a god when the ships came down, and walked off to lead the flood away from them.
 - **Inspiration.** The wandering peoples of *Dune*, and Tin Hinan, the ancestress of the Tuareg.

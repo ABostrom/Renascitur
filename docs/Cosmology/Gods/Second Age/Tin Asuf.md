@@ -56,27 +56,33 @@ They had a few minutes. He gave her the lamp from the altar, the old flame of [[
 
 She walked out into the basin with whatever would follow her. It was dying as she crossed it. There were people in it too, field hands and travellers and whole families who had run the wrong way, and she stopped for every one she saw. Before long there were thousands behind her, and no shade, and no water. The sky was coming down in pieces. Each morning more of the beasts had turned, and she could do nothing for them except be quick.
 
-She had twelve seeds, the last there were. The seed of the World Tree can't be corrupted, so she put the beasts where the rot couldn't reach: one clean creature written into each seed. But a hull takes years to grow, and it needs ground, and there was no clean ground left between there and the sea. She knew of one other way. [[Iris Andras]] had done it on [[Mokoweri]], with the great tree.
+She was a seed bearer. She had carried one under her own skin for years, close to the heart, and it had never troubled her. In the yards a hull took years to grow, and it needed clean ground, and there was none left between there and the sea. But a seed will grow in a person, if she chooses it and there is somebody she means to look after. [[Iris Andras]] had done it on [[Mokoweri]], with the great tree. It can't be undone.
 
-Twelve women stepped forward. They were strangers to her and to each other, and [[Solaran|Solarans]] every one. A seed was set under the skin of each, close to the heart. For a while it only made them strong. One stopped needing water. One could hear what was coming under the sand. They carried children on their backs for days. Then, one after another, they asked the others to stop, and stood still, and let it grow.
+She had twelve more in her bag, the last there were. The seed of the World Tree can't be corrupted, so she put the beasts where the rot couldn't reach: one clean creature written into each seed. Then she needed twelve wardens for them.
 
-By nightfall there were twelve starships standing in the basin, the last that Solara ever made. Everyone else climbed up into their branches, and they rose through the burning with thousands aboard.
+Twelve women stepped forward. They were strangers to her and to each other, and [[Solaran|Solarans]] every one. She taught them on the road, in the time there was: how to carry a seed, how to let it grow, and how to bring a daughter ship into the world afterwards, so that it wouldn't end with them. A seed was set under the skin of each, as hers was. For a while it only made them strong. One stopped needing water. One could hear what was coming under the sand. They carried children on their backs for days. Then she stopped, and stood still, and let hers grow, so that they could see it done. That was the first ship. One after another the twelve did the same.
 
-There was nowhere to take them. The other worlds had gone dark. So they turned round and came down again on [[Renascita]], hard, in the sand, and it took everything they had to do it gently enough for the people inside. They never flew again. They were the first mothers, and the children of the people they carried are the Rahalans.
+By nightfall there were thirteen starships standing in the basin, the last that Solara ever made. Everyone else climbed up into their branches, and they rose through the burning with thousands aboard.
 
-One of the twelve was already listening to somebody else (see [[Arachnie, The Matriarch of Pain]]).
+There was nowhere to take them. The other worlds had gone dark. So they turned round and came down again on [[Renascita]], hard, in the sand, and it took everything they had to do it gently enough for the people inside. They never flew again. They were the first mothers, and the children of the people they carried are the Rahalans. Eleven of the twelve are long gone, and only their descendants sail.
+
+The twelfth was already listening to somebody else, and [[Ishna]] made something different of her (see [[Arachnie, The Matriarch of Pain]]).
 
 ### The Lamp
 
-What had come out of Solara was following them. It was a hunger, and it had been made from a sun, and it wanted light.
+What had come out of Solara followed them down. It was a hunger, and it had been made from a sun, and it wanted light. The ships lay in the sand where they had fallen, full of people, and couldn't move.
 
 There is a bird that nests on open ground. When something comes hunting, she runs out in front of it, dragging a wing as if it were broken, and lets it chase her until it is a long way from the nest. Tin Asuf had raised a great many of them.
 
-She had the ships go up in the dark with every fire covered. She wasn't aboard. When the last of them was off the ground she uncovered the lamp, held it up where it could be seen for miles, and walked back the way they had come. She called out twice. *Don't follow me*, to the ships. Then she turned round, and said to the thing in the dark, *Follow me.*
+She couldn't run. She was a ship, and she was dying, because she had put herself underneath the others when they came down.
 
 ### The Ascension
 
-It followed her. It is not known how long she walked. She was old when she started, and she had no water. On the way she met others who had been left behind, people and beasts, and she got each of them out of its path. Every one of those lives was a weight of [[Luminis]] on a soul that already carried a great deal of it, and somewhere out there, in the same night or a hundred years on, it was enough. She outshone the wheel, as [[Muradin]] did. She didn't stop to look.
+Every one of the thousands who climbed out of the ships that night was a weight of [[Luminis]] on a soul that already carried a great deal of it. It was enough. She outshone the wheel, as [[Muradin]] did. The people nearest to her saw the wood go dark, and then a woman get down out of the branches with a stick and a lamp, as if she had forgotten something and was going back for it.
+
+She sent them away from her with every fire covered. Then she held the lamp up where it could be seen for miles, and set off into the empty desert. She called out twice. *Don't follow me*, to the ships. Then she turned round, and said to the thing in the dark, *Follow me.*
+
+It followed her.
 
 ### Why She Doesn't Come
 
