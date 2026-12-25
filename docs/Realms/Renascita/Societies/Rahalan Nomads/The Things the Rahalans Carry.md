@@ -11,7 +11,7 @@ A people who never stop moving own very little, and all of it has been carried b
 ## The Ship
 
 - **Azarul, the Heartroot.** *Azar n'Ulh*, the root of the heart. A Rahalan swears by it with a wet thumb, as if they had just given blood. An oath sworn on dry wood doesn't count, and everyone at the edge of the desert has been caught by that at least once.
-- **Tulhet, the heartseed.** The little heart. It is also what a mother calls a child who won't stop kicking.
+- **Tulhet, the heartseed.** The little heart, from which a new ship is grown (see [[The Blooming Ceremony]]). It is also what a mother calls a child who won't stop kicking.
 - **Ahni n'Eor, the Moonblood.** The blood of the moon. The smallest children are pricked too, and are given a date to stop the crying. Most Rahalans can't taste a date for the rest of their lives without looking at their thumb.
 
 ## The Clan
