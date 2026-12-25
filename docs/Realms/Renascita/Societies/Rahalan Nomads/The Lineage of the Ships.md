@@ -124,6 +124,7 @@ The names are in the old tongue of the Rahalans. The beasts are given above.
 | Aman | water |
 | Amanar | the Hunter's stars |
 | Arawen | the fruits; the birth of a new ship |
+| Asikel | a journey; the rite of passage |
 | Asshak | honour, self-control |
 | Asuf | the wild, and the loneliness of it; how much of the beast is in a person |
 | Azar | root |
@@ -133,6 +134,7 @@ The names are in the old tongue of the Rahalans. The beasts are given above.
 | Ehod | night |
 | Eghas | bone |
 | Eor | moon |
+| Ifrawen | leaves |
 | Timsi | fire |
 | Tadwat | a bride's journey; the parting of a clan |
 | Takarakit | reserve |

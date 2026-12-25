@@ -3,6 +3,8 @@ components: [tradition]
 status: draft
 tags: []
 aliases:
+  - Asikel
+  - Asikel n'Asuf
   - The Journey of the Desert Nomads
 culture: ''
 society: "[[Rahalan Nomads]]"
@@ -12,7 +14,7 @@ created: '2026-12-06'
 updated: '2026-12-24'
 ---
 ## Description
-The Al-Rahalat al-Sahraa, the Journey of the Desert Nomads, is the traditional rite of passage of the [[Rahalan Nomads]]. A young Rahalan must venture into the treacherous desert alone and return with a trophy from a fearsome creature: an aberrant beast of the clan's own line. The wolf clans hunt the twisted wolf, the hawk clans the twisted hawk. Many who attempt the rite do not return, for the dangers of the desert and its monstrous inhabitants are many.
+The Al-Rahalat al-Sahraa, the Journey of the Desert Nomads, is the traditional rite of passage of the [[Rahalan Nomads]]. That is the Thraysian name for it, and the one written in books. The Rahalans say *Asikel n'Asuf*, the journey into the wild, or just the Asikel. A young Rahalan must venture into the treacherous desert alone and return with a trophy from a fearsome creature: an aberrant beast of the clan's own line. The wolf clans hunt the twisted wolf, the hawk clans the twisted hawk. Many who attempt the rite do not return, for the dangers of the desert and its monstrous inhabitants are many.
 
 Those who do return are celebrated as heroes among their people. The beast goes back to the ship, and the hunter keeps one piece of it, a tooth or a claw or a splinter of horn, which is made into something they will carry for life. It goes into the Heartroot with them when they die, so that the whole of the beast is home in the end.
 

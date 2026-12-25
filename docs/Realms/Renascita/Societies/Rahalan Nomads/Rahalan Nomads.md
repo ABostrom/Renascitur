@@ -34,7 +34,7 @@ Clan and ship live in symbiosis. The clan's blood feeds the Gaia, the Gaia shape
 
 The Rahalans divide the world in two. *Ebawel* is the inside: the ship, the fire, the people who share her blood and everything that comes down through the mothers. *Asuf* is the outside, the open desert and the loneliness of being in it.
 
-A person needs both. Somebody who never leaves the ebawel is still a child, however old they are, and somebody who stays too long in the asuf stops being a person. Those who fail the [[Al-Rahalat al-Sahraa]] and don't come home are called *Kel Asuf*, the people of the wild.
+A person needs both. Somebody who never leaves the ebawel is still a child, however old they are, and somebody who stays too long in the asuf stops being a person. Those who fail the [[Al-Rahalat al-Sahraa|Asikel]] and don't come home are called *Kel Asuf*, the people of the wild.
 
 Two things are expected of anyone who lives in the ebawel. *Asshak* is honour, shown mostly through self-control. *Takarakit* is reserve, knowing what not to say and when to cover your face.
 
@@ -101,7 +101,7 @@ The Gaia vessels are the fruit of ancient Rahalan magic, a blend of arcane scien
 
 #### Sailing the Sand
 
-A Gaia sails the desert as other ships sail the sea. Her roots have grown together into a keel, and she drives herself forward by moving them. The sand parts at her bow, rolls away on both sides like waves and closes again behind her. From a distance the clan's ship is a stand of trees with a plume of dust behind it.
+A Gaia sails the desert as other ships sail the sea. Her roots have grown together into a keel, and she drives herself forward by moving them. The sand parts at her bow, rolls away on both sides like waves and closes again behind her. From a distance the clan's ship is a stand of trees with a plume of dust behind it. How she does it, and how the rest of her works, is in [[Gaia Vessel]].
 
 #### The First Seeds
 
@@ -143,6 +143,7 @@ For the Rahalans, the Gaia vessels are more than architectural marvels; they are
 - **The beast in the blood.** The gifts are ancient Solaran biotech, still running in the blood and the wood. Iris Andras's great work before the tree was the bio-engineering of the [[Saurian|Saurians]], and this is the same science turned about. The Saurians are beasts given minds like a person's. The Rahalans are people with a beast's mind melded into their own.
 - **The ark.** The beasts in the blood are the true beasts of the desert, as they were before the land died and its creatures turned. The Solarans hid them in the seeds, and the Gaia have kept them clean ever since. What a hawk clan carries may be the last clean hawk there is.
 - **Why it all works.** It is one thing from root to tip. The World Tree gave the seeds, the Solarans wrote the beasts into them, the ships carry the beasts and the clans carry the ships' blood. A trophy from the rite holds power for a clan because it comes from the same stock: their own beast, and sometimes their own kin (see [[Al-Rahalat al-Sahraa]]).
+- **How the ships work.** The science under the rites is set out in [[Gaia Vessel#Behind the Screen]].
 - **What the ships were.** The Solarans grew starships, and these are what is left of them: vessels raised from the seeds of the World Tree to carry living things between worlds. They were the last lifeboats off the ground when Solara fell. They found the other worlds dark, came down again in the desert, and have sailed on sand ever since because they had nothing left to fly with.
 - **The fourth people.** The Arcanii kept the Solarans' magic, the Ferrun their science and the Mokuun their love of living things, and each of them knows where it came from. The Rahalans kept the ships and forgot everything else, including that there was anything to forget.
 - **What the Moonblood does.** The ship is the clan's kidney. The meat they live on is tainted, and the rot builds up in every one of them from the first mouthful. Each moon the Heartroot draws the blood in, strains it and gives it back clean. Without her they would all turn in the end. The elders know that people are better for it and think it is a blessing.
