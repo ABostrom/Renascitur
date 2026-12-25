@@ -9,6 +9,9 @@ cultures:
 work: []
 serves:
   - "[[Rahalan Nomads]]"
+form_of:
+  - "[[Healer]]"
+forms: []
 traditions: []
 created: '2026-12-25'
 updated: '2026-12-25'

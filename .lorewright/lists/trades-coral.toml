@@ -3,10 +3,12 @@ values = [
   "coral-diver",
   "[[Fisher]]",
   "[[Reef-pilot]]",
+  "[[Sailor]]",
   "boatwright",
 ]
 [weights]
 "coral-diver" = 5
 "[[Fisher]]" = 2
 "[[Reef-pilot]]" = 1
+"[[Sailor]]" = 1
 "boatwright" = 0.6

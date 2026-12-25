@@ -91,6 +91,7 @@ parent's list in the same change. `scripts/check_vault.py` flags any pair that o
 | cosmic-force `part_of:` | cosmic-force `members:` |
 | profession `cultures:` | culture `professions:` |
 | tradition `professions:` | profession `traditions:` |
+| profession `form_of:` | profession `forms:` |
 
 These links are one-way by design, but always set them:
 
@@ -185,6 +186,8 @@ person: start people, faiths and rumours from the town's note.
 - A person's `culture` links to its note. So does a `profession` that has one: only everyday trades (Smith, Weaver)
   and the ones a people is known for (Yaeger, Bone Carver) get a note, written `"[[Smith]]"` in the `trades-`,
   `road-` and `posts-` lists. The rest are plain words. Don't make a note for a trade with nothing to say of it.
+- A regular trade under a people's or a place's own significant name has `form_of:` that trade: Reef-pilot is a
+  Sailor, Earth Mother a Healer. Fill it only where the lore or Aaron says so.
 - How one people goes about a trade is a tradition, not another profession: Stormforging has `professions:`
   Smith, and a Stormbound smith has it as their `craft`.
 - Shops: a town is never given a kind of shop it has, and somebody living there with the right trade and no

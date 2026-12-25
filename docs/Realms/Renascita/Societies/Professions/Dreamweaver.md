@@ -9,6 +9,9 @@ cultures:
 work: []
 serves:
   - "[[Rahalan Nomads]]"
+form_of:
+  - "[[Healer]]"
+forms: []
 traditions: []
 created: '2026-12-25'
 updated: '2026-12-25'
@@ -17,7 +20,7 @@ updated: '2026-12-25'
 
 ## Overview
 
-One of the professions of the [[Rahalan Nomads#Profession Masters|Rahalans]].
+One of the professions of the [[Rahalan Nomads#Profession Masters|Rahalans]]: part [[Healer|healer]], part prostitute.
 
 ## Training and Standing
 

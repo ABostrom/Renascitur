@@ -8,6 +8,8 @@ cultures:
   - "[[Dwarven Clans]]"
 work: []
 serves: []
+form_of: []
+forms: []
 traditions:
   - "[[Radiant Forging]]"
   - "[[Flameforging]]"

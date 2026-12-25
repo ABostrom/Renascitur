@@ -6,6 +6,7 @@ aliases: []
 races: []
 homeland: ''
 professions:
+  - "[[Reef-pilot]]"
   - "[[Salvager]]"
 era_bloom: ''
 era_decline: ''

@@ -2,12 +2,17 @@
 components: [profession]
 status: stub
 tags: []
-aliases: []
+aliases:
+  - "reef pilot"
 shared: false
-cultures: []
+cultures:
+  - "[[Thraysian]]"
 work:
   - "coral"
 serves: []
+form_of:
+  - "[[Sailor]]"
+forms: []
 traditions: []
 created: '2026-12-25'
 updated: '2026-12-25'

@@ -166,12 +166,13 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 ### What they do: coral
 
-| d14 | |
+| d16 | |
 |---|---|
 | 1-8 | Coral-diver |
 | 9-11 | [[Fisher]] |
 | 12-13 | [[Reef-pilot]] |
-| 14 | Boatwright |
+| 14-15 | [[Sailor]] |
+| 16 | Boatwright |
 
 ### What they do: dates
 
@@ -202,12 +203,13 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 ### What they do: fishing
 
-| d18 | |
+| d20 | |
 |---|---|
 | 1-14 | [[Fisher]] |
-| 15-16 | Boatwright |
-| 17 | Saltworker |
-| 18 | Netmaker |
+| 15-16 | [[Sailor]] |
+| 17-18 | Boatwright |
+| 19 | Saltworker |
+| 20 | Netmaker |
 
 ### What they do: gardens
 
