@@ -16,15 +16,26 @@ id = "children"
 generator = "child"
 from = "head"
 n = [0, 4]
+existing = 'character && parents == "{it}"'
 
 [[stage]]
 id = "elder"
 generator = "elder"
 from = "head"
 chance = 0.25
+existing = 'character && children == "{it}"'
 
 [[stage]]
 id = "workplace"
 generator = "workplace"
 from = "head"
 when = { field = "profession", is = "smith|runesmith|miller|innkeeper|priest|shrine-keeper|brewer|baker|potter|tanner|boatwright|merchant|shopkeeper|apothecary|midwife" }
+existing = 'landmark && controlled_by == "{it}"'
+
+# Some of them are set on something, with somebody real in the way.
+[[stage]]
+id = "aims"
+generator = "aim"
+to = "head"
+chance = 0.4
+optional = true

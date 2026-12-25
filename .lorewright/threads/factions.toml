@@ -1,0 +1,9 @@
+# Two bodies in one town that want different things.
+name = "Rival factions"
+from = ["settlement"]
+query = 'organisation && location == "{it}"'
+each = "rival_factions"
+says = "{it} and {other} are rivals"
+run = "job"
+start_from = "{its.location}"
+set = { factions = ["{it}", "{other}"] }

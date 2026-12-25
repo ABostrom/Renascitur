@@ -10,6 +10,7 @@ id = "leader"
 generator = "leader"
 from = "faction"
 link_back = "leadership"
+existing = 'character && name == "{its.leadership}"'
 
 [[stage]]
 id = "members"
