@@ -38,7 +38,7 @@ The council votes, and the king votes with them. Every captain pays a yearly tit
 | Madie "Gorgeous" Ark | A [[Dwarf|dwarf]] 365 years old who smells of flowers. She is quick to forgive, and has lost a lot of friends |
 
 ## History
-Fernando was killed by the Iron Mast Company. Eovard, the company's captain, was then voted on to the council. Soon afterwards Nevada was killed in the arena.
+Fernando was killed by the Iron Mast Company. [[Eovard]], the company's captain, was then voted on to the council. Soon afterwards Nevada was killed in the arena.
 
 > [!note]- Behind the screen
 > Nevada was working for [[Baelok]]. He had written to her: "The orb has been moved to Firewatch island. You must protect the soul fragment. If it falls into their hands we are all doomed. The temple of [[Vecna]] has been infiltrated and a piece of him has been stolen." The orb was one of [[The Fragments of Vecna]]. If the king had learned that one of his lords served somebody else, he would have killed her whole crew.

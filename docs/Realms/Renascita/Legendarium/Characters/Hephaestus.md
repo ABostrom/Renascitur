@@ -24,7 +24,7 @@ magic: []
 parents:
   - "[[Vecna]]"
 created: '2023-06-18'
-updated: '2026-12-08'
+updated: '2026-12-26'
 ---
 
 ## Appearance
@@ -37,4 +37,8 @@ Hephaestus was [[Vecna|Vecna's]] son. He died in battle, and his father would no
 
 During the [[Hexweave Binding|Hexweave sealing]], Hephaestus stood guard at [[The Forge of Souls]], the last fail-safe should the pylons falter. A death slaad general broke in at the head of [[Ishna|Ishna's]] servants. [[Vecna]] reached his son in time, and in that moment [[Kasabian|Kas]] struck. Vecna fell, and Hephaestus was left broken (see [[Betrayal of Vecna]]).
 
+> [!note]- Behind the screen
+> In [[The Fourth Age]] he was still guarding the ruins of the forge. He fused his [[soul]] with [[Andromeda Lyrandar|Andromeda's]] (see [[Murder on the Night Lady]]).
+
 ## Connections
+- [[Andromeda Lyrandar]]

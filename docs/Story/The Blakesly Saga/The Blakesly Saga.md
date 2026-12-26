@@ -24,12 +24,12 @@ They sailed as the Iron Mast Company, on a ship called the *Andiamo*.
 
 | Name | Who they were |
 |---|---|
-| Eovard | A [[Tiefling]] orphan from the Westgate docks. He killed a sailor in a bar fight, took the dead man's berth, was shipwrecked, and joined the pirates who found him. Later a captain, and one of [[The Council of Eight]] |
+| [[Eovard]] | A [[Tiefling]] orphan from the Westgate docks. He killed a sailor in a bar fight, took the dead man's berth, was shipwrecked, and joined the pirates who found him. Later a captain, and one of [[The Council of Eight]] |
 | [[Lotus]] | The girl who asked why |
-| Lander Heatham | A physician who worked for Blakesly and studied under him. He carried the [[Book of Vile Darkness]] |
-| Ruttna | A [[Gnome]] whom a dead tree's spores took in, and changed, when he was a child |
-| Gulask | An [[Orc]] from the mountain sanctuary of Ja'Malra, sent to destroy an orb his elders had foreseen. He carried the [[Spear of Leonidus]] |
-| Baerdain | Apprentice to [[Magnus|Magnus Hammerfell]], who joined at Westgate |
+| [[Lander Heatham]] | A physician who worked for Blakesly and studied under him. He carried the [[Book of Vile Darkness]] |
+| [[Ruttna]] | A [[Gnome]] whom a dead tree's spores took in, and changed, when he was a child. He was at the citadel when [[Baelok]] died, and left with Vecna's eye (see [[The Blakesly Side Story]]) |
+| [[Gulask]] | An [[Orc]] from the mountain sanctuary of Ja'Malra, sent to destroy an orb his elders had foreseen. He carried the [[Spear of Leonidus]] |
+| [[Baerdain]] | Apprentice to [[Magnus|Magnus Hammerfell]], who joined at Westgate |
 
 Hired crew of the *Andiamo*: Jacinda Ardurn at the helm, Hobson Werry the navigator, Hilda Scarson the surgeon, Kathryn Miller the cook, Sasha Ironfist on deck and Troy Firebrand, an old [[Races/Kyojin/Leonin/Leonin|Leonin]] cannoneer.
 
