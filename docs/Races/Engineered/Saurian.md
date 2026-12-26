@@ -50,7 +50,7 @@ The Saurians are a deeply spiritual, reptilian humanoid race engineered by the a
 >
 > **The apology.** They did come to see it, and they meant to make amends. [[Solara]] fell first. The apology in Log #20 was never said to a single Saurian, and it lies in the Archives where only the Elders have read it.
 >
-> **Why the Saurians lived.** They came through the collapse because they had been built to. The resistance to corruption that the experiments were trying to understand is what saved them when their makers died. So the Saurians are still here to ask for the apology they are owed, and there is nobody left to give it.
+> **Why the Saurians lived.** They came through the collapse because they had been built to. The resistance to corruption that the experiments were trying to understand is what saved them when their makers died. So the Saurians are still here to ask for the apology they are owed, and the people who owed it are gone.
 
 ---
 
