@@ -1,0 +1,14 @@
+# What the past still wants of somebody: to have back what was lost, with whoever else is after it in the way. A stage
+# with `to` adds it to the people who came out of something lost.
+description = "What somebody wants done about what their people lost, and who is in the way"
+makes = ["character"]
+
+[from.character]
+location = "its.location"
+
+[fields]
+_lost = { query = 'item && sought_by == "{it}"', one = true }
+_rival = { copy = "its.rivals", one = true }
+aim = { on = "{_lost}", cases = { "*" = { table = { "to bring the {_lost.kind} home" = 3, "to find the {_lost.kind} before anybody else does" = 2, "to prove whose the {_lost.kind} was" = 2, "to see the {_lost.kind} buried where it belongs" = 1, "to sell the {_lost.kind} and be done with it" = 1 } } } }
+aim_about = "{_lost}"
+blocked_by = { on = "{_lost}", cases = { "*" = "{_rival}" } }

@@ -1,0 +1,22 @@
+# What was lost when a place or a family fell, and somebody still wants.
+values = [
+  "signet ring",
+  "deed box",
+  "founding charter",
+  "war banner",
+  "bridal crown",
+  "roll of names",
+  "sword of office",
+  "temple bell",
+  "strongbox key",
+  "family portrait",
+  "seal",
+  "cradle",
+  "ledger",
+  "funeral mask",
+]
+[weights]
+"cradle" = 0.5
+"funeral mask" = 0.6
+"signet ring" = 1.5
+"war banner" = 1.3

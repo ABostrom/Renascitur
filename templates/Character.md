@@ -35,6 +35,7 @@ manner: ""       # how they come across: a habit, a voice
 wants: []
 fears: []
 past: []             # what has happened to them: lost a brother to the mines
+marked_by: []    # events that marked them, or the people they come from
 marks: []            # scars, limps, tattoos, and what left them
 carries: []      # what they have on them
 spouse: ""

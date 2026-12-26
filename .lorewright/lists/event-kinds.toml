@@ -1,0 +1,37 @@
+# What sort of thing happened. The groups are what `event` narrows it by.
+values = [
+  "battle",
+  "siege",
+  "raid",
+  "rising",
+  "betrayal",
+  "feud",
+  "fall of a family",
+  "trial",
+  "fire",
+  "plague",
+  "famine",
+  "flood",
+  "failing of the wards",
+  "collapse",
+  "disappearance",
+  "founding",
+  "treaty",
+  "discovery",
+]
+[weights]
+"siege" = 0.7
+"failing of the wards" = 2
+"betrayal" = 1.5
+"trial" = 0.7
+"flood" = 0.7
+"famine" = 0.8
+"founding" = 0.7
+[groups]
+"fighting" = ["battle", "siege", "raid", "rising"]
+"quarrel" = ["betrayal", "feud", "fall of a family", "trial"]
+"harm" = ["fire", "plague", "famine", "flood", "failing of the wards", "collapse", "disappearance"]
+"making" = ["founding", "treaty", "discovery"]
+"befalls a country" = ["battle", "raid", "rising", "betrayal", "feud", "famine", "plague", "flood", "treaty"]
+"ends a place" = ["battle", "siege", "raid", "betrayal", "fire", "plague", "famine", "flood", "failing of the wards", "collapse", "disappearance"]
+"in a ruin" = ["battle", "raid", "betrayal", "feud", "disappearance", "discovery"]

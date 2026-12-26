@@ -163,9 +163,11 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
 
 | Start from | Generators |
 |---|---|
-| a region | `village`, `town`, `road` (travellers and a wayside), `ruin`, `wayside`, `company`, `religion`, `tradition`, `legend`, `omen`, `job` |
-| a settlement | `person`, `household`, `family`, `tavern`, `building`, `local-faction`, `religion`, `company`, `tradition`, `legend`, `omen`, `villain`, `job`, `weapon`, `keepsake`, `shop` (its keeper, priced stock, special pieces, customers and perhaps a secret), and `tensions` (two rival factions, a faith, a family, a rumour and a job at once) |
-| a faction, house or order | `member` |
+| a region | `history`, `ruin`, `village`, `town`, `road` (travellers and a wayside), `wayside`, `company`, `religion`, `tradition`, `legend`, `omen`, `job` |
+| a settlement | `history`, `person`, `household`, `family`, `tavern`, `building`, `local-faction`, `religion`, `company`, `tradition`, `legend`, `omen`, `villain`, `job`, `weapon`, `keepsake`, `shop` (its keeper, priced stock, special pieces, customers and perhaps a secret), and `tensions` (two rival factions, a faith, a family, a rumour and a job at once) |
+| a faction, house or order | `member`, `history` |
+| an event | `history` (what came of it) |
+| a ruin | `ruin` (fills in only what it leaves blank: who built it, what ended it, what was lost there), `history` |
 | a god | `religion` |
 | a character | `weapon`, `keepsake`, and `shop` (the shop they keep) |
 | a shop | `ware` (one more special piece), `shop-secret` |
@@ -223,6 +225,17 @@ person: start people, faiths and rumours from the town's note.
   the first that answers: a ruin's `dangers`, a villain's `scheme`, a faction at odds with whoever rules, then what lives in that
   country (`_country`, by people). `drawn_from` says which. `body-creatures.toml` says what each faction
   sends: a new faction needs adding. Never more than two creatures to a character, or one at levels 1 and 2 (`_crowd`). The XP to spend is the free SRD 5.2's.
+- **History.** `history` makes two or three events, what came of them, and the marks they left: ruins, lost things, and people who still
+  want them, often with a rival. `ruin` does the same for one ruin, new or already written. Events go in `docs/History/<Age>/`, dated by
+  `.lorewright/calendar.toml`: the present is 4A 256, the Third Age has an order and no years, and `start` on the Fourth Age only places it
+  after the Second. `kind`, `over`, `outcome`, `cost` and `remembered` say what happened; who was right is never said.
+  - One-way links: `ruined_in` (ruin to event), `marked_by` (character to event), `lost_in` (item to event). `caused_by` always; `caused` on the earlier event only when the same run made it.
+  - How somebody tells it is an account in `Story/Tellings/` (`claim`, `date` if they put it at another time), never public, always `unsettled`:
+    which telling is true is Aaron's to decide.
+  - Great Houses are kept out of anything before 4A 100: whether they are older than the Empire isn't settled. Only holds, Khalgar and ruins
+    get events in the Third Age. An event nobody has placed gets nothing lost or ruined.
+  - The lists are `event-*`, `lost-things*`, `builders-*` and `tellings-*`; `threads/ruin-past` and `threads/lost` find what is still open.
+- In a generator, `cases` are tried in alphabetical order, so `"*"` comes before a word: put the general case in `else`. Only `*` is a wildcard.
 - **Monsters.** From challenge 11 the strongest creature is this world's own: a `monster` note, never public, whose name and past
   say nothing of the book. It always has a hoard (from `treasure`); a hard
   fight mostly does, and few others: `--pin encounter.0._hoard=yes` gives one anyway. Aberrations are the common threat; slaads and dinosaurs
