@@ -58,8 +58,10 @@ components instead.
 | title | a title that passes between holders: Forgeborn Prime, Emperor (`holders` in order) | beside what it belongs to |
 | tradition | a craft, rite or custom | `R/Societies/<Faction>/Traditions/` |
 | item | a thing somebody can hold: `owner` or `location` says where it is, `rules` which book item it plays like (its history: `maker`, `bearers`, `seen_at`, `lost_in`, `sought_by`) | `R/Legendarium/Items/` |
+| monster | a creature with a lair, a past and a weakness (`rules` is the book stat block it plays by, `challenge`) | `R/Legendarium/Monsters/` |
+| book-creature | a book's stat block, on the PC only (`scripts/creatures.py`) | `docs/Rulebooks/Creatures/`, which Git ignores |
 | account | what somebody says about a note, which may not be so (`about`, `kind`, `told_by`) | `Story/Rumours/` |
-| campaign | a campaign's premise, theme and arc (`setting`, `leads_to`, `follows`) | `Story/<Campaign>/<Campaign>.md` |
+| campaign | a campaign's premise, theme and arc (`setting`, `leads_to`, `follows`; `party_level` and `party_size`, which encounters go by) | `Story/<Campaign>/<Campaign>.md` |
 | handout | something the players are given in play: a letter, notice, map or contract (`campaign`, `from`, `reveals`) | `Story/<Campaign>/Handouts/` |
 | session | a plan for one session of a campaign, and notes after play (`campaign`, `session`, `played_on`) | `Story/<Campaign>/Sessions/` |
 | scene | a standalone piece of play a session can use: an arrival, encounter or trial (`location`, `npcs`, `factions`) | `Story/<Campaign or setting>/` |
@@ -170,6 +172,7 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
 
 Any of a region, settlement, landmark, faction, house, organisation or character also starts `magic-item` and
 `hoard` (coins, gems, art, potions, a few magic items and what is said of the best). An item or a character starts `rumour`, and an item `rumours`.
+`encounter` starts from any of those too, or a feature or range. `monster` starts from a region, settlement, landmark, feature, range or scene.
 
 With `--at x,y` in place of `--from`, a run uses the nearest town or the region at that point on the map.
 Locking in there also pins the first note on the map, which is right for a village and wrong for a
@@ -215,6 +218,15 @@ person: start people, faiths and rumours from the town's note.
   place or holder is, or given with `--pin "treasure.0.challenge=11 to 16"`. Stones and art are worth what the books say
   (`gems-<gp>`, `art-<gp>`). Each people has its own in `art-low-`, `art-high-` and `hoard-in-`, and each hold its stones
   (`gems-<gp>-<hold>`). What a piece shows or was taken from is a note linked to the place (`art-tie-`).
+- **Encounters.** `encounter` makes a scene in `Story/Encounters/` for a party: `--pin encounter.0.party_level=9`, `party_size`
+  and `difficulty` (low, moderate, high), or a campaign's own `party_level` and `party_size`. Who is there comes from the notes,
+  the first that answers: a ruin's `dangers`, a villain's `scheme`, a faction at odds with whoever rules, then what lives in that
+  country (`_country`, by people). `drawn_from` says which. `body-creatures.toml` says what each faction
+  sends: a new faction needs adding. The XP to spend is the free SRD 5.2's.
+- **Monsters.** From challenge 11 the strongest creature is this world's own: a `monster` note, never public, whose name and past
+  say nothing of the book. Its lair's hoard comes from `treasure`. Aberrations are the common threat; slaads and dinosaurs
+  are only in Mokoweri. `scripts/creatures.py --from <5etools folder>` writes the stat blocks in `docs/Rulebooks/Creatures/`
+  (add `--lists` to rewrite the `creature*` lists: names, challenge, sort, terrain, book and page, **never rules text**).
 - `hidden_fields: [curse, location]` on a note keeps those fields off the public site. The repo still shows them.
 - A rumour's `kind` is true, out of date, mistaken or a lie, by what the item's own note says. `unsettled` means the
   item's note doesn't say who has it or where it is: that is Aaron's to decide.

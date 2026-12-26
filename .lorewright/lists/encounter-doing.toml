@@ -1,0 +1,7 @@
+# What they are doing when the players come on them.
+values = [
+  "they are waiting, and it is not for the players",
+  "they have come further than they meant to and can't go back the way they came",
+  "one of them is hurt, and the rest won't leave it",
+  "they were here first, and somebody has built over it",
+]

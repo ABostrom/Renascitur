@@ -28,6 +28,11 @@ location = "it"
 [from.region]
 location = "it"
 
+# From an encounter: the hoard of whoever is there, for the levels it was made for.
+[from.scene]
+location = "its.location"
+challenge = "its.challenge"
+
 [fields]
 publish = "false"
 location = { on = "={owner}", cases = { "=" = { copy = "here.settlement" }, _ = "blank" } }

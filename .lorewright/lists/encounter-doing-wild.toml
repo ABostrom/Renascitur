@@ -1,0 +1,8 @@
+# What beasts are doing when the players come on them.
+values = [
+  "they are driven off their own ground by something behind them",
+  "they have young close by",
+  "they are at a kill, and it is somebody's horse",
+  "they have learned that lamps mean people",
+  "they are starving, and past being careful",
+]
