@@ -30,7 +30,7 @@ This is by far the longest part of their history. Whole ages of Solaran life cam
 
 [[Ishna Awakens|Ishna stirred]] around 5000, far out in the void, and the corruption seeped into the world over centuries. It came first as bad dreams, then as [[Ishna Corrupts Mortals|whispers and secret cults]]. The Solarans had nothing in their history to compare it to, and were slow to see it for what it was.
 
-Fewer souls were coming back. The Solarans [[Solaran Research of the World Trees|turned to the World Trees]] to find out why, and then to building an answer. [[Iris Andras]] worked on [[Mokoweri]]. The best minds of every world were called home, and in 7000 the [[The Endless Sun Is Constructed|Endless Sun]] was lit.
+Then souls stopped coming back in the numbers they should. That was Ishna's doing, but all the Solarans could see was the loss. They [[Solaran Research of the World Trees|turned to the World Trees]] to find out why, and then to building an answer. [[Iris Andras]] worked on [[Mokoweri]]. The best minds of every world were called home, and in 7000 the [[The Endless Sun Is Constructed|Endless Sun]] was lit.
 
 The Endless Sun burned well for fifteen hundred years. Nobody alive when it failed had ever known the sky without it.
 
