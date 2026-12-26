@@ -45,6 +45,7 @@ The Ferrun are descendants of the [[Solaran|Solarans]] who rejected the arcane a
 ## Culture
 
 - Meritocratic and experimental, valuing intellect and adaptability.  
+- A proud people. The story they tell about themselves is that their ancestors saw what was coming and were right.  
 - View misuse of arcane knowledge as cause of Solara’s fall.
 
 ---
