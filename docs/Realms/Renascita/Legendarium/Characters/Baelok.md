@@ -24,7 +24,8 @@ titles: []
 magic: []
 spouse: "[[Isolde]]"
 parents: []
-children: []
+children:
+  - "[[Lotus]]"
 friends: []
 rivals: []
 publish: false
@@ -37,7 +38,7 @@ Lord Baelok guarded [[Vecna|Vecna's]] last bastion, a fortress on a plane of ash
 
 ## History
 
-Baelok was a paladin, and a good man. He and his first wife, Lady Ellesandra, tried for years to have a child and couldn't. On a pilgrimage he met Isolde, married her in secret, and they had a daughter, Ienna.
+Baelok was a paladin, and a good man. He and his first wife, Lady Ellesandra, tried for years to have a child and couldn't. On a pilgrimage he met Isolde, married her in secret, and they had a daughter, [[Lotus|Ienna]].
 
 Ellesandra went to a hag for revenge. Baelok began to dream of a flayed man, and of Isolde and Ienna being tortured and killed. He shut the two of them away in a remote keep to protect them. Then he gave up his god and pledged himself to the flayed man in exchange for their safety. He grew colder, and the land round the keep went dark. One day he struck Isolde, and she took Ienna and fled.
 
