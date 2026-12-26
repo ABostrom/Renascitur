@@ -32,9 +32,9 @@ This is by far the longest part of their history. Whole ages of Solaran life cam
 
 Fewer souls were coming back. The Solarans [[Solaran Research of the World Trees|turned to the World Trees]] to find out why, and then to building an answer. [[Iris Andras]] worked on [[Mokoweri]]. The best minds of every world were called home, and in 7000 the [[The Endless Sun Is Constructed|Endless Sun]] was lit.
 
-[[Syuul, The Devourer|Syuul]] was one of their most respected scientists, and nobody thought to doubt him. He had gone over to the corruption while he studied it, and he worked against his own people from inside for years.
-
 The Endless Sun burned well for fifteen hundred years. Nobody alive when it failed had ever known the sky without it.
+
+[[Syuul, The Devourer|Syuul]] was one of their most respected scientists, and nobody thought to doubt him. He had gone over to the corruption while he studied it, and he worked against his own people from inside for years.
 
 ## The Evening
 *8500 to 10000*
@@ -46,15 +46,18 @@ The Endless Sun burned well for fifteen hundred years. Nobody alive when it fail
 2. **The survivors split up.** Each people kept the part they understood. The [[Arcanii]] kept magic, the [[Ferrun]] kept machines and the [[Mokuun]] kept living things. None of them had enough to explain the whole.
 3. **War finished it.** Solaran remnants were still dangerous in [[The Second Age]], and the [[The Forge Wars|Forge Wars]] were fought through what was left. Armies still knew the way to Solara then.
 4. **Everything useful was reused.** Walls became foundations, and tools became holy relics. Words stayed in use after their meaning went.
-5. **What was remembered turned into gods.** The oldest tales of shining people who came down from the sun are about Solarans, though the names in them were lost long ago.
-6. **They were blamed for it.** The few who know there was a great people before this one will say that they reached too far and brought it on themselves. It isn't true. They were betrayed and brought down, and nobody is left to say so.
+5. **What was remembered turned into myth.** Through the Second and [[The Third Age|Third]] Ages there were still tales of shining people who came down from the sun. Some of them said the sun people had reached too far and brought their end on themselves. That wasn't true, but nobody was left to say so.
+6. **The Schism killed the myths.** The [[Psychic Schism]] took so many people that the tales went with them: the old who knew them, the young who would have learned them, and most of the places where they had been written down. Hardly anyone now alive has heard that there was a people before.
+
+## Their Children
+The Solarans did leave descendants. Thousands of years of deserts, jungles and deep places have changed them so much, in body as well as custom, that nobody would take them for one people, and they don't know it themselves. The [[Arcanii]], the [[Ferrun]], the [[Mokuun]] and the [[Velastri]] all come from Solaran survivors, and so do the [[Rahalan Nomads]].
 
 ## What Is Left, and What People Make of It
 
 | In the First Age | What it looks like now | What people say it is |
 |---|---|---|
-| [[Solara]], the capital | Desert | A story about a city under the sand |
-| [[Per Akhet]], the port | Nothing at all on the surface | Nobody tells any story of it |
+| [[Solara]], the capital | Desert | Empty sand |
+| [[Per Akhet]], the port | Nothing at all on the surface | Open sea |
 | The line to the sky | [[The Long Ridge]], covered in coral | A ridge |
 | The [[Arcane Observatory]] | One faint star over Mokoweri that never moves | A star that sailors steer by |
 | The [[Endless Sun]] | [[Umbra]] | A black sun that has always been there |
