@@ -24,7 +24,7 @@ The death slaad general bound in the [[Book of Vile Darkness]] was set loose, an
 
 > [!note]- Behind the screen
 > - **The old gods fell.** Most of the gods of that time had risen in [[The Second Age]]. [[Ishna]] came through at the end of [[The Third Age]] and killed or captured them.
-> - **The keeper of the dead.** The one Ishna most wanted was the goddess who kept the [[Machinery of Death]]. Ishna took her alive and still has her.
+> - **The keeper of the dead.** The one Ishna most wanted was the goddess who kept the [[Machinery of Death]]. Ishna took her alive. In time they tortured her and killed her, and the machinery grew weaker still.
 > - **The new gods.** [[Unimus]], [[Magnus]], [[Aubrek]], [[Fernando]], [[Saul]], [[Isolde]] and the [[Nameless]] rose into the gap the old gods left. It happened one by one, through the [[Psychic Schism]] and the years after it. There were a great many people who needed help then, and each of them rose for what they did. Some of them founded places that are still there. [[Dorian]] rose then too, though he had also been one of the old gods.
 
 ## Sources

@@ -30,4 +30,4 @@ Known in select circles as the Animus Machina in the [[Firebrand Empire]] and am
 > [!note]- Behind the screen: open threads
 > **Kept a mystery on purpose:** how the extraction fails since the Schism. The three accounts above are in-world guesses and none is the truth. Only the effect is known: souls keep part of their Luminis, and the rest is lost.
 >
-> **The keeper.** The machinery did have a keeper, a goddess of the dead. [[Ishna]] captured her at the end of [[The Third Age]], when the [[Breaking of the Hexweave Seal|seal broke]], and nobody has tended it since. That is part of why it fails. It doesn't say how.
+> **The keeper.** The machinery did have a keeper, a goddess of the dead. [[Ishna]] captured her at the end of [[The Third Age]], when the [[Breaking of the Hexweave Seal|seal broke]], and nobody has tended it since. In the end Ishna tortured her to death, and the machinery grew weaker still. That is part of why it fails. It doesn't say how.
