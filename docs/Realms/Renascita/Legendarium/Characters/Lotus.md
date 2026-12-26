@@ -51,6 +51,7 @@ She sailed with the company that travelled with [[Dorian|Dorian Blakesly]].
 
 > [!note]- Behind the screen
 > - **Her mother's champion.** [[Isolde]] chose her as her [[Chosen of the Twilight|champion]]. Lotus was never told. She half guessed who her mother was, and never found out for certain.
+> - **Who knows.** The adventurers who found [[Baelok]] after the slaads had tortured him heard him weep for Ienna. One of them put the story together. It never reached Lotus.
 > - **Open:** how a child born to a queen of [[The Second Age]] came to be alive at the end of [[The Third Age]].
 
 ## Connections
