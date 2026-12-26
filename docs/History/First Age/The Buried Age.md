@@ -1,0 +1,55 @@
+---
+components: [essay]
+status: draft
+publish: false
+tags: []
+topic: the Solarans of the First Age, and how they were forgotten
+created: '2026-12-26'
+updated: '2026-12-26'
+---
+What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sight of it, and what each piece of it looks like today. Years count from [[Creation of the World|the making of the world]].
+
+## The Morning
+*500 to 2000*
+
+[[Aelion]] [[The Elder Races Are Blessed|blessed]] the Solarans, and they built their first cities in the green basin where [[Solara]] would stand. They lived beside the other [[Elder Races]] in [[Golden Age of Harmony|a long peace]]. The first [[Sun Topaz]] was grown in this time. The morning ended when they finished the [[Ab Solara]].
+
+## The High Day
+*2000 to 5500*
+
+The gates took them [[The Solarans Reach the Stars|to other worlds]], and ships followed where there was no gate to step out of. They remade dead worlds until people could live on them. [[Per Akhet]] was built to carry the traffic, with the [[Arcane Observatory]] above it.
+
+This is by far the longest part of their history. Whole ages of Solaran life came and went inside it, and by the end there were already ruins of their own that they could not explain.
+
+## The Afternoon
+*5500 to 8500*
+
+Fewer souls were coming back. The Solarans [[Solaran Research of the World Trees|turned to the World Trees]] to find out why, and then to building an answer. [[Iris Andras]] worked on [[Mokoweri]]. The best minds of every world were called home, and in 7000 the [[The Endless Sun Is Constructed|Endless Sun]] was lit.
+
+It burned well for fifteen hundred years. Nobody alive when it failed had ever known the sky without it.
+
+## The Evening
+*8500 to 10000*
+
+[[The Fall of the Endless Sun|The Endless Sun broke]]. The far worlds went first, one at a time, over five hundred years. [[Collapse of Solara|Solara fell]] in 9000, and Per Akhet went under when its light failed. A few ships and a few gates brought home the people who were left, and their children had other names for themselves.
+
+## How It Was Forgotten
+1. **The land covered it.** Sand came over Solara, the sea over Per Akhet and jungle over the works on Mokoweri.
+2. **The survivors split up.** Each people kept the part they understood. The [[Arcanii]] kept magic, the [[Ferrun]] kept machines and the [[Mokuun]] kept living things. None of them had enough to explain the whole.
+3. **War finished it.** Solaran remnants were still dangerous in [[The Second Age]], and the [[The Forge Wars|Forge Wars]] were fought through what was left. Armies still knew the way to Solara then.
+4. **Everything useful was reused.** Walls became foundations, and tools became holy relics. Words stayed in use after their meaning went.
+
+## What Is Left, and What People Make of It
+
+| In the First Age | What it looks like now | What people say it is |
+|---|---|---|
+| [[Solara]], the capital | Desert | A story about a city under the sand |
+| [[Per Akhet]], the port | Nothing at all on the surface | Nobody tells any story of it |
+| The line to the sky | [[The Long Ridge]], covered in coral | A ridge |
+| The [[Arcane Observatory]] | One faint star over Mokoweri that never moves | A star that sailors steer by |
+| The [[Endless Sun]] | [[Umbra]] | A black sun that has always been there |
+| [[Mokoruuth]], the World Tree that Iris Andras remade | [[Irasandra]] | The guardian of the island |
+| Living ships that remade worlds | The [[Gaia Vessel|ships]] of the [[Rahalan Nomads]] | Great beasts that belong to the clans |
+| Heb Ba, the festival of souls | [[Tafukt n'Ehod]] | A gathering of the clans at the Black Noon |
+| Sun Topaz, grown by the thousand | A rare stone found by the [[Eternal Flame]] | A gift of the Flame |
+| Solaran walls | The foundations of [[Port Zyranzaru]] | Good stone, and older than anyone knows |

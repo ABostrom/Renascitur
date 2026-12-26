@@ -13,7 +13,7 @@ climate: ''
 terrain: sea bed
 controlled_by: ''
 enclave_of: ''
-society: "[[Solaran]]"
+society: "[[Solarans]]"
 leadership: []
 overseer: ''
 houses: []
