@@ -42,6 +42,7 @@ The Saurians are a deeply spiritual, reptilian humanoid race engineered by the a
 
 - Community-focused and deeply connected to the natural world.  
 - Governed by an Elders’ Council and guided by spiritual rites.
+- They say that whoever dies on the island is born on the island, and they greet a new hatchling as someone coming home.
 
 > [!note]- Behind the screen
 > The Saurians don't know that they were made, or that there were ever [[Solaran|Solarans]]. Only the Elders of [[Aeloria]] know the truth of where their people came from.

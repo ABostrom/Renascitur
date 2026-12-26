@@ -86,6 +86,6 @@ Unbeknownst to the island's inhabitants, [[Irasandra]] continues to [[weave]] it
 Mokoruuth was the [[Solaran]] World Tree, the Tree of Knowledge. When [[Solara]] fell, [[Iris Andras]] gave herself to the tree and rose from it as [[Irasandra]].
 
 > [!note]- Behind the screen
-> - **A machinery of her own.** [[Irasandra]] does for Mokoweri what the [[Machinery of Death]] does for the rest of the world. When something dies on the island its soul goes to her, and she sends it on into a new life.
+> - **A machinery of her own.** [[Irasandra]] does for Mokoweri what the [[Machinery of Death]] does for the rest of the world. When something dies on the island its soul goes to her, and she sends it on into a new life there.
 > - **Why there are no [[Aberrations]].** Elsewhere the dead can be lost or corrupted on the way. On Mokoweri they never leave her care, so none of them turn. The [[Slaad]] are a different thing: living [[Saurian|Saurians]] who were changed by aberrant energy.
 > - **What it means for the sister trees.** This is what she asks for in the [[Eversoul Grove]]. With all three trees joined, the shelter she gives one island could reach much further.
