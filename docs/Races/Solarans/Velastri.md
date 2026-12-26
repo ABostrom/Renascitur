@@ -10,7 +10,7 @@ spoken-language:
 - "[[Zytherin]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 
 # Velastri
@@ -30,6 +30,7 @@ The Velastri are a distinct and fearsome race descended from [[Solaran|Solarans]
 ## Appearance
 
 - Red skin, white hair, devilish features including tails and horns.  
+- Two horns that twist towards each other and never meet.  
 - Intimidating, often adorned with arcane sigils.
 
 ---
@@ -55,3 +56,6 @@ The Velastri are a distinct and fearsome race descended from [[Solaran|Solarans]
 ---
 
 > “From fire and shadow, we rise eternal.”
+
+> [!note]- Behind the screen
+> The [[Solaran|Solarans]] trapped in [[Infernum]] consumed other people's souls to keep [[Ishna]] off, and it changed them. Every Solaran carried a small sun. In the [[Celestar]] horn grew round it in a closed ring. In the Velastri the ring broke and the sun went out. Their children are born with the broken horns, whatever they have or haven't done, and none of them know why.
