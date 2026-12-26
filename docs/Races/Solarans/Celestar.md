@@ -15,6 +15,8 @@ updated: '2026-12-26'
 
 # Celestar
 
+![[celestar-concept.webp|300]]
+
 **Summary:**  
 The Celestar, are a distinct race evolved from [[Solaran|Solarans]]. Known for their radiant appearance and powerful celestial magic, they serve as shining beacons in the cosmos.
 

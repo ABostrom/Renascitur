@@ -10,7 +10,7 @@ spoken-language:
 - "[[Valeshi]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-08'
+updated: '2026-12-26'
 ---
 
 # Forgeborn
@@ -29,7 +29,8 @@ The Forgeborn are both undead and construct: soulbound machines created by [[Vec
 
 ## Appearance
 
-- Mechanical and skeletal, with arcane runes and crystal cores glowing with dark energy.  
+- Huge, broad machines of war in heavy layered armour, etched with arcane runes.  
+- The [[Nox Lapis]] that holds the soul is set in the back, under the armour, where nobody can see it.  
 - Varying designs from humanoid to monstrous war machines.
 
 ---

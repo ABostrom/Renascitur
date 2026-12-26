@@ -14,6 +14,8 @@ updated: '2026-12-26'
 
 # Solaran
 
+![[solaran-concept.webp|500]]
+
 **Summary:**  
 The Solarans are an ancient and advanced civilization deeply connected to celestial energies. They blend science, magic, and spirituality, believing every individual carries a small sun within, giving life and purpose.
 
