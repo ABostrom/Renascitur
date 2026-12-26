@@ -36,6 +36,9 @@ The people who can help are never the ones the law would send you to.
 6. **The chase.** They take passage on the *Sea Vixen* with [[Captain Silas Blackwood]], run into a storm, and are wrecked on [[Mokoweri]].
 7. **[[Arthur Denison]] and [[Bix]].** Something is hunting them through the jungle. Arthur has found a [[Solaran]] outpost.
 
+### The execution of Cyrus
+[[Cyrus Odorous]] is on a platform in the middle of the square in [[Lion's Rest]], and the party are there to watch him die. Hooded members of the [[VPVD]] break him out, and the party try to stop them. As the others flee, a mage who fights with manacles kills [[Junxiang]] by breaking his neck. It is a brutal death.
+
 ### The dreams
 Each of the party dreamed. [[Dhaarga Orien|Dhaarga]] stood in the void in front of a vast machine whose gears had locked, with motes of light and dark drifting round it and falling away into nothing. It showed Dhaarga cities built and destroyed, and lives lived, lost and lived again. A gentle voice said that it was broken, and that mortal hands would have to start it again.
 

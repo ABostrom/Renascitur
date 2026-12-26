@@ -17,7 +17,7 @@ living_status: deceased
 nature: mortal
 importance: major
 alignment: ''
-gender: ''
+gender: male
 role: []
 role_of: ''
 titles: []
@@ -35,11 +35,13 @@ updated: '2026-12-26'
 A protector, who died when the [[Firebrand Empire|Empire]] tried to execute [[Cyrus Odorous]].
 
 ## History
-Junxiang was one of the party that went looking for the stolen plans of [[The Night Lady]]. It was Junxiang who wrote to [[Breven Deneith]] about the [[VPVD]] and [[Vincento d'Noffrio|Vincento's]] missing mage, and asked whether the house could get them into the great library.
+Junxiang was one of the party that went looking for the stolen plans of [[The Night Lady]]. He wrote to [[Breven Deneith]] about the [[VPVD]] and [[Vincento d'Noffrio|Vincento's]] missing mage, and asked whether the house could get them into the great library.
 
-Junxiang once dreamed of a wasteland, and of a warrior named [[Unimus]] who had lost everything and learned to live again. In the dream Junxiang had called him brother.
+He once dreamed of a wasteland, and of a warrior named [[Unimus]] who had lost everything and learned to live again. In the dream he had called Unimus brother.
 
-Cyrus lived through the execution. Junxiang was killed there. Cyrus had a line for it:
+Cyrus was due to be executed on a platform in the middle of the square in [[Lion's Rest]], and the party were there to watch. Hooded members of the [[VPVD]] came to break him out, and the party tried to stop them. As the others fled, a mage who fought with manacles broke Junxiang's neck.
+
+Cyrus got away. He had a line for Junxiang:
 
 > "Ah, Junxiang! First to die for the ruling class."
 
