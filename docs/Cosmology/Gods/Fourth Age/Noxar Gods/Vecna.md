@@ -34,7 +34,7 @@ children:
 friends: []
 rivals: []
 created: '2023-06-18'
-updated: '2026-12-09'
+updated: '2026-12-26'
 ---
 # God of Death, The Anima Mea
 
@@ -56,5 +56,7 @@ He resides in the realm of [[Nihilum]]
 ## Binding [[Ishna]]
 During Vecna’s prime he became aware of the eldritch entity and the power they represented. The magician waged war on [[Ishna]] and their eldritch [[aberrations]]. Realising the powers that he wielded, he turned to necromancy and engineering to construct an army of warforged and the undead. Afterall, these constructs were the only entities Ishna couldn’t corrupt. 
 
-Still the army of flesh and steel wasn’t enough. Kas and Vecna fought over the proposed solutions and there fall to darkness. Eventually the Hexweave pylons were constructed and they bound [[Ishna]] to the negative energy plane. 
+Still the army of flesh and steel wasn’t enough. Kas and Vecna fought over the proposed solutions and there fall to darkness. Eventually the Hexweave pylons were constructed and they bound [[Ishna]] to the negative energy plane.
 
+> [!note]- Behind the screen
+> **Ishna never caught him.** When the old gods fell at the end of [[The Third Age]] (see [[Breaking of the Hexweave Seal]]), [[Ishna]] tried to get to Vecna as well. He was far too clever to be found.
