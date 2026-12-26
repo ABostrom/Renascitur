@@ -222,7 +222,7 @@ person: start people, faiths and rumours from the town's note.
   and `difficulty` (low, moderate, high), or a campaign's own `party_level` and `party_size`. Who is there comes from the notes,
   the first that answers: a ruin's `dangers`, a villain's `scheme`, a faction at odds with whoever rules, then what lives in that
   country (`_country`, by people). `drawn_from` says which. `body-creatures.toml` says what each faction
-  sends: a new faction needs adding. The XP to spend is the free SRD 5.2's.
+  sends: a new faction needs adding. Never more than two creatures to a character, or one at levels 1 and 2 (`_crowd`). The XP to spend is the free SRD 5.2's.
 - **Monsters.** From challenge 11 the strongest creature is this world's own: a `monster` note, never public, whose name and past
   say nothing of the book. It always has a hoard (from `treasure`); a hard
   fight mostly does, and few others: `--pin encounter.0._hoard=yes` gives one anyway. Aberrations are the common threat; slaads and dinosaurs

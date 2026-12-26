@@ -63,28 +63,37 @@ difficulty = { table = { low = 2, moderate = 4, high = 2 } }
 challenge = { on = "{party_level}", cases = { "<5" = "0 to 4", "5-10" = "5 to 10", "11-16" = "11 to 16", ">16" = "17 and up" } }
 _each = { on = "{difficulty}", cases = { low = { on = "{party_level}", cases = { "1" = "50", "2" = "100", "3" = "150", "4" = "250", "5" = "500", "6" = "600", "7" = "750", "8" = "1000", "9" = "1300", "10" = "1600", "11" = "1900", "12" = "2200", "13" = "2600", "14" = "2900", "15" = "3300", "16" = "3800", "17" = "4500", "18" = "5000", "19" = "5500", "20" = "6400" } }, high = { on = "{party_level}", cases = { "1" = "100", "2" = "200", "3" = "400", "4" = "500", "5" = "1100", "6" = "1400", "7" = "1700", "8" = "2100", "9" = "2600", "10" = "3100", "11" = "4100", "12" = "4700", "13" = "5400", "14" = "6200", "15" = "7800", "16" = "9800", "17" = "11700", "18" = "14200", "19" = "17200", "20" = "22000" } } }, else = { on = "{party_level}", cases = { "1" = "75", "2" = "150", "3" = "225", "4" = "375", "5" = "750", "6" = "1000", "7" = "1300", "8" = "1700", "9" = "2000", "10" = "2300", "11" = "2900", "12" = "3700", "13" = "4200", "14" = "4900", "15" = "5400", "16" = "6100", "17" = "7200", "18" = "8700", "19" = "10700", "20" = "13200" } } }
 _budget = { range = ["{_each} * {party_size}", "{_each} * {party_size}"] }
-# One creature is never more than a level above the party: the XP of that challenge.
-_cap = { on = "{party_level}", cases = { "1" = "450", "2" = "700", "3" = "1100", "4" = "1800", "5" = "2300", "6" = "2900", "7" = "3900", "8" = "5000", "9" = "5900", "10" = "7200", "11" = "8400", "12" = "10000", "13" = "11500", "14" = "13000", "15" = "15000", "16" = "18000", "17" = "20000", "18" = "22000", "19" = "25000", "20" = "33000" } }
+# One creature is never more than a level above the party, or above it at all at levels 1 and 2, when one
+# blow can kill: the XP of that challenge.
+_cap = { on = "{party_level}", cases = { "1" = "200", "2" = "450", "3" = "1100", "4" = "1800", "5" = "2300", "6" = "2900", "7" = "3900", "8" = "5000", "9" = "5900", "10" = "7200", "11" = "8400", "12" = "10000", "13" = "11500", "14" = "13000", "15" = "15000", "16" = "18000", "17" = "20000", "18" = "22000", "19" = "25000", "20" = "33000" } }
+
+# How many of them at most: every one more is another turn against the party. The books warn of more than two to a
+# character, and new characters fall to a blow or two, so at levels 1 and 2 there is never more than one to each.
+_crowd = { on = "{party_level}", cases = { "<3" = "{party_size}" }, else = { range = ["{party_size} * 2", "{party_size} * 2"] } }
 
 # One alone, one with others behind it, or a band of the same.
 _shape = { on = "{_sort}", cases = { "outlaws|soldiers|cultists|mages|hobgoblins" = { table = { led = 4, band = 1 } } }, else = { table = { alone = 2, led = 4, band = 2 } } }
-_least = { on = "{_shape}", cases = { alone = { range = ["{_budget} * 6 / 10", "{_budget} * 6 / 10"] }, led = { range = ["{_budget} * 3 / 10", "{_budget} * 3 / 10"] }, band = { range = ["{_budget} / {party_size} / 2", "{_budget} / {party_size} / 2"] } } }
+_least = { on = "{_shape}", cases = { alone = { range = ["{_budget} * 6 / 10", "{_budget} * 6 / 10"] }, led = { range = ["{_budget} * 3 / 10", "{_budget} * 3 / 10"] }, band = { range = ["{_budget} / {_crowd}", "{_budget} / {_crowd}"] } } }
 _most = { on = "{_shape}", cases = { alone = { range = ["min({_budget}, {_cap})", "min({_budget}, {_cap})"] }, led = { range = ["min({_budget} * 6 / 10, {_cap})", "min({_budget} * 6 / 10, {_cap})"] }, band = { range = ["min({_budget} / 2, {_cap})", "min({_budget} / 2, {_cap})"] } } }
 creature = { list = "creatures", within = ["{_leads}", "{_where}"], costs = ["{_least}", "{_most}"], else = { list = "creatures", within = ["{_leads}"], costs = ["{_least}", "{_most}"], else = { list = "creatures", within = ["{_leads}"], costs = ["{_most} / 3", "{_most}"], else = { list = "creatures", within = ["{_leads}"], costs = ["{_most} / 9", "{_most}"], else = { list = "creatures", within = ["{_leads}"], costs = [10, "{_most}"] } } } } }
 _worth = { cost = "creatures", of = "{creature}" }
-_count = { on = "{_shape}", cases = { band = { range = ["min({_budget} / {_worth}, {party_size} * 2)", "min({_budget} / {_worth}, {party_size} * 2)"] } }, else = "1" }
+_count = { on = "{_shape}", cases = { band = { range = ["min({_budget} / {_worth}, {_crowd})", "min({_budget} / {_worth}, {_crowd})"] } }, else = "1" }
 _left = { range = ["{_budget} - {_worth} * {_count}", "{_budget} - {_worth} * {_count}"] }
 # One alone stays alone, unless it is less than the fight should be.
 _short = { range = ["{_least} - {_worth}", "{_least} - {_worth}"] }
 _room = { on = "{_shape}", cases = { alone = { on = "{_short}", cases = { ">0" = "{_left}" }, else = "blank" } }, else = "{_left}" }
-_mate1 = { list = "creatures", within = ["{_among}", "{_where}"], costs = ["{_room} / {party_size} / 2", "{_room} * 7 / 10"], not = ["{creature}"], else = { list = "creatures", within = ["{_among}"], costs = ["{_room} / {party_size} / 2", "{_room}"], not = ["{creature}"], else = { list = "creatures", within = ["{_among}"], costs = ["{_room} / {party_size} / 4", "{_room}"], not = ["{creature}"], else = { list = "creatures", within = ["{_among}"], costs = [10, "{_room}"], not = ["{creature}"] } } } }
+_seats = { range = ["{_crowd} - {_count}", "{_crowd} - {_count}"] }
+_seated = { on = "{_seats}", cases = { ">0" = "{_seats}" } }
+_mate1 = { list = "creatures", within = ["{_among}", "{_where}"], costs = ["{_room} / {_seated}", "{_room} * 7 / 10"], not = ["{creature}"], else = { list = "creatures", within = ["{_among}"], costs = ["{_room} / {_seated}", "{_room}"], not = ["{creature}"], else = { list = "creatures", within = ["{_among}"], costs = ["{_room} / {_seated} / 2", "{_room}"], not = ["{creature}"], else = { list = "creatures", within = ["{_among}"], costs = ["{_room} / {_seated} / 9", "{_room}"], not = ["{creature}"] } } } }
 _worth1 = { cost = "creatures", of = "{_mate1}" }
 _two = { on = "{_mate1}", cases = { "*" = { table = { yes = 2, no = 3 } } } }
-_count1 = { on = "{_two}", cases = { yes = { range = ["max(1, min({_room} / {_worth1} / 2, {party_size}))", "max(1, min({_room} / {_worth1} / 2, {party_size}))"] }, no = { range = ["min({_room} / {_worth1}, {party_size} * 2)", "min({_room} / {_worth1}, {party_size} * 2)"] } } }
+_count1 = { on = "{_two}", cases = { yes = { range = ["max(1, min({_room} / {_worth1} / 2, {_seats} / 2))", "max(1, min({_room} / {_worth1} / 2, {_seats} / 2))"] }, no = { range = ["min({_room} / {_worth1}, {_seats})", "min({_room} / {_worth1}, {_seats})"] } } }
 _room2 = { on = "{_mate1}", cases = { "*" = { range = ["{_room} - {_worth1} * {_count1}", "{_room} - {_worth1} * {_count1}"] } } }
-_mate2 = { on = "{_mate1}", cases = { "*" = { list = "creatures", within = ["{_among}", "{_where}"], costs = ["{_room2} / {party_size}", "{_room2}"], not = ["{creature}", "{_mate1}"], else = { list = "creatures", within = ["{_among}"], costs = ["{_room2} / {party_size}", "{_room2}"], not = ["{creature}", "{_mate1}"] } } } }
+_seats2 = { range = ["{_seats} - {_count1}", "{_seats} - {_count1}"] }
+_seated2 = { on = "{_seats2}", cases = { ">0" = "{_seats2}" } }
+_mate2 = { on = "{_mate1}", cases = { "*" = { list = "creatures", within = ["{_among}", "{_where}"], costs = ["{_room2} / {_seated2}", "{_room2}"], not = ["{creature}", "{_mate1}"], else = { list = "creatures", within = ["{_among}"], costs = ["{_room2} / {_seated2}", "{_room2}"], not = ["{creature}", "{_mate1}"] } } } }
 _worth2 = { cost = "creatures", of = "{_mate2}" }
-_count2 = { range = ["min({_room2} / {_worth2}, {party_size})", "min({_room2} / {_worth2}, {party_size})"] }
+_count2 = { range = ["min({_room2} / {_worth2}, {_seats2})", "min({_room2} / {_worth2}, {_seats2})"] }
 
 _cr = { group = "creature-challenge", of = ["{creature}"] }
 _book = { group = "creature-books", of = ["{creature}"] }
