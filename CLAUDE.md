@@ -232,6 +232,10 @@ person: start people, faiths and rumours from the town's note.
   - One-way links: `ruined_in` (ruin to event), `marked_by` (character to event), `lost_in` (item to event). `caused_by` always; `caused` on the earlier event only when the same run made it.
   - How somebody tells it is an account in `Story/Tellings/` (`claim`, `date` if they put it at another time), never public, always `unsettled`:
     which telling is true is Aaron's to decide.
+  - Nothing that is there in 4A 256 is said to have ended. What isn't a ruin comes through whatever happens to it, and a place can be lost for a
+    while (`downfall`: taken, burned or left) only with the `recovery` that follows in the same run. `lists/never-falls.toml` names the major
+    places that are never lost at all, nor anything inside them. A house that still stands is never the family that fell. Endings are in
+    `event-outcomes-end` and the `end-event` names, for ruins only: keep them out of the other lists.
   - Great Houses are kept out of anything before 4A 100: whether they are older than the Empire isn't settled. Only holds, Khalgar and ruins
     get events in the Third Age. An event nobody has placed gets nothing lost or ruined.
   - The lists are `event-*`, `lost-things*`, `builders-*` and `tellings-*`; `threads/ruin-past` and `threads/lost` find what is still open.

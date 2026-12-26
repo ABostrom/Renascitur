@@ -1,0 +1,27 @@
+# How a place that fell was won back or built again. It starts the year after a burning or a flight, so nothing else can
+# happen in an empty town; a place somebody else held can wait longer.
+description = "How a place that fell was won back or built again (part of history)"
+makes = ["event"]
+context = false
+folder = "History/Fourth Age"
+
+[from.event]
+location = "its.location"
+caused_by = "it"
+
+[fields]
+era = "[[The Fourth Age]]"
+participants = { copy = "its.participants" }
+kind = { on = "{its.kind}", cases = { capture = "retaking", burning = "rebuilding", flight = "return" } }
+_from = { range = ["max({its.end:last}, {its.date:last})", "max({its.end:last}, {its.date:last})"] }
+_year = { on = "{kind}", cases = { retaking = { range = ["{_from} + 1", "{_from} + 12"] } }, else = { range = ["{_from} + 1", "{_from} + 1"] } }
+date = "4A {_year}"
+_until = { on = "{kind}", cases = { rebuilding = { range = ["{_year} + 2", "{_year} + 9"] } } }
+end = { on = "{_until}", cases = { "*" = "4A {_until}" } }
+over = { list = "event-over-recovery" }
+outcome = { list = "event-outcomes-recovery" }
+cost = { list = "event-costs", chance = 0.4 }
+remembered = { list = "event-remembered" }
+_spot = "{location}"
+_plain = { on = "{_spot}", cases = { "The *" = "event-plain" }, else = "event" }
+name = { names = "Common", kind = "{_plain}|event-plain", gender = "{kind}", parts = { place = "{_spot}" } }

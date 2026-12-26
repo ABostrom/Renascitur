@@ -1,0 +1,14 @@
+# How a place fell for a while that stands again today.
+values = [
+  "the gates were opened from inside",
+  "they left with what they could carry",
+  "a third of them stayed, and hid",
+  "the banner was hidden before it could be taken",
+  "it was given up to save the people in it",
+  "everybody got out but the ones who went back",
+  "the wells were saved, and not much else",
+]
+[groups]
+capture = ["the gates were opened from inside", "they left with what they could carry", "a third of them stayed, and hid", "the banner was hidden before it could be taken", "it was given up to save the people in it"]
+burning = ["they left with what they could carry", "everybody got out but the ones who went back", "the wells were saved, and not much else"]
+flight = ["they left with what they could carry", "a third of them stayed, and hid"]

@@ -24,6 +24,21 @@ chance = 0.4
 link_back = "caused"
 optional = true
 
+# A place that stands today can be lost for a while. The two go together: neither can be left out.
+[[stage]]
+id = "downfall"
+generator = "downfall"
+from = "events"
+when = { field = "_can_fall", is = "yes" }
+chance = 0.45
+link_back = "caused"
+
+[[stage]]
+id = "recovery"
+generator = "recovery"
+from = "downfall"
+link_back = "caused"
+
 [[stage]]
 id = "ruins"
 generator = "ruin"
