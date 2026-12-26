@@ -33,7 +33,7 @@ While the names are being read, the grandmothers watch the small children. Now a
 It hasn't happened for a long time. The last three gatherings had none, and the grandmothers don't like to discuss it.
 
 ## Behind the Screen
-- **What it was.** It was a [[Solaran]] festival in honour of [[Aelion]], the First Dawn, who conceived the [[Machinery of Death]]. The Solarans called that machinery the Divine Sun. They thanked it for the dead it had taken and the children it had sent back, and the lamps stand for souls going through and coming out again. The Rahalans have kept every step and lost the reason.
+- **What it was.** It was *Heb Ba*, the festival of souls, a [[Solaran]] festival in honour of [[Aelion]], the First Dawn, who conceived the [[Machinery of Death]]. The Solarans called that machinery the Divine Sun. They thanked it for the dead it had taken and the children it had sent back, and the lamps stand for souls going through and coming out again. The Rahalans have kept every step and lost the reason.
 - **The listening.** The Solarans were looking for the *Ba Ntr*, the [[Divine Soul|Divine Souls]], who were born about once a century under rare alignments and who alone could remember a former life. A child who looks up at a dead stranger's name may be one.
 - **Why there are none now.** [[Ishna]] has been taking them for the [[Quintumvirate|God Hand]].
 - **The gold glass.** It is a piece of [[Sun Topaz]] that came out of [[Solara]].
