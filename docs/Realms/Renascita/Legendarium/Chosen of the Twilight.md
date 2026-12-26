@@ -27,4 +27,6 @@ Each member of the [[Pantheon Of Noxar]] and [[Pantheon Of Luxar]] chooses and i
 > - [[Ruttna]] for [[Vecna]]. He half knew.
 > - [[Lotus]] for [[Isolde]]. She was never told.
 >
-> In [[The Fourth Age]] the gods choose again. By the end, every player's character can be a god's champion in some way of their own, if they want it.
+> In [[The Fourth Age]] the gods choose again. By the end, every player's character can be a god's champion in some way of their own.
+>
+> Nobody can refuse to be chosen, and some champions never learn that they were. What a champion can refuse is the mission.
