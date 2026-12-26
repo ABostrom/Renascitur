@@ -14,7 +14,7 @@ seats_of_power: []
 allied_factions: []
 rival_factions: []
 created: '2023-06-18'
-updated: '2026-12-24'
+updated: '2026-12-26'
 ---
 In the heart of the vast deserts surrounding the mystical city of [[Eltabarr]] lies the nomadic and enigmatic culture of the Rahalans. Governed by the principles of matriarchy and reverence for their elders, the Rahalans have cultivated a society deeply rooted in spiritual connections and a harmonious relationship with nature.
 
@@ -43,6 +43,15 @@ Two things are expected of anyone who lives in the ebawel. *Asshak* is honour, s
 Every Rahalan has the same dream at some point. They are standing in deep grass, there is running water nearby, and the air smells of rain. Most of them have never seen any of those things. They call the place *Illen*, the green pastures, and they take it to be the garden from [[The Tale of Tin Asuf]], the one their people lived in before the sand.
 
 It comes up all the time in ordinary life. Children play at being rich in Illen. Lovers promise each other a tree there. An old hunter who is close to death will say they can smell the grass.
+
+They don't agree on what it is.
+
+- **It is ahead of them.** The wolf clans believe Illen still exists and that [[Tin Asuf]] is walking there. In their telling she said *follow me*. Wolf ships go further into the deep desert than anyone else's, and some haven't come back.
+- **It is gone.** The lion clans say it burned, that she said *don't follow me*, and that chasing it gets people killed. The desert is home now. With six ships, theirs is the view most outsiders hear.
+- **It is where the dead go.** The hyena clans say the *tedis* leads there, so nobody living has any business looking for it. They are cheerful about funerals.
+- **They won't say.** The elephant clans claim to remember it. Ask, and they change the subject.
+
+The smaller lines take one side or another, and it can differ from ship to ship. Marriages between wolf and lion clans are arranged with some care. It has come to knives before, though never to a war between ships.
 
 # Leadership and Governance
 
