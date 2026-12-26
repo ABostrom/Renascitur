@@ -21,7 +21,8 @@ OUT = os.path.join(ROOT, "docs", "Story", "Tables")
 PEOPLES = ["imperial", "thraysian", "dwarven", "rahalan", "mokoweri", "arcturian", "velkhar"]
 # How a list's ending reads, where the ending alone isn't clear.
 ENDINGS = {"arcturian": "the human north", "imperial": "the Empire", "thraysian": "Qethusiyya", "dwarven": "the holds",
-           "rahalan": "the Rahalan", "velkhar": "Khalgar", "mokoweri": "Mokoweri"}
+           "rahalan": "the Rahalan", "velkhar": "Khalgar", "mokoweri": "Mokoweri",
+           "flamebound": "the Flamebound", "icebound": "the Icebound", "stormbound": "the Stormbound", "tidebound": "the Tidebound"}
 
 # note -> (what it's for, [(heading, list name)]). A list's own variants (`fears-dwarven`) follow it.
 NOTES = {
@@ -69,6 +70,12 @@ NOTES = {
         ("What a powerful magic item does to a room", "magic-signs"), ("What a magic item has been through", "magic-bearers"),
         ("What is wrong with a magic item", "magic-curses"), ("Where an old one was seen, or lost", "magic-events"),
         ("Potions, scrolls and ammunition", "magic-goods")]),
+    "Tables for Hoards": ("What is in the vault, the sarcophagus or the hole under the floor. The `hoard` generator puts them together.", [
+        ("What a holder keeps it in", "hoard-kept"), ("What is hidden is in", "hoard-hidden"), ("What it is in, in a ruin", "hoard-ruin"),
+        ("How it came to be there", "hoard-past"), ("Whose coins they are", "hoard-seals"),
+        ("Stones, by what each is worth", "gems"), ("Works of art, by what each is worth", "art"),
+        ("A people's lesser works, 25 or 250 gp", "art-low"), ("A people's great works, 750 gp and up", "art-high"),
+        ("What ties a work of art to the lore", "art-tie")]),
 }
 
 
@@ -84,12 +91,18 @@ def lists() -> dict[str, tuple[list[str], dict[str, float]]]:
     return found
 
 
+def worth(end: str) -> int:
+    """`1000-icebound` -> 1000, so lists named for a price come cheapest first. 0 for the rest."""
+    first = end.split("-")[0]
+    return int(first) if first.isdigit() else 0
+
+
 def variants(base: str, names, headed: set[str]) -> list[str]:
     """`fears` -> fears-imperial, fears-dwarven...: peoples first, in order, leaving out lists with a heading of their own."""
     ends = [n for n in names if n.startswith(base + "-") and n not in headed
             and not any(n.startswith(h + "-") and h.startswith(base + "-") for h in headed)]
     end = lambda n: n[len(base) + 1:]
-    return sorted(ends, key=lambda n: (PEOPLES.index(end(n)) if end(n) in PEOPLES else len(PEOPLES), end(n)))
+    return sorted(ends, key=lambda n: (PEOPLES.index(end(n)) if end(n) in PEOPLES else len(PEOPLES), worth(end(n)), end(n)))
 
 
 def table(values: list[str], weights: dict[str, float]) -> list[str]:
@@ -124,6 +137,9 @@ def body(title: str, about: str, tables, found) -> str:
             if name != base:
                 end = name[len(base) + 1:]
                 said = ENDINGS.get(end, end.replace("-", " "))
+                if worth(end):
+                    price, _, whose = end.partition("-")
+                    said = f"{price} gp" + (f", {whose.title()}" if whose else "")
                 if base == "beliefs" and end not in ENDINGS:
                     said = end.title()  # a god, or a hold
                 out += [f"### {heading}: {said}", ""]

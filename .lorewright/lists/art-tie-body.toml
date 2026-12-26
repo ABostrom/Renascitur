@@ -1,0 +1,5 @@
+# What ties a work of art to a faction or an order the wiki already has. The name follows.
+values = [
+  "with the mark of",
+  "inscribed as a gift from",
+]

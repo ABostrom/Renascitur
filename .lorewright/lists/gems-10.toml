@@ -1,0 +1,15 @@
+# Stones worth 10 gp each, by the book's values.
+values = [
+  "azurites",
+  "banded agates",
+  "blue quartzes",
+  "eye agates",
+  "hematites",
+  "pieces of lapis lazuli",
+  "malachites",
+  "moss agates",
+  "polished obsidians",
+  "rhodochrosites",
+  "tiger eyes",
+  "turquoises",
+]

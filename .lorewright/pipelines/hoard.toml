@@ -1,11 +1,17 @@
-# What is in a ruin, a vault or a treasury, from the place itself or from whoever keeps it, and what is
-# said about the best of it.
-description = "What a ruin, a vault or a treasury holds, and what people say about the best of it"
+# What is in a ruin, a vault or a treasury, from the place itself or from whoever keeps it: its treasure, the
+# magic items found with it, and what is said about the best of them. The treasure's `challenge` scales it all.
+description = "What a ruin, a vault or a treasury holds, scaled by challenge, and what people say about the best of it"
+
+[[stage]]
+id = "treasure"
+generator = "treasure"
 
 [[stage]]
 id = "items"
 generator = "magic-item"
-n = [2, 4]
+from = "treasure"
+n = [1, 4]
+link_back = "found_with"
 
 [[stage]]
 id = "rumours"

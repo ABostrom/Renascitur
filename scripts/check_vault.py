@@ -48,6 +48,7 @@ FIELD_TARGETS = {
     "maker": {"character", "faction", "house", "organisation"},
     "bearers": {"character", "faction", "house", "organisation"},
     "sought_by": {"character", "faction", "house", "organisation"},
+    "found_with": {"item", "artifact"},
     "seen_at": {"event"},
     "lost_in": {"event", "landmark", "settlement", "region"},
     "made_at": {"settlement", "landmark", "region"},

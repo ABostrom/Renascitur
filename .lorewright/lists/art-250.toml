@@ -1,0 +1,13 @@
+# Works of art worth 250 gp.
+values = [
+  "gold ring set with bloodstones",
+  "ivory figure",
+  "silver necklace with one good stone",
+  "bronze crown",
+  "silk robe with gold thread",
+  "ten-foot tapestry",
+  "box of turquoise animals",
+  "gilded bird cage",
+  "pair of silver candlesticks",
+  "inlaid writing box",
+]

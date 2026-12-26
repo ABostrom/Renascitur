@@ -169,7 +169,7 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
 | a shop | `ware` (one more special piece), `shop-secret` |
 
 Any of a region, settlement, landmark, faction, house, organisation or character also starts `magic-item` and
-`hoard` (a few items and what is said of the best). An item or a character starts `rumour`, and an item `rumours`.
+`hoard` (coins, gems, art, potions, a few magic items and what is said of the best). An item or a character starts `rumour`, and an item `rumours`.
 
 With `--at x,y` in place of `--from`, a run uses the nearest town or the region at that point on the map.
 Locking in there also pins the first note on the map, which is right for a village and wrong for a
@@ -210,6 +210,11 @@ person: start people, faiths and rumours from the town's note.
   look and past, with `rules` naming the book item they play like. The rarer, the longer the past. `scripts/magic_items.py
   --from <5etools folder>` writes the lists (`magic-items-*`), and the rules as notes in `docs/Rulebooks/`, which Git
   ignores. **Never commit rules text**: this repo is public. `rules` is plain text, not a link, because only the PC has the note.
+- **Hoards.** `hoard` makes an item note in `R/Legendarium/Hoards/`, never public, that lists its treasure in `stock` and its
+  magic items in `found_with`. `challenge` (0 to 4, 5 to 10, 11 to 16, 17 and up) scales all of it: rolled from how great the
+  place or holder is, or given with `--pin "treasure.0.challenge=11 to 16"`. Stones and art are worth what the books say
+  (`gems-<gp>`, `art-<gp>`). Each people has its own in `art-low-`, `art-high-` and `hoard-in-`, and each hold its stones
+  (`gems-<gp>-<hold>`). What a piece shows or was taken from is a note linked to the place (`art-tie-`).
 - `hidden_fields: [curse, location]` on a note keeps those fields off the public site. The repo still shows them.
 - A rumour's `kind` is true, out of date, mistaken or a lie, by what the item's own note says. `unsettled` means the
   item's note doesn't say who has it or where it is: that is Aaron's to decide.

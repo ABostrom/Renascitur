@@ -25,6 +25,9 @@ seen_at: []      # events it was there for
 bearers: []      # who had it before, the earliest first
 lost_in: ""      # the event it was lost in, or where
 sought_by: []    # who is looking for it
+challenge: ""    # for a hoard: the level of the danger it is worth: 0 to 4, 5 to 10, 11 to 16, 17 and up
+stock: []        # for a hoard: its coins, gems, art, potions and scrolls, a line each
+found_with: []   # for a hoard: the magic items found with it
 hidden_fields: [] # fields kept off the public site: curse, location
 publish: true    # false keeps the note off the public site
 created: <% tp.date.now("YYYY-MM-DD") %>
