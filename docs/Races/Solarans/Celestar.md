@@ -25,6 +25,7 @@ The Celestar, are a distinct race evolved from [[Solaran|Solarans]]. Known for t
 ## Origins
 
 - Diverged from [[Solaran|Solarans]] during [[the First Age]] to embrace pure celestial magic.  
+- They had [[The Celestar Settle in Imperium|settled in Imperium]] thousands of years before Solara fell.  
 
 ---
 
@@ -56,3 +57,8 @@ The Celestar, are a distinct race evolved from [[Solaran|Solarans]]. Known for t
 ---
 
 > “Light is the forge of our souls.”
+
+> [!note]- Behind the screen
+> - **What they are.** The Celestar are the angels. There is no other people behind the name.
+> - **What they did.** When [[Collapse of Solara|Solara fell]] people ran for the gate to [[Imperium]]. The Celestar shut it to keep [[Ishna]] out, with their own people on the other side. That was when the horn closed round the light and blinded them.
+> - **Why they never changed.** Some of the [[Solaran|Solarans]] in [[Infernum]] knew what they were doing was wrong and stopped, and the [[Velastri]] come from them. The Celestar believe they did right. They feel no guilt about the gate, so none of them ever broke away.
