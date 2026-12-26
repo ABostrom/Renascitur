@@ -10,7 +10,7 @@ era_of_emergence: ''
 worshipped_by:
   - "[[Devouts of Muradin]]"
 created: '2025-02-01'
-updated: '2026-12-07'
+updated: '2026-12-26'
 ---
 ### **The Life of Muradin: The Visionary, the Smith, the God**
 
@@ -59,3 +59,6 @@ Muradin’s sacrifice marked the birth of the [[Dwarf|dwarves]]. Over generation
 The [[Dwarf|dwarves]] carried Muradin’s legacy into the wider world, becoming master craftsmen and staunch defenders against the lingering threats of [[Ishna]]’s corruption. The legend of **Runehart** and the **Anvil of Eternity** remained central to their culture, inspiring countless tales of resilience, sacrifice, and innovation.
 
 To this day, Muradin is revered as the patron god of the [[Dwarf|dwarves]], his teachings preserved in the **Codex of Iron** and his name invoked in every forge across the lands. Yet the ruins of Runehart remain a haunting symbol of their greatest triumph and loss, a buried reminder of the price paid to defy the darkness.
+
+> [!note]- Behind the screen
+> **He is dead.** [[Ishna]] killed Muradin when the old gods fell at the end of [[The Third Age]]. His dying will led [[Magnus]] to the place where he built [[Magnus's Rest]]. The dwarves still worship Muradin, but he doesn't exist now in the way a living god does.
