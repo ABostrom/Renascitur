@@ -30,5 +30,6 @@ He resides in the realm of [[Sigmora]]
 
 > [!note]- Behind the screen
 > - **What he read.** The text was ancient lore that [[Vecna]] wrote, on the workings of the [[Weave]] and of the world. Reading it bound Dorian's [[soul]] to the Weave itself.
-> - **He has always been the god.** [[Time]] comes out of the Weave, so a soul bound to it is bound to all of time. Once Dorian became the god of the Weave he had been its god in the past as well, ages before he was born.
+> - **He has always been the god.** Time comes out of the Weave, so a soul bound to it is bound to all of time. Once Dorian became the god of the Weave he had been its god in the past as well, ages before he was born.
 > - **His death.** [[Ishna]] killed the god of the Weave at the [[Psychic Schism]]. The mortal Dorian was alive at that moment, in the last days of [[The Third Age]], and barely surviving. He went on to become the god who had just been killed.
+> - **The trick.** It is a circle, and he made it that way to beat Ishna. Whenever Ishna kills him, the mortal Dorian is still alive and still on his way to becoming the god. So he can't be killed for good, and there is always a god of the Weave.
