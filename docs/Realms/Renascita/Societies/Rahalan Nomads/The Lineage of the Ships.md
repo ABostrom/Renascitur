@@ -136,6 +136,7 @@ The names are in the old tongue of the Rahalans. The beasts are given above.
 | Eor | moon |
 | Ifrawen | leaves |
 | Timsi | fire |
+| Illen | the green pastures; the garden in the dream |
 | Tadwat | a bride's journey; the parting of a clan |
 | Takarakit | reserve |
 | Tamerawt | foremother; the person a ship grows from |

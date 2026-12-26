@@ -38,6 +38,12 @@ A person needs both. Somebody who never leaves the ebawel is still a child, howe
 
 Two things are expected of anyone who lives in the ebawel. *Asshak* is honour, shown mostly through self-control. *Takarakit* is reserve, knowing what not to say and when to cover your face.
 
+# Illen, the Green
+
+Every Rahalan has the same dream at some point. They are standing in deep grass, there is running water nearby, and the air smells of rain. Most of them have never seen any of those things. They call the place *Illen*, the green pastures, and they take it to be the garden from [[The Tale of Tin Asuf]], the one their people lived in before the sand.
+
+It comes up all the time in ordinary life. Children play at being rich in Illen. Lovers promise each other a tree there. An old hunter who is close to death will say they can smell the grass.
+
 # Leadership and Governance
 
 Each clan is led by a young, strong female leader, chosen through a sacred ritual involving a small offering of blood. This leader is guided and counseled by a coven of elder women, who have transitioned from their roles as formidable warriors to become revered sources of wisdom and spiritual guidance.
@@ -150,6 +156,7 @@ For the Rahalans, the Gaia vessels are more than architectural marvels; they are
 - **What the ship takes.** She isn't only being kind. A Gaia lives on her clan, and some of the life in the blood stays with her. After a hard moon they are grey and slow, and she is in new leaf. A small clan feeds its ship thinly and a dying clan starves her, so neither can outlast the other for long.
 - **The fallen ship.** It has happened once in all the ages, or twice. Age doesn't do it, and neither does the desert or the Moonblood. It took the [[Quintumvirate|God Hand]]. The Rahalans know nothing about it: there is no story, no warning and no custom that remembers it.
 - **What she became.** The ship was Eghirdem, first mother of the scorpion line (see [[The Lineage of the Ships]]). There was never a scorpion clan. She was one of the twelve, and she fell at the very beginning, before she ever carried a people of her own. [[Ishna]] corrupted her. She was merged with a [[Divine Soul]] in some aberrant way and shaped into something more than she had been: [[Arachnie, The Matriarch of Pain]]. It was done by a dark bargain before the [[The First Age|First Age]] was out. [[Syuul, The Devourer|Syuul]] had sown the seeds of it when the fall of the Solarans was only beginning. **Open:** whose soul it was, and what she was promised.
+- **Whose dream it is.** Illen is a memory, and it belongs to the ship. The first Gaia knew the green basin around [[Solara]] and the worlds the Solarans had planted, and every ship since has carried that in the wood. The clan picks it up through the Moonblood (see [[Gaia Vessel]]).
 - **What sleeps in the wood.** A Gaia still carries everything her line could ever do. Most of it has lain unused for so long that nobody knows it is there, passed from mother to daughter like any other blood. Now and then a little of it shows. Aharamanar turns to face the Hunter's stars. Ashtimsi's burn has never cooled. Akhoregedi knows what is moving under the ground. The clans call these things her character.
 - **The flood.** What the ark was built to outlast was the fall of [[Solara]] and the unleashing of [[Ishna]], towards the end of the [[The First Age|First Age]] (see [[The Fall of the Endless Sun]] and [[Collapse of Solara]]).
 - **Earth Mother.** The title of Earth Mother Soraya, the tribe's healer, echoes [[Irasandra]], the Earth Mother.
