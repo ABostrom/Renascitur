@@ -41,9 +41,7 @@ He once dreamed of a wasteland, and of a warrior named [[Unimus]] who had lost e
 
 Cyrus was due to be executed on a platform in the middle of the square in [[Lion's Rest]], and the party were there to watch (see [[The Attempted Execution of Cyrus]]). Cyrus made a big speech. Then hooded members of the [[VPVD]] came to break him out, and the party tried to stop them. As the others fled, a mage who fought with manacles broke Junxiang's neck.
 
-Cyrus got away. He had a line for Junxiang:
-
-> "Ah, Junxiang! First to die for the ruling class."
+Cyrus got away. To him, Junxiang was a man who had died for the nobles.
 
 ## Connections
 - [[Andromeda Lyrandar]], [[Dhaarga Orien]] and [[Kasbin Jorasco]]
