@@ -34,4 +34,5 @@ Outsiders have never been told where it is. The few salvagers who have crossed i
 - **The name.** It was *Ab Ruuth* in [[Luxan]], the heart of light. *Ab* is the word in [[Ab Solara]] and *ruuth* is the one in [[Mokoruuth]]. Thousands of years of people saying it without knowing what it meant wore it down to Aburut. The part about the heart survived in translation.
 - **What is under it.** There are [[Solaran]] ruins far below, buried when the desert came. They were forgotten so completely that no story mentions them, and nothing on the surface gives them away. The Rahalans have no idea.
 - **Why they come.** This is where the [[Solaran|Solarans]] held the festival that became Tafukt n'Ehod. The people who survived kept coming back to the same spot after there was nothing left to see.
+- **What it isn't.** This isn't [[Solara]]. The lost city lies somewhere else under the same desert.
 - **Open:** what the ruins are.

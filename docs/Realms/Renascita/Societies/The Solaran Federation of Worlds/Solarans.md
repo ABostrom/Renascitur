@@ -126,3 +126,8 @@ Their fall is both a warning and an invitation—a call to restore the balance t
 > —Final Words of [[Ketharion]]
 
 ![[Final Words of Ketharion]]
+
+> [!note]- Behind the screen
+> Two great Solaran cities are still hidden on [[Renascita]]. [[Solara]] is under the desert of [[Al-Ramal]]. The other is under the sea.
+>
+> **Open:** the second city's name, where it lies, and what became of its people.
