@@ -2,20 +2,21 @@
 components: [deity]
 status: draft
 tags: []
-aliases: []
+aliases:
+  - Dorian Blakesly
 pantheon: ''
 domain: []
 residence: ''
 era_of_emergence: ''
 worshipped_by: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 # God of Knowledge, The Weaver
 
 Dorian is revered as the god of knowledge, wisdom, and magic. He is the patron deity of scholars, wizards, and seekers of arcane lore. Dorian is often depicted as a mysterious, contemplative figure with a book or a wand in his hand. 
 
-Dorian, the Weaver, is the god of knowledge and magic. He was once a mortal wizard who sought to uncover the secrets of the universe. In his quest for knowledge, he stumbled upon an ancient text that revealed the inner workings of [[Weave|the weave]], the magical energy that flows through all things.
+Dorian, the Weaver, is the god of knowledge and magic. He was once Dorian Blakesly, a famous mortal mage who sought to uncover the secrets of the universe. In his quest for knowledge, he stumbled upon an ancient text that revealed the inner workings of [[Weave|the weave]], the magical energy that flows through all things.
 
 With this newfound knowledge, Dorian ascended to godhood and became the custodian of [[Weave|the weave]] itself. He is known as the Weaver because he has the power to shape and manipulate [[Weave|the weave]] to his will.
 
@@ -26,3 +27,9 @@ Despite his vast knowledge and power, Dorian is a relatively reclusive god. He p
 Dorian is also the patron deity of the city of Arcanum, which is known throughout the land for its renowned magical academy. The wizards and sorcerers of Arcanum offer prayers and sacrifices to Dorian in exchange for his blessings and guidance.
 
 He resides in the realm of [[Sigmora]]
+
+> [!note]- Behind the screen
+> - **What he read.** The text was [[Vecna|Vecna's]] own research into how [[Ishna]] came to be, with his original notes on [[Arcanometry]] and the origins of the [[Weave]]. Reading it bound Dorian's [[soul]] to the Weave itself.
+> - **He has always been the god.** Time comes out of the Weave, so a soul bound to it is bound to all of time. Once Dorian became the god of the Weave he had been its god in the past as well, ages before he was born.
+> - **His death.** [[Ishna]] killed the god of the Weave at the [[Psychic Schism]]. The mortal Dorian was alive at that moment, in the last days of [[The Third Age]], and barely surviving. He went on to become the god who had just been killed.
+> - **The trick.** It is a circle, and he made it that way to beat Ishna. Whenever Ishna kills him, the mortal Dorian is still alive and still on his way to becoming the god. So he can't be killed for good, and there is always a god of the Weave.
