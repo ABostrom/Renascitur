@@ -14,7 +14,7 @@ The first ships had the beast's name and no more. When there was a single wolf i
 
 ![[lineage-of-the-ships.png]]
 
-The lines are not equal, and everybody knows it. A line with many daughters has many clans, and many clans mean more hunters, more trade and a louder voice when the ships meet. A line with one ship left has nobody to marry into and nobody to shelter with. Below the first mothers the names are lost, and each line picks up again at the oldest ship anyone still remembers.
+The lines are not equal, and everybody knows it. A line with many daughters has many clans, and many clans mean more hunters and a louder voice when the ships meet. A line with one ship left has nobody to marry into and nobody to shelter with. Below the first mothers the names are lost, and each line picks up again at the oldest ship anyone still remembers.
 
 | First mother | Beast | Gift of the blood | Oldest remembered | Major clan's ship | Ships now |
 |---|---|---|---|---|---|

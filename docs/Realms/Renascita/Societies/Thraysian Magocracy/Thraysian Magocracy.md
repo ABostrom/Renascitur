@@ -29,7 +29,7 @@ This is true of [[Eltabarr]], the Magocracy proper. [[Zahirah]] is different: it
 
 ### The Desert
 
-Thraysian histories say the desert was empty when the first settlers came. It wasn't. The [[Rahalan Nomads]] had been crossing it for ages, and the wells and roads the settlers took over were theirs (see [[Rahalan Nomads#The Thraysians]]). Most Thraysians have never been told this. To them the nomads are a poor and backward people who drift in to trade and then go away again.
+Thraysia ends at the edge of the deep desert. Nobody has settled beyond the last pardah-stone and few would dare to. The Magocracy treats what lies past it as a store to be emptied: relics, hides, venoms and minerals, brought out by salvagers who often don't return. The [[Rahalan Nomads]] who live there are looked down on as poor and backward, and most Thraysians have never spoken to one (see [[Rahalan Nomads#The Thraysians]]).
 
 ### The Majlis of Arcane Sovereignty
 

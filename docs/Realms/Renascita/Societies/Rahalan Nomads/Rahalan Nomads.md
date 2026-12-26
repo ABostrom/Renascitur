@@ -64,13 +64,17 @@ They know the land is dying. They can see it from one year to the next, in the w
 
 ## The Thraysians
 
-The Thraysians came later. Many of them were refugees, mages looking for somewhere they wouldn't be persecuted, and the clans gave them water. They built cities on the rivers and the oases, put up ward-stones and drew lines between them, and called what was inside the lines Thraysia. Wells that the clans had shared for longer than anyone could remember turned out to belong to somebody. There was no great war over it. The clans found a wall or a toll one season where there hadn't been one before, and went round.
+Thraysia stops where the deep desert starts. Its people have built up to the edge, put a last ward-stone there and gone no further, because they are afraid of what is past it. That hasn't stopped them wanting what is in there. They send salvagers after relics and hunters after hides and venom, take as much as they can carry, and hurry back behind the stone. Many don't get back. Others are sent the next season.
 
-Most Thraysians mean no harm and would be offended to be told they had done any. They think the desert was empty when they arrived. They see people with no houses, no books and no licence for their magic, who eat things nobody should eat, and they feel sorry for them or keep their children away. They buy Rahalan leather and bone and haggle over it. In [[Sang-e Akhar]] the nomads may trade at the stone but not sleep in the town.
+They don't understand the Rahalans and few of them have tried. They see people with no houses, no books and no licence for their magic, who eat things nobody should eat. In [[Sang-e Akhar]] the nomads may trade at the stone but not sleep in the town. The desert, as far as most Thraysians are concerned, is a dangerous place full of valuable things that nobody is using.
 
-A few Thraysians have taken the trouble to learn better. [[Khadir Zahir]] is the one the clans talk about.
+The Rahalans find this hard to forgive. To them the land is ill, and these are people who go through its pockets.
 
-What puzzles the Rahalans most is the word *mine*. They have borrowed it from Thraysian, since they had no use for one of their own, and mostly say it as a joke.
+## The Edge Trade
+
+The clans trade with Thraysia very little, and only for what they can't do without. A few people go to the edge with hides, bone and finished blades, get what they came for and leave the same day. They deal with [[Khadir Zahir]] where they can, because he has taken the trouble to know them.
+
+Not every clan accepts even that much. Some haven't been to the stone in generations. They say a beast is killed to be used, and that selling part of it to be hung on a rich man's wall is waste, whatever comes back in exchange. Clans that do trade say it is easy to be proud with a full store. When the ships meet it is one of the first things they argue about.
 
 # Leadership and Governance
 
@@ -99,7 +103,7 @@ It does something to them. After a big kill the camp doesn't sleep. Eyes catch t
 
 Some are not to be used. When a hunter brings down a twisted beast of their own clan's line, no one draws a knife. It may be kin. It is wrapped, and carried home however far that is, and laid in the bed of the Heartroot with the clan's dead (see [[#Rituals and Traditions]]).
 
-What the clan can spare goes to the edge of the desert to be traded. City folk pay a great deal for a blade of black horn, and hang it on a wall.
+Now and then some of it goes to the edge of the desert, when a clan needs something badly enough to trade for it (see [[#The Edge Trade]]). City folk pay a great deal for a blade of black horn, and hang it on a wall.
 
 # What They Carry
 
