@@ -153,6 +153,14 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 3 | The river was here first and will be asked first |
 | 4 | A wound left open to the air will teach the body to close it |
 
+### What they hold to be true: Iskarra
+
+| d3 | |
+|---|---|
+| 1 | Whoever saves a thing has the right to keep it |
+| 2 | There is no shame in kneeling to someone who came when you called |
+| 3 | A free town is one nobody has bothered to rescue |
+
 ### What they hold to be true: Isolde
 
 | d3 | |
@@ -177,14 +185,6 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 2 | Idle hands are a debt to the dead |
 | 3 | Nothing is broken that can be named and measured |
 | 4 | The maker must sign the work, in shame or in pride |
-
-### What they hold to be true: Moloch
-
-| d3 | |
-|---|---|
-| 1 | Whatever you will not give up is your master |
-| 2 | The ladder is made of other people |
-| 3 | Pity is a tax the weak have learned to collect |
 
 ### What they hold to be true: Morbus
 

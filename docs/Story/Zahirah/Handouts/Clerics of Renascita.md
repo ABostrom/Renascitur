@@ -20,7 +20,7 @@ reveals:
   - "[[Magnesium Devouts]]"
   - "[[Tidebound]]"
 created: '2026-12-13'
-updated: '2026-12-13'
+updated: '2026-12-26'
 ---
 # Clerics of Renascita
 
@@ -56,7 +56,7 @@ The [[Pantheon Of Noxar]]. Not all of them are evil, and some of them are worse.
 | [[Vecna]], the Anima Mea | Death and the soul. The one who bound [[Ishna]] the first time, whatever it cost | Death, Grave, Knowledge | The undead who still fight Ishna's agents, and those who want to know what death really is |
 | [[Saul]], the Maelstrom | Storms and ruin. Sailors pray to him because they have to | Tempest | Sailors and those who make their living on the sea |
 | [[Bael]], the Berserker | Rage and victory | War, Tempest | Warriors who want to stop being afraid |
-| [[Moloch]], the Spear of Vengeance | Conquest at any cost | War, Order | The ambitious |
+| [[Iskarra]], the Liberator | Conquest, and rescue at the last moment | War, Order | The ambitious |
 | [[Tiamat]], the Deceiver | Trickery and twisted fate | Trickery | Those who like the odds rigged |
 | [[Isolde]], the Wailing Soul | Fear and pain | Death, Twilight | The grieving and the vengeful |
 | [[Lillith]], the Mistress | Desire and temptation | Trickery, Life | Those who want, and want more |
