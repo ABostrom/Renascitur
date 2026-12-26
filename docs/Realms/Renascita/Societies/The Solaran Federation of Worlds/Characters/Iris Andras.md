@@ -24,7 +24,7 @@ role:
   - bio-engineer
 magic: []
 created: '2023-11-12'
-updated: '2026-07-20'
+updated: '2026-12-26'
 ---
 Iris Andras, the esteemed [[Solaran]] scientist, is renowned for her pioneering work in bio-engineering [[Saurian|Saurians]] into sentient creatures, breathing intelligence into their ancient forms. Her legacy echoes through the annals of [[Solaran]] history.
 
@@ -77,3 +77,7 @@ This path is not without its sacrifices, but it is a path I choose for the great
 The binding ritual is complete. I am now one with [[Irasandra]], the living Gaian tree that spans the millennia of [[Mokoweri]]'s existence. My essence resonates with [[Weave|the weave]], and I feel the pulse of life flowing through the island.
 
 My newfound connection has unlocked powers beyond comprehension. I can touch every leaf, whisper through the winds, and nurture the souls of my people. [[Weave|The weave]] itself responds to my will, safeguarding [[Solaran]] souls and guiding the [[machinery of death]].
+
+> [!note]- Behind the screen: open threads
+> - **Why she became a god.** Nobody knows, and it is a fair question to ask of someone who helped do what was done to the [[Saurian|Saurians]].
+> - **What she remembers.** The Saurians pray to her without knowing that she made them. Whether anything in the tree remembers it, or knows that she owes them an apology, is left open.
