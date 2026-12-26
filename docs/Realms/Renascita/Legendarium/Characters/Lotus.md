@@ -50,7 +50,7 @@ At her last test nobody would face her. Her teacher called her unworthy, she cal
 She sailed with the company that travelled with [[Dorian|Dorian Blakesly]].
 
 > [!note]- Behind the screen
-> - **Her mother's champion.** [[Isolde]] chose her as her [[Chosen of the Twilight|champion]]. Lotus didn't know.
+> - **Her mother's champion.** [[Isolde]] chose her as her [[Chosen of the Twilight|champion]]. Lotus was never told. She half guessed who her mother was, and never found out for certain.
 > - **Open:** how a child born to a queen of [[The Second Age]] came to be alive at the end of [[The Third Age]].
 
 ## Connections
