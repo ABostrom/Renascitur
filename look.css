@@ -1,0 +1,9 @@
+@font-face { font-family: "Inter"; src: url(fonts/Inter.ttf) format("truetype"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Cinzel"; src: url(fonts/Cinzel.ttf) format("truetype"); font-weight: 400 900; font-display: swap; }
+:root {
+  color-scheme: dark;
+  --bg: #141110; --panel: #1C1816; --line: #3A302A; --fg: #ECE2D5; --muted: #AA9A8B;
+  --accent: #E2713A; --on-accent: #140E0B; --link: #F08F58; --hover: #26201C; --chrome: #0E0C0B;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; --heading: "Cinzel", Georgia, serif;
+  font: 15px/1.55 var(--font);
+}
