@@ -55,7 +55,7 @@ The [[Pantheon Of Noxar]]. Not all of them are evil, and some of them are worse.
 |---|---|---|---|
 | [[Vecna]], the Anima Mea | Death and the soul. The one who bound [[Ishna]] the first time, whatever it cost | Death, Grave, Knowledge | The undead who still fight Ishna's agents, and those who want to know what death really is |
 | [[Saul]], the Maelstrom | Storms and ruin. Sailors pray to him because they have to | Tempest | Sailors and those who make their living on the sea |
-| [[Bael]], the Berserker | Rage and victory | War, Tempest | Warriors who want to stop being afraid |
+| [[Kaveth]], the Berserker | Rage and victory | War, Tempest | Warriors who want to stop being afraid |
 | [[Iskarra]], the Liberator | Conquest, and rescue at the last moment | War, Order | The ambitious |
 | [[Tiamat]], the Deceiver | Trickery and twisted fate | Trickery | Those who like the odds rigged |
 | [[Isolde]], the Wailing Soul | Fear and pain | Death, Twilight | The grieving and the vengeful |

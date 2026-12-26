@@ -11,7 +11,7 @@ updated: '2026-12-26'
 
 ![[Tiamat]]
 
-![[Bael]]
+![[Kaveth]]
 
 ![[Iskarra]]
 ![[Lillith]]
