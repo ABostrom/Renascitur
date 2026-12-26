@@ -4,7 +4,7 @@ status: draft
 tags: []
 topic: ''
 created: '2023-06-18'
-updated: '2026-12-09'
+updated: '2026-12-26'
 aliases:
   - soul
 ---
@@ -30,6 +30,7 @@ Every soul kept from the machinery drains the charge, whoever keeps it.
 - Every [[Forgeborn]] is a soul bound into [[Nox Lapis]], the black crystal [[Vecna]] learned to make, with a machine for a body. Binding a soul into a crystal is dark magic. Undead in the strict sense, the Forgeborn cannot be corrupted by Ishna or aberrant forces.
 - Vecna spent the souls of a billion mortals on every world to raise the [[Hexweave Pylons]], and his war machines, such as the [[Eimlaq]], burned the souls of the slain for fuel.
 - The [[Ferrun]] bind the souls of their dead in the [[Vault of Souls]] rather than trust them to the failing wheel.
+- A soul signed away in a bargain belongs to [[Infernum]], and never reaches the machinery.
 - The [[Solaran|Solarans]] saw the machinery begin to fail and built the [[Endless Sun]]. What it was truly meant to do is still argued. It failed.
 - After the [[Psychic Schism]] the machinery broke. The dead were too many for the bodies waiting to be born, and the souls left over crystallised whole: the uncorrupted fell from the sky as [[Lux Lapis]], and the corrupt formed something monstrous.
 
