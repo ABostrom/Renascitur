@@ -32,6 +32,8 @@ This is by far the longest part of their history. Whole ages of Solaran life cam
 
 Then souls stopped coming back in the numbers they should. That was Ishna's doing, but all the Solarans could see was the loss. They [[Solaran Research of the World Trees|turned to the World Trees]] to find out why, and then to building an answer. [[Iris Andras]] worked on [[Mokoweri]]. The best minds of every world were called home, and in 7000 the [[The Endless Sun Is Constructed|Endless Sun]] was lit.
 
+Not everyone agreed to it. The Solarans who rejected the project went underground and sealed themselves away from the world. They became the [[Ferrun]].
+
 The Endless Sun burned well for fifteen hundred years. Nobody alive when it failed had ever known the sky without it.
 
 [[Syuul, The Devourer|Syuul]] was one of their most respected scientists, and nobody thought to doubt him. He had gone over to the corruption while he studied it, and he worked against his own people from inside for years.
@@ -45,7 +47,7 @@ The [[Saurian|Saurians]] lived through all of it. The Solarans had made them to 
 
 ## How It Was Forgotten
 1. **The land covered it.** Sand came over Solara, the sea over Per Akhet and jungle over the works on Mokoweri.
-2. **The survivors split up.** Each people kept the part they understood. The [[Arcanii]] kept magic, the [[Ferrun]] kept machines and the [[Mokuun]] kept living things. None of them had enough to explain the whole.
+2. **The survivors split up.** Each people kept the part they understood. The [[Arcanii]] kept magic and the [[Mokuun]] kept living things. The Ferrun kept machines, and a good deal more, but they were behind their own doors and told nobody.
 3. **War finished it.** Solaran remnants were still dangerous in [[The Second Age]], and the [[The Forge Wars|Forge Wars]] were fought through what was left. Armies still knew the way to Solara then.
 4. **Everything useful was reused.** Walls became foundations, and tools became holy relics. Words stayed in use after their meaning went.
 5. **What was remembered turned into myth.** Through the Second and [[The Third Age|Third]] Ages there were still tales of shining people who came down from the sun. Some of them said the sun people had reached too far and brought their end on themselves. That wasn't true, but nobody was left to say so.
@@ -53,7 +55,9 @@ The [[Saurian|Saurians]] lived through all of it. The Solarans had made them to 
 7. **Even the turning of souls was forgotten.** The Solarans knew that every [[soul]] comes back, and built their whole way of life on it. In the Fourth Age people don't know it, and don't suspect it. The [[Ferrun]] are the exception: they still know.
 
 ## Their Children
-The Solarans did leave descendants. Thousands of years of deserts, jungles and deep places have changed them so much, in body as well as custom, that nobody would take them for one people, and they don't know it themselves. The [[Arcanii]], the [[Ferrun]], the [[Mokuun]] and the [[Velastri]] all come from Solaran survivors, and so do the [[Rahalan Nomads]].
+The Solarans did leave descendants. Thousands of years of deserts, jungles and deep places have changed them so much, in body as well as custom, that nobody would take them for one people. The [[Arcanii]], the [[Mokuun]], the [[Velastri]] and the [[Rahalan Nomads]] all come from Solaran survivors, and none of them know it.
+
+The [[Ferrun]] do. They were sealed away when Solara fell and when the Schism came, so they never lost the story. It is cut into the [[Rusted Reliquary]] in [[Thelassia]].
 
 ## What Is Left, and What People Make of It
 

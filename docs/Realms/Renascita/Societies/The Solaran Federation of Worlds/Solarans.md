@@ -99,7 +99,7 @@ Not everyone got home. The [[Velastri]] are the children of Solarans who were cu
 Those who did were too few to be a people again. They fractured, and in time became the races that walk Renascita now. Each surviving group clung to one of the Three Pillars:
 
 - [[Mokoweri]]: Embraced harmony with nature.  
-- [[Ferrun]]: Retreated underground, becoming stewards of technology and industry.  
+- [[Ferrun]]: Became stewards of technology and industry. They had already gone by then. They rejected the [[Endless Sun]] project, went underground and sealed themselves away.  
 - [[Arcanii]]: Turned inward to pure arcane pursuit, severing all other ties.
 
 Each retained fragments of [[Solaran]] culture, but none could recreate the harmony they once shared.

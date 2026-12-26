@@ -29,7 +29,8 @@ The Ferrun are descendants of the [[Solaran|Solarans]] who rejected the arcane a
 
 ## Origins
 
-- Splintered from [[Solaran|Solarans]] post-[[Solara]] collapse, focusing on science and industry.  
+- Descended from the [[Solaran|Solarans]] who rejected the [[Endless Sun]] project. They left before [[Solara]] fell, went underground and sealed themselves away from the world.  
+- Because they were sealed in, they kept what everyone above them lost. They still know who the Solarans were, and that souls come back.  
 - Deep respect for [[Muradin]] in his original [[Grundthain]] form.
 
 ---
