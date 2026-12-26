@@ -13,7 +13,7 @@ created: '2026-12-26'
 updated: '2026-12-26'
 ---
 ## Description
-Tafukt n'Ehod, the sun of the night, is the only time all the clans of the [[Rahalan Nomads]] come together. It is held deep in the desert on the day of the long Black Noon, when [[Umbra]] crosses the face of [[Sol]] and stays there. Shorter ones come and go. The long one comes about once in a generation, and the elders of every ship keep their own count of the years. Thraysians who have heard of it call it *Layl al-Zuhr*, the night at noon. On that day they stay indoors.
+Tafukt n'Ehod, the sun of the night, is the only time all the clans of the [[Rahalan Nomads]] come together. It is held deep in the desert, on the sacred plain of [[Tiniri n'Ulh]], on the day of the long Black Noon, when [[Umbra]] crosses the face of [[Sol]] and stays there. Shorter ones come and go. The long one comes about once in a generation, and the elders of every ship keep their own count of the years. Thraysians who have heard of it call it *Layl al-Zuhr*, the night at noon. On that day they stay indoors.
 
 ## The Gathering
 Ships start to arrive a month beforehand. They draw up in a great ring with their bows facing inwards, each line in the place it has always had.
@@ -38,4 +38,4 @@ It hasn't happened for a long time. The last three gatherings had none, and the 
 - **Why there are none now.** [[Ishna]] has been taking them for the [[Quintumvirate|God Hand]].
 - **The gold glass.** It is a piece of [[Sun Topaz]] that came out of [[Solara]].
 - **The sun in the way.** The festival is older than Umbra. The Solarans held it under an ordinary eclipse. What crosses the sun now is the [[Endless Sun]], the machine that ruined them, so their descendants gather to honour the dead in its shadow.
-- **Open:** where in the desert they meet, and why there.
+- **The place.** The Solarans held it here too. What is left of them is under the sand (see [[Tiniri n'Ulh]]).
