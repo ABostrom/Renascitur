@@ -13,7 +13,7 @@ continent: ''
 era: "[[The Second Age]]"
 era_of_birth: ''
 era_of_death: ''
-living_status: undead
+living_status: dead
 nature: ''
 importance: notable
 alignment: ''
@@ -34,7 +34,7 @@ updated: '2026-12-26'
 ---
 # Baelok
 
-Lord Baelok guarded [[Vecna|Vecna's]] last bastion, a fortress on a plane of ashes, beside his wife [[Isolde]], the Banshee Queen. He is a death knight, and he has killed hundreds of [[Slaad|slaads]].
+Lord Baelok guarded [[Vecna|Vecna's]] last bastion, a fortress on a plane of ashes, beside his wife [[Isolde]], the Banshee Queen. He was a death knight, and he killed hundreds of [[Slaad|slaads]].
 
 ## History
 
@@ -44,7 +44,9 @@ Ellesandra went to a hag for revenge. Baelok began to dream of a flayed man, and
 
 He found Isolde at Ellesandra's door and thought she had betrayed him. He killed Ellesandra, who cursed him and Isolde as she died: "You will live a lifetime of suffering and pain for every soul you have harmed in this life." He and Isolde were still fighting when the fire took them, along with hundreds of other people.
 
-He served Vecna from then on. When an army of slaads destroyed the citadel, he and Isolde fled with [[Vecna|Vecna's]] eye and hid in the fortress of [[Kasabian|Kas]]. The slaads caught him there and tortured him to find out where the eye was. A band of adventurers got him out. He told them he was too weak to guard it any longer, and he wept for Ienna, whom he said he should never have abandoned.
+He served Vecna from then on. When an army of slaads destroyed the citadel, he and Isolde got away to the fortress of [[Kasabian|Kas]]. Baelok had [[Vecna|Vecna's]] eye. Isolde fled again, and he couldn't go with her, because he was bound to that plane. The slaads caught him alone and tortured him to find out where the eye was.
+
+A band of adventurers saved him, and he made them kill him. He couldn't fight any more or leave, and if the slaads came back they would have the eye. He wept for Ienna before the end and said he should never have abandoned her. Ruttna, a gnome of the woods with fungus growing in his skin, took the eye.
 
 ## Connections
 
