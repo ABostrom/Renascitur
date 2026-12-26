@@ -20,7 +20,7 @@ gender: ''
 role: []
 magic: []
 created: '2023-06-18'
-updated: '2026-12-09'
+updated: '2026-12-26'
 ---
 # Eddreict - Lord of Ice
 
@@ -28,8 +28,9 @@ Ancient Silver Dragon
 
 Guardian of the [[Solaran|Solarans]]' secret
 
-Location: [[Pirate Isles]]
-Possession: [[Astarions Spyglass]]
+Location: a glacier in the [[Pirate Isles]]
+Partner: Arom, who rides with Eddreict
+Possession: [[Astarion's Spyglass]]
 
 > [!note]- Behind the screen: open threads
 > **Open:** the secret he guards is a hook kept for later. It may be a clue to where [[Solara]] lies, as the [[Orrery of the Wanderer]] is. Keep it vague: finding Solara belongs to the main campaign.

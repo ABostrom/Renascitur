@@ -25,8 +25,10 @@ role:
   - head
 role_of: "[[House Phiarlan]]"
 magic: []
+children:
+  - "[[Elar Phiarlan II]]"
 created: '2025-04-21'
-updated: '2026-12-19'
+updated: '2026-12-26'
 ---
 ## Affiliation
 - **House**: [[House Phiarlan]]

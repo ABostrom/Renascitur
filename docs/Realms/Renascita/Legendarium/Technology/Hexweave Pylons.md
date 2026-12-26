@@ -7,7 +7,7 @@ era_of_invention: ''
 invented_by: ''
 discipline: ''
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 These were originally built by [[Vecna]] by consuming the souls of the inhabitants of the planes to bind them to the pylon. Once the 6 Pylons were constructed - the binding pylon on the material plane was used to channel and force the [[Ishna]] into it’s eternal prison.
 
@@ -28,3 +28,6 @@ These were originally built by [[Vecna]] by consuming the souls of the inhabitan
 ![[Nihilum Pylon]]
 
 ![[Infernum Pylon]]
+
+> [!note]- Behind the screen: the guardians
+> [[Vecna]] gave the pylons to his most trusted generals to guard, and turned each of them into a lich so that they could do it for ever.
