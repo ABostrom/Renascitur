@@ -11,7 +11,7 @@ updated: '2026-12-26'
 ---
 # The Blakesly Side Story
 
-A side campaign that ran beside [[The Blakesly Saga]] with a party of its own. Ruttna was at the citadel. [[Lotus]] never went there. What follows comes from the campaign's own notes, so play may have gone differently in places.
+A side campaign that ran beside [[The Blakesly Saga]] with a party of its own. [[Ruttna]] was at the citadel. [[Lotus]] never went there. What follows comes from the campaign's own notes, so play may have gone differently in places.
 
 ## Premise
 The party comes to [[Vecna|Vecna's]] last bastion, a fortress in the shape of a skull, built out of the ash of the plane it stands on. [[Baelok]] and [[Isolde]] hold it. To get in, each of them has to pay with one secret.

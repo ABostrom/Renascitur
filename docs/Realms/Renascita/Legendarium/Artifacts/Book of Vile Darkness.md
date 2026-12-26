@@ -21,4 +21,4 @@ updated: '2026-12-26'
 ## Powers / Properties
 
 > [!note]- Behind the screen
-> In the last days of [[The Third Age]] priests of [[Vecna]] were hiding it in an island abbey. The company of [[The Blakesly Saga]] killed them and took it, and Lander Heatham carried it from then on. Anybody who does gives off a sour smell, and nobody can rest near them.
+> In the last days of [[The Third Age]] priests of [[Vecna]] were hiding it in an island abbey. The company of [[The Blakesly Saga]] killed them and took it, and [[Lander Heatham]] carried it from then on. Anybody who does gives off a sour smell, and nobody can rest near them.

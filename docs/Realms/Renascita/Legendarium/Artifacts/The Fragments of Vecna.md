@@ -29,7 +29,7 @@ Five relics that [[Baelok]] believed held what was left of [[Vecna]]. He told th
 | The Deathmoon Orb | His hold over other people |
 
 ## History
-Baelok kept the eye until he died, and then Ruttna took it (see [[The Blakesly Side Story]]). One faction of Vecna's cult had the orb, and moved it to Firewatch in the [[Pirate Isles]]. The company of [[The Blakesly Saga]] had the book. Baelok didn't know where the hand or the sword were.
+Baelok kept the eye until he died, and then [[Ruttna]] took it (see [[The Blakesly Side Story]]). One faction of Vecna's cult had the orb, and moved it to Firewatch in the [[Pirate Isles]]. The company of [[The Blakesly Saga]] had the book. Baelok didn't know where the hand or the sword were.
 
 He said that [[Ishna]] had been finding pieces of Vecna's [[soul]] and feeding on them, and that only Vecna reborn could destroy Ishna. The fragments had to be brought together first.
 
