@@ -1,0 +1,75 @@
+---
+components: [essay]
+status: draft
+publish: false
+tags: []
+topic: the Solarans of the First Age, and how they were forgotten
+created: '2026-12-26'
+updated: '2026-12-26'
+---
+What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sight of it, and what each piece of it looks like today. Years count from [[Creation of the World|the making of the world]].
+
+## The Morning
+*500 to 2000*
+
+[[Aelion]] [[The Elder Races Are Blessed|blessed]] the Solarans, and they built their first cities in the green basin where [[Solara]] would stand. They lived beside the other [[Elder Races]] in [[Golden Age of Harmony|a long peace]]. The first [[Sun Topaz]] was grown in this time. The morning ended when they finished the [[Ab Solara]].
+
+## The High Day
+*2000 to 5500*
+
+The gates took them [[The Solarans Reach the Stars|to other worlds]], and ships followed where there was no gate to step out of. They remade dead worlds until people could live on them. [[Per Akhet]] was built to carry the traffic, with the [[Arcane Observatory]] above it.
+
+It was a true golden age, and nothing was rotten underneath it. No people since have lived as well. Nobody in a Solaran city went hungry, and sickness was something their healers dealt with in an afternoon. There was no money and no crown. People studied, made things and looked after the living world, and were honoured for what they added to it. They lived for centuries, and most of them spent that time getting very good at something they loved.
+
+To the other peoples of the world they were hard to tell from gods. They stepped out of rings of light, healed the dying, and brought rain to places that had none. They never asked to be worshipped, and it made them uncomfortable, but shrines to them went up all the same.
+
+This is by far the longest part of their history. Whole ages of Solaran life came and went inside it, and by the end there were already ruins of their own that they could not explain.
+
+## The Afternoon
+*5500 to 8500*
+
+[[Ishna Awakens|Ishna stirred]] around 5000, far out in the void, and the corruption seeped into the world over centuries. It came first as bad dreams, then as [[Ishna Corrupts Mortals|whispers and secret cults]]. The Solarans had nothing in their history to compare it to, and were slow to see it for what it was.
+
+Then souls stopped coming back in the numbers they should. That was Ishna's doing, but all the Solarans could see was the loss. They [[Solaran Research of the World Trees|turned to the World Trees]] to find out why, and then to building an answer. [[Iris Andras]] worked on [[Mokoweri]]. The best minds of every world were called home, and in 7000 the [[The Endless Sun Is Constructed|Endless Sun]] was lit.
+
+Not everyone agreed to it. Some Solarans rejected the project outright. They, or their children, went underground and sealed themselves away from the world, and became the [[Ferrun]]. Whether they closed the doors before the fall or after it is open.
+
+The Endless Sun burned well for fifteen hundred years. Nobody alive when it failed had ever known the sky without it.
+
+[[Syuul, The Devourer|Syuul]] was one of their most respected scientists, and nobody thought to doubt him. He had gone over to the corruption while he studied it, and he worked against his own people from inside for years.
+
+## The Evening
+*8500 to 10000*
+
+[[The Fall of the Endless Sun|The Endless Sun broke]], rotted through by [[Ishna]] with Syuul's help. The far worlds went first, one at a time, over five hundred years. [[Collapse of Solara|Solara fell]] in 9000, and Per Akhet went under when its light failed. A few ships and a few gates brought home the people who were left, and their children had other names for themselves.
+
+The [[Saurian|Saurians]] lived through all of it. The Solarans had made them to withstand corruption, and they did. The Solarans had wronged them badly in the making, had come to know it, and ran out of time to put it right.
+
+## How It Was Forgotten
+1. **The land covered it.** Sand came over Solara, the sea over Per Akhet and jungle over the works on Mokoweri.
+2. **The survivors split up.** Each people kept the part they understood. The [[Arcanii]] kept magic and the [[Mokuun]] kept living things. The Ferrun kept machines, and a good deal more, but they were behind their own doors and nobody knew they were there.
+3. **War finished it.** Solaran remnants were still dangerous in [[The Second Age]], and the [[The Forge Wars|Forge Wars]] were fought through what was left. Armies still knew the way to Solara then.
+4. **Everything useful was reused.** Walls became foundations, and tools became holy relics. Words stayed in use after their meaning went.
+5. **What was remembered turned into myth.** Through the Second and [[The Third Age|Third]] Ages there were still tales of shining people who came down from the sun. Some of them said the sun people had reached too far and brought their end on themselves. That wasn't true, but nobody was left to say so.
+6. **The Schism killed the myths.** The [[Psychic Schism]] took so many people that the tales went with them: the old who knew them, the young who would have learned them, and most of the places where they had been written down. Hardly anyone now alive has heard that there was a people before.
+7. **Even the turning of souls was forgotten.** The Solarans knew that every [[soul]] comes back, and built their whole way of life on it. In the Fourth Age people don't know it, and don't suspect it. The [[Ferrun]] are the exception: they still know.
+
+## Their Children
+The Solarans did leave descendants. Thousands of years of deserts, jungles and deep places have changed them so much, in body as well as custom, that nobody would take them for one people. The [[Arcanii]], the [[Mokuun]], the [[Velastri]] and the [[Rahalan Nomads]] all come from Solaran survivors, and none of them know it.
+
+The [[Ferrun]] do. They were still sealed away when the Schism came, so they never lost the story. It is cut into the [[Rusted Reliquary]] in [[Thelassia]].
+
+## What Is Left, and What People Make of It
+
+| In the First Age | What it looks like now | What people say it is |
+|---|---|---|
+| [[Solara]], the capital | Desert | Empty sand |
+| [[Per Akhet]], the port | Nothing at all on the surface | Open sea |
+| The line to the sky | [[The Long Ridge]], covered in coral | A ridge |
+| The [[Arcane Observatory]] | One faint star over Mokoweri that never moves | A star that sailors steer by |
+| The [[Endless Sun]] | [[Umbra]] | A black sun that has always been there |
+| [[Mokoruuth]], the World Tree that Iris Andras remade | [[Irasandra]] | The guardian of the island |
+| Living ships that remade worlds | The [[Gaia Vessel|ships]] of the [[Rahalan Nomads]] | Great beasts that belong to the clans |
+| Heb Ba, the festival of souls | [[Tafukt n'Ehod]] | A gathering of the clans at the Black Noon |
+| Sun Topaz, grown by the thousand | A rare stone found by the [[Eternal Flame]] | A gift of the Flame |
+| Solaran walls | The foundations of [[Port Zyranzaru]] | Good stone, and older than anyone knows |

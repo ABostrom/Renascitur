@@ -17,4 +17,4 @@ chronicled_in: []
 created: '2025-04-20'
 updated: '2026-12-06'
 ---
-As [[Endless Sun]] breaks down, the [[Solaran]] empire fractures and burns. Cities vanish, stars go dark, and remnants of the empire are scattered across the cosmos. The Age of Wonder ends in silence and ruin.
+As [[Endless Sun]] breaks down, the [[Solaran]] empire fractures and burns. Cities vanish, stars go dark, and remnants of the empire are scattered across the cosmos. The few who live flee home to [[Renascita]], and the peoples of the later ages descend from them. The Age of Wonder ends in silence and ruin.

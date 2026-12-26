@@ -24,6 +24,7 @@ role:
   - Sun Speaker
   - The Last Sun Speaker
 magic: []
+spouse: "[[Tin Asuf]]"
 created: '2023-11-12'
 updated: '2026-12-09'
 ---
@@ -40,5 +41,11 @@ Ketharion is a [[Divine Soul]]. His companion [[SOL-4R]] still keeps his laborat
 
 Ketharion signed himself the last of the Solarans, and believed it. Shut away in the [[Solaran Research Complex]] with [[Syuul, The Devourer|Syuul]] sealed beneath him, he never learned that others of his blood had survived the fall.
 
+When Solara fell he led the people of the city out through the last of the gates. His wife stayed behind for the animals.
+
+There was no ascension for him, and no light. He kept his watch in a few small rooms on [[Mokoweri]], with [[SOL-4R]] for company, writing things down for people he would never meet. When he died nobody outside those rooms knew of it. He had been a good man all his life, and he was one at the end.
+
 > [!note]- Behind the screen
 > One of the player characters is Ketharion reborn, revealed in play. His final journal, written in hope to a future he knew his soul would reach, was a letter to himself.
+>
+> His wife lived, and rose to godhood as [[Tin Asuf]]. He died believing she had burned with the city.

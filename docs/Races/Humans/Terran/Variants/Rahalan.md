@@ -15,13 +15,13 @@ spoken-language:
   - "[[Thraysian Common]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 
 # Rahalan Humans
 
 **Summary:**  
-The Rahalan are nomadic desert tribes descended from Terran humans. Known for their resilience and adaptability, they navigate the harsh desert and survive through tight-knit tribal bonds.
+The Rahalan are nomadic desert tribes descended from Terran humans. Known for their resilience and adaptability, they navigate the harsh desert and survive through tight-knit tribal bonds. They call themselves the [[Rahalan Nomads|Kel Illen]].
 
 ---
 

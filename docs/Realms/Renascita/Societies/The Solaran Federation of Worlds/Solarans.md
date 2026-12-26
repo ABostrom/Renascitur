@@ -92,10 +92,14 @@ This event ignited [[The Forge Wars]]—a cataclysmic conflict that shattered [[
 ---
 
 ## Legacy and Splintering  
-As their empire fell, the [[Solaran|Solarans]] fractured. Each surviving group clung to one of the Three Pillars:
+They had settled worlds past counting. When the [[Endless Sun]] broke, those worlds went dark one after another, and a people who had filled the sky were down to the few who could reach a gate before it failed, or a ship that would still fly. They fled home to [[Renascita]], where it had started. What they came back to was [[Solara]] burning and the green basin around it turning to sand.
+
+Not everyone got home. The [[Velastri]] are the children of Solarans who were cut off in [[Infernum]].
+
+Those who did were too few to be a people again. They fractured, and in time became the races that walk Renascita now. Each surviving group clung to one of the Three Pillars:
 
 - [[Mokoweri]]: Embraced harmony with nature.  
-- [[Ferrun]]: Retreated underground, becoming stewards of technology and industry.  
+- [[Ferrun]]: Became stewards of technology and industry. They had rejected the [[Endless Sun]] project, and they went underground and sealed themselves away.  
 - [[Arcanii]]: Turned inward to pure arcane pursuit, severing all other ties.
 
 Each retained fragments of [[Solaran]] culture, but none could recreate the harmony they once shared.
@@ -122,3 +126,6 @@ Their fall is both a warning and an invitation—a call to restore the balance t
 > —Final Words of [[Ketharion]]
 
 ![[Final Words of Ketharion]]
+
+> [!note]- Behind the screen
+> Two great Solaran cities are still hidden on [[Renascita]]. [[Solara]] is under the desert of [[Al-Ramal]]. The other is [[Per Akhet]], under the sea off [[Mokoweri]].

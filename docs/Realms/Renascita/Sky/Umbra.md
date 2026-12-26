@@ -26,7 +26,7 @@ A broken, burning body in the night sky, dark where a sun should be bright. Many
 ## Lore
 Umbra waxes and wanes on a **28-day cycle**, like a moon, and the danger of the night rises and falls with it. When Umbra is full, the night is at its most dangerous.
 
-**Black Noon.** At times Umbra crosses the face of Sol by day, eclipsing it, and darkness falls at noon.
+**Black Noon.** At times Umbra crosses the face of Sol by day, eclipsing it, and darkness falls at noon. The [[Rahalan Nomads]] gather for the longest of them (see [[Tafukt n'Ehod]]).
 
 ## Behind the Screen
 Umbra is the [[Endless Sun]], the machine the [[Solaran|Solarans]] built to sustain the cycle of souls ([[The Endless Sun Is Constructed]]). [[Ishna]] corrupted it at the end of the First Age ([[The Fall of the Endless Sun]]), and it still hangs in the sky, broken and corrupted.

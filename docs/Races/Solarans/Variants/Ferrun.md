@@ -29,7 +29,8 @@ The Ferrun are descendants of the [[Solaran|Solarans]] who rejected the arcane a
 
 ## Origins
 
-- Splintered from [[Solaran|Solarans]] post-[[Solara]] collapse, focusing on science and industry.  
+- Descended from the [[Solaran|Solarans]] who rejected the [[Endless Sun]] project. They went underground and sealed themselves away from the world, and nobody knew they were there.  
+- Because they were sealed in, they kept what everyone above them lost. They still know who the Solarans were, and that souls come back.  
 - Deep respect for [[Muradin]] in his original [[Grundthain]] form.
 
 ---
@@ -44,6 +45,7 @@ The Ferrun are descendants of the [[Solaran|Solarans]] who rejected the arcane a
 ## Culture
 
 - Meritocratic and experimental, valuing intellect and adaptability.  
+- A proud people. The story they tell about themselves is that their ancestors saw what was coming and were right.  
 - View misuse of arcane knowledge as cause of Solara’s fall.
 
 ---
@@ -61,5 +63,8 @@ The Ferrun are descendants of the [[Solaran|Solarans]] who rejected the arcane a
 - Their city [[Thelassia]] hums with steam, gears, and innovation.
 
 ---
+
+> [!note]- Behind the screen: open threads
+> **When they sealed the doors.** It could have been before [[Solara]] fell, over the Endless Sun, or after the fall. If it was before, theirs is a story about hubris. If it was after, it is a story about remorse.
 
 > “Progress is the forge where the future is born.”
