@@ -6,7 +6,7 @@ tags:
 aliases:
   - Zahirah Campaign
 party_level: 1
-party_size: ''
+party_size: 4
 setting:
   - "[[Zahirah]]"
   - "[[Al-Ramal]]"
