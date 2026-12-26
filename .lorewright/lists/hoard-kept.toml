@@ -1,0 +1,7 @@
+# What a holder's treasure is kept in.
+values = [
+  "strongbox",
+  "coffer",
+  "chest",
+  "strongroom",
+]

@@ -1,0 +1,13 @@
+# Stones worth 100 gp each, by the book's values.
+values = [
+  "pieces of amber",
+  "amethysts",
+  "chrysoberyls",
+  "pieces of crimson coral",
+  "garnets",
+  "jades",
+  "pieces of jet",
+  "pearls",
+  "spinels",
+  "tourmalines",
+]

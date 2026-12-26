@@ -1,0 +1,13 @@
+# Works of art worth 25 gp.
+values = [
+  "silver ewer",
+  "carved bone figure",
+  "thin gold bracelet",
+  "copper cup with silver wire",
+  "pair of engraved dice",
+  "small painted mirror",
+  "embroidered silk handkerchief",
+  "locket with a portrait inside",
+  "gilded pewter plate",
+  "set of silver spoons",
+]

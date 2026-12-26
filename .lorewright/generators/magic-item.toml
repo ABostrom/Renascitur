@@ -27,9 +27,15 @@ location = "it"
 [from.region]
 location = "it"
 
+# From the treasure of a hoard: it lies where that does, and is as rare as the challenge allows.
+[from.item]
+owner = "its.owner"
+location = "its.location"
+
 [fields]
 location = { on = "={owner}", cases = { "=" = { copy = "here.settlement" }, _ = "blank" } }
-rarity = { table = { common = 4, uncommon = 4, rare = 3, "very rare" = 1.5, legendary = 0.7 } }
+_challenge = { copy = "its.challenge" }
+rarity = { on = "{_challenge}", cases = { "0 to 4" = { table = { common = 4, uncommon = 5, rare = 0.7 } }, "5 to 10" = { table = { common = 1, uncommon = 5, rare = 4, "very rare" = 0.5 } }, "11 to 16" = { table = { uncommon = 2, rare = 5, "very rare" = 3, legendary = 0.5 } }, "17 and up" = { table = { rare = 2, "very rare" = 4, legendary = 3 } } }, else = { table = { common = 4, uncommon = 4, rare = 3, "very rare" = 1.5, legendary = 0.7 } } }
 # One of each: a second borrowed one would have the same name.
 _have = { query = 'item || artifact', field = "name", n = 9999 }
 _item = { on = "{rarity}", cases = { common = { list = "magic-items-common", not = ["{_have}"] }, uncommon = { list = "magic-items-uncommon", not = ["{_have}"] }, rare = { list = "magic-items-rare", not = ["{_have}"] }, "very rare" = { list = "magic-items-very-rare" }, legendary = { list = "magic-items-legendary" }, artifact = { list = "magic-items-artifact" } } }

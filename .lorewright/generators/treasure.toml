@@ -1,0 +1,94 @@
+# The treasure of a hoard: what it is kept in, and its coins, stones, works of art, potions and scrolls. How much
+# goes by `challenge`, the level of the danger it is worth (coins and values are the books'). What it is made of
+# goes by the people round it, and what the art shows is what the wiki already has nearby.
+# It is for the GM: never on the public site.
+description = "Coins, gems, art, potions and scrolls, scaled by challenge and tied to the lore round it"
+makes = ["item"]
+context = false
+folder = "Realms/Renascita/Legendarium/Hoards"
+
+[from.character]
+owner = "it"
+
+[from.faction]
+owner = "it"
+
+[from.house]
+owner = "it"
+
+[from.organisation]
+owner = "it"
+
+[from.settlement]
+location = "it"
+
+[from.landmark]
+location = "it"
+
+[from.region]
+location = "it"
+
+[fields]
+publish = "false"
+location = { on = "={owner}", cases = { "=" = { copy = "here.settlement" }, _ = "blank" } }
+_anchor = { on = "={owner}", cases = { "=" = "{location}", _ = "{owner}" } }
+
+# How rich it is: by who has it or where it is, where the wiki says how great they are.
+_means = { on = "{_anchor.scale}", cases = { nation = "great", "hamlet|guild|tribe" = "small" }, else = { on = "{_anchor.size}", cases = { "great-city" = "great", city = "good", town = "fair", "village|hamlet" = "small" }, else = { on = "{_anchor.importance}", cases = { major = "good", "notable|minor" = "small" }, else = { on = "{_anchor.components}", cases = { "house|faction" = "good", character = "small" }, else = "fair" } } } }
+challenge = { on = "{_means}", cases = { great = { table = { "5 to 10" = 1, "11 to 16" = 3, "17 and up" = 2 } }, good = { table = { "0 to 4" = 1, "5 to 10" = 4, "11 to 16" = 3, "17 and up" = 1 } }, small = { table = { "0 to 4" = 5, "5 to 10" = 2 } } }, else = { table = { "0 to 4" = 4, "5 to 10" = 4, "11 to 16" = 2, "17 and up" = 1 } } }
+
+# Where it belongs: the place it is in, or its holder's.
+_place = { on = "={location}", cases = { "=" = { copy = "owner.location", else = { copy = "owner.seats_of_power", one = true } }, _ = "{location}" } }
+_region = { on = "{_place.components}", cases = { "*region*" = "{_place}" }, else = { copy = "_place.province" } }
+_continent = { copy = "_place.continent", else = { copy = "_region.continent" } }
+_culture = { group = "cultures", of = ["{owner}", "{owner.affiliation}", "{owner.culture}", "{_place}", "{_place.controlled_by}", "{_region}", "{_place.continent}", "{_region.continent}"] }
+_hold = { group = "holds", of = ["{owner}", "{owner.affiliation}", "{_place}", "{_place.controlled_by}"] }
+
+kind = { on = "{_place.nature}={owner}", cases = { "ruin=" = { list = "hoard-ruin" }, "*=" = { list = "hoard-hidden+hoard-in-{_culture}" } }, else = { list = "hoard-kept+hoard-in-{_culture}" } }
+
+# What the art shows, and whose name is on the coins: from what links to its holder or its place, then the
+# region, then the continent.
+_near = '(landmark || event || tradition || house || faction || organisation || waterway || range || feature || (character && living_status == deceased)) && !shop && !publish == false && !scale == cult'
+_of1 = { query = '{_near} && links_to == "{_anchor}"', not = ["{_anchor}", "{_region}"], chance = 0.6, else = { query = '{_near} && links_to == "{_region}"', not = ["{_anchor}", "{_region}"], else = { query = '{_near} && links_to == "{_continent}"', not = ["{_anchor}", "{_region}"] } } }
+_sort1 = { on = "{_of1.components}", cases = { landmark = "place", "waterway|range|feature" = "land", event = "event", house = "house", "faction|organisation" = "body", tradition = "custom", character = "person" } }
+_tie1 = { list = "art-tie-{_sort1}", chance = 0.75 }
+_of2 = { query = '{_near} && links_to == "{_anchor}"', not = ["{_anchor}", "{_region}", "{_of1}"], chance = 0.6, else = { query = '{_near} && links_to == "{_region}"', not = ["{_anchor}", "{_region}", "{_of1}"], else = { query = '{_near} && links_to == "{_continent}"', not = ["{_anchor}", "{_region}", "{_of1}"] } } }
+_sort2 = { on = "{_of2.components}", cases = { landmark = "place", "waterway|range|feature" = "land", event = "event", house = "house", "faction|organisation" = "body", tradition = "custom", character = "person" } }
+_tie2 = { list = "art-tie-{_sort2}", chance = 0.75 }
+_of3 = { query = '{_near} && links_to == "{_anchor}"', not = ["{_anchor}", "{_region}", "{_of1}", "{_of2}"], chance = 0.6, else = { query = '{_near} && links_to == "{_region}"', not = ["{_anchor}", "{_region}", "{_of1}", "{_of2}"], else = { query = '{_near} && links_to == "{_continent}"', not = ["{_anchor}", "{_region}", "{_of1}", "{_of2}"] } } }
+_sort3 = { on = "{_of3.components}", cases = { landmark = "place", "waterway|range|feature" = "land", event = "event", house = "house", "faction|organisation" = "body", tradition = "custom", character = "person" } }
+_tie3 = { list = "art-tie-{_sort3}", chance = 0.75 }
+_bodies = '(components == house || components == organisation || components == faction) && !publish == false && !scale == cult && !scale == hamlet'
+_whose = { query = '{_bodies} && links_to == "{_region}"', not = ["{owner}"], chance = 0.5, else = { query = '{_bodies} && links_to == "{_continent}"', not = ["{owner}"], else = { query = '{_bodies} && links_to == "{_anchor}"' } } }
+_seal = { on = "{_whose}", cases = { "*" = { list = "hoard-seals", chance = 0.4 } } }
+_event = { on = "{_sort1}", cases = { event = { list = "hoard-past-event", chance = 0.6 } } }
+past = { on = "{_event}", cases = { "*" = "{_event} [[{_of1.name}]]" }, else = { on = "={owner}", cases = { "=" = { list = "hoard-past" }, _ = { list = "hoard-past-kept" } } } }
+
+_copper = { on = "{challenge}", cases = { "0 to 4" = "{6-36}00 cp", "5 to 10" = "{2-12}00 cp" } }
+_silver = { on = "{challenge}", cases = { "0 to 4" = "{3-18}00 sp", "5 to 10" = "{2-12}000 sp" } }
+_gold = { on = "{challenge}", cases = { "0 to 4" = "{2-12}0 gp", "5 to 10" = "{6-36}00 gp", "11 to 16" = "{4-24}000 gp", "17 and up" = "{12-72}000 gp" } }
+_platinum = { on = "{challenge}", cases = { "5 to 10" = "{3-18}0 pp", "11 to 16" = "{5-30}00 pp", "17 and up" = "{8-48}000 pp" } }
+_sealed = { on = "{_seal}", cases = { "*" = "gold {_seal} [[{_whose.name}]], {_gold}" }, else = "{_gold}" }
+
+_carat = { on = "{challenge}", cases = { "0 to 4" = { table = { 10 = 2, 50 = 1 } }, "5 to 10" = { table = { 50 = 1, 100 = 1 } }, "11 to 16" = { table = { 500 = 1, 1000 = 1 } }, "17 and up" = { table = { 1000 = 1, 5000 = 1 } } }, chance = 0.7 }
+_stones = { on = "{_carat}", cases = { "*" = { list = "gems-{_carat}+gems-{_carat}-{_hold}+gems-{_carat}-{_hold}+gems-{_carat}-{_hold}" } } }
+_count = { on = "{_carat}", cases = { 5000 = { range = [2, 8] } }, else = { range = [2, 14] } }
+_gems = { on = "{_stones}", cases = { "*" = "{_count} {_stones}, {_carat} gp each" } }
+
+_worth1 = { on = "{challenge}", cases = { "0 to 4" = "25", "5 to 10" = "250", "11 to 16" = { table = { 750 = 2, 2500 = 1 } }, "17 and up" = { table = { 2500 = 1, 7500 = 1 } } } }
+_piece1 = { on = "{_worth1}", cases = { "*" = { on = "{_worth1}", cases = { "25|250" = { list = "art-{_worth1}+art-low-{_culture}+art-low-{_culture}" } }, else = { list = "art-{_worth1}+art-high-{_culture}+art-high-{_culture}+art-high-{_hold}+art-high-{_hold}" } } } }
+_art1 = { on = "{_piece1}", cases = { "*" = { on = "{_tie1}", cases = { "*" = "{_piece1}, {_tie1} [[{_of1.name}]], {_worth1} gp" }, else = "{_piece1}, {_worth1} gp" } } }
+_worth2 = { on = "{challenge}", cases = { "0 to 4" = "25", "5 to 10" = "250", "11 to 16" = { table = { 750 = 2, 2500 = 1 } }, "17 and up" = { table = { 2500 = 1, 7500 = 1 } } }, chance = 0.6 }
+_piece2 = { on = "{_worth2}", cases = { "*" = { on = "{_worth2}", cases = { "25|250" = { list = "art-{_worth2}+art-low-{_culture}+art-low-{_culture}", not = ["{_piece1}"] } }, else = { list = "art-{_worth2}+art-high-{_culture}+art-high-{_culture}+art-high-{_hold}+art-high-{_hold}", not = ["{_piece1}"] } } } }
+_art2 = { on = "{_piece2}", cases = { "*" = { on = "{_tie2}", cases = { "*" = "{_piece2}, {_tie2} [[{_of2.name}]], {_worth2} gp" }, else = "{_piece2}, {_worth2} gp" } } }
+_worth3 = { on = "{challenge}", cases = { "0 to 4" = "25", "5 to 10" = "250", "11 to 16" = { table = { 750 = 2, 2500 = 1 } }, "17 and up" = { table = { 2500 = 1, 7500 = 1 } } }, chance = 0.3 }
+_piece3 = { on = "{_worth3}", cases = { "*" = { on = "{_worth3}", cases = { "25|250" = { list = "art-{_worth3}+art-low-{_culture}+art-low-{_culture}", not = ["{_piece1}", "{_piece2}"] } }, else = { list = "art-{_worth3}+art-high-{_culture}+art-high-{_culture}+art-high-{_hold}+art-high-{_hold}", not = ["{_piece1}", "{_piece2}"] } } } }
+_art3 = { on = "{_piece3}", cases = { "*" = { on = "{_tie3}", cases = { "*" = "{_piece3}, {_tie3} [[{_of3.name}]], {_worth3} gp" }, else = "{_piece3}, {_worth3} gp" } } }
+
+_brew1 = { on = "{challenge}", cases = { "0 to 4" = { list = "magic-goods-common+magic-goods-common+magic-goods-uncommon" }, "5 to 10" = { list = "magic-goods-uncommon" }, "11 to 16" = { list = "magic-goods-uncommon+magic-goods-rare+magic-goods-rare" }, "17 and up" = { list = "magic-goods-rare+magic-goods-very-rare+magic-goods-very-rare+magic-goods-legendary" } }, chance = 0.9 }
+_brew2 = { on = "{challenge}", cases = { "0 to 4" = { list = "magic-goods-common+magic-goods-common+magic-goods-uncommon", not = ["{_brew1}"] }, "5 to 10" = { list = "magic-goods-uncommon", not = ["{_brew1}"] }, "11 to 16" = { list = "magic-goods-uncommon+magic-goods-rare+magic-goods-rare", not = ["{_brew1}"] }, "17 and up" = { list = "magic-goods-rare+magic-goods-very-rare+magic-goods-very-rare+magic-goods-legendary", not = ["{_brew1}"] } }, chance = 0.5 }
+_brew3 = { on = "{challenge}", cases = { "0 to 4" = { list = "magic-goods-common+magic-goods-common+magic-goods-uncommon", not = ["{_brew1}", "{_brew2}"] }, "5 to 10" = { list = "magic-goods-uncommon", not = ["{_brew1}", "{_brew2}"] }, "11 to 16" = { list = "magic-goods-uncommon+magic-goods-rare+magic-goods-rare", not = ["{_brew1}", "{_brew2}"] }, "17 and up" = { list = "magic-goods-rare+magic-goods-very-rare+magic-goods-very-rare+magic-goods-legendary", not = ["{_brew1}", "{_brew2}"] } }, chance = 0.25 }
+stock = { value = ["{_copper}", "{_silver}", "{_sealed}", "{_platinum}", "{_gems}", "{_art1}", "{_art2}", "{_art3}", "{_brew1}", "{_brew2}", "{_brew3}"] }
+
+_kept = { on = "={owner.name}", cases = { "=" = "blank", "*s|=The *" = "hoard.of", _ = "hoard.kept" } }
+name = { names = "Common", kind = "{_kept}|hoard", parts = { keeper = "{owner}", place = "{_place}", what = "{kind}" } }

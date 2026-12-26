@@ -25,6 +25,9 @@ faction = ["The {fac} and {fac}", "The {adj} {fac}", "The {fac} {place_of} Lot",
 ware = ["The {adj} {what}", "The {place} {what}"]
 "ware.kept" = ["{keeper}'s {what}", "The {adj} {what}", "{keeper}'s {adj} {what}", "The {place} {what}"]
 # A very rare or legendary item of the world's own, named for what it is.
+hoard = ["The {adj} {what} of {place}", "{what} of the {adj} {thing}", "The {adj} {what}"]
+"hoard.of" = ["The {what} of {keeper}", "The {adj} {what} of {keeper}"]
+"hoard.kept" = ["{keeper}'s {what}", "{keeper}'s {adj} {what}"]
 relic = ["The {adj} {what}", "{what} of the {adj} {thing}", "The {what} of {feast}"]
 relic-placed = ["The {adj} {what}", "{what} of the {adj} {thing}", "The {adj} {what} of {place}"]
 secret = ["What {keeper} Knows", "{keeper}'s {adj} {thing}", "The {place} {thing}", "{keeper}'s Other {thing}"]
