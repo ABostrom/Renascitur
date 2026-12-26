@@ -122,6 +122,7 @@ The names are in the old tongue of the Rahalans. The beasts are given above.
 | Adu | wind |
 | Aghahar | valley |
 | Ahni | blood |
+| Akal | the land, which nobody owns |
 | Aman | water |
 | Amanar | the Hunter's stars |
 | Arawen | the fruits; the birth of a new ship |

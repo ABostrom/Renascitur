@@ -56,6 +56,22 @@ They don't agree on what it is.
 
 The smaller lines take one side or another, and it can differ from ship to ship. Marriages between wolf and lion clans are arranged with some care. It has come to knives before, though never to a war between ships.
 
+# Akal, the Land
+
+*Akal* is the land, and nobody owns it. A clan uses a well and leaves it clean for whoever comes next. It hunts what it needs and moves on before the ground is worn out. When Rahalans kill something they thank it, and when they dig they fill the hole in again.
+
+They know the land is dying. They can see it from one year to the next, in the wells that don't fill and the beasts that come back wrong. They look after it anyway, the way you would sit with an old relative, and they think it would be shameful to do less because it won't last.
+
+## The Thraysians
+
+The Thraysians came later. Many of them were refugees, mages looking for somewhere they wouldn't be persecuted, and the clans gave them water. They built cities on the rivers and the oases, put up ward-stones and drew lines between them, and called what was inside the lines Thraysia. Wells that the clans had shared for longer than anyone could remember turned out to belong to somebody. There was no great war over it. The clans found a wall or a toll one season where there hadn't been one before, and went round.
+
+Most Thraysians mean no harm and would be offended to be told they had done any. They think the desert was empty when they arrived. They see people with no houses, no books and no licence for their magic, who eat things nobody should eat, and they feel sorry for them or keep their children away. They buy Rahalan leather and bone and haggle over it. In [[Sang-e Akhar]] the nomads may trade at the stone but not sleep in the town.
+
+A few Thraysians have taken the trouble to learn better. [[Khadir Zahir]] is the one the clans talk about.
+
+What puzzles the Rahalans most is the word *mine*. They have borrowed it from Thraysian, since they had no use for one of their own, and mostly say it as a joke.
+
 # Leadership and Governance
 
 Each clan is led by a young, strong female leader, chosen through a sacred ritual involving a small offering of blood. This leader is guided and counseled by a coven of elder women, who have transitioned from their roles as formidable warriors to become revered sources of wisdom and spiritual guidance.
