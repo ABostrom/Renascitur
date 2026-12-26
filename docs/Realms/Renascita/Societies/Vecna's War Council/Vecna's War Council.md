@@ -15,10 +15,16 @@ seats_of_power: []
 allied_factions: []
 rival_factions: []
 created: '2026-12-06'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 ## Overview
-The four commanders who led [[Vecna]]'s forces in the war against [[Ishna]]:
+The war against [[Ishna]] was led by [[Vecna]], and three others stood beside him:
+
+- [[Kasabian|Kas]], his most loyal general
+- [[Hephaestus]], his son, first of the [[Forgeborn]]
+- [[Iskarra]], who brought the armies of [[Infernum]]
+
+Under them were the four commanders who led Vecna's own forces:
 
 - [[Zeltharis the Dreadblade]], swordsman and bearer of [[Bloodbane]]
 - [[Morgath the Soulweaver]], necromancer

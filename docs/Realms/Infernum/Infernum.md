@@ -24,5 +24,5 @@ A soul signed away in a bargain belongs to [[Infernum]]. When the signer dies it
 > - **Whose side it is on.** The realms of [[Noxar]] and of [[Luxar]] both stand against [[Ishna]], and Ishna's forces went through [[The Ruins of Elturel|Elturel]] to attack Infernum. That doesn't make it a good place.
 > - **What a bargain costs.** The soul is owned, so it never reaches the [[Machinery of Death]] and is never born again. The signer loses every life they would have had. Nobody but the [[Ferrun]] knows that souls come back, so nobody else knows that is the price.
 > - **Who it protects.** Only the devil. The souls it owns stand between it and Ishna's corruption. The signer gets what they asked for and nothing else, and Ishna can still turn them. A devil needs a great many souls to stay safe, so bargains were never an answer for an army, and [[Vecna]] had to make the [[Forgeborn]].
-> - **The gods.** The Noxan gods who live here came to be in [[The Second Age]], and none of them are good.
+> - **The gods.** The Noxan gods who live here came to be in [[The Second Age]], and none of them are good. [[Iskarra]] is one.
 > - **Open:** how the first soul was taken, whether the devils know what they are taking, and who rules there.

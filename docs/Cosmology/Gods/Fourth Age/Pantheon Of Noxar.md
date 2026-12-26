@@ -4,7 +4,7 @@ status: draft
 tags: []
 aliases: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 
 ![[Noxarian]]
@@ -13,7 +13,7 @@ updated: '2026-12-06'
 
 ![[Bael]]
 
-![[Moloch]]
+![[Iskarra]]
 ![[Lillith]]
 
 ![[Isolde]]
