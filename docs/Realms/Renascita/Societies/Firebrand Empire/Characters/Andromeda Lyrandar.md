@@ -52,6 +52,7 @@ Andromeda dreamed of being a sailor on a sunlit deck, with every port and storm 
 - [[Elar Phiarlan II]]
 - [[Hephaestus]]
 - [[Dhaarga Orien]] and [[Kasbin Jorasco]]
+- [[Junxiang]]
 - [[Murder on the Night Lady]]
 
 ## Open Questions

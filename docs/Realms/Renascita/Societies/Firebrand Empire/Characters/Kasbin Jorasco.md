@@ -43,6 +43,7 @@ Later Kasbin had a nightmare about a dungeon. The creatures in it were too many 
 
 ## Connections
 - [[Andromeda Lyrandar]] and [[Dhaarga Orien]]
+- [[Junxiang]]
 - [[Murder on the Night Lady]]
 
 ## Open Questions
