@@ -21,9 +21,9 @@ So the machinery fills, a little with every death. When it is full, the universe
 
 ## Since the Schism
 
-Since the [[Psychic Schism]] the machinery no longer does its work cleanly. Souls still pass through, but they come out with part of their Luminis still clinging to them, and what is not carried on is never stored. Where it goes depends on who tells it. [[Ferrun]] engineers say the separation has failed, and the machine draws but no longer holds. Kyojin shamans say the gate between worlds stands half shut, and the Luminis spills into the dark beyond it. In the Empire's taverns they say the old wheel simply bleeds. All of them agree on what can be seen. The charge no longer rises, and children are born already tired (see [[Soul#The weariness|the weariness]]).
+Since the [[Psychic Schism]] the machinery no longer does its work cleanly. Souls still pass through, but they come out with part of their Luminis still clinging to them, and what is not carried on is never stored. The [[Ferrun]] are the only people of this age who still know the machinery is there, and even they can't agree where it goes. Some of their engineers say the separation has failed, and the machine draws but no longer holds. Others say the gate between worlds stands half shut, and the Luminis spills into the dark beyond it. The oldest of them say the wheel simply bleeds. All of them agree on what can be seen. The charge no longer rises, and children are born already tired (see [[Soul#The weariness|the weariness]]).
 
-Every people has its own rites for the dead, and its own idea of what waits on the far side. All of them, in one way or another, have a name for the wheel.
+Every other people has its own rites for the dead, and its own idea of what waits on the far side. None of them suspects that the dead come back. The old names for the wheel are still written down here and there, and almost nobody who reads them knows what they mean.
 
 Known in select circles as the Animus Machina in the [[Firebrand Empire]] and among the [[Arcanii]] and [[Velastri]] of [[Thraysian Magocracy]] it is called Alat Altanasukh and among the ancient people of [[Solaran]] it was called - The Divine Sun.
 
