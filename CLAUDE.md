@@ -224,7 +224,8 @@ person: start people, faiths and rumours from the town's note.
   country (`_country`, by people). `drawn_from` says which. `body-creatures.toml` says what each faction
   sends: a new faction needs adding. The XP to spend is the free SRD 5.2's.
 - **Monsters.** From challenge 11 the strongest creature is this world's own: a `monster` note, never public, whose name and past
-  say nothing of the book. Its lair's hoard comes from `treasure`. Aberrations are the common threat; slaads and dinosaurs
+  say nothing of the book. It always has a hoard (from `treasure`); a hard
+  fight mostly does, and few others: `--pin encounter.0._hoard=yes` gives one anyway. Aberrations are the common threat; slaads and dinosaurs
   are only in Mokoweri. `scripts/creatures.py --from <5etools folder>` writes the stat blocks in `docs/Rulebooks/Creatures/`
   (add `--lists` to rewrite the `creature*` lists: names, challenge, sort, terrain, book and page, **never rules text**).
 - `hidden_fields: [curse, location]` on a note keeps those fields off the public site. The repo still shows them.

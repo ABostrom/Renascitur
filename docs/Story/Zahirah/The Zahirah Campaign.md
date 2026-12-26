@@ -5,13 +5,15 @@ tags:
   - zahirah
 aliases:
   - Zahirah Campaign
+party_level: 1
+party_size: ''
 setting:
   - "[[Zahirah]]"
   - "[[Al-Ramal]]"
 leads_to: ''
 follows: ''
 created: '2026-12-06'
-updated: '2026-12-13'
+updated: '2026-12-26'
 ---
 # The Zahirah Campaign
 

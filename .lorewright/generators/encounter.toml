@@ -115,5 +115,7 @@ drawn_from = { on = "{_cause}", cases = { danger = "{location}", person = "{_foe
 # The strongest are this world's own, with a note of their own. People have names already.
 _people = { on = "{_sort}", cases = { "outlaws|soldiers|cultists|mages|hobgoblins" = "yes" }, else = "no" }
 _own = { on = "{_people}/{_shape}", cases = { "no/alone|no/led" = { on = "{_worth}", cases = { ">=7200" = "yes" } } } }
-_hoard = { on = "{_sort}", cases = { "wild|growing|oozes|dinosaurs|slaads" = { table = { yes = 1, no = 1 } } }, else = "yes" }
+# A whole hoard is worth weeks of coin to a new party: a named monster has one, a hard fight mostly does, few others do.
+_odds_hoard = { on = "{_own}", cases = { yes = "sure" }, else = { on = "{_sort}", cases = { "wild|growing|oozes|dinosaurs|slaads" = "slim" }, else = "{difficulty}" } }
+_hoard = { on = "{_odds_hoard}", cases = { sure = "yes", high = { table = { yes = 2, no = 1 } }, slim = { table = { yes = 1, no = 5 } } }, else = { table = { yes = 1, no = 3 } } }
 name = { names = "Common", kind = "encounter", parts = { place = "{location}" } }
