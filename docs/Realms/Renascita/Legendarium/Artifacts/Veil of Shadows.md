@@ -4,15 +4,15 @@ status: draft
 tags: []
 aliases: []
 era_of_creation: ''
-created_by: "[[Lillith]]"
+created_by: "[[Ilvane]]"
 current_location: ''
 material: []
 historical_bearers: []
 created: '2026-12-06'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 ## Description
-The Veil of Shadows is a powerful magical veil created by Lillith, the Mistress. This veil is made from a shimmering black fabric that seems to absorb all light that touches it. The Veil of Shadows is imbued with Lillith's divine power, and it grants its wearer the ability to move unseen and unheard, just like a shadow. The veil also has the ability to silence its wearer's footsteps and muffle their breathing, making them nearly impossible to detect. The Veil of Shadows is a symbol of stealth and subterfuge, and it is said that those who wear it are able to move through the world unnoticed, like ghosts in the night.
+The Veil of Shadows is a powerful magical veil created by Ilvane, the Mistress. This veil is made from a shimmering black fabric that seems to absorb all light that touches it. The Veil of Shadows is imbued with Ilvane's divine power, and it grants its wearer the ability to move unseen and unheard, just like a shadow. The veil also has the ability to silence its wearer's footsteps and muffle their breathing, making them nearly impossible to detect. The Veil of Shadows is a symbol of stealth and subterfuge, and it is said that those who wear it are able to move through the world unnoticed, like ghosts in the night.
 
 ## Powers / Properties
 *Legendary Item (Headwear), Requires Attunement*
