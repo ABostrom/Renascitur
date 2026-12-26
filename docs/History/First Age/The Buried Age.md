@@ -19,7 +19,7 @@ What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sigh
 
 The gates took them [[The Solarans Reach the Stars|to other worlds]], and ships followed where there was no gate to step out of. They remade dead worlds until people could live on them. [[Per Akhet]] was built to carry the traffic, with the [[Arcane Observatory]] above it.
 
-No people since have lived as well. Nobody in a Solaran city went hungry, and sickness was something their healers dealt with in an afternoon. There was no money and no crown. People studied, made things and looked after the living world, and were honoured for what they added to it. They lived for centuries, and most of them spent that time getting very good at something they loved.
+It was a true golden age, and nothing was rotten underneath it. No people since have lived as well. Nobody in a Solaran city went hungry, and sickness was something their healers dealt with in an afternoon. There was no money and no crown. People studied, made things and looked after the living world, and were honoured for what they added to it. They lived for centuries, and most of them spent that time getting very good at something they loved.
 
 To the other peoples of the world they were hard to tell from gods. They stepped out of rings of light, healed the dying, and brought rain to places that had none. They never asked to be worshipped, and it made them uncomfortable, but shrines to them went up all the same.
 
@@ -28,14 +28,18 @@ This is by far the longest part of their history. Whole ages of Solaran life cam
 ## The Afternoon
 *5500 to 8500*
 
+[[Ishna Awakens|Ishna stirred]] around 5000, far out in the void, and the corruption seeped into the world over centuries. It came first as bad dreams, then as [[Ishna Corrupts Mortals|whispers and secret cults]]. The Solarans had nothing in their history to compare it to, and were slow to see it for what it was.
+
 Fewer souls were coming back. The Solarans [[Solaran Research of the World Trees|turned to the World Trees]] to find out why, and then to building an answer. [[Iris Andras]] worked on [[Mokoweri]]. The best minds of every world were called home, and in 7000 the [[The Endless Sun Is Constructed|Endless Sun]] was lit.
 
-It burned well for fifteen hundred years. Nobody alive when it failed had ever known the sky without it.
+[[Syuul, The Devourer|Syuul]] was one of their most respected scientists, and nobody thought to doubt him. He had gone over to the corruption while he studied it, and he worked against his own people from inside for years.
+
+The Endless Sun burned well for fifteen hundred years. Nobody alive when it failed had ever known the sky without it.
 
 ## The Evening
 *8500 to 10000*
 
-[[The Fall of the Endless Sun|The Endless Sun broke]]. The far worlds went first, one at a time, over five hundred years. [[Collapse of Solara|Solara fell]] in 9000, and Per Akhet went under when its light failed. A few ships and a few gates brought home the people who were left, and their children had other names for themselves.
+[[The Fall of the Endless Sun|The Endless Sun broke]], rotted through by [[Ishna]] with Syuul's help. The far worlds went first, one at a time, over five hundred years. [[Collapse of Solara|Solara fell]] in 9000, and Per Akhet went under when its light failed. A few ships and a few gates brought home the people who were left, and their children had other names for themselves.
 
 ## How It Was Forgotten
 1. **The land covered it.** Sand came over Solara, the sea over Per Akhet and jungle over the works on Mokoweri.
@@ -43,6 +47,7 @@ It burned well for fifteen hundred years. Nobody alive when it failed had ever k
 3. **War finished it.** Solaran remnants were still dangerous in [[The Second Age]], and the [[The Forge Wars|Forge Wars]] were fought through what was left. Armies still knew the way to Solara then.
 4. **Everything useful was reused.** Walls became foundations, and tools became holy relics. Words stayed in use after their meaning went.
 5. **What was remembered turned into gods.** The oldest tales of shining people who came down from the sun are about Solarans, though the names in them were lost long ago.
+6. **They were blamed for it.** The few who know there was a great people before this one will say that they reached too far and brought it on themselves. It isn't true. They were betrayed and brought down, and nobody is left to say so.
 
 ## What Is Left, and What People Make of It
 
