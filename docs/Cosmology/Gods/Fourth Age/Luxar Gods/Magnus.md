@@ -2,14 +2,15 @@
 components: [deity]
 status: draft
 tags: []
-aliases: []
+aliases:
+  - Magnus Hammerfell
 pantheon: ''
 domain: []
 residence: ''
 era_of_emergence: ''
 worshipped_by: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 # God of Craft, The All Father
 
