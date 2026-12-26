@@ -1,0 +1,24 @@
+# The world's calendar: what the Timeline reads dates by. Years start again in each age, so 4A 120 is the 120th year
+# of the Fourth Age. Months, days and the calendar's own name aren't settled.
+numbering = "age"
+present = "4A 256"
+
+[[age]]
+note = "The First Age"
+tag = "1A"
+
+[[age]]
+note = "The Second Age"
+tag = "2A"
+
+# How long the Third Age was isn't settled, so its events have an order and no years.
+[[age]]
+note = "The Third Age"
+tag = "3A"
+vague = true
+
+# `start` only sets this age after the Second for the timeline: 4A years never change when it does.
+[[age]]
+note = "The Fourth Age"
+tag = "4A"
+start = 12001

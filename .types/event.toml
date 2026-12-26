@@ -5,6 +5,9 @@ body = ["What Happened", "Causes", "Consequences", "Sources"]
 colour = { dark = "#E0A070", light = "#8E4E1F" }
 
 [fields]
+kind = { type = "text", note = "what sort of thing it was: battle, betrayal, fire, founding..." }
+date = { type = "text", note = "4A 120, c. 4A 9, or a plain year on the old count" }
+end = { type = "text", note = "when it was over, if it lasted" }
 aat-event-start-date = { type = "text" }
 aat-event-end-date = { type = "text" }
 aat-render-enabled = { type = "text", default = "true" }
@@ -12,6 +15,10 @@ timelines = { type = "list<text>" }
 era = { type = "text" }
 location = { type = "text", place = true }
 participants = { type = "list<text>" }
-caused_by = { type = "list<text>" }
-caused = { type = "list<text>" }
+caused_by = { type = "list<link>", to = ["event"] }
+caused = { type = "list<link>", to = ["event"] }
+over = { type = "text", note = "what it was over, or how it began" }
+outcome = { type = "text", note = "how it ended" }
+cost = { type = "text", note = "what it cost" }
+remembered = { type = "text", note = "how it is remembered now" }
 chronicled_in = { type = "list<text>" }

@@ -5,6 +5,8 @@ body = []
 
 [fields]
 about = { type = "text", note = "the note it tells differently: an item, a person, an event" }
+claim = { type = "text", note = "what they say happened" }
+date = { type = "text", note = "when they say it was, if they put it at another time" }
 kind = { type = "enum", values = ["true", "out of date", "mistaken", "lie", "unsettled"] }
 truth = { type = "enum", values = ["true", "false", "partly", "open"] }
 told_by = { type = "list<text>", note = "who tells it: write (lie) after a name that knows better" }

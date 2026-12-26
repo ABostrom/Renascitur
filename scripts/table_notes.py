@@ -76,6 +76,11 @@ NOTES = {
         ("Stones, by what each is worth", "gems"), ("Works of art, by what each is worth", "art"),
         ("A people's lesser works, 25 or 250 gp", "art-low"), ("A people's great works, 750 gp and up", "art-high"),
         ("What ties a work of art to the lore", "art-tie")]),
+    "Tables for History": ("What happened here, and who hasn't forgotten. The `history` and `ruin` generators put them together.", [
+        ("What happened", "event-kinds"), ("What it was over", "event-over"), ("How it ended", "event-outcomes"), ("What it cost", "event-costs"),
+        ("How it is remembered", "event-remembered"), ("What somebody whose people were there says", "tellings"),
+        ("What was lost", "lost-things"), ("What people say of what was lost", "lost-things-said"),
+        ("Who built a ruin", "builders")]),
     "Tables for Encounters": ("What is out there, and what it is doing. The `encounter` generator puts them together for a party's level.", [
         ("What they are doing", "encounter-doing"), ("What makes it worse", "encounter-twists"), ("The ground", "encounter-ground"),
         ("A way out other than killing them all", "encounter-ways-out"), ("What a monster was once", "monster-once"),

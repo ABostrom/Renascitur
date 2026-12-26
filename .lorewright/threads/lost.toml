@@ -1,0 +1,7 @@
+# Something lost, and somebody who wants it.
+name = "Lost and wanted"
+from = ["region", "settlement"]
+query = 'item && lost_in != "" && sought_by != "" && (lost_in.location == "{it}" || location.province == "{it}" || sought_by.location == "{it}")'
+each = "sought_by"
+says = "{other} wants {it}"
+run = "rumour"

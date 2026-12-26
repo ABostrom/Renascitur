@@ -1,0 +1,22 @@
+# How somebody whose people were there tells it. Two of them seldom agree, and which is right is left open: that is
+# lore to decide. The Timeline shows a telling's own date beside the event's, where it differs.
+description = "How somebody whose people were there tells what happened"
+makes = ["account"]
+context = false
+folder = "Story/Tellings"
+
+[from.character]
+about = "its.marked_by"
+told_by = "it"
+
+[fields]
+_sort = { on = "{about.kind}", cases = { "battle|siege|raid|rising" = "fighting", "betrayal|feud|fall of a family|trial" = "quarrel", "founding|treaty|discovery" = "making" }, else = "harm" }
+_heard = { query = 'account && about == "{about}" && claim != ""', one = true }
+claim = { list = "tellings-{_sort}", not = ["{_heard.claim}"] }
+heard = { list = "rumour-sources" }
+kind = "unsettled"
+truth = "open"
+_year = { on = "{about.date}", cases = { "4A 1" = "blank", "4A *" = { range = ["max({about.date:last} - 6, 2)", "min({about.date:last} + 6, 255)"], chance = 0.35 } } }
+date = { on = "{_year}", cases = { "*" = "4A {_year}" } }
+publish = "false"
+name = "{about.name}, as {told_by.name} tells it"

@@ -1,0 +1,6 @@
+# A ruin whose end is no event yet.
+name = "No past"
+from = ["region"]
+query = 'landmark && province == "{it}" && nature == ruin && ruined_in == ""'
+says = "Nobody has written down what ended {it}"
+run = "ruin"

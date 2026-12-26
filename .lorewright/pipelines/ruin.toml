@@ -1,0 +1,68 @@
+# A ruin with a past: a new one in a region, or one that is there, which only has its blanks filled. What ended it is an
+# event on the timeline; something was lost there, and somebody still wants it.
+description = "A ruin with a past: who built it, what ended it, what was lost there and who still wants it"
+
+[[stage]]
+id = "ruin"
+generator = "ruin"
+
+[[stage]]
+id = "past"
+generator = "ruin-past"
+to = "ruin"
+fill = true
+optional = true
+
+[[stage]]
+id = "end"
+generator = "event"
+from = "ruin"
+link_back = "ruined_in"
+existing = 'event && name == "{its.ruined_in}"'
+optional = true
+
+[[stage]]
+id = "after"
+generator = "event"
+from = "end"
+chance = 0.4
+link_back = "caused"
+existing = 'event && caused_by == "{it}"'
+optional = true
+
+[[stage]]
+id = "lost"
+generator = "lost-thing"
+from = "ruin"
+chance = 0.85
+existing = 'item && location == "{it}" && sought_by != ""'
+optional = true
+
+[[stage]]
+id = "heirs"
+generator = "person"
+from = "lost"
+n = [1, 2]
+link_back = "sought_by"
+optional = true
+
+[[stage]]
+id = "grudge"
+ties = "rivals"
+among = "heirs"
+n = 1
+optional = true
+
+[[stage]]
+id = "reckoning"
+generator = "reckoning"
+to = "heirs"
+optional = true
+
+[[stage]]
+id = "tellings"
+generator = "telling"
+from = "heirs"
+when = { field = "marked_by", is = "*" }
+chance = 0.8
+optional = true
