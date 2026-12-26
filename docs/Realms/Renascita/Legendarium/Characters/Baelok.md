@@ -46,7 +46,7 @@ He found Isolde at Ellesandra's door and thought she had betrayed him. He killed
 
 He served Vecna from then on. When an army of slaads destroyed the citadel, he and Isolde got away to the fortress of [[Kasabian|Kas]]. Baelok had [[Vecna|Vecna's]] eye. Isolde fled again, and he couldn't go with her, because he was bound to that plane. The slaads caught him alone and tortured him to find out where the eye was.
 
-A band of adventurers saved him, and he made them kill him. He couldn't fight any more or leave, and if the slaads came back they would have the eye. He wept for Ienna before the end and said he should never have abandoned her. Ruttna, a gnome of the woods with fungus growing in his skin, took the eye.
+A band of adventurers saved him, and he made them kill him. He couldn't fight any more or leave, and if the slaads came back they would have the eye. He wept for Ienna before the end and said he should never have abandoned her. [[Ruttna]], a gnome of the woods with fungus growing in his skin, took the eye.
 
 ## Connections
 
