@@ -23,6 +23,15 @@ It was a true golden age, and nothing was rotten underneath it. No people since 
 
 To the other peoples of the world they were hard to tell from gods. They stepped out of rings of light, healed the dying, and brought rain to places that had none. They never asked to be worshipped, and it made them uncomfortable, but shrines to them went up all the same.
 
+The great events of it, in order:
+
+- **2300.** [[The First Green World]], when a living ship first brought a dead world to life.
+- **2600.** [[The Doors to the Elements]] were opened.
+- **2900.** [[The Raising of the Line]] at Per Akhet.
+- **3300.** [[The Celestar Settle in Imperium]].
+- **3800.** [[The Severance]], when the gate to [[Thargrun]] was cut.
+- **4800.** [[The Making of Solaran Obsidian]], with [[Muradin]].
+
 This is by far the longest part of their history. Whole ages of Solaran life came and went inside it, and by the end there were already ruins of their own that they could not explain.
 
 ## The Afternoon
