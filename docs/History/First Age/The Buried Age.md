@@ -54,6 +54,8 @@ The Endless Sun burned well for fifteen hundred years. Nobody alive when it fail
 
 The [[Saurian|Saurians]] lived through all of it. The Solarans had made them to withstand corruption, and they did. The Solarans had wronged them badly in the making, had come to know it, and ran out of time to put it right.
 
+Everything since runs from the fall. The Solarans were good people up to the end, and then it all spilled out at once. The [[Aberrations|aberrations]] came out of it, and [[Ishna]] with a will of their own. So did the [[Rahalan Nomads]], from the ships [[Tin Asuf]] launched, and the bargains of [[Infernum]], from the Solarans who were trapped there and desperate. The wars of [[The Second Age]] were fought over what was left.
+
 ## How It Was Forgotten
 1. **The land covered it.** Sand came over Solara, the sea over Per Akhet and jungle over the works on Mokoweri.
 2. **The survivors split up.** Each people kept the part they understood. The [[Arcanii]] kept magic and the [[Mokuun]] kept living things. The Ferrun kept machines, and a good deal more, but they were behind their own doors and nobody knew they were there.
