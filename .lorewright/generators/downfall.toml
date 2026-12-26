@@ -1,0 +1,25 @@
+# A place that stands today, lost for a while: taken, burned or left. It only runs inside `history`, where `recovery`
+# always follows, so nothing that is there in 4A 256 is said to have ended. `never-falls` lists the places it leaves alone.
+description = "How a place was lost for a while (part of history, which always wins it back)"
+makes = ["event"]
+context = false
+folder = "History/Fourth Age"
+
+[from.event]
+location = "its.location"
+caused_by = "it"
+
+[fields]
+era = "[[The Fourth Age]]"
+participants = { copy = "its.participants" }
+kind = { on = "{its.kind}", cases = { "battle|siege|raid|rising" = { table = { capture = 3, burning = 1 } } }, else = { table = { burning = 1, flight = 2 } } }
+_from = { range = ["max({its.end:last}, {its.date:last})", "max({its.end:last}, {its.date:last})"] }
+_year = { range = ["min({_from} + 1, 256)", "min({_from} + 14, 256)"] }
+date = "4A {_year}"
+over = { on = "{kind}", cases = { capture = { list = "event-over-fighting" } }, else = { list = "event-over-harm" } }
+outcome = { list = "event-outcomes-fall", within = ["{kind}"] }
+cost = { list = "event-costs", chance = 0.8 }
+remembered = { list = "event-remembered" }
+_spot = "{location}"
+_plain = { on = "{_spot}", cases = { "The *" = "event-plain" }, else = "event" }
+name = { names = "Common", kind = "{_plain}|event-plain", gender = "{kind}", parts = { place = "{_spot}" } }

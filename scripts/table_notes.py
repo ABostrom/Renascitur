@@ -79,6 +79,7 @@ NOTES = {
     "Tables for History": ("What happened here, and who hasn't forgotten. The `history` and `ruin` generators put them together.", [
         ("What happened", "event-kinds"), ("What it was over", "event-over"), ("How it ended", "event-outcomes"), ("What it cost", "event-costs"),
         ("How it is remembered", "event-remembered"), ("What somebody whose people were there says", "tellings"),
+        ("How a place fell for a while", "event-outcomes-fall"), ("Why it was won back or built again", "event-over-recovery"), ("What came of that", "event-outcomes-recovery"),
         ("What was lost", "lost-things"), ("What people say of what was lost", "lost-things-said"),
         ("Who built a ruin", "builders")]),
     "Tables for Encounters": ("What is out there, and what it is doing. The `encounter` generator puts them together for a party's level.", [

@@ -27,6 +27,10 @@ _region = { on = "{location.components}", cases = { region = "{location}" }, els
 _continent = { copy = "location.continent", else = { copy = "_region.continent" } }
 _culture = { group = "cultures", of = ["{location}", "{location.controlled_by}", "{_region}", "{_region.controlled_by}", "{_continent}"] }
 
+# Whether it stands today. What is no ruin is there in 4A 256, so nothing here says that it ended: a place that stands
+# falls only in `history`, by `downfall`, and `recovery` always follows. `never-falls` lists the places that never do.
+_safe = { group = "never-falls", of = ["{location}", "{location.inside}"] }
+
 # What. A ruin's own `past` says what ended it; an event leads to another sort.
 # A town that burned once doesn't burn again in every run, and a place falls only once: what happened there since
 # happened in a ruin.
@@ -38,7 +42,9 @@ _schism = { query = 'landmark && name == "{it}" && links_to == "Psychic Schism"'
 _fell = { on = "{_old}", cases = { ruin = { on = "{its.past}+{_schism}", cases = { "+*" = { on = "{_schism}", cases = { "*" = "schism" } } }, else = { on = "{its.past}", cases = { "*Schism*" = "schism", "*plague*" = "plague", "*siege*" = "siege", "*burned*" = "fire", "*single night*" = "disappearance", "*undermined*" = "collapse", "*robbed*" = "raid", "*lost its light*" = "failing of the wards", "*flooded*" = "flood", "*sealed*" = "plague" } } } } }
 _after = { on = "{its.kind}", cases = { "battle|siege|raid|rising" = "quarrel|harm|making", "betrayal|feud|fall of a family|trial" = "fighting|quarrel", "founding|treaty|discovery" = "quarrel|fighting" }, else = "fighting|quarrel|making" }
 _among = { on = "{_old}{_since}", cases = { ruin = "ends a place", yes = "in a ruin" }, else = { on = "{location.components}", cases = { region = "befalls a country" }, else = { on = "{its.components}", cases = { event = "{_after}" } } } }
-kind = { on = "{_fell}", cases = { schism = "last night", "plague|siege|fire|disappearance|collapse|raid|failing of the wards|flood" = "{_fell}" }, else = { list = "event-kinds", within = ["{_among}"], not = ["{its.kind}", "{_had}"], else = { list = "event-kinds", within = ["{_among}"], not = ["{its.kind}"] } } }
+# A house that is still there wasn't the family that fell.
+_spared = { on = "{its.components}+{_was_in.components}", cases = { "*house*" = "fall of a family" } }
+kind = { on = "{_fell}", cases = { schism = "last night", "plague|siege|fire|disappearance|collapse|raid|failing of the wards|flood" = "{_fell}" }, else = { list = "event-kinds", within = ["{_among}"], not = ["{its.kind}", "{_had}", "{_spared}"], else = { list = "event-kinds", within = ["{_among}"], not = ["{its.kind}", "{_spared}"] } } }
 _sort = { on = "{kind}", cases = { "battle|siege|raid|rising" = "fighting", "betrayal|feud|fall of a family|trial" = "quarrel", "founding|treaty|discovery" = "making" }, else = "harm" }
 
 # Which age. Only the holds, Khalgar and ruins are old enough for one nobody can date. Two cities fell long before.
@@ -53,7 +59,7 @@ _self = { on = "{its.components}", cases = { "faction|house|organisation" = "{it
 _was_in = { on = "{its.components}", cases = { event = { copy = "its.participants", one = true } } }
 _near = { query = '{_bodies} && links_to == "{_region}"', chance = 0.7, else = { query = '{_bodies} && links_to == "{_continent}"' } }
 _blamed = { on = "{_fell}", cases = { schism = "no" }, else = "{_dated}" }
-_one = { on = "{_blamed}", cases = { yes = { on = "{_self}", cases = { "*" = "{_self}" }, else = { on = "{_was_in}", cases = { "*" = "{_was_in}" }, else = { on = "{_sort}", cases = { "fighting|quarrel" = "{_near}" }, else = { copy = "location.controlled_by", chance = 0.5 } } } } } }
+_one = { on = "{_blamed}/{kind}", cases = { "yes/fall of a family" = "blank", "yes/*" = { on = "{_self}", cases = { "*" = "{_self}" }, else = { on = "{_was_in}", cases = { "*" = "{_was_in}" }, else = { on = "{_sort}", cases = { "fighting|quarrel" = "{_near}" }, else = { copy = "location.controlled_by", chance = 0.5 } } } } } }
 _other = { on = "{_one}/{_sort}", cases = { "/fighting|/quarrel" = "blank", "*/fighting|*/quarrel" = { query = '{_bodies} && links_to == "{_region}"', not = ["{_one}", "{_one.parent_faction}"], chance = 0.6, else = { query = '{_bodies} && links_to == "{_continent}"', not = ["{_one}", "{_one.parent_faction}"] } } } }
 participants = { value = ["{_one}", "{_other}"] }
 
@@ -72,13 +78,17 @@ end = { on = "{_until}", cases = { "*" = "4A {_until}" } }
 # Why, and what came of it.
 caused_by = { on = "{_fell}", cases = { schism = "[[Psychic Schism]]" }, else = { on = "{_culture}", cases = { Imperial = { on = "{_year}", cases = { "9-30" = "[[Night War]]" } } } } }
 over = { on = "{_fell}", cases = { schism = "blank" }, else = { list = "event-over-{_sort}" } }
-outcome = { list = "event-outcomes-{_sort}" }
+outcome = { on = "{_old}", cases = { ruin = { list = "event-outcomes-end" } }, else = { list = "event-outcomes-{_sort}" } }
 cost = { list = "event-costs", chance = 0.8 }
 remembered = { list = "event-remembered" }
 # What it can leave behind: a ruin, or something lost. Nothing where nobody has said where it happened.
 _left = { on = "{location}", cases = { "*" = { on = "{_era}/{kind}", cases = { "Fourth Age/battle|Fourth Age/siege|Fourth Age/raid" = "both", "Fourth Age/rising|Fourth Age/betrayal|Fourth Age/feud|Fourth Age/fall of a family|Fourth Age/trial" = "lost", "Fourth Age/fire|Fourth Age/plague|Fourth Age/famine|Fourth Age/flood|Fourth Age/failing of the wards|Fourth Age/collapse|Fourth Age/disappearance" = "ruin" } } } }
 
+# Whether it can lead to a fall that is put right after: once for a place, in good time, and never for one on the list.
+_can_fall = { on = "{_safe}/{_since}/{_old}/{_before}/{_era}/{location.components}", cases = { "////Fourth Age/settlement|////Fourth Age/landmark*" = { on = "{_year}", cases = { "2-225" = "yes" } } } }
+
 # A ruin's old name reads better than "The Ruins of...".
 _spot = { on = "{location}", cases = { "The Ruins of *" = { copy = "location.aliases", one = true } }, else = "{location}" }
+_ended = { on = "{_old}", cases = { ruin = "end-" } }
 _plain = { on = "={_spot}", cases = { "=|=The *" = "event-plain" }, else = "event" }
-name = { names = "Common", kind = "{_plain}|event-plain", gender = "{kind}", parts = { place = "{_spot}" } }
+name = { names = "Common", kind = "{_ended}{_plain}|{_plain}|event-plain", gender = "{kind}", parts = { place = "{_spot}" } }

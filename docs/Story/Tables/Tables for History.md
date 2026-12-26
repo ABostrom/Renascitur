@@ -102,33 +102,46 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 ## How it ended
 
+### How it ended: end
+
+| d9 | |
+|---|---|
+| 1 | Nobody was left to surrender |
+| 2 | Nobody came to look for a year |
+| 3 | Half got away, and built further off |
+| 4 | Those who got out never said what they had done |
+| 5 | The ground was held and then given up |
+| 6 | They were relieved a day too late |
+| 7 | They shut the doors and waited |
+| 8 | What could be carried was carried, and the rest was left |
+| 9 | The last ones out locked the gate behind them |
+
 ### How it ended: fighting
 
-| d10 | |
+| d9 | |
 |---|---|
 | 1 | Both sides said they had won |
 | 2 | The losers were let go, and not forgiven |
 | 3 | It stopped when the food did |
-| 4 | The gates were opened from inside |
-| 5 | The wrong leader was killed |
-| 6 | They were relieved a day too late |
-| 7 | It was settled by two people in a tent |
-| 8 | Nobody was left to surrender |
-| 9 | The ground was held and then given up |
-| 10 | Darkness ended it, and what came with the darkness |
+| 4 | The wrong leader was killed |
+| 5 | It was settled by two people in a tent |
+| 6 | The walls held, and little else did |
+| 7 | Help came on the last day it could have |
+| 8 | Darkness ended it, and what came with the darkness |
+| 9 | They paid them to go away, and went on paying |
 
 ### How it ended: harm
 
 | d8 | |
 |---|---|
-| 1 | It burned itself out |
-| 2 | They shut the doors and waited |
-| 3 | Half came back, and built further off |
-| 4 | Those who stayed never said what they had done |
-| 5 | It was stopped at the last street |
-| 6 | Help came, and stayed, and sent a bill |
-| 7 | The dead were counted twice and the numbers differ |
-| 8 | Nobody came to look for a year |
+| 1 | It stopped as suddenly as it began |
+| 2 | It was stopped at the last street |
+| 3 | Help came, and stayed, and sent a bill |
+| 4 | The dead were counted twice and the numbers differ |
+| 5 | They were back at work within the month, and never spoke of it |
+| 6 | Somebody was blamed, and somebody else moved away |
+| 7 | It took ten years to put right |
+| 8 | The ones who stayed were given the best of what was left |
 
 ### How it ended: making
 
@@ -148,7 +161,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 1 | One side left before dawn with what they could carry |
 | 2 | A judge took money from both |
 | 3 | It was hushed up, badly |
-| 4 | The name was struck from every door |
+| 4 | One name was struck from every door |
 | 5 | The innocent one confessed |
 | 6 | They were made to share a table once a year |
 | 7 | It went to blows at a funeral |
@@ -232,6 +245,41 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 4 | My people took the blame to spare a child |
 | 5 | Nothing was stolen: it was lent |
 | 6 | The one who began it dined out on it for years |
+
+## How a place fell for a while
+
+| d7 | |
+|---|---|
+| 1 | The gates were opened from inside |
+| 2 | They left with what they could carry |
+| 3 | A third of them stayed, and hid |
+| 4 | The banner was hidden before it could be taken |
+| 5 | It was given up to save the people in it |
+| 6 | Everybody got out but the ones who went back |
+| 7 | The wells were saved, and not much else |
+
+## Why it was won back or built again
+
+| d6 | |
+|---|---|
+| 1 | A vow made on the road out |
+| 2 | The road, which had nowhere else to stop |
+| 3 | Graves nobody would leave |
+| 4 | A winter with nowhere better to go |
+| 5 | A claim somebody else was about to make |
+| 6 | A purse from a stranger |
+
+## What came of that
+
+| d7 | |
+|---|---|
+| 1 | It was built again on the old lines, and one street crooked |
+| 2 | Half of those who came back had never lived there |
+| 3 | The first thing they mended was the well |
+| 4 | They found it swept, and nobody knows by whom |
+| 5 | The ones who had stayed were not thanked |
+| 6 | It was dearer than anybody had promised |
+| 7 | The old families had the first choice, and it is still resented |
 
 ## What was lost
 

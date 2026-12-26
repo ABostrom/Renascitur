@@ -1,13 +1,12 @@
-# How a fight ended.
+# How a fight ended, for a place that came through it. What ends a place is in event-outcomes-end.
 values = [
   "both sides said they had won",
   "the losers were let go, and not forgiven",
   "it stopped when the food did",
-  "the gates were opened from inside",
   "the wrong leader was killed",
-  "they were relieved a day too late",
   "it was settled by two people in a tent",
-  "nobody was left to surrender",
-  "the ground was held and then given up",
+  "the walls held, and little else did",
+  "help came on the last day it could have",
   "darkness ended it, and what came with the darkness",
+  "they paid them to go away, and went on paying",
 ]

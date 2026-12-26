@@ -1,0 +1,12 @@
+# Places that no generated event may take, burn down or empty, not even for a while. Anything inside one is safe too.
+# These are the seats of nations and of the Great Houses, the great cities, and the chief cities of their countries.
+# Add a name to protect a place, or take one out to let it fall (it is always won back or rebuilt).
+[groups]
+yes = [
+  # seats of nations
+  "Lion's Rest", "Magnus's Rest", "Uftine", "Thundrakar", "Draumhavn", "Zahirah", "Eltabarr", "Calvereth",
+  # seats of the Great Houses
+  "Lux Oescus", "Port Ardere", "Raining Bay", "Old Westgate",
+  # chief cities
+  "Thelassia", "Port Zyranzaru", "The City of Gold", "The Forge of Souls",
+]
