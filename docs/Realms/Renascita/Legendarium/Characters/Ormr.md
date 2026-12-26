@@ -20,7 +20,7 @@ gender: ''
 role: []
 magic: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 # Ormr - Thunder of the deep 
 Ancient Bronze Dragon
@@ -29,4 +29,4 @@ Ancient Bronze Dragon
 Taught the [[Stormbound|Stormbound Dwarves]] how to smith [[Skyforged Steel]] through [[Stormforging]]
 
 Location: [[Thundrakar]]
-Possesion: [[Rotor of return]]
+Possesion: [[Rotor of Return]]
