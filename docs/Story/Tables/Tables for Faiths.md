@@ -112,14 +112,6 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 3 | A debt forgiven is a debt remembered |
 | 4 | The poor are only customers who have not arrived yet |
 
-### What they hold to be true: Bael
-
-| d3 | |
-|---|---|
-| 1 | Rage is grief that has stood up |
-| 2 | A clean loss is worse than a dirty win |
-| 3 | Whoever bleeds first has been honest first |
-
 ### What they hold to be true: Bahamut
 
 | d3 | |
@@ -168,6 +160,14 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 1 | What hurts is true |
 | 2 | Nobody has the right to be comforted before they are finished |
 | 3 | The ones who wronged you are owed your full attention |
+
+### What they hold to be true: Kaveth
+
+| d3 | |
+|---|---|
+| 1 | Rage is grief that has stood up |
+| 2 | A clean loss is worse than a dirty win |
+| 3 | Whatever you can take was always yours |
 
 ### What they hold to be true: Lillith
 
