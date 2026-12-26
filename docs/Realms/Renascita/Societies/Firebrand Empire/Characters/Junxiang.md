@@ -39,7 +39,7 @@ Junxiang was one of the party that went looking for the stolen plans of [[The Ni
 
 He once dreamed of a wasteland, and of a warrior named [[Unimus]] who had lost everything and learned to live again. In the dream he had called Unimus brother.
 
-Cyrus was due to be executed on a platform in the middle of the square in [[Lion's Rest]], and the party were there to watch. Hooded members of the [[VPVD]] came to break him out, and the party tried to stop them. As the others fled, a mage who fought with manacles broke Junxiang's neck.
+Cyrus was due to be executed on a platform in the middle of the square in [[Lion's Rest]], and the party were there to watch (see [[The Attempted Execution of Cyrus]]). Cyrus made a big speech. Then hooded members of the [[VPVD]] came to break him out, and the party tried to stop them. As the others fled, a mage who fought with manacles broke Junxiang's neck.
 
 Cyrus got away. He had a line for Junxiang:
 

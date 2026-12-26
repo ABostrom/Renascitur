@@ -15,7 +15,7 @@ economy: ''
 population: ''
 founded_era: ''
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-26'
 leadership: []
 overseer: "[[Kheros Medani]]"
 houses:
@@ -49,3 +49,6 @@ The proud capital of the [[Firebrand Empire]], seat of the Emperor and the great
 ## Other Landmarks
 - [[The Honour Grounds]]: the Lion's Rest chapter of the [[Vinculum Juris]].
 - [[The King's Pin]]: a tavern in the rougher part of the city, run by [[Vincento d'Noffrio]].
+
+## History
+- [[The Attempted Execution of Cyrus]], on a platform in the middle of the square.
