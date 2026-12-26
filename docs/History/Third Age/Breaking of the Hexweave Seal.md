@@ -11,7 +11,7 @@ caused_by: []
 caused: []
 chronicled_in: []
 created: '2023-06-18'
-updated: '2026-12-08'
+updated: '2026-12-26'
 ---
 
 ## What Happened
@@ -21,5 +21,10 @@ updated: '2026-12-08'
 The death slaad general bound in the [[Book of Vile Darkness]] was set loose, and with it went the secret of where every pylon stood. That was all [[Ishna]] needed.
 
 ## Consequences
+
+> [!note]- Behind the screen
+> - **The old gods fell.** Most of the gods of that time had risen in [[The Second Age]]. [[Ishna]] came through at the end of [[The Third Age]] and killed or captured them.
+> - **The keeper of the dead.** The one Ishna most wanted was the goddess who kept the [[Machinery of Death]]. Ishna took her alive and still has her.
+> - **The new gods.** [[Unimus]], [[Magnus]], [[Aubrek]] and [[Fernando]] rose into the gap the old gods left.
 
 ## Sources
