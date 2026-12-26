@@ -46,4 +46,5 @@ Later Dhaarga dreamed of a vast machine in the void with its gears locked. A gen
 
 ## Connections
 - [[Andromeda Lyrandar]] and [[Kasbin Jorasco]]
+- [[Junxiang]]
 - [[Murder on the Night Lady]]
