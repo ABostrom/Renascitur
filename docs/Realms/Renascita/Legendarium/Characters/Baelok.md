@@ -44,7 +44,7 @@ Ellesandra went to a hag for revenge. Baelok began to dream of a flayed man, and
 
 He found Isolde at Ellesandra's door and thought she had betrayed him. He killed Ellesandra, who cursed him and Isolde as she died: "You will live a lifetime of suffering and pain for every soul you have harmed in this life." He and Isolde were still fighting when the fire took them, along with hundreds of other people.
 
-He has served Vecna ever since. He still weeps for Ienna.
+He served Vecna from then on. When an army of slaads destroyed the citadel, he and Isolde fled with [[Vecna|Vecna's]] eye and hid in the fortress of [[Kas]]. The slaads caught him there and tortured him to find out where the eye was. A band of adventurers got him out. He told them he was too weak to guard it any longer, and he wept for Ienna, whom he said he should never have abandoned.
 
 ## Connections
 
