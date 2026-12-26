@@ -15,7 +15,7 @@ economy: ''
 population: ''
 founded_era: ''
 created: '2024-04-07'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 
 %% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%
@@ -51,6 +51,8 @@ The Archives of the Ancients are hidden in a natural cavern behind a waterfall, 
 
 > [!note]- Behind the screen
 > The Archives hold the truth about the Saurians: the [[Solaran|Solarans]] made them. Only the Elders know it. Everyone else in Aeloria has lost it, along with any memory that there were Solarans at all.
+>
+> One of the Elders, [[Elder Kirex|Kirex]], betrays the city to [[Syuul, The Devourer|Lord Syuul]] (see [[Attack on Aeloria]]).
 
 ## The Warrior's Grove
 
