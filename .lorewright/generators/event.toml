@@ -32,7 +32,9 @@ _old = { on = "{its.nature}", cases = { ruin = "ruin" } }
 _fell = { on = "{_old}", cases = { ruin = { on = "{its.past}", cases = { "*Schism*" = "schism", "*plague*" = "plague", "*siege*" = "siege", "*burned*" = "fire", "*single night*" = "disappearance", "*undermined*" = "collapse", "*robbed*" = "raid", "*lost its light*" = "failing of the wards", "*flooded*" = "flood", "*sealed*" = "plague" } } } }
 _after = { on = "{its.kind}", cases = { "battle|siege|raid|rising" = "quarrel|harm|making", "betrayal|feud|fall of a family|trial" = "fighting|quarrel", "founding|treaty|discovery" = "quarrel|fighting" }, else = "fighting|quarrel|making" }
 _among = { on = "{_old}", cases = { ruin = "ends a place" }, else = { on = "{location.components}", cases = { region = "befalls a country" }, else = { on = "{its.components}", cases = { event = "{_after}" } } } }
-kind = { on = "{_fell}", cases = { schism = "last night", "plague|siege|fire|disappearance|collapse|raid|failing of the wards|flood" = "{_fell}" }, else = { list = "event-kinds", within = ["{_among}"], not = ["{its.kind}"] } }
+# A town that burned once doesn't burn again in every run.
+_had = { query = 'event && location == "{location}"', field = "kind", n = 99 }
+kind = { on = "{_fell}", cases = { schism = "last night", "plague|siege|fire|disappearance|collapse|raid|failing of the wards|flood" = "{_fell}" }, else = { list = "event-kinds", within = ["{_among}"], not = ["{its.kind}", "{_had}"], else = { list = "event-kinds", within = ["{_among}"], not = ["{its.kind}"] } } }
 _sort = { on = "{kind}", cases = { "battle|siege|raid|rising" = "fighting", "betrayal|feud|fall of a family|trial" = "quarrel", "founding|treaty|discovery" = "making" }, else = "harm" }
 
 # Which age. Only the holds, Khalgar and ruins are old enough for one nobody can date. Two cities fell long before.
