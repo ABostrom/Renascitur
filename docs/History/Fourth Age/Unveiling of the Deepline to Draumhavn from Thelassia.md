@@ -4,6 +4,7 @@ status: draft
 tags: []
 aliases: []
 timelines: []
+date: 4A 256
 era: "[[The Fourth Age]]"
 location: ''
 participants: []

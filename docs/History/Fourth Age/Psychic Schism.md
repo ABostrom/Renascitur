@@ -5,6 +5,7 @@ tags: []
 aliases:
   - Schism
 timelines: []
+date: 4A 1
 era: "[[The Fourth Age]]"
 location: ''
 participants: []

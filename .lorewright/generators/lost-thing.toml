@@ -1,0 +1,30 @@
+# Something lost when a place or a family fell, that somebody still wants: a charter, a banner, a ring. It is no
+# magic item (`magic-item` makes those). Where it lies is for the GM. Where no ruin near by could hold it, nobody has
+# said where it is, and a rumour of it comes out `unsettled`.
+description = "Something lost when a place or a family fell, that somebody still wants"
+makes = ["item"]
+context = false
+folder = "Realms/Renascita/Legendarium/Items"
+
+[from.landmark]
+location = "it"
+lost_in = "its.ruined_in"
+
+[from.event]
+lost_in = "it"
+
+[fields]
+_from = { on = "{location}", cases = { "*" = "{location}" }, else = { copy = "lost_in.location" } }
+_region = { on = "{_from.components}", cases = { region = "{_from}" }, else = { copy = "_from.province" } }
+location = { on = "{_region}", cases = { "*" = { query = 'landmark && province == "{_region}" && nature == ruin', chance = 0.7 } } }
+_culture = { group = "cultures", of = ["{_from}", "{_from.controlled_by}", "{_region}", "{_region.controlled_by}", "{_from.continent}", "{_region.continent}"] }
+rarity = "uncommon"
+kind = { list = "lost-things+lost-things-{_culture}+lost-things-{_culture}" }
+condition = { list = "conditions" }
+marks = { list = "keepsake-marks", chance = 0.6 }
+known_for = { list = "lost-things-said" }
+bearers = { copy = "lost_in.participants", one = true }
+hidden_fields = { on = "{location}", cases = { "*" = "location" } }
+_spot = { on = "{_from}", cases = { "The Ruins of *" = { copy = "_from.aliases", one = true } }, else = "{_from}" }
+_plain = { on = "{_spot}", cases = { "The *" = "lost-plain" }, else = "lost" }
+name = { names = "Common", kind = "{_plain}|lost-plain", parts = { place = "{_spot}", what = "{kind}" } }

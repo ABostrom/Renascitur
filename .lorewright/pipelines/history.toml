@@ -1,0 +1,76 @@
+# What happened to a place or a body before now: events, what came of them, and the marks they left. Start it from an
+# event to make what came of that.
+description = "The past of a place, house or faction: events that led to one another, and the ruins, lost things and grudges they left"
+
+[[stage]]
+id = "events"
+generator = "event"
+n = [2, 3]
+
+[[stage]]
+id = "after"
+generator = "event"
+from = "events"
+when = { field = "location", is = "*" }
+chance = 0.7
+link_back = "caused"
+optional = true
+
+[[stage]]
+id = "later"
+generator = "event"
+from = "after"
+chance = 0.4
+link_back = "caused"
+optional = true
+
+[[stage]]
+id = "ruins"
+generator = "ruin"
+from = "events"
+when = { field = "_left", is = "both|ruin" }
+chance = 0.45
+optional = true
+
+[[stage]]
+id = "past"
+generator = "ruin-past"
+to = "ruins"
+optional = true
+
+[[stage]]
+id = "lost"
+generator = "lost-thing"
+from = "events"
+when = { field = "_left", is = "both|lost" }
+chance = 0.6
+optional = true
+
+[[stage]]
+id = "heirs"
+generator = "person"
+from = "lost"
+n = [1, 2]
+link_back = "sought_by"
+optional = true
+
+[[stage]]
+id = "grudge"
+ties = "rivals"
+among = "heirs"
+n = [0, 1]
+optional = true
+
+[[stage]]
+id = "reckoning"
+generator = "reckoning"
+to = "heirs"
+optional = true
+
+[[stage]]
+id = "tellings"
+generator = "telling"
+from = "heirs"
+when = { field = "marked_by", is = "*" }
+chance = 0.8
+optional = true
