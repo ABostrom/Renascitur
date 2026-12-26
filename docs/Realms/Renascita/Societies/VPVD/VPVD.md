@@ -23,4 +23,4 @@ An organisation of revolutionaries who wish to see the [[Firebrand Empire]] dism
 
 This organisation is headed by the most wanted man in the empire [[Cyrus Odorous]].
 
-When the Empire tried to execute Cyrus in [[Lion's Rest]], hooded members of the VPVD broke him out. [[Junxiang]] died trying to stop them.
+When the Empire [[The Attempted Execution of Cyrus|tried to execute Cyrus]] in [[Lion's Rest]], hooded members of the VPVD broke him out. [[Junxiang]] died trying to stop them.

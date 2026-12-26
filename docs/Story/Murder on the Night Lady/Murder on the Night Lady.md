@@ -37,7 +37,9 @@ The people who can help are never the ones the law would send you to.
 7. **[[Arthur Denison]] and [[Bix]].** Something is hunting them through the jungle. Arthur has found a [[Solaran]] outpost.
 
 ### The execution of Cyrus
-[[Cyrus Odorous]] is on a platform in the middle of the square in [[Lion's Rest]], and the party are there to watch him die. Hooded members of the [[VPVD]] break him out, and the party try to stop them. As the others flee, a mage who fights with manacles kills [[Junxiang]] by breaking his neck. It is a brutal death.
+See [[The Attempted Execution of Cyrus]].
+
+[[Cyrus Odorous]] is on a platform in the middle of the square in [[Lion's Rest]], and the party are there to watch him die. He makes a big speech. Then hooded members of the [[VPVD]] break him out, and the party try to stop them. As the others flee, a mage who fights with manacles kills [[Junxiang]] by breaking his neck. It is a brutal death. The city descends into chaos.
 
 ### The dreams
 Each of the party dreamed. [[Dhaarga Orien|Dhaarga]] stood in the void in front of a vast machine whose gears had locked, with motes of light and dark drifting round it and falling away into nothing. It showed Dhaarga cities built and destroyed, and lives lived, lost and lived again. A gentle voice said that it was broken, and that mortal hands would have to start it again.
