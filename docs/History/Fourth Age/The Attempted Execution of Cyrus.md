@@ -29,7 +29,7 @@ The [[Firebrand Empire]] put [[Cyrus Odorous]] on a platform in the middle of th
 
 He made a long speech from it. Then his comrades in the [[VPVD]] came in hoods and freed him.
 
-[[Junxiang]] and his companions had come to watch, and they tried to stop the rescue. As the others fled, a mage who fought with manacles broke Junxiang's neck.
+[[Junxiang]] and his companions had come to watch, and they tried to stop the rescue. As the others fled, one of Cyrus's acolytes, a mage who fought with manacles, broke Junxiang's neck.
 
 ## Consequences
 The city descended into chaos. Some of Cyrus's followers used it to run south to the [[Raining Bay]] and put out to sea. Junxiang's companions went after them (see [[Murder on the Night Lady]]).

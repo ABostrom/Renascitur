@@ -26,12 +26,12 @@ created: '2023-06-18'
 updated: '2026-12-26'
 ---
 ## Description
-A mage revolutionary who works for the [[VPVD]] and wants to free the world from the chains of tyranny.
+A mage revolutionary who works for the [[VPVD]] and wants to free the world from the chains of tyranny. Cyrus is a very powerful mage.
 
 Magic is expressly banned in the [[Firebrand Empire]], and practising it is what made Cyrus a heretic there. As he puts it: "I was born a mage. The Empire made me a criminal."
 
 ## History
-The Empire tried to execute Cyrus on a platform in the middle of the square in [[Lion's Rest]] (see [[The Attempted Execution of Cyrus]]). He made a big speech, and then hooded members of the [[VPVD]] broke him out. [[Junxiang]] tried to stop them, and a mage with manacles broke his neck. In the chaos some of Cyrus's followers got out to the south (see [[Murder on the Night Lady]]).
+The Empire tried to execute Cyrus on a platform in the middle of the square in [[Lion's Rest]] (see [[The Attempted Execution of Cyrus]]). He made a big speech, and then hooded members of the [[VPVD]] broke him out. [[Junxiang]] tried to stop them, and one of Cyrus's acolytes, a mage who fought with manacles, broke his neck. In the chaos some of Cyrus's followers got out to the south (see [[Murder on the Night Lady]]).
 
 ## Quotes
 - "They work their fingers to the bone serving an Emperor they'll never meet! I must show them there is more to life!"
