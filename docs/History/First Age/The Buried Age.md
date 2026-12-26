@@ -41,6 +41,8 @@ The Endless Sun burned well for fifteen hundred years. Nobody alive when it fail
 
 [[The Fall of the Endless Sun|The Endless Sun broke]], rotted through by [[Ishna]] with Syuul's help. The far worlds went first, one at a time, over five hundred years. [[Collapse of Solara|Solara fell]] in 9000, and Per Akhet went under when its light failed. A few ships and a few gates brought home the people who were left, and their children had other names for themselves.
 
+The [[Saurian|Saurians]] lived through all of it. The Solarans had made them to withstand corruption, and they did. The Solarans had wronged them badly in the making, had come to know it, and ran out of time to put it right.
+
 ## How It Was Forgotten
 1. **The land covered it.** Sand came over Solara, the sea over Per Akhet and jungle over the works on Mokoweri.
 2. **The survivors split up.** Each people kept the part they understood. The [[Arcanii]] kept magic, the [[Ferrun]] kept machines and the [[Mokuun]] kept living things. None of them had enough to explain the whole.
