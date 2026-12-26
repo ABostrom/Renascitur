@@ -9,7 +9,7 @@ era_of_invention: ''
 invented_by: ''
 discipline: ''
 created: '2026-12-25'
-updated: '2026-12-25'
+updated: '2026-12-26'
 ---
 A Gaia is a living ship, and the home of a clan of the [[Rahalan Nomads]]. She is grown from a seed and a person (see [[Arawen]]), she sails on sand, and she lives for many generations. Outsiders usually take her for a great tree under some druid's enchantment. The Rahalans say she is family and leave it at that.
 
@@ -51,6 +51,8 @@ The [[Solaran|Solarans]] put a moon-sized machine in orbit around the sun and se
 
 They grew them in orchards above the sky, where nothing limited their size. A full-grown ship was as long as a mountain range. She had rivers in her, and weather, and forests with animals living in them, and people could be born aboard and grow old without reaching the far end. She needed no fuel but starlight. She healed when she was damaged and bore daughters when a fleet was wanted.
 
+Her work was terraforming. A ship would come down on a barren world and spend a few centuries making it fit to live on. Her roots broke rock into soil and drew water up from deep underground. Her leaves changed the air. When the ground was ready she released plants and animals from her archive, a few kinds at a time, and when it could manage without her she left for the next one.
+
 Her crew were changed to suit wherever she was going. If a world was too dark they were given an owl's eyes for it, and if it was too hot they were given a lizard's skin. It took a few weeks and could be undone. The gifts of the clans are what is left of that, stuck on one setting for thousands of years.
 
 By that measure every ship in the desert is a seedling. The largest of them has never had the light, the water or the ground to become anything more.
@@ -71,9 +73,9 @@ By that measure every ship in the desert is a seedling. The largest of them has 
 - **Movement.** The keel vibrates. At the right pitch dry sand stops behaving as a solid and flows like water, and she swims through it. The same field once held her clear of the ground. She no longer has the power for that.
 - **Memory.** No soul carries memories, and hers doesn't either. What a ship remembers is written in the wood, thread by thread, and copied into every seed. That is why a daughter knows what her mother knew.
 - **Cleaning the blood.** The Solarans had begun to find ways of bringing aberrant energy back into harmony, and built that resistance into the [[Saurian|Saurians]]. The ships have the same work in them. They break the corruption down, a little every month, for everyone aboard.
-- **The beasts.** The ships were built to stock new worlds. When the desert turned, each of them put her clean stock in the safest place she had, which was her crew.
+- **The beasts.** The archive held the animals she was meant to release. When the desert turned, each of them put her clean stock in the safest place she had, which was her crew.
 
 ### Still in There
-These systems are dormant in every ship: flight, a hull that can seal against the void, star charts, a barrier like the one [[Irasandra]] holds around Mokoweri, and the ability to grow any animal in her archive from nothing. None has been used since the landing.
+The ships don't terraform any more, and nobody alive knows they ever did. These systems are dormant in every one of them: the terraforming, flight, a hull that can seal against the void, star charts, a barrier like the one [[Irasandra]] holds around Mokoweri, and the ability to grow any animal in her archive from nothing. None has been used since the landing.
 
 **Open:** what it would take to wake them, how much of the person is left at the core, and what becomes of that soul when the ship dies.
