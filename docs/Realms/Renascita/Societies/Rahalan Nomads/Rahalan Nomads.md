@@ -72,6 +72,8 @@ The hunters are the worst of it. They kill a beast for its horn or its venom and
 
 They find it hard to forgive. To them the land is ill, and these are people who go through its pockets.
 
+There has never been a war between them, or a treaty. Nobody has sat down to talk about it at all. A Thraysian looks at the desert and asks what it is worth, a Rahalan asks what it needs, and each thinks the other's question is a strange one. At the stone they are polite. They trade, they say little, and both sides are glad when it is over.
+
 ## The Edge Trade
 
 The clans trade with Thraysia very little, and only for what they can't do without. A few people go to the edge with hides, bone and finished blades, get what they came for and leave the same day. They deal with [[Khadir Zahir]] where they can, because he has taken the trouble to know them.
