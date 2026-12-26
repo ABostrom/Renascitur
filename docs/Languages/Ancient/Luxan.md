@@ -31,6 +31,7 @@ Luxan is short and hard, with few vowels written down. Long names are built by s
 | Djet | forever | |
 | Heb | festival | Heb Ba, the festival of souls |
 | Maat | order, balance, what is right | |
+| Mu | water | |
 | Ntr | divine | Ba Ntr |
 | Per | house | |
 | Ruuth | illumination, insight | [[Mokoruuth]] |
