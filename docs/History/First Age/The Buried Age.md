@@ -19,6 +19,10 @@ What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sigh
 
 The gates took them [[The Solarans Reach the Stars|to other worlds]], and ships followed where there was no gate to step out of. They remade dead worlds until people could live on them. [[Per Akhet]] was built to carry the traffic, with the [[Arcane Observatory]] above it.
 
+No people since have lived as well. Nobody in a Solaran city went hungry, and sickness was something their healers dealt with in an afternoon. There was no money and no crown. People studied, made things and looked after the living world, and were honoured for what they added to it. They lived for centuries, and most of them spent that time getting very good at something they loved.
+
+To the other peoples of the world they were hard to tell from gods. They stepped out of rings of light, healed the dying, and brought rain to places that had none. They never asked to be worshipped, and it made them uncomfortable, but shrines to them went up all the same.
+
 This is by far the longest part of their history. Whole ages of Solaran life came and went inside it, and by the end there were already ruins of their own that they could not explain.
 
 ## The Afternoon
@@ -38,6 +42,7 @@ It burned well for fifteen hundred years. Nobody alive when it failed had ever k
 2. **The survivors split up.** Each people kept the part they understood. The [[Arcanii]] kept magic, the [[Ferrun]] kept machines and the [[Mokuun]] kept living things. None of them had enough to explain the whole.
 3. **War finished it.** Solaran remnants were still dangerous in [[The Second Age]], and the [[The Forge Wars|Forge Wars]] were fought through what was left. Armies still knew the way to Solara then.
 4. **Everything useful was reused.** Walls became foundations, and tools became holy relics. Words stayed in use after their meaning went.
+5. **What was remembered turned into gods.** The oldest tales of shining people who came down from the sun are about Solarans, though the names in them were lost long ago.
 
 ## What Is Left, and What People Make of It
 
