@@ -78,7 +78,7 @@ There has never been a war between them, or a treaty. Nobody has sat down to tal
 
 The clans trade with Thraysia very little, and only for what they can't do without. A few people go to the edge with hides, bone and finished blades, get what they came for and leave the same day. They deal with [[Khadir Zahir]] where they can, because he has taken the trouble to know them.
 
-Not every clan accepts even that much. Some haven't been to the stone in generations. They say a beast is killed to be used, and that selling part of it to be hung on a rich man's wall is waste, whatever comes back in exchange. Clans that do trade say it is easy to be proud with a full store. When the ships meet it is one of the first things they argue about.
+Not every clan accepts even that much. Some haven't been to the stone in generations. They say a beast is killed to be used, and that selling part of it to be hung on a rich man's wall is waste, whatever comes back in exchange. Clans that do trade say it is easy to be proud with a full store. When the ships meet for [[Tafukt n'Ehod]] it is one of the first things they argue about.
 
 What they come for is metal and medicine. There are no mines in the deep desert, and a steel needle or a cooking pot is worth more to a clan than any sword. The medicine is for fevers and infections, childbirth and bad teeth, the ordinary troubles that the Moonblood does nothing for.
 
@@ -177,6 +177,8 @@ People sleep well after the Moonblood. Tempers cool and appetites come back, and
 **Arawen, the Blooming Ceremony:** A Gaia's blooming is a rare and momentous occasion, occurring only under specific, auspicious conditions. This event is marked by the Festival of New Roots, a celebration that encompasses both joyous festivities and solemn rites. The emergence of a new heartseed from a Gaia is witnessed by the entire tribe, and the selection of a new Grove Shaper for the nascent ship is a process steeped in ritual and significance. It is also the first sign that the clan will one day divide (see [[#Clans and Motherships]]). The new Grove Shaper carries the seed in their own body, and the ship grows from them (see [[Arawen]]).
 
 **Tedis, the Return of the Dead:** The dead go back to the ship. The body is laid in *tedis*, the belly, which is what the Rahalans call the black, wet bed around the Heartroot. It lies there among the leaf-fall and the bones of everyone who went before, and the Gaia takes it. In a season it is soil. In a few years it is wood, and there is a little more shade on the deck than there was. The beast goes back with the body, to wait for a child not yet born, so to leave one of the clan lying in the sand is the worst thing a Rahalan can do.
+
+**Tafukt n'Ehod, the Sun of the Night:** About once in a generation, on the day of the long Black Noon, all the clans meet deep in the desert to name their dead (see [[Tafukt n'Ehod]]).
 
 #### Cultural and Spiritual Significance
 

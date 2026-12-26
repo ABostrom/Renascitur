@@ -140,6 +140,7 @@ The names are in the old tongue of the Rahalans. The beasts are given above.
 | Timsi | fire |
 | Illen | the green pastures; the garden in the dream |
 | Tadwat | a bride's journey; the parting of a clan |
+| Tafukt | sun |
 | Takarakit | reserve |
 | Tamerawt | foremother; the person a ship grows from |
 | Tedis | belly; the bed around the Heartroot where the dead are laid |
