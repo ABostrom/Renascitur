@@ -8,11 +8,12 @@ cultures:
   - "[[Dwarven Clans]]"
 work: []
 serves: []
-form_of: []
+form_of:
+  - "[[Smith]]"
 forms: []
 traditions: []
 created: '2026-12-25'
-updated: '2026-12-25'
+updated: '2026-12-26'
 ---
 # Runesmith
 

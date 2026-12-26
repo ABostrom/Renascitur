@@ -9,11 +9,12 @@ cultures:
 work: []
 serves:
   - "[[Night Warriors]]"
-form_of: []
+form_of:
+  - "[[Hunter]]"
 forms: []
 traditions: []
 created: '2026-12-25'
-updated: '2026-12-25'
+updated: '2026-12-26'
 ---
 # Yaeger
 
