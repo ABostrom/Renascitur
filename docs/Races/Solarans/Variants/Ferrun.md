@@ -17,10 +17,12 @@ spoken-language:
   - "[[Dwarven]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 
 # Ferrun
+
+![[ferrun-concept.webp|300]]
 
 **Summary:**  
 The Ferrun are descendants of the [[Solaran|Solarans]] who rejected the arcane and natural paths to embrace innovation and craftsmanship. They founded the industrial city of [[Thelassia]], mastering metallurgy, rune magic, and engineering.

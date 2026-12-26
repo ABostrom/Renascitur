@@ -17,10 +17,12 @@ spoken-language:
   - "[[Thraysian Common]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 
 # Mokuun
+
+![[mokuun-concept.webp|300]]
 
 **Summary:**  
 The [[Mokuun]] are [[Solaran|Solarans]] who embraced nature and live in harmony with the jungles of their island home. They are spiritual, resilient, and guardians of the sacred tree [[Irasandra]].

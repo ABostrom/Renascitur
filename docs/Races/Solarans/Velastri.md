@@ -15,6 +15,8 @@ updated: '2026-12-26'
 
 # Velastri
 
+![[velastri-concept.webp|300]]
+
 **Summary:**  
 The Velastri are a distinct and fearsome race descended from [[Solaran|Solarans]] who became corrupted and twisted by the harsh environment of [[Infernum]]. They embody infernal might and arcane power.
 
