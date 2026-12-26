@@ -14,13 +14,13 @@ era_of_emergence: "[[The Second Age]]"
 worshipped_by:
   - "[[Rahalan Nomads]]"
 race: "[[Solaran]]"
-living_status: ascended
+living_status: dead
 nature: divine
 importance: major
 gender: female
 spouse: "[[Ketharion]]"
 created: '2026-12-24'
-updated: '2026-12-24'
+updated: '2026-12-26'
 ---
 ## Description
 
@@ -65,7 +65,10 @@ Something had followed them out of Solara, a hunger drawn to light. The other sh
 Tin Asuf had taken the worst of the landing and was dying. She had saved thousands of lives, and the [[Luminis]] of it was enough to raise her to godhood, as it did [[Muradin]]. She left the wreck of her ship in her own shape again, lit the altar lamp and walked away into the desert, so that the hunger would follow her instead of them.
 
 ### Why She Doesn't Come
-It is still following her. If she went to the ships she would lead it to them, so she stays away.
+The hunger went on following her. If she had gone to the ships she would have led it to them, so she stayed away.
+
+### Her Death
+Tin Asuf was one of the old gods who were killed when [[Ishna]] came through at the end of [[The Third Age]]. The [[Rahalan Nomads|Rahalans]] don't know it. They still say her name and leave the water out, but there is no god there to hear them in the way there was.
 
 ### Threads
 - **What the clans heard.** She called *don't follow me* to the ships and *follow me* to the hunger. The wolf clans and the lion clans each remember half of it.
