@@ -20,7 +20,7 @@ Kaveth wears a crown of broken horns, and none of them grew there. His followers
 He resides in the realm of [[Infernum]].
 
 ## History
-Kaveth was a nobody in Infernum, a clerk who kept another devil's ledger. One night he killed his master with his bare hands. He went on to kill the lords of Infernum one after another, and it made him a god.
+Kaveth was a nobody in Infernum, a [[Vorastri]] clerk who kept another devil's ledger. One night he killed his master with his bare hands. He went on to kill the lords of Infernum one after another, and it made him a god.
 
 > [!note]- Behind the screen
 > - **Why he kills devils.** When he killed his master, every soul his master owned became his. After that he saw no point in bargaining. A bargain wins one soul, and a dead lord leaves thousands.

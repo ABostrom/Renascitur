@@ -22,7 +22,7 @@ She resides in the realm of [[Infernum]].
 
 > [!note]- Behind the screen
 > - **What she enjoys.** She ruins people for the pleasure of it. She likes them to destroy whatever they love most with their own hands, and to want to do it. Then she drops the disguise and watches them understand.
-> - **What she gets.** Souls, which she needs for the same reason every devil does. Most people would never sign. Someone who has just done the worst thing they will ever do will sign anything to make it stop.
+> - **What she gets.** Souls, which she needs for the same reason all the [[Vorastri]] do. Most people would never sign. Someone who has just done the worst thing they will ever do will sign anything to make it stop.
 > - **The first Velastri.** She walked out of Infernum with the ones who had stopped feeding, and was everybody's friend while they built a town, married and had children. Then she took the town in one night. The [[Velastri]] come from the few who got away.
 > - **How she rose.** In [[The Forge Wars]] she visited everyone in a besieged city, one by one, and told each of them their family would live if they signed and killed one neighbour. By morning they had all done it. The siege had been lifted the day before.
 > - **Her succubi.** Each of them gave her somebody who trusted them, and found out they liked it.
