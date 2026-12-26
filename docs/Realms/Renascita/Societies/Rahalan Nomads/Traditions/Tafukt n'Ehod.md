@@ -16,7 +16,7 @@ updated: '2026-12-26'
 Tafukt n'Ehod, the sun of the night, is the only time all the clans of the [[Rahalan Nomads]] come together. It is held deep in the desert on the day of the long Black Noon, when [[Umbra]] crosses the face of [[Sol]] and stays there. Shorter ones come and go. The long one comes about once in a generation, and the elders of every ship keep their own count of the years. Thraysians who have heard of it call it *Layl al-Zuhr*, the night at noon. On that day they stay indoors.
 
 ## The Gathering
-Ships start to arrive a month beforehand. They draw up in a great ring with their bows facing inwards, each line in the place it has always had. The scorpion's place is left empty. Nobody knows of a scorpion ship, but there are twelve places and always have been.
+Ships start to arrive a month beforehand. They draw up in a great ring with their bows facing inwards, each line in the place it has always had.
 
 The weeks before the day are the best most Rahalans will ever have. Marriages are made between clans. Old quarrels are heard by all the elders together, and what they decide is final. People meet cousins they have only heard about, and there is racing, trading, showing off and a great deal of food.
 
