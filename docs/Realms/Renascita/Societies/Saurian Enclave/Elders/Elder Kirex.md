@@ -23,13 +23,16 @@ role:
   - guardian / warrior
 magic: []
 created: '2024-12-29'
-updated: '2026-07-22'
+updated: '2026-12-26'
 ---
 ### Elder Kirex
 
 **Appearance:** As the youngest Elder, Kirex has an athletic build, his scales a vibrant bronze that speaks of his frequent patrols under the sun. His attire is less ornate, functional yet dignified, with a cloak clasped with a brooch shaped like a guardian’s shield. His gaze is direct, challenging yet fair.
 
 **Greeting:** "The trials do not end at the edge of the forest," Kirex states, assessing the players with a critical eye. "They continue here, in every decision we make for the future of our people. Show us that your resolve is matched by your wisdom."
+
+> [!note]- Behind the screen
+> Kirex knows what the Archives hold: that the [[Solaran|Solarans]] made the [[Saurian|Saurians]]. He betrays his people and sides with [[Syuul, The Devourer|Lord Syuul]] in the [[Attack on Aeloria]].
 
 ## Corruption
 
