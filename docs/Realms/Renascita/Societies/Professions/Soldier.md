@@ -8,10 +8,11 @@ cultures: []
 work: []
 serves: []
 form_of: []
-forms: []
+forms:
+  - "[[Battle Sister]]"
 traditions: []
 created: '2026-12-25'
-updated: '2026-12-25'
+updated: '2026-12-26'
 ---
 # Soldier
 

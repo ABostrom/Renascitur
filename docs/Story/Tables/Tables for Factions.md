@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-25'
+updated: '2026-12-26'
 ---
 # Tables for Factions
 
@@ -311,7 +311,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 1-5 | Sentinel |
 | 6-7 | Serjeant |
 | 8 | Armourer |
-| 9 | Scout |
+| 9 | [[Scout]] |
 
 ### Posts in the world's own factions: honourbound
 

@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-25'
+updated: '2026-12-26'
 ---
 # Tables for People
 
@@ -26,7 +26,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 23-24 | [[Merchant]] |
 | 25-34 | Labourer |
 | 35 | [[Healer]] |
-| 36 | Gravedigger |
+| 36 | [[Gravedigger]] |
 
 ### What they do: the Empire
 

@@ -10,7 +10,7 @@ values = [
   "[[Merchant]]",
   "labourer",
   "[[Healer]]",
-  "gravedigger",
+  "[[Gravedigger]]",
 ]
 [weights]
 "[[Smith]]" = 0.6
@@ -22,4 +22,4 @@ values = [
 "[[Merchant]]" = 0.2
 "labourer" = 1
 "[[Healer]]" = 0.15
-"gravedigger" = 0.1
+"[[Gravedigger]]" = 0.1

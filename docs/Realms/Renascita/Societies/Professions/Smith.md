@@ -9,7 +9,8 @@ cultures:
 work: []
 serves: []
 form_of: []
-forms: []
+forms:
+  - "[[Runesmith]]"
 traditions:
   - "[[Radiant Forging]]"
   - "[[Flameforging]]"
@@ -17,7 +18,7 @@ traditions:
   - "[[Stormforging]]"
   - "[[Tideforging]]"
 created: '2026-12-25'
-updated: '2026-12-25'
+updated: '2026-12-26'
 ---
 # Smith
 
