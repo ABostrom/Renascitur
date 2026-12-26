@@ -128,8 +128,4 @@ Their fall is both a warning and an invitation—a call to restore the balance t
 ![[Final Words of Ketharion]]
 
 > [!note]- Behind the screen
-> Two great Solaran cities are still hidden on [[Renascita]]. [[Solara]] is under the desert of [[Al-Ramal]]. The other is under the sea off [[Mokoweri]], and the way to it is through [[Port Zyranzaru]]. Getting down there takes a submersible.
->
-> **Open:** the second city's name, how it sank, and what became of its people.
->
-> **Inspiration:** Atlantis, and James Gurney's *Dinotopia: The World Beneath*.
+> Two great Solaran cities are still hidden on [[Renascita]]. [[Solara]] is under the desert of [[Al-Ramal]]. The other is [[Per Akhet]], under the sea off [[Mokoweri]].
