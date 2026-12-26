@@ -60,7 +60,7 @@ The [[Pantheon Of Noxar]]. Not all of them are evil, and some of them are worse.
 | [[Tiamat]], the Deceiver | Trickery and twisted fate | Trickery | Those who like the odds rigged |
 | [[Isolde]], the Wailing Soul | Fear and pain | Death, Twilight | The grieving and the vengeful |
 | [[Ilvane]], the Mistress | Desire and temptation | Trickery, Life | Those who want, and want more |
-| [[Morbus]], the Blight Spreader | Disease and decay | Death | Hard to play well. Talk to the DM |
+| [[Nameless]], the god with no name | Secrets and silence | Trickery, Knowledge | Anyone with something they can never tell. Nobody knows where this god came from |
 
 ## Faiths Without a God
 Your soul does the work, so you don't strictly need anyone listening.

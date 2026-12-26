@@ -9,7 +9,7 @@ parent_faction: "[[Thraysian Magocracy]]"
 realm: "[[Renascita]]"
 era_founded: ''
 created: '2023-06-18'
-updated: '2026-12-13'
+updated: '2026-12-26'
 ---
 # The Inscripted Order
 
@@ -33,6 +33,8 @@ The Order's knowledge is nested. Most redactors know the sirrat, because they mu
 
 > [!warning] Behind the screen
 > Settled (13 Dec): the Inscripted Order is the Magocracy's secret police. The Redactors are not a separate order; redaction is the Order's own hidden work.
+>
+> **Who began it.** The Order goes back to the scribe who became the [[Nameless]], and to the people he made forget. The Order doesn't know this. His was the last name it erased for him.
 
 ## Membership
 

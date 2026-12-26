@@ -4,15 +4,15 @@ status: draft
 tags: []
 aliases: []
 era_of_creation: ''
-created_by: "[[Morbus]]"
+created_by: ''
 current_location: ''
 material: []
 historical_bearers: []
 created: '2026-12-06'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 ## Description
-Plaguebringer's Scythe is a legendary weapon gifted to the mortal champions of Morbus, the God of Pestilence. This fearsome weapon is made of a mysterious black metal that seems to be constantly corroding and rusting, yet never losing its sharp edge. The blade of the scythe is shaped like a wave of disease, with a jagged edge that seems to pulsate with an eerie green glow.
+Plaguebringer's Scythe is a legendary weapon gifted to the mortal champions of an old god of pestilence whose name is lost. This fearsome weapon is made of a mysterious black metal that seems to be constantly corroding and rusting, yet never losing its sharp edge. The blade of the scythe is shaped like a wave of disease, with a jagged edge that seems to pulsate with an eerie green glow.
 
 Those who wield Plaguebringer's Scythe are able to spread sickness and disease with each strike, as the weapon is imbued with the power to infect its victims with a variety of deadly plagues. Its wielder is also able to resist any disease or illness, making them immune to the same afflictions they spread.
 
@@ -21,7 +21,7 @@ Despite its dark power, Plaguebringer's Scythe is said to be a symbol of hope fo
 ## Powers / Properties
 *Weapon (Scythe), Artifact (Requires attunement by a creature of evil alignment)*
 
-The Plaguebringer's Scythe is a powerful weapon that has the ability to spread disease and pestilence wherever it is swung. It was created by Morbus, the Blight Spreader, and was wielded by his champion during the ancient wars.
+The Plaguebringer's Scythe is a powerful weapon that has the ability to spread disease and pestilence wherever it is swung. It was made by that god, and was wielded by their champion during the ancient wars.
 
 **Properties:**
 

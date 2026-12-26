@@ -186,14 +186,6 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 3 | Nothing is broken that can be named and measured |
 | 4 | The maker must sign the work, in shame or in pride |
 
-### What they hold to be true: Morbus
-
-| d3 | |
-|---|---|
-| 1 | The body was always going to lose, and may as well lose together |
-| 2 | The well are merely early |
-| 3 | Rot is how the world forgives |
-
 ### What they hold to be true: Muradin
 
 | d4 | |
@@ -202,6 +194,14 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 2 | Patience is the only tool that never blunts |
 | 3 | A debt sworn over iron outlasts the one who swore it |
 | 4 | The last blow is the one that matters |
+
+### What they hold to be true: Nameless
+
+| d3 | |
+|---|---|
+| 1 | A thing said aloud is already half lost |
+| 2 | Somebody has to be the one who knows |
+| 3 | Forgetting is the last kindness left to give |
 
 ### What they hold to be true: Saul
 

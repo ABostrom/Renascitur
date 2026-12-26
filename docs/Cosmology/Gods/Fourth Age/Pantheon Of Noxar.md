@@ -18,6 +18,6 @@ updated: '2026-12-26'
 
 ![[Isolde]]
 
-![[Morbus]]
+![[Nameless]]
 ![[Saul]]
 ![[Vecna]]
