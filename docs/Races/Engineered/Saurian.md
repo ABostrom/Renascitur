@@ -45,6 +45,8 @@ The Saurians are a deeply spiritual, reptilian humanoid race engineered by the a
 
 > [!note]- Behind the screen
 > The Saurians don't know that they were made, or that there were ever [[Solaran|Solarans]]. Only the Elders of [[Aeloria]] know the truth of where their people came from.
+>
+> The experiments in the logs below were not the work of the corruption, or of one cruel scientist. Kind and thoughtful people did them. The Solarans spoke of loving the Saurians, and meant it. They had made a people who could think and suffer, and for a long time it didn't occur to them to ask what that meant.
 
 ---
 
