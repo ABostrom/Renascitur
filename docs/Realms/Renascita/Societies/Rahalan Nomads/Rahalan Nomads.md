@@ -68,7 +68,9 @@ Thraysia stops where the deep desert starts. Its people have built up to the edg
 
 They don't understand the Rahalans and few of them have tried. They see people with no houses, no books and no licence for their magic, who eat things nobody should eat. In [[Sang-e Akhar]] the nomads may trade at the stone but not sleep in the town. The desert, as far as most Thraysians are concerned, is a dangerous place full of valuable things that nobody is using.
 
-The Rahalans find this hard to forgive. To them the land is ill, and these are people who go through its pockets.
+The hunters are the worst of it. They kill a beast for its horn or its venom and leave the rest where it fell. A clan will come over a dune and find a dozen of them rotting in the sun, enough meat, hide and bone to have kept a ship for a year. The Rahalans stop when they find one of these places. They use what can still be used, and thank each animal, since nobody else did.
+
+They find it hard to forgive. To them the land is ill, and these are people who go through its pockets.
 
 ## The Edge Trade
 
