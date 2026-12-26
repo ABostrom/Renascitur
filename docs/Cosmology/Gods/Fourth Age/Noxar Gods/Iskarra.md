@@ -20,7 +20,7 @@ Iskarra is brave, glorious, and generous to anyone on their knees. Generals pray
 She resides in the realm of [[Infernum]].
 
 ## History
-She commanded the armies of Infernum in [[The Forge Wars]], and stood with [[Vecna]], [[Kasabian|Kas]] and [[Hephaestus]] at the head of the war against [[Ishna]]. She drove Ishna's forces off one world after another, and people came out of hiding and knelt to thank her. When the war ended she was a god.
+She was one of the [[Vorastri]]. She commanded the armies of Infernum in [[The Forge Wars]], and stood with [[Vecna]], [[Kasabian|Kas]] and [[Hephaestus]] at the head of the war against [[Ishna]]. She drove Ishna's forces off one world after another, and people came out of hiding and knelt to thank her. When the war ended she was a god.
 
 > [!note]- Behind the screen
 > - **What the kneeling meant.** In the tongue of Infernum a spoken oath binds, and kneeling to Iskarra counts as signing. She freed whole worlds and owned everyone on them. That is how she rose.

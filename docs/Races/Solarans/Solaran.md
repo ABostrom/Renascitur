@@ -9,7 +9,7 @@ aat-race-tier: elder
 spoken-language: "[[Elyssan]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-09'
+updated: '2026-12-26'
 ---
 
 # Solaran
@@ -28,9 +28,11 @@ The Solarans are an ancient and advanced civilization deeply connected to celest
 
 ## Appearance
 
-- Radiant skin tones ranging from warm gold to ethereal iridescence.  
-- Luminous eyes that reflect their sunbound heritage.  
-- Often tall and slender with elegant features and pointed ears.
+- Very tall and slender, with elegant features and long pointed ears.  
+- Most have deep blue skin with a faint sheen of starlight on it. Some are green, brown or gold.  
+- Long hair, often silver, and luminous eyes, often pale gold.  
+- A small point of sunlight at the brow.  
+- They dress in pleated linen and gold collars, and in suits made for travelling between the stars.
 
 ---
 
@@ -66,7 +68,7 @@ Fire is their element and high summer their season, the long day that never want
 
 - Their legacy endures in relics and ruins scattered across the world.  
 - Descendants and cultural variants include [[Arcanii]], [[Ferrun]], and [[Mokuun]].  
-- Related races such as [[Celestar]] and [[Velastri]] have diverged into distinct lineages.
+- Related races such as [[Celestar]], [[Velastri]] and [[Vorastri]] have diverged into distinct lineages.
 
 ---
 
