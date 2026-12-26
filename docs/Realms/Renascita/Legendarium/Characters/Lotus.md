@@ -43,7 +43,7 @@ She has a jagged scar from her brow to her jaw. She fights with a rapier and her
 
 ## History
 
-She was left at a monastery in the mountains as a child. When she asked why, nobody told her. All she had was a robe and a small porcelain brooch in the shape of a lotus flower, and her teacher crushed the brooch underfoot. She was beaten for asking why about that, and for every question afterwards.
+She was left at a monastery in the mountains as a child. When she asked why, nobody told her. All she had was a robe and a small porcelain brooch in the shape of a lotus flower. Her father had given it to her, and her mother had [[Isolde's Brooch|one like it]]. Her teacher crushed the brooch underfoot. She was beaten for asking why about that, and for every question afterwards.
 
 At her last test nobody would face her. Her teacher called her unworthy, she called him a coward, and he cut her face open. She killed him with one blow and walked out with the pieces of the brooch in her pocket.
 
