@@ -1,0 +1,13 @@
+# The one piece worth asking about in a bookshop.
+values = [
+  "illuminated book",
+  "atlas",
+  "diary",
+  "songbook",
+  "sheaf of letters",
+  "book with cut pages",
+]
+[weights]
+"illuminated book" = 2
+"atlas" = 2
+"diary" = 2

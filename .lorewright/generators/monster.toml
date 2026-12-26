@@ -1,0 +1,55 @@
+# A monster with a name and a lair. It plays by a book creature's stat block (`rules` names the note, which is only on
+# the PC). Up to challenge 10 it is one of that creature, named for itself. Above that it is the world's own: the
+# name, the past and what it wants say nothing of the book. It is for the GM: never on the public site.
+description = "A monster with a lair, a past and a weakness: the world's own from challenge 11"
+makes = ["monster"]
+context = false
+folder = "Realms/Renascita/Legendarium/Monsters"
+
+[from.settlement]
+location = "it"
+
+[from.region]
+location = "it"
+
+[from.landmark]
+location = "it"
+
+[from.feature]
+location = "it"
+
+[from.range]
+location = "it"
+
+# From an encounter: the strongest creature in it.
+[from.scene]
+location = "its.location"
+
+[fields]
+publish = "false"
+location = { copy = "here.near_region" }
+_region = { on = "{location.components}", cases = { region = "{location}" }, else = { copy = "location.province" } }
+_continent = { copy = "location.continent", else = { copy = "_region.continent" } }
+_culture = { group = "cultures", of = ["{location}", "{location.controlled_by}", "{_region}", "{_region.controlled_by}", "{_continent}"] }
+_terrain = { on = "{location.components}", cases = { feature = { copy = "location.kind", one = true }, range = "mountains", settlement = "urban" }, else = { on = "{_region.climate}", cases = { "*frigid*" = "glacier" }, else = { copy = "_region.terrain", one = true } } }
+_land = { on = "{_terrain}", cases = { "glacier|tundra" = "arctic", "coast|estuary|fjords" = "coastal", "desert|dunes|wasteland|craters" = "desert", "forest|jungle" = "forest", "plains|lowlands|river" = "grassland", "foothills|hills|highlands|valleys|escarpment|gorge|cliffs" = "hill", "mountains|volcanic|volcano" = "mountain", swamp = "swamp", "caverns|cavern|ruins" = "underdark", "reef|trench" = "underwater", urban = "urban" } }
+_sort = { on = "{_culture}", cases = { Velkhar = "vampires|restless", Mokoweri = "dinosaurs|slaads|growing|wild", Arcturian = "wild|restless|aberrations", Dwarven = "aberrations|elementals|oozes" }, else = { table = { aberrations = 4, wild = 3, restless = 2, elementals = 1 } } }
+
+_creature = { copy = "its.creature", else = { list = "creatures", within = ["{_sort}", "{_land}"], costs = [450, 33000], else = { list = "creatures", within = ["{_sort}"], costs = [450, 33000] } } }
+_worth = { cost = "creatures", of = "{_creature}" }
+kind = { group = "creature-kinds", of = ["{_creature}"] }
+challenge = { group = "creature-challenge", of = ["{_creature}"] }
+rules = "{_creature} (stats)"
+book = { group = "creature-books", of = ["{_creature}"] }
+_own = { on = "{_worth}", cases = { ">=7200" = "yes" }, else = "no" }
+
+once = { on = "{_own}", cases = { yes = { list = "monster-once-{kind}", else = { list = "monster-once" } } }, else = { list = "monster-once-{kind}+monster-once", chance = 0.4 } }
+wants = { list = "monster-wants" }
+signs = { on = "{_own}", cases = { yes = { list = "monster-signs", n = 2 } }, else = { list = "monster-signs" } }
+habits = { list = "monster-habits" }
+weakness = { list = "monster-weaknesses+monster-weaknesses-{kind}+monster-weaknesses-{kind}" }
+known_for = { list = "monster-known-for" }
+seen_at = { on = "{_own}", cases = { yes = { list = "magic-events", chance = 0.7 } } }
+_bodies = '(components == house || components == organisation || components == faction) && !publish == false && !scale == cult && !scale == hamlet'
+sought_by = { on = "{_own}", cases = { yes = { query = '{_bodies} && links_to == "{_region}"', else = { query = '{_bodies} && links_to == "{_continent}"' } } }, else = { query = '{_bodies} && links_to == "{location}"', chance = 0.3 } }
+name = { on = "{_own}", cases = { yes = { names = "Common", kind = "monster", parts = { what = "own {kind}", place = "{location}" } } }, else = { names = "Common", kind = "monster", parts = { what = "{_creature}", place = "{location}" } } }

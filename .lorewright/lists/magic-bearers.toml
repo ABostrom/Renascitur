@@ -1,0 +1,15 @@
+# What a magic item has been through between the bearers the wiki names.
+values = [
+  "was carried by a pilgrim who never gave a name",
+  "was in a debt-collector's strongbox for eleven years",
+  "was pledged at a pawnshop by somebody who never came back",
+  "was found in the wall of a house being pulled down",
+  "came up in a fisherman's net",
+  "was buried with its owner, and dug up within the year",
+  "was split between two heirs who never spoke again",
+  "was given to a temple, which sold it",
+  "was won at dice by somebody who didn't know what it was",
+  "was carried by a deserter as far as the coast",
+  "was used to prop a door for a generation",
+  "changed hands three times in one night",
+]

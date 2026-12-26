@@ -1,0 +1,6 @@
+# How the coins of a hoard are kept, with somebody's name on them. The name follows.
+values = [
+  "in sacks sealed by",
+  "in a pay-chest of",
+  "counted out in bags for",
+]

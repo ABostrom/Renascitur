@@ -1,0 +1,6 @@
+# What a leatherworker does besides sell.
+values = [
+  "resoling, {2-4*} sp",
+  "buys hides",
+  "tooling, a name or a crest, {5-12*} sp",
+]

@@ -1,0 +1,4 @@
+# Stones of Icebound country worth 1000 gp each.
+values = [
+  "[[Frost Diamond|Frost Diamonds]]",
+]

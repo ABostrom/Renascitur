@@ -4,7 +4,7 @@ values = [
   "cousin",
   "steward",
   "factor",
-  "house guard",
+  "[[Guard|house guard]]",
   "envoy",
   "bookkeeper",
   "servant",
@@ -14,7 +14,7 @@ values = [
 "cousin" = 2
 "steward" = 1.5
 "factor" = 1.5
-"house guard" = 2
+"[[Guard|house guard]]" = 2
 "envoy" = 1
 "bookkeeper" = 1
 "servant" = 1.5

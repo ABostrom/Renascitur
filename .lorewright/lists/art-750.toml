@@ -1,0 +1,11 @@
+# Works of art worth 750 gp.
+values = [
+  "silver chalice set with moonstones",
+  "harp with ivory inlay",
+  "small gold idol",
+  "gold comb set with garnets",
+  "obsidian figure with gold fittings",
+  "painted gold mask",
+  "dress sword with jet in the hilt",
+  "silver and gold brooch",
+]

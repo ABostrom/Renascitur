@@ -1,0 +1,19 @@
+# What people say of a shop.
+values = [
+  "the bell over the door rings late",
+  "there is always one other customer, and it is always the same one",
+  "the back room is bigger than the front",
+  "nothing has a price on it until you pick it up",
+  "the sign has another name under the paint",
+  "a cat is allowed on everything",
+  "the best things are in the window and are not for sale",
+  "it opens before dawn for some people",
+  "the scales are honest, and there is a notice saying so",
+  "somebody famous still owes it money",
+  "the keeper remembers what everyone bought, and when",
+  "it has been robbed once, and the thief brought it all back",
+  "a chair by the counter is kept for someone who doesn't come any more",
+  "children are sent here on errands and come home with sweets",
+  "it was a different trade a year ago",
+  "the upstairs shutters are never open",
+]

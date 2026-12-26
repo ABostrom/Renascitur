@@ -1,0 +1,8 @@
+# What a shop can't get from its supplier, where it has one (`supplied_by`).
+values = [
+  "everything {supplied_by} sends, since the road got worse",
+  "half of the last load from {supplied_by}, though the seals weren't broken",
+  "the carter from {supplied_by}, who is nine days late",
+  "{supplied_by} goods at the old price, and no one will say why it doubled",
+  "anything {supplied_by} makes: the last lot was sent back, and came back again",
+]

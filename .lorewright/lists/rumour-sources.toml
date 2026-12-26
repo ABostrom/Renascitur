@@ -1,0 +1,15 @@
+# How whoever tells a rumour came by it. It says nothing of whether it is so.
+values = [
+  "saw it, or says so",
+  "had it from a cousin who was there",
+  "heard it through a wall",
+  "read it in a letter that wasn't theirs",
+  "was told it by a dying man",
+  "won it at cards, in place of money",
+  "has told it so often that the details have settled",
+  "had it from a carter, who had it from a priest",
+  "found it in an old account book",
+  "was paid to forget it",
+  "will only say it after dark",
+  "has it from a map with one corner missing",
+]

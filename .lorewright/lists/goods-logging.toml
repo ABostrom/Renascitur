@@ -1,0 +1,6 @@
+# What a place that lives on this has more of than it needs. General stores and provisioners sell it.
+values = [
+  "firewood, {3-5*} cp the bundle",
+  "pine tar, {4-7*} sp the pot",
+  "axe handles, {3-5*} sp each",
+]

@@ -1,12 +1,12 @@
 # Trades of a place that lives on salvage.
 values = [
-  "salvager",
-  "merchant",
+  "[[Salvager]]",
+  "[[Merchant]]",
   "labourer",
-  "guard",
+  "[[Guard]]",
 ]
 [weights]
-"salvager" = 4
-"merchant" = 1
+"[[Salvager]]" = 4
+"[[Merchant]]" = 1
 "labourer" = 1
-"guard" = 1
+"[[Guard]]" = 1

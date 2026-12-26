@@ -6,7 +6,7 @@ colour = { dark = "#7FB2E5", light = "#2160A0" }
 
 [fields]
 race = { type = "link", to = ["race"], inherit = true }
-culture = { type = "text", inherit = true }
+culture = { type = "link", to = ["culture", "faction"], inherit = true }
 affiliation = { type = "list<link>", to = ["faction", "house", "organisation"] }
 house = { type = "text" }
 location = { type = "text", place = true }
@@ -24,7 +24,8 @@ role_of = { type = "link", to = ["faction", "house", "organisation", "region", "
 titles = { type = "list<link>", to = ["title"], note = "titles held, e.g. Forgeborn Prime" }
 magic = { type = "list<text>" }
 age = { type = "text" }
-profession = { type = "text" }
+profession = { type = "text", note = "a profession note, or plain words for a standing that is no trade" }
+craft = { type = "link", to = ["tradition"], note = "their people's own way of the trade, if they were taught it: a tradition" }
 rank = { type = "text", note = "standing within the trade or office: apprentice, journeyman, master..." }
 social_class = { type = "text", note = "where they stand in their society's order" }
 wealth = { type = "enum", values = ["destitute", "poor", "modest", "comfortable", "rich"] }
@@ -36,6 +37,7 @@ manner = { type = "text", note = "how they come across: a habit, a voice" }
 wants = { type = "list<text>" }
 fears = { type = "list<text>" }
 past = { type = "list<text>", note = "what has happened to them: lost a brother to the mines" }
+marked_by = { type = "list<link>", to = ["event"], note = "events that marked them, or the people they come from" }
 marks = { type = "list<text>", note = "scars, limps, tattoos, and what left them" }
 carries = { type = "list<text>", note = "what they have on them" }
 spouse = { type = "link", to = ["character"] }
@@ -43,6 +45,10 @@ parents = { type = "list<link>", to = ["character"] }
 children = { type = "list<link>", to = ["character"] }
 friends = { type = "list<link>", to = ["character"] }
 rivals = { type = "list<link>", to = ["character"] }
+aim = { type = "text", note = "what they are set on now, where wants are what they have always wanted" }
+aim_about = { type = "link", to = ["artifact", "character", "faction", "house", "item", "landmark", "organisation", "settlement"], note = "who or what the aim is about" }
+blocked_by = { type = "list<link>", to = ["character"], note = "who stands in the way of it" }
+blocks = { type = "list<link>", to = ["character"], note = "whose aims they stand in the way of" }
 scheme = { type = "text", note = "for a villain: what they are trying to bring about" }
 methods = { type = "list<text>", note = "how they go about it" }
 weakness = { type = "text", note = "where they can be got at" }
@@ -55,3 +61,4 @@ spouse = { inverse = "character.spouse" }
 parents = { inverse = "character.children" }
 friends = { inverse = "character.friends" }
 rivals = { inverse = "character.rivals" }
+blocked_by = { inverse = "character.blocks" }

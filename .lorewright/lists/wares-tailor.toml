@@ -1,0 +1,11 @@
+# The one piece worth asking about in a tailor.
+values = [
+  "cloak",
+  "gown",
+  "embroidered coat",
+  "veil",
+  "pair of gloves",
+]
+[weights]
+"cloak" = 3
+"embroidered coat" = 2

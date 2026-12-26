@@ -1,0 +1,7 @@
+# What people say about an item. Some of it may even be so.
+description = "Rumours about an item: some true, some old, some mistaken and some lies"
+
+[[stage]]
+id = "rumours"
+generator = "rumour"
+n = [3, 4]

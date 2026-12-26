@@ -1,0 +1,5 @@
+# What a shop says ties a second-hand piece to a river, a range or a wood the wiki already has (`_lore`). Hearsay, true or not.
+values = [
+  "pulled out of the ground by {_lore}",
+  "came over {_lore} in a stranger's pack",
+]

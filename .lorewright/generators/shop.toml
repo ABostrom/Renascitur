@@ -1,0 +1,47 @@
+# A shop: what it sells and for how much, how to bargain there and what it can't get. Started from a town it
+# is a kind of shop the town hasn't got, and somebody there who has the trade and no shop keeps it. Started
+# from a person it is theirs. The shop pipeline adds a keeper where nobody fits, the pieces worth asking
+# about, and what the keeper is hiding.
+description = "A shop with its stock, prices and shortages, from a town or from the person who keeps it"
+makes = ["landmark", "shop"]
+context = false
+folder = "Realms/Renascita/Geography/{continent}/Locations"
+
+[from.settlement]
+inside = "it"
+province = "its.province"
+continent = "its.continent"
+
+[from.character]
+inside = "its.location"
+controlled_by = "it"
+continent = "its.continent"
+
+[fields]
+inside = { copy = "here.settlement" }
+province = { on = "{inside}", cases = { "*" = { copy = "inside.province" } } }
+continent = { on = "{inside}", cases = { "*" = { copy = "inside.continent" } } }
+_culture = { group = "cultures", of = ["{inside}", "{inside.controlled_by}", "{inside.province}", "{inside.continent}"], gap = "nobody has said what people live in {inside}" }
+_place = { on = "{inside.size}", cases = { "town|city|great-city|hold" = "town", "hamlet|village" = "village" }, else = { group = "cities", of = ["{inside}"], else = "village" } }
+_town = { on = "{_place}", cases = { "town|city" = "town" }, else = "village" }
+_work = { on = "{inside.economy}", cases = { "farming|herding|mining|quarrying|fishing|salt|trade|milling|logging|charcoal|hunting|reeds|peat|caravan|dates|coral|ferry|salvage|garrison|smithing|gardens" = "{inside.economy}", "*oral*" = "coral", "*erry*" = "ferry", "*alvage*" = "salvage", "*ish*" = "fishing", "*oat*" = "herding", "*rain*" = "farming", "*aravan*" = "caravan" } }
+# What there is already, and who keeps something already: neither is used twice.
+_have = { query = 'landmark && inside == "{inside}"', field = "kind", n = 99 }
+_busy = { query = 'landmark && inside == "{inside}"', field = "controlled_by", n = 99 }
+kind = { on = "{its.profession}", cases = { "apothecary" = "apothecary", "armourer" = "armourer", "bone carver" = "bone-shop", "bookseller" = "bookshop", "bowyer" = "bowyer", "carver" = "carving-shop", "chandler" = "chandler", "cobbler" = "leatherworker", "farrier" = "smithy", "fletcher" = "bowyer", "founder" = "smithy", "furrier" = "fur-shop", "glassblower" = "glass-shop", "groom" = "stable", "healer" = "apothecary", "ink-seller" = "ink-shop", "jeweller" = "jeweller", "lampwright" = "lamp-shop", "leatherworker" = "leatherworker", "merchant" = ["general-store", "provisioner", "curio-shop", "trading-post"], "moneylender" = "pawnshop", "ostler" = "stable", "pawnbroker" = "pawnshop", "runesmith" = "rune-shop", "scribe" = "bookshop", "shopkeeper" = ["general-store", "provisioner", "curio-shop", "trading-post"], "smith" = "smithy", "tailor" = "tailor", "tanner" = "leatherworker", "trapper" = "fur-shop", "weaver" = "carpet-shop" }, else = { list = "shops+shops-{_town}+shops-{_culture}+shops-{_culture}", not = ["{_have}"], else = { list = "shops+shops-{_town}+shops-{_culture}" } } }
+_who = { on = "{kind}", cases = { "smithy" = "profession == \"smith\" || profession == \"farrier\" || profession == \"founder\"", "armourer" = "profession == \"armourer\"", "bowyer" = "profession == \"bowyer\" || profession == \"fletcher\"", "tailor" = "profession == \"tailor\"", "leatherworker" = "profession == \"leatherworker\" || profession == \"cobbler\" || profession == \"tanner\"", "apothecary" = "profession == \"apothecary\" || profession == \"healer\"", "chandler" = "profession == \"chandler\"", "bookshop" = "profession == \"bookseller\" || profession == \"scribe\"", "jeweller" = "profession == \"jeweller\"", "pawnshop" = "profession == \"pawnbroker\" || profession == \"moneylender\"", "stable" = "profession == \"ostler\" || profession == \"groom\"", "lamp-shop" = "profession == \"lampwright\"", "ink-shop" = "profession == \"ink-seller\"", "glass-shop" = "profession == \"glassblower\"", "carpet-shop" = "profession == \"weaver\"", "rune-shop" = "profession == \"runesmith\"", "bone-shop" = "profession == \"bone carver\"", "carving-shop" = "profession == \"carver\"", "fur-shop" = "profession == \"furrier\" || profession == \"trapper\"", "bell-shop" = "profession == \"founder\"" }, else = 'profession == "shopkeeper" || profession == "merchant"' }
+controlled_by = { query = 'character && location == "{inside}" && ({_who}) && !living_status == deceased && !publish == false', not = ["{_busy}"] }
+# How far its name has gone. A smith who has been a master for years is more likely to be heard of.
+renown = { on = "{controlled_by.rank}", cases = { "hand|apprentice|journeyman" = { table = { unknown = 3, local = 2 } }, master = { table = { local = 4, regional = 2, famous = 0.5 } } }, else = { on = "{_town}", cases = { town = { table = { unknown = 3, local = 5, regional = 2, famous = 0.5 } } }, else = { table = { unknown = 4, local = 4, regional = 0.7, famous = 0.15 } } } }
+prices = { on = "{renown}", cases = { "regional|famous" = { table = { fair = 2, high = 3 } } }, else = { table = { low = 2, fair = 4, high = 1 } } }
+_rate = { on = "{prices}", cases = { low = "0.8", high = "1.35" }, else = "1" }
+haggling = { list = "haggling" }
+# General stores and the like also sell what the place lives on.
+_goods = { on = "{kind}", cases = { "general-store|provisioner|trading-post" = "{_work}" } }
+stock = { on = "{_town}", cases = { town = { list = "stock-{kind}+stock-{kind}-{_culture}+goods-{_goods}", n = [7, 10], times = "{_rate}" } }, else = { list = "stock-{kind}+stock-{kind}-{_culture}+goods-{_goods}", n = [4, 7], times = "{_rate}" } }
+services = { list = "services-{kind}", n = [1, 2], times = "{_rate}" }
+supplied_by = { query = 'settlement && continent == "{continent}"', not = ["{inside}", "[[Solara]]", "[[Runehart]]", "[[The City of Gold]]"], chance = 0.6 }
+short_of = { on = "{supplied_by}", cases = { "*" = { list = "shortages-from", chance = 0.6 } }, else = { list = "shortages", chance = 0.45 } }
+known_for = { list = "shop-known-for" }
+_keeper = { on = "{controlled_by}", cases = { "*" = "shop.kept" }, else = "shop" }
+name = { names = "{_culture} places|{_culture}", kind = "{_keeper}", parts = { keeper = "{controlled_by:first}", sign = "{kind}" }, gap = "no naming rules for the people of {inside}" }

@@ -1,0 +1,14 @@
+# On the shelves of a bowyer. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "short bow, {23-28*} gp",
+  "long bow, {46-55*} gp",
+  "light crossbow, {23-28*} gp",
+  "arrows, {9-12*} sp for twenty, {3-9} bundles left",
+  "crossbow bolts, {9-12*} sp for twenty, {2-6} cases left",
+  "quiver, {9-12*} sp",
+  "bowstrings, waxed, {3-5*} sp each",
+  "sling and a bag of shot, {2-4*} sp",
+  "hunting arrows, barbed, {2-3*} sp each",
+  "staves, uncut, {8-14*} sp",
+  "a child's bow, {3-5*} gp",
+]

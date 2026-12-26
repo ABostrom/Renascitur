@@ -1,0 +1,25 @@
+# A past for a ruin: when it was built and by whom, what ended it and what is in it now. A stage with `to` and `fill`
+# adds it to a new ruin, or to the blanks of one that is there. What a note says already decides: one that links to the
+# Psychic Schism fell in it, and one that links to the Third Age was built then.
+description = "Who built a ruin, what ended it and what is there now"
+makes = ["landmark"]
+context = false
+
+[from.landmark]
+kind = "its.kind"
+past = "its.past"
+dangers = "its.dangers"
+province = "its.province"
+continent = "its.continent"
+
+[fields]
+_culture = { group = "cultures", of = ["{province}", "{province.controlled_by}", "{continent}"] }
+_schism = { query = 'landmark && name == "{it}" && links_to == "Psychic Schism"' }
+_third = { query = 'landmark && name == "{it}" && links_to == "The Third Age"' }
+_event = { copy = "its.ruined_in" }
+past = { on = "{_schism}/{_event}", cases = { "/" = { list = "ruin-past" }, "*/" = "fell in the Psychic Schism and was never reclaimed" } }
+dangers = { list = "ruin-now+ruin-now-{_culture}+ruin-now-{_culture}" }
+# The Schism opened the Fourth Age, so what fell in it is older.
+_old = { on = "{_third.name}+{past}+{its.ruined_in.era}", cases = { "+*" = { on = "{past}+{its.ruined_in.era}", cases = { "*Schism*|*+The Third Age" = "yes" } } }, else = "yes" }
+built_in = { on = "{_old}", cases = { yes = "[[The Third Age]]" }, else = { table = { "[[The Third Age]]" = 3, "[[The Fourth Age]]" = 2 } } }
+built_by = { on = "{built_in}", cases = { "The Third Age" = { list = "builders-third" } }, else = { list = "builders-fourth" } }

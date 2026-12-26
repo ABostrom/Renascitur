@@ -1,0 +1,8 @@
+# What an aberration cannot bear.
+values = [
+  "the glow of [[Lux Lapis]]",
+  "a lamp lit by somebody who loves it",
+  "the name it had before",
+]
+[weights]
+"the glow of [[Lux Lapis]]" = 2

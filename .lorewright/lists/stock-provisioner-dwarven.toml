@@ -1,0 +1,6 @@
+# On the shelves of a provisioner, among this people alone.
+values = [
+  "stone-ale, {2-4*} sp the jug",
+  "cave mushrooms, {4-8*} cp the basket",
+  "blood sausage, {3-6*} cp each",
+]

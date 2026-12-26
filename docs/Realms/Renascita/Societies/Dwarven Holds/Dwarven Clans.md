@@ -6,10 +6,16 @@ aliases: []
 races:
   - "[[Dwarf]]"
 homeland: ''
+professions:
+  - "[[Ashwarden]]"
+  - "[[Emberkeeper]]"
+  - "[[Flamecaller]]"
+  - "[[Runesmith]]"
+  - "[[Smith]]"
 era_bloom: ''
 era_decline: ''
 created: '2025-04-18'
-updated: '2026-07-20'
+updated: '2026-12-25'
 ---
 ## Overview
 Each dwarven city is descended from the ancient [[Grundthain]] and shaped by an elemental tradition tied unknowingly to a Great Elemental:

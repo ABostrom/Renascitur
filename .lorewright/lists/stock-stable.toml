@@ -1,0 +1,15 @@
+# On the shelves of a stable. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "riding horse, {70-85*} gp",
+  "draught horse, {46-55*} gp",
+  "mule, {7-10*} gp",
+  "pony, {28-34*} gp",
+  "stabling, {4-6*} sp the night",
+  "saddle, second-hand, {5-9*} gp",
+  "feed, {4-6*} cp the day",
+  "cart, {14-18*} gp",
+  "a horse for hire, {8-14*} sp the day",
+  "a bay gelding that bites, {30-45*} gp",
+  "shoeing, {4-7*} sp",
+  "a guard dog, {20-28*} gp",
+]

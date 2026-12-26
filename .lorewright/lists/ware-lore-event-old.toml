@@ -1,0 +1,5 @@
+# What a shop says ties a second-hand piece to an event the wiki already has (`_lore`). Hearsay, true or not.
+values = [
+  "said to have been carried at {_lore}",
+  "from before {_lore}, or a good copy",
+]

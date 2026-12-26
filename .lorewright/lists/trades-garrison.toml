@@ -1,14 +1,14 @@
 # Trades of a place that lives on garrison.
 values = [
-  "soldier",
-  "smith",
+  "[[Soldier]]",
+  "[[Smith]]",
   "farrier",
   "carter",
-  "innkeeper",
+  "[[Innkeeper]]",
 ]
 [weights]
-"soldier" = 5
-"smith" = 1
+"[[Soldier]]" = 5
+"[[Smith]]" = 1
 "farrier" = 0.6
 "carter" = 1
-"innkeeper" = 0.4
+"[[Innkeeper]]" = 0.4

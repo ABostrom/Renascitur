@@ -1,12 +1,12 @@
 # Trades of a place that lives on milling.
 values = [
   "miller",
-  "farmer",
+  "[[Farmer]]",
   "baker",
   "brewer",
 ]
 [weights]
 "miller" = 3
-"farmer" = 5
+"[[Farmer]]" = 5
 "baker" = 1
 "brewer" = 0.5

@@ -3,12 +3,14 @@ components: [tradition]
 status: draft
 tags: []
 aliases: []
-culture: ''
+culture: "[[Dwarven Clans]]"
 realm: "[[Renascita]]"
 era: ''
 society: "[[Tidebound of Draumhavn]]"
+professions:
+  - "[[Smith]]"
 created: '2025-04-13'
-updated: '2026-12-06'
+updated: '2026-12-25'
 ---
 # Tideforging
 

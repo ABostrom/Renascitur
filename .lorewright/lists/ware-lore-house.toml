@@ -1,0 +1,6 @@
+# What a shop says ties a piece to a house the wiki already has (`_lore`). Hearsay, true or not.
+values = [
+  "made for {_lore}, and never collected",
+  "matches one {_lore} keeps locked up",
+  "carries the crest of {_lore}, filed almost flat",
+]

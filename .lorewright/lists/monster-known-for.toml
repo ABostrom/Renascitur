@@ -1,0 +1,11 @@
+# What is said of a monster, true or not.
+values = [
+  "it was killed once already",
+  "it can't be seen by anyone who is lying",
+  "somebody in town feeds it",
+  "it grew from one of the stones that fell",
+  "it only takes those who deserve it",
+  "there are two of them",
+  "it is older than the road",
+  "a great house pays to keep it quiet",
+]

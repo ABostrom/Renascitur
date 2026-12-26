@@ -1,0 +1,11 @@
+# The one piece worth asking about in a carpet shop.
+values = [
+  "carpet",
+  "saddle blanket",
+  "wall hanging",
+  "prayer rug",
+]
+[weights]
+"carpet" = 3
+"wall hanging" = 2
+"prayer rug" = 2

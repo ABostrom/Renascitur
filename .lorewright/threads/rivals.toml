@@ -1,0 +1,9 @@
+# Two people at odds.
+name = "Rivals"
+from = ["settlement"]
+query = 'character && location == "{it}" && living_status != dead'
+each = "rivals"
+says = "{it} and {other} are rivals"
+run = "job"
+start_from = "{its.location}"
+set = { npcs = ["{it}", "{other}"] }

@@ -1,0 +1,15 @@
+# On the shelves of a lamp shop. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "hooded lantern, {4-6*} gp",
+  "storm lantern, {8-12*} gp",
+  "lamp oil, {8-12*} cp the flask",
+  "clean-burning oil, {3-5*} sp the flask",
+  "night-light for a child, {4-8*} sp",
+  "shrine-tokens, {2-5*} sp each",
+  "wicks, {1-2*} cp the hank",
+  "lamp glass, {4-7*} sp",
+  "window lamp, lit on the holy days, {8-14*} sp",
+  "grave-lights, {4-8*} cp each",
+  "lamps tested and trimmed, {1-2*} sp",
+  "a shield-lamp with a hook for the arm, {12-18*} gp",
+]

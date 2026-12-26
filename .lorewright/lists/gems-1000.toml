@@ -1,0 +1,11 @@
+# Stones worth 1000 gp each, by the book's values.
+values = [
+  "black opals",
+  "blue sapphires",
+  "emeralds",
+  "fire opals",
+  "opals",
+  "star rubies",
+  "star sapphires",
+  "yellow sapphires",
+]

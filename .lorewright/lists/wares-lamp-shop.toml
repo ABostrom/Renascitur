@@ -1,0 +1,10 @@
+# The one piece worth asking about in a lamp shop.
+values = [
+  "lamp",
+  "lantern",
+  "light-shield",
+  "reliquary lamp",
+]
+[weights]
+"lamp" = 3
+"lantern" = 2

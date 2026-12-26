@@ -1,0 +1,11 @@
+# Shops of Thraysia.
+values = [
+  "spice-shop",
+  "ink-shop",
+  "glass-shop",
+  "carpet-shop",
+]
+[weights]
+"spice-shop" = 1.5
+"glass-shop" = 0.8
+"carpet-shop" = 0.8

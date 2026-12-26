@@ -1,0 +1,16 @@
+# On the shelves of a trading post. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "rope, fifty feet, {8-12*} sp",
+  "trail rations, {4-6*} sp the day",
+  "knife, {18-24*} sp",
+  "needles, {3-6*} sp the packet",
+  "salt, {4-6*} cp the pound",
+  "blanket, {4-7*} sp",
+  "iron pot, {18-24*} sp",
+  "beads, {2-5*} sp the string",
+  "fish-hooks, {1-2*} cp each",
+  "hides, {8-20*} sp each",
+  "dried meat, {3-5*} sp the pound",
+  "lamp oil, {8-12*} cp the flask",
+  "news, for news",
+]

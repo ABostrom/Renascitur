@@ -1,0 +1,5 @@
+# What a shop says ties a piece to somebody long dead the wiki already has (`_lore`). Hearsay, true or not.
+values = [
+  "a copy of one {_lore} is supposed to have owned",
+  "made to a drawing {_lore} is said to have left",
+]

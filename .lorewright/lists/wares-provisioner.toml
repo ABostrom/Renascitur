@@ -1,0 +1,10 @@
+# The one piece worth asking about in a provisioner.
+values = [
+  "cask of brandy",
+  "wheel of old cheese",
+  "jar of honey",
+  "bottle of the good vintage",
+]
+[weights]
+"cask of brandy" = 2
+"bottle of the good vintage" = 2

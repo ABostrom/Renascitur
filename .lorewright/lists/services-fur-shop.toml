@@ -1,0 +1,5 @@
+# What a fur shop does besides sell.
+values = [
+  "cures hides, {4-9*} sp each",
+  "buys furs, winter coats best",
+]

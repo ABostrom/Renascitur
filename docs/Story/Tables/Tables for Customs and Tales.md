@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-24'
+updated: '2026-12-25'
 ---
 # Tables for Customs and Tales
 
@@ -124,6 +124,23 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 12 | Someone was hanged for it, and most people say it was the wrong one |
 | 13 | The widow says ask who bought the land afterwards |
 | 14 | A drunk tells it best, and sober says he was there |
+
+## How they came to hear of it
+
+| d12 | |
+|---|---|
+| 1 | Saw it, or says so |
+| 2 | Had it from a cousin who was there |
+| 3 | Heard it through a wall |
+| 4 | Read it in a letter that wasn't theirs |
+| 5 | Was told it by a dying man |
+| 6 | Won it at cards, in place of money |
+| 7 | Has told it so often that the details have settled |
+| 8 | Had it from a carter, who had it from a priest |
+| 9 | Found it in an old account book |
+| 10 | Was paid to forget it |
+| 11 | Will only say it after dark |
+| 12 | Has it from a map with one corner missing |
 
 ## What there is to find
 

@@ -1,0 +1,7 @@
+# A place with something in it that shouldn't be there.
+name = "Danger"
+from = ["region", "settlement", "landmark"]
+query = 'landmark && dangers != "" && (province == "{it}" || inside == "{it}" || name == "{it}")'
+says = "{it}: {its.dangers}"
+run = "encounter"
+start_from = "{it}"

@@ -1,5 +1,5 @@
 ---
-components: [faction]
+components: [faction, culture]
 status: draft
 tags: []
 aliases:
@@ -16,6 +16,20 @@ allied_factions: []
 rival_factions: []
 created: '2023-06-18'
 updated: '2026-12-26'
+races:
+  - "[[Rahalan]]"
+homeland: ''
+professions:
+  - "[[Battle Sister]]"
+  - "[[Bone Carver]]"
+  - "[[Dreamweaver]]"
+  - "[[Earth Mother]]"
+  - "[[Grove Shaper]]"
+  - "[[Rain Bringer]]"
+  - "[[Sand Seeker]]"
+  - "[[Wayfinder]]"
+era_bloom: ''
+era_decline: ''
 ---
 In the heart of the vast deserts surrounding the mystical city of [[Eltabarr]] lies the nomadic and enigmatic culture of the Rahalans. Governed by the principles of matriarchy and reverence for their elders, the Rahalans have cultivated a society deeply rooted in spiritual connections and a harmonious relationship with nature.
 

@@ -2,9 +2,9 @@
 values = [
   "labourer",
   "reed-cutter",
-  "fisher",
+  "[[Fisher]]",
 ]
 [weights]
 "labourer" = 3
 "reed-cutter" = 2
-"fisher" = 1
+"[[Fisher]]" = 1

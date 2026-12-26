@@ -1,0 +1,14 @@
+# On the shelves of a fur shop. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "fur cloak, {6-12*} gp",
+  "fur mittens, {5-9*} sp",
+  "hooded parka, {8-14*} gp",
+  "sealskin boots, {2-4*} gp",
+  "bone goggles, {4-8*} sp",
+  "sled furs, {3-6*} gp",
+  "fox tails, {3-6*} sp each",
+  "a white bear's skin, {60-90*} gp",
+  "rendered fat, {2-4*} sp the pot",
+  "hides cured, {4-9*} sp each",
+  "snowshoes, {18-28*} sp",
+]

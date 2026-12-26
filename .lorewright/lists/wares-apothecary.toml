@@ -1,0 +1,11 @@
+# The one piece worth asking about in a apothecary.
+values = [
+  "perfume",
+  "medicine chest",
+  "antidote",
+  "sealed jar",
+  "herbal",
+]
+[weights]
+"medicine chest" = 2
+"antidote" = 2

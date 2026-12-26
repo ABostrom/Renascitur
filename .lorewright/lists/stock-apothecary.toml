@@ -1,0 +1,17 @@
+# On the shelves of a apothecary. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "healing draught, {46-55*} gp, {1-4} left",
+  "antitoxin, {46-55*} gp, {1-2} left",
+  "bandages and salve, {4-6*} gp",
+  "willow bark, {3-6*} sp the twist",
+  "sleeping draught, {4-7*} gp",
+  "smelling salts, {4-8*} sp",
+  "poppy tea, {2-4*} sp the cup",
+  "leeches, {4-8*} cp each",
+  "fever powder, {8-14*} sp",
+  "dried wormwood, {3-6*} sp the bunch",
+  "a cough syrup, mostly honey, {3-5*} sp",
+  "rat poison, {4-6*} sp",
+  "glass vials, {8-12*} sp each",
+  "tooth-pulling, {2-4*} sp",
+]

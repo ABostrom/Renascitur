@@ -1,0 +1,11 @@
+# The one piece worth asking about in a carving shop.
+values = [
+  "mask",
+  "carved paddle",
+  "flute",
+  "story-post",
+  "obsidian blade",
+]
+[weights]
+"mask" = 3
+"story-post" = 2

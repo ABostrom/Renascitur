@@ -1,0 +1,7 @@
+# Shops of the holds.
+values = [
+  "rune-shop",
+  "armourer",
+]
+[weights]
+"rune-shop" = 1.2

@@ -1,0 +1,12 @@
+# The one piece worth asking about in a glass shop.
+values = [
+  "mirror",
+  "hanging lamp",
+  "perfume bottle",
+  "lens",
+  "goblet",
+]
+[weights]
+"mirror" = 2
+"hanging lamp" = 2
+"lens" = 2

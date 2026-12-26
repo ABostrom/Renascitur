@@ -1,15 +1,15 @@
 # Trades of the frozen north.
 values = [
-  "hunter",
-  "fisher",
+  "[[Hunter]]",
+  "[[Fisher]]",
   "trapper",
   "furrier",
   "carver",
   "sled-driver",
 ]
 [weights]
-"hunter" = 3
-"fisher" = 2.5
+"[[Hunter]]" = 3
+"[[Fisher]]" = 2.5
 "trapper" = 1.5
 "furrier" = 1
 "carver" = 0.8

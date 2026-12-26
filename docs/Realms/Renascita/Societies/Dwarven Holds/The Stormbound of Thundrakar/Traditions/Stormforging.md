@@ -3,12 +3,14 @@ components: [tradition]
 status: draft
 tags: []
 aliases: []
-culture: ''
+culture: "[[Dwarven Clans]]"
 realm: "[[Renascita]]"
 era: ''
 society: "[[Stormbound of Thundrakar]]"
+professions:
+  - "[[Smith]]"
 created: '2025-04-19'
-updated: '2026-12-06'
+updated: '2026-12-25'
 ---
 ## Overview  
 [[Stormforging]] is the sacred art of the [[Stormbound]] [[Dwarf|dwarves]] of [[Thundrakar]], a form of elemental smithing unlike any other. Where other forges burn coal or channel flame, a stormforge draws power from **lightning itself**, shaping not just metal, but **memory and resonance**.

@@ -1,0 +1,8 @@
+# Somebody with a scheme.
+name = "Scheme"
+from = ["settlement"]
+query = 'character && location == "{it}" && scheme != "" && living_status != dead'
+says = "{it}: {its.scheme}"
+run = "job"
+start_from = "{its.location}"
+set = { npcs = "{it}" }

@@ -1,0 +1,10 @@
+# The one piece worth asking about in a fur shop.
+values = [
+  "fur cloak",
+  "hood",
+  "pair of mittens",
+  "sled cover",
+  "hunting horn",
+]
+[weights]
+"fur cloak" = 3

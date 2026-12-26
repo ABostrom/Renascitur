@@ -1,0 +1,16 @@
+# Shops any place might have. A shop's kind is drawn from this, shops-town (in towns and cities) and shops-<people>.
+values = [
+  "smithy",
+  "general-store",
+  "provisioner",
+  "tailor",
+  "leatherworker",
+  "apothecary",
+  "chandler",
+]
+[weights]
+"smithy" = 2
+"general-store" = 2
+"tailor" = 0.8
+"leatherworker" = 0.8
+"chandler" = 0.7

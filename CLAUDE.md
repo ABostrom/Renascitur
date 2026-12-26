@@ -46,6 +46,7 @@ components instead.
 | region | a province or region of a continent | `R/Geography/<Continent>/Provinces/<Region>.md` (or `Provinces/<Region>/<Region>.md` when it has sites of its own) |
 | settlement | hamlet to great city, or a hold | `R/Geography/<Continent>/Cities/<Name>.md` (or `Cities/<Name>/<Name>.md` with a `Locations/` folder) |
 | landmark | a site: building, ruin, district, shrine | `.../Cities/<City>/Locations/`, `.../Provinces/<Region>/`, `R/Geography/<Continent>/Locations/`, or a society's `Locations/` |
+| shop | added to a landmark that sells things: `components: [landmark, shop]` (`kind`, `renown`, `prices`, `stock`, `short_of`, `supplied_by`) | with its landmark |
 | range | mountains, ridge, single peak (`kind`) | `R/Geography/<Continent>/Mountains/` |
 | waterway | river, lake, sea, coast, estuary (`kind`) | `R/Geography/<Continent>/Rivers/` |
 | feature | forest, jungle, desert, swamp, plains, tundra, glacier, cavern, reef, volcano (`kind`) | `R/Geography/<Continent>/Features/` |
@@ -56,12 +57,17 @@ components instead.
 | celestial | a sun, black sun, moon, star, constellation or remnant in the sky (`kind`, `remembers`) | `R/Sky/` (constellations in `R/Sky/Constellations/`) |
 | title | a title that passes between holders: Forgeborn Prime, Emperor (`holders` in order) | beside what it belongs to |
 | tradition | a craft, rite or custom | `R/Societies/<Faction>/Traditions/` |
-| campaign | a campaign's premise, theme and arc (`setting`, `leads_to`, `follows`) | `Story/<Campaign>/<Campaign>.md` |
+| item | a thing somebody can hold: `owner` or `location` says where it is, `rules` which book item it plays like (its history: `maker`, `bearers`, `seen_at`, `lost_in`, `sought_by`) | `R/Legendarium/Items/` |
+| monster | a creature with a lair, a past and a weakness (`rules` is the book stat block it plays by, `challenge`) | `R/Legendarium/Monsters/` |
+| book-creature | a book's stat block, on the PC only (`scripts/creatures.py`) | `docs/Rulebooks/Creatures/`, which Git ignores |
+| account | what somebody says about a note, which may not be so (`about`, `kind`, `told_by`) | `Story/Rumours/` |
+| campaign | a campaign's premise, theme and arc (`setting`, `leads_to`, `follows`; `party_level` and `party_size`, which encounters go by) | `Story/<Campaign>/<Campaign>.md` |
 | handout | something the players are given in play: a letter, notice, map or contract (`campaign`, `from`, `reveals`) | `Story/<Campaign>/Handouts/` |
 | session | a plan for one session of a campaign, and notes after play (`campaign`, `session`, `played_on`) | `Story/<Campaign>/Sessions/` |
 | scene | a standalone piece of play a session can use: an arrival, encounter or trial (`location`, `npcs`, `factions`) | `Story/<Campaign or setting>/` |
-| culture | a people as a culture | beside the faction it describes |
-| race, language, deity, cosmic-force, era, event, myth, prophecy, chronicle, artifact, item, resource, technology, essay | see the template | `Races/`, `Languages/`, `Cosmology/`, `History/`, `R/Legendarium/` |
+| culture | a people as a culture (`professions` are its own trades) | beside the faction it describes |
+| profession | a trade or office people hold (`shared` when every culture has it, `cultures`, `work`, `serves`) | `R/Societies/Professions/` |
+| race, language, deity, cosmic-force, era, event, myth, prophecy, chronicle, artifact, resource, technology, essay | see the template | `Races/`, `Languages/`, `Cosmology/`, `History/`, `R/Legendarium/` |
 
 A country is its society note: the Firebrand Empire is `components: [faction]`, `scale: nation`. Land
 belongs to it through `controlled_by` on regions and settlements.
@@ -87,6 +93,9 @@ parent's list in the same change. `scripts/check_vault.py` flags any pair that o
 | character `titles:` | title `holders:` |
 | celestial `paired_with:` | celestial `paired_with:` |
 | cosmic-force `part_of:` | cosmic-force `members:` |
+| profession `cultures:` | culture `professions:` |
+| tradition `professions:` | profession `traditions:` |
+| profession `form_of:` | profession `forms:` |
 
 These links are one-way by design, but always set them:
 
@@ -142,6 +151,8 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
   culture and by what the role is of. Don't write titles into `role`.
 - Kin are links and go both ways: `spouse` with `spouse`, `parents` with `children`, `friends` and
   `rivals` with themselves. The checker flags one-way pairs.
+- An aim is what somebody is set on now (`aim`, `aim_about`), with whoever is in the way in `blocked_by`
+  (their `blocks` answers it). `wants` are what they have always wanted.
 - `.lorewright/` holds the generator pack (generators, pipelines, lists, name grammars). Generated
   notes are data only; the gaps a run reports (`lorewright gen village --each region`) are lore
   still to be settled, so ask Aaron rather than filling them in.
@@ -152,11 +163,18 @@ known. Add `"[[<Town>]]"` to `cities:` on `Pyrosia.md` and to `settlements:` on 
 
 | Start from | Generators |
 |---|---|
-| a region | `village`, `town`, `road` (travellers and a wayside), `ruin`, `wayside`, `company`, `religion`, `tradition`, `legend`, `omen`, `job` |
-| a settlement | `person`, `household`, `family`, `tavern`, `building`, `local-faction`, `religion`, `company`, `tradition`, `legend`, `omen`, `villain`, `job`, `weapon`, `keepsake`, and `tensions` (two rival factions, a faith, a family, a rumour and a job at once) |
-| a faction, house or order | `member` |
+| a region | `history`, `ruin`, `village`, `town`, `road` (travellers and a wayside), `wayside`, `company`, `religion`, `tradition`, `legend`, `omen`, `job` |
+| a settlement | `history`, `person`, `household`, `family`, `tavern`, `building`, `local-faction`, `religion`, `company`, `tradition`, `legend`, `omen`, `villain`, `job`, `weapon`, `keepsake`, `shop` (its keeper, priced stock, special pieces, customers and perhaps a secret), and `tensions` (two rival factions, a faith, a family, a rumour and a job at once) |
+| a faction, house or order | `member`, `history` |
+| an event | `history` (what came of it) |
+| a ruin | `ruin` (fills in only what it leaves blank: who built it, what ended it, what was lost there), `history` |
 | a god | `religion` |
-| a character | `weapon`, `keepsake` |
+| a character | `weapon`, `keepsake`, and `shop` (the shop they keep) |
+| a shop | `ware` (one more special piece), `shop-secret` |
+
+Any of a region, settlement, landmark, faction, house, organisation or character also starts `magic-item` and
+`hoard` (coins, gems, art, potions, a few magic items and what is said of the best). An item or a character starts `rumour`, and an item `rumours`.
+`encounter` starts from any of those too, or a feature or range. `monster` starts from a region, settlement, landmark, feature, range or scene.
 
 With `--at x,y` in place of `--from`, a run uses the nearest town or the region at that point on the map.
 Locking in there also pins the first note on the map, which is right for a village and wrong for a
@@ -172,11 +190,60 @@ person: start people, faiths and rumours from the town's note.
   which people, and lists end in it (`customs-thraysian`, `trades-dwarven`). `holds.toml` sorts the four
   dwarven holds and `bodies.toml` the kinds of faction `member` takes its posts from
   (`posts-khadiyat`). A new faction needs adding to these. List files are lower case.
+- Started from a place or person that is there, a run adds only what is missing: `existing` on a stage says how to
+  find what is there. The `aims` stage gives some of the people made an aim against a real neighbour.
+- `threads/` says what counts as unsettled round a place (blocked aims, rivals, an inn nobody keeps).
+  `lorewright gen threads --from "<town>"` lists them, each with the command that makes a job of it.
 - To add an entry, edit the list. A list ending in a people, a trade or a terrain is joined to the
   plain one; it needn't exist.
 - Names come from `names/`, one grammar a people. `mokoweri-places`, `arcturian-places` and
   `velkhar-places` name places only: how those peoples name themselves isn't settled, so their people
   come out unnamed and can't be locked in until someone names them.
+- A person's `culture` links to its note. So does a `profession` that has one: only everyday trades (Smith, Weaver)
+  and the ones a people is known for (Yaeger, Bone Carver) get a note, written `"[[Smith]]"` in the `trades-`,
+  `road-` and `posts-` lists. The rest are plain words. Don't make a note for a trade with nothing to say of it.
+- A regular trade under a people's or a place's own significant name has `form_of:` that trade: Reef-pilot is a
+  Sailor, Earth Mother a Healer. Fill it only where the lore or Aaron says so.
+- How one people goes about a trade is a tradition, not another profession: Stormforging has `professions:`
+  Smith, and a Stormbound smith has it as their `craft`.
+- Shops: a town is never given a kind of shop it has, and somebody living there with the right trade and no
+  shop becomes the keeper before anyone new is made. What a keeper hides is a scene in `Story/Secrets/`,
+  which is never public; a secret master's hidden piece is an item with `publish: false`. Never put the
+  secret in the shop's or the keeper's own note. Prices in lists are for a fair shop: `{8-12*} sp` is rolled, and
+  `*` makes it follow the shop's `prices`.
+- **Magic items.** Common to rare ones are the books' own, by name. Very rare and above are this world's: a new name,
+  look and past, with `rules` naming the book item they play like. The rarer, the longer the past. `scripts/magic_items.py
+  --from <5etools folder>` writes the lists (`magic-items-*`), and the rules as notes in `docs/Rulebooks/`, which Git
+  ignores. **Never commit rules text**: this repo is public. `rules` is plain text, not a link, because only the PC has the note.
+- **Hoards.** `hoard` makes an item note in `R/Legendarium/Hoards/`, never public, that lists its treasure in `stock` and its
+  magic items in `found_with`. `challenge` (0 to 4, 5 to 10, 11 to 16, 17 and up) scales all of it: rolled from how great the
+  place or holder is, or given with `--pin "treasure.0.challenge=11 to 16"`. Stones and art are worth what the books say
+  (`gems-<gp>`, `art-<gp>`). Each people has its own in `art-low-`, `art-high-` and `hoard-in-`, and each hold its stones
+  (`gems-<gp>-<hold>`). What a piece shows or was taken from is a note linked to the place (`art-tie-`).
+- **Encounters.** `encounter` makes a scene in `Story/Encounters/` for a party: `--pin encounter.0.party_level=9`, `party_size`
+  and `difficulty` (low, moderate, high), or a campaign's own `party_level` and `party_size`. Who is there comes from the notes,
+  the first that answers: a ruin's `dangers`, a villain's `scheme`, a faction at odds with whoever rules, then what lives in that
+  country (`_country`, by people). `drawn_from` says which. `body-creatures.toml` says what each faction
+  sends: a new faction needs adding. Never more than two creatures to a character, or one at levels 1 and 2 (`_crowd`). The XP to spend is the free SRD 5.2's.
+- **History.** `history` makes two or three events, what came of them, and the marks they left: ruins, lost things, and people who still
+  want them, often with a rival. `ruin` does the same for one ruin, new or already written. Events go in `docs/History/<Age>/`, dated by
+  `.lorewright/calendar.toml`: the present is 4A 256, the Third Age has an order and no years, and `start` on the Fourth Age only places it
+  after the Second. `kind`, `over`, `outcome`, `cost` and `remembered` say what happened; who was right is never said.
+  - One-way links: `ruined_in` (ruin to event), `marked_by` (character to event), `lost_in` (item to event). `caused_by` always; `caused` on the earlier event only when the same run made it.
+  - How somebody tells it is an account in `Story/Tellings/` (`claim`, `date` if they put it at another time), never public, always `unsettled`:
+    which telling is true is Aaron's to decide.
+  - Great Houses are kept out of anything before 4A 100: whether they are older than the Empire isn't settled. Only holds, Khalgar and ruins
+    get events in the Third Age. An event nobody has placed gets nothing lost or ruined.
+  - The lists are `event-*`, `lost-things*`, `builders-*` and `tellings-*`; `threads/ruin-past` and `threads/lost` find what is still open.
+- In a generator, `cases` are tried in alphabetical order, so `"*"` comes before a word: put the general case in `else`. Only `*` is a wildcard.
+- **Monsters.** From challenge 11 the strongest creature is this world's own: a `monster` note, never public, whose name and past
+  say nothing of the book. It always has a hoard (from `treasure`); a hard
+  fight mostly does, and few others: `--pin encounter.0._hoard=yes` gives one anyway. Aberrations are the common threat; slaads and dinosaurs
+  are only in Mokoweri. `scripts/creatures.py --from <5etools folder>` writes the stat blocks in `docs/Rulebooks/Creatures/`
+  (add `--lists` to rewrite the `creature*` lists: names, challenge, sort, terrain, book and page, **never rules text**).
+- `hidden_fields: [curse, location]` on a note keeps those fields off the public site. The repo still shows them.
+- A rumour's `kind` is true, out of date, mistaken or a lie, by what the item's own note says. `unsettled` means the
+  item's note doesn't say who has it or where it is: that is Aaron's to decide.
 - Bands go in the society's `Companies/`; items in `R/Legendarium/Items/`.
 - After editing: `lorewright gen check`, then a few runs from different peoples.
 

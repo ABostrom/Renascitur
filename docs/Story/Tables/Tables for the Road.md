@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-24'
+updated: '2026-12-25'
 ---
 # Tables for the Road
 
@@ -17,14 +17,14 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 | d12 | |
 |---|---|
-| 1-3 | Merchant |
+| 1-3 | [[Merchant]] |
 | 4-5 | Pilgrim |
 | 6 | Tinker |
 | 7 | Messenger |
 | 8 | Musician |
 | 9 | Drover |
 | 10 | Fugitive |
-| 11-12 | Hired guard |
+| 11-12 | [[Guard\|hired guard]] |
 
 ### Who is on the road: the Empire
 
@@ -33,7 +33,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 1-5 | Legionary |
 | 6-9 | Courier of House Orien |
 | 10-11 | Road-warden |
-| 12 | Yaeger |
+| 12 | [[Yaeger]] |
 | 13-14 | Preacher |
 | 15-16 | Lapis hauler |
 | 17-18 | Forge-hand |
@@ -49,14 +49,14 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 7 | Apprentice on an Act |
 | 8 | Water-seller |
 | 9 | Storyteller |
-| 10 | Salvager |
+| 10 | [[Salvager]] |
 
 ### Who is on the road: Mokoweri
 
 | d6 | |
 |---|---|
-| 1-2 | Navigator |
-| 3-4 | Hunter |
+| 1-2 | [[Navigator]] |
+| 3-4 | [[Hunter]] |
 | 5 | Herb-gatherer |
 | 6 | Carver |
 
@@ -66,7 +66,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 |---|---|
 | 1 | Trapper |
 | 2 | Sled-driver |
-| 3 | Hunter |
+| 3 | [[Hunter]] |
 
 ### Who is on the road: Khalgar
 
@@ -75,7 +75,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 1 | Sworn guard |
 | 2 | Messenger |
 | 3 | Refugee |
-| 4 | Grower going to market |
+| 4 | [[Farmer\|grower going to market]] |
 
 ## Why
 
@@ -224,13 +224,13 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 |---|---|
 | 1-3 | Shelter-hut |
 | 4-5 | Cairn |
-| 6 | Sled-post |
+| 6 | Sled post |
 
 ### What is beside the road: Khalgar
 
 | d6 | |
 |---|---|
-| 1-3 | Bell-post |
+| 1-3 | Bell post |
 | 4-5 | Guide-rope |
 | 6 | Boundary stone |
 
@@ -257,7 +257,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 13-14 | Orcish hold |
 | 15-17 | Abbey |
 | 18 | Library |
-| 19-21 | Ward-post |
+| 19-21 | Ward post |
 
 ### What the ruin was: Qethusiyya
 
@@ -294,7 +294,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 |---|---|
 | 1-3 | Abandoned village |
 | 4-5 | Estate |
-| 6 | Glyph-post |
+| 6 | Glyph post |
 
 ## What ended it
 

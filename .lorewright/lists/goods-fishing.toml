@@ -1,0 +1,6 @@
+# What a place that lives on this has more of than it needs. General stores and provisioners sell it.
+values = [
+  "salt fish, {4-7*} cp the pound",
+  "nets, {8-12*} sp each",
+  "cork floats, {1-2*} cp each",
+]

@@ -2,9 +2,9 @@
 values = [
   "trapper",
   "sled-driver",
-  "hunter",
+  "[[Hunter]]",
 ]
 [weights]
 "trapper" = 2
 "sled-driver" = 2
-"hunter" = 2
+"[[Hunter]]" = 2

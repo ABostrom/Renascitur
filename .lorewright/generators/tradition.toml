@@ -17,7 +17,7 @@ _where = "{practised_in}"
 _culture = { group = "cultures", of = ["{_where}", "{_where.controlled_by}", "{_where.province}", "{_where.continent}"], gap = "nobody has said what people live in {_where}" }
 _hold = { group = "holds", of = ["{_where}", "{_where.controlled_by}"] }
 _home = { group = "homes", of = ["{_where}", "{_where.controlled_by}", "{_where.province}", "{_where.continent}"], else = "Realms/Renascita/Legendarium" }
-culture = "{_culture}"
+culture = { on = "{_culture}", cases = { Dwarven = "[[Dwarven Clans]]", Mokoweri = "[[People of Mokoweri]]", Rahalan = "[[Rahalan Nomads]]" }, else = "[[{_culture}]]" }
 society = { on = "{_culture}", cases = { Imperial = "[[Firebrand Empire]]", Thraysian = "[[Thraysian Magocracy]]", Rahalan = "[[Rahalan Nomads]]", Mokoweri = "[[People of Mokoweri]]", Velkhar = "[[Velkhar Dominion]]", Dwarven = { on = "{_hold}", cases = { Flamebound = "[[Flamebound of Magnus' Rest]]", Icebound = "[[Icebound of Uftine]]", Stormbound = "[[Stormbound of Thundrakar]]", Tidebound = "[[Tidebound of Draumhavn]]" } } } }
 kind = { list = "traditions" }
 held = { on = "{kind}", cases = { "funeral rite" = "the morning after a burial", "harvest feast" = "the last day of harvest", "wedding custom" = "at every wedding" }, else = { list = "tradition-when" } }

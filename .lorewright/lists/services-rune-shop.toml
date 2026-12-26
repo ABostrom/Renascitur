@@ -1,0 +1,6 @@
+# What a rune shop does besides sell.
+values = [
+  "reads a rune, {4-9*} gp",
+  "recuts worn work",
+  "claims and settles makers' marks",
+]

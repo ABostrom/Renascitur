@@ -10,6 +10,7 @@ id = "keeper"
 generator = "keeper"
 from = "inn"
 link_back = "controlled_by"
+existing = 'character && name == "{its.controlled_by}"'
 
 [[stage]]
 id = "regulars"

@@ -1,0 +1,5 @@
+# What a glass shop does besides sell.
+values = [
+  "mends lead, {4-8*} sp",
+  "blows to a pattern, {3-8*} gp",
+]

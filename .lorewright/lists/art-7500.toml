@@ -1,0 +1,10 @@
+# Works of art worth 7500 gp.
+values = [
+  "jewelled gold crown",
+  "jewelled platinum ring",
+  "gold statuette set with rubies",
+  "gold cup set with emeralds",
+  "gold jewel box with platinum wire",
+  "jade game board with gold pieces",
+  "jewelled ivory drinking horn",
+]

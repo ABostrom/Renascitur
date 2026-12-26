@@ -1,0 +1,11 @@
+# The one piece worth asking about in a leatherworker.
+values = [
+  "pair of boots",
+  "saddle",
+  "belt",
+  "satchel",
+  "pair of gloves",
+]
+[weights]
+"pair of boots" = 2
+"saddle" = 2

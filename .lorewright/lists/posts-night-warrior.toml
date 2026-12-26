@@ -1,12 +1,12 @@
 # Who the Night Warriors are.
 values = [
-  "yaeger",
+  "[[Yaeger]]",
   "tracker",
   "scholar of the night",
   "ex-legionary",
 ]
 [weights]
-"yaeger" = 5
+"[[Yaeger]]" = 5
 "tracker" = 1.5
 "scholar of the night" = 0.6
 "ex-legionary" = 1.5

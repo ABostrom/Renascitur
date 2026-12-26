@@ -1,0 +1,11 @@
+# The one piece worth asking about in a rune shop.
+values = [
+  "rune-stone",
+  "warming stone",
+  "gate-token",
+  "carved lintel",
+  "rune-hammer",
+]
+[weights]
+"rune-stone" = 3
+"rune-hammer" = 2

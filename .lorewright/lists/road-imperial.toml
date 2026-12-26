@@ -3,7 +3,7 @@ values = [
   "legionary",
   "courier of House Orien",
   "road-warden",
-  "yaeger",
+  "[[Yaeger]]",
   "preacher",
   "lapis hauler",
   "forge-hand",
@@ -13,7 +13,7 @@ values = [
 "legionary" = 2
 "courier of House Orien" = 1.5
 "road-warden" = 1
-"yaeger" = 0.5
+"[[Yaeger]]" = 0.5
 "preacher" = 0.8
 "lapis hauler" = 1
 "forge-hand" = 1

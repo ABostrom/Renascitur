@@ -1,0 +1,7 @@
+# What a general store does besides sell.
+values = [
+  "holds letters, {1-2*} cp",
+  "keeps a slate for people it knows",
+  "orders things in, and takes a while",
+  "buys anything that will sell again",
+]

@@ -1,0 +1,14 @@
+# On the shelves of a glass shop. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "tea glasses, {4-8*} sp each",
+  "glass vials, {8-12*} sp each",
+  "bottle, {18-24*} sp",
+  "a hanging lamp in four colours, {12-20*} gp",
+  "blue beads, {1-3*} sp each",
+  "window panes, {3-6*} gp each",
+  "a carafe, {5-9*} gp",
+  "hourglass, {23-28*} gp",
+  "hand mirror, {4-7*} gp",
+  "magnifying glass, {90-110*} gp",
+  "seconds, slightly bubbled, half price",
+]

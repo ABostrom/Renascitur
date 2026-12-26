@@ -3,10 +3,10 @@ values = [
   "sentinel",
   "serjeant",
   "armourer",
-  "scout",
+  "[[Scout]]",
 ]
 [weights]
 "sentinel" = 5
 "serjeant" = 1.5
 "armourer" = 1
-"scout" = 1
+"[[Scout]]" = 1

@@ -1,0 +1,7 @@
+# What a shop says ties a piece to a river, a range or a wood the wiki already has (`_lore`). Hearsay, true or not.
+values = [
+  "the stuff of it came out of {_lore}",
+  "washed in water carried from {_lore}",
+  "made for a crossing of {_lore}, and it came back",
+  "the line worked along it is meant for {_lore}",
+]

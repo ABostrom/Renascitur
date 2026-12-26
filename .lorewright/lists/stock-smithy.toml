@@ -1,0 +1,21 @@
+# On the shelves of a smithy. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "dagger, {18-24*} sp",
+  "hand axe, {4-6*} gp",
+  "short sword, {9-12*} gp",
+  "long sword, {14-18*} gp",
+  "spear, {9-12*} sp",
+  "war hammer, {14-17*} gp",
+  "battle axe, {9-12*} gp",
+  "shield, {9-12*} gp",
+  "crowbar, {18-24*} sp",
+  "horseshoes, {4-6*} sp the set",
+  "nails, {8-12*} cp the pound",
+  "iron pot, {18-24*} sp",
+  "hinges and a latch, {6-9*} sp",
+  "ten feet of chain, {4-6*} gp",
+  "iron spikes, {8-12*} sp for ten",
+  "sickle, {9-12*} sp",
+  "kitchen knives, {3-5*} sp each",
+  "grappling hook, {18-24*} sp",
+]

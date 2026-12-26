@@ -1,0 +1,7 @@
+# What a shop says ties a piece to a building or a site the wiki already has (`_lore`). Hearsay, true or not.
+values = [
+  "the maker swears the idea came at {_lore}",
+  "a pattern copied off the wall at {_lore}",
+  "made the year {_lore} was mended",
+  "there is a twin of it at {_lore}",
+]

@@ -14,5 +14,8 @@ kind = { type = "text", note = "what it is: inn, smithy, chapel, mill, watchtowe
 condition = { type = "text", note = "for a ruin: how much is left" }
 past = { type = "list<text>", note = "what it has been through: what ended a ruin" }
 known_for = { type = "list<text>", note = "what people say of it" }
+built_in = { type = "link", to = ["era"], note = "the age it was built in" }
+built_by = { type = "text", note = "who built it: a link if they have a note" }
+ruined_in = { type = "list<link>", to = ["event"], note = "for a ruin: the event that ended it" }
 dangers = { type = "list<text>", note = "what is there that shouldn't be" }
 controlled_by = { type = "link", to = ["character", "faction", "house", "organisation"] }

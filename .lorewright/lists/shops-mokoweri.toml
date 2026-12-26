@@ -1,0 +1,7 @@
+# Shops of the Mokoweri.
+values = [
+  "carving-shop",
+  "trading-post",
+]
+[weights]
+"carving-shop" = 2

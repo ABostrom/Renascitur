@@ -1,0 +1,9 @@
+# Stones worth 500 gp each, by the book's values.
+values = [
+  "alexandrites",
+  "aquamarines",
+  "black pearls",
+  "blue spinels",
+  "peridots",
+  "golden topazes",
+]

@@ -1,0 +1,15 @@
+# Stones worth 50 gp each, by the book's values.
+values = [
+  "bloodstones",
+  "carnelians",
+  "chalcedonies",
+  "chrysoprases",
+  "citrines",
+  "jaspers",
+  "moonstones",
+  "onyxes",
+  "smoky quartzes",
+  "sardonyxes",
+  "star rose quartzes",
+  "zircons",
+]

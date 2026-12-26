@@ -1,0 +1,9 @@
+# The one piece worth asking about in a general store.
+values = [
+  "lantern",
+  "clasp knife",
+  "lock",
+  "compass",
+  "walking staff",
+  "strongbox",
+]

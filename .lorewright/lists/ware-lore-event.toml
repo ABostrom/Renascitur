@@ -1,0 +1,6 @@
+# What a shop says ties a piece to an event the wiki already has (`_lore`). Hearsay, true or not.
+values = [
+  "made in memory of {_lore}",
+  "made by someone whose family tells {_lore} differently",
+  "copied from one said to have been carried at {_lore}",
+]

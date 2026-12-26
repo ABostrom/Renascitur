@@ -1,0 +1,11 @@
+# The one piece worth asking about in a spice shop.
+values = [
+  "spice chest",
+  "tea set",
+  "incense burner",
+  "perfume",
+]
+[weights]
+"spice chest" = 2
+"tea set" = 2
+"incense burner" = 2

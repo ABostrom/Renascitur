@@ -1,0 +1,17 @@
+# What somebody is set on now, and who is in the way: a person or place that is really there, so that two
+# neighbours pull against each other. A stage with `to` adds it to people a pipeline has made.
+description = "What somebody is set on, and who stands in the way"
+makes = ["character"]
+
+[from.character]
+location = "its.location"
+
+[fields]
+_neighbour = { query = 'character && location == "{location}" && age > 17 && living_status != dead', not = ["{it}", "{its.spouse}", "{its.parents}", "{its.children}"] }
+_head = { query = 'character && role == head && role_of == "{location}" && living_status != dead', not = ["{it}", "{its.spouse}", "{its.parents}", "{its.children}"], one = true }
+_spot = { query = 'landmark && inside == "{location}" && kind != "" && controlled_by != "{it}"' }
+_keeper = { on = "{_spot}", cases = { "*" = { query = 'character && name == "{_spot.controlled_by}"', not = ["{it}", "{its.spouse}", "{its.parents}", "{its.children}"], one = true } } }
+_kind = { on = "{_spot}/{_head}/{_neighbour}", cases = { "*/*/" = "blank", "/*/*" = { on = "{_head}", cases = { "*" = { table = { office = 1, person = 4 } } }, else = "person" }, "*//*" = { table = { place = 2, person = 3 } } }, else = { table = { place = 2, office = 1, person = 3 } } }
+aim = { on = "{_kind}", cases = { place = { table = { "to own the {_spot.kind}" = 3, "to have the {_spot.kind} pulled down" = 1, "to have the {_spot.kind} back in the family" = 2 } }, office = { table = { "to speak for {location:plain} themselves" = 2, "to have somebody else speak for {location:plain}" = 1 } }, person = { table = { "to be paid an old debt" = 3, "to have an old debt forgotten" = 2, "to get back land their family lost" = 2, "to prove an old accusation" = 1, "to clear their own name" = 2, "to have the better of an old quarrel" = 2, "to see a neighbour sent away" = 1, "to stop a marriage" = 1 } } } }
+aim_about = { on = "{_kind}", cases = { place = "{_spot}", office = "{location}", person = "{_neighbour}" } }
+blocked_by = { on = "{_kind}", cases = { place = { copy = "_keeper", else = "{_neighbour}" }, office = "{_head}", person = "{_neighbour}" } }

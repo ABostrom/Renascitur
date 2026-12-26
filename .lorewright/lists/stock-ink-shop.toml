@@ -1,0 +1,15 @@
+# On the shelves of a ink shop. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "plain black ink, {8-12*} gp the bottle",
+  "walnut ink, {3-5*} gp the bottle",
+  "red ink, {14-20*} gp the bottle",
+  "reed pens, {2-4*} cp each",
+  "qalam, uncut, {4-8*} sp",
+  "paper, {2-3*} sp the sheet",
+  "burnished paper, {8-12*} sp the sheet",
+  "blotting sand, {1-3*} sp the pouch",
+  "notebook, {18-28*} gp",
+  "seal, cut with a name, {6-12*} gp",
+  "pen-knife, {18-24*} sp",
+  "licensed ink, papers shown first, {40-60*} gp the bottle",
+]

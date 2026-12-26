@@ -13,3 +13,15 @@ situation = { type = "text", note = "what is happening when the players walk in"
 twist = { type = "text", note = "what they are not told" }
 choice = { type = "text", note = "the choice at the end of it" }
 stakes = { type = "list<text>", note = "what gets worse if they walk away" }
+party_level = { type = "text", note = "for a fight: the level of the characters it is made for" }
+party_size = { type = "text", note = "how many of them" }
+difficulty = { type = "text", note = "low, moderate, high" }
+challenge = { type = "text", note = "the levels its reward is for: 0 to 4, 5 to 10, 11 to 16, 17 and up" }
+creature = { type = "text", note = "the strongest creature there, by the book's name" }
+creatures = { type = "list<text>", note = "everyone there: how many, challenge and page" }
+xp = { type = "text", note = "what they come to, of what suits the party" }
+ground = { type = "list<text>", note = "what the place does to a fight" }
+way_out = { type = "text", note = "how it ends without one" }
+drawn_from = { type = "list<text>", note = "the notes it was made out of" }
+monsters = { type = "list<link>", to = ["monster"], note = "creatures there with a note of their own" }
+reward = { type = "link", to = ["item"], note = "the hoard they have" }

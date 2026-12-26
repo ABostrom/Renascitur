@@ -1,0 +1,6 @@
+# Shops of the Empire.
+values = [
+  "lamp-shop",
+]
+[weights]
+"lamp-shop" = 1.5

@@ -4,9 +4,9 @@ values = [
   "moneylender",
   "captain of the watch",
   "physician",
-  "priest",
-  "merchant",
-  "scribe",
+  "[[Priest]]",
+  "[[Merchant]]",
+  "[[Scribe]]",
   "gang leader",
   "scholar",
   "midwife",
@@ -18,9 +18,9 @@ values = [
 "moneylender" = 1.2
 "captain of the watch" = 1.2
 "physician" = 1
-"priest" = 1
-"merchant" = 1.5
-"scribe" = 0.8
+"[[Priest]]" = 1
+"[[Merchant]]" = 1.5
+"[[Scribe]]" = 0.8
 "gang leader" = 1.5
 "scholar" = 1
 "midwife" = 0.5

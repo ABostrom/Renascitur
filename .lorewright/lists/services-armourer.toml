@@ -1,0 +1,6 @@
+# What a armourer does besides sell.
+values = [
+  "fitting, {8-15*} sp",
+  "dents beaten out, {5-12*} sp",
+  "buys damaged armour by weight",
+]

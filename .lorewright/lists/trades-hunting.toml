@@ -1,12 +1,12 @@
 # Trades of a place that lives on hunting.
 values = [
-  "hunter",
+  "[[Hunter]]",
   "tanner",
   "woodcutter",
   "trapper",
 ]
 [weights]
-"hunter" = 5
+"[[Hunter]]" = 5
 "tanner" = 1
 "woodcutter" = 2
 "trapper" = 1

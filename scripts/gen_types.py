@@ -24,6 +24,9 @@ PLACES = {"settlement", "landmark", "region", "continent", "feature", "range", "
 INHERIT = {"realm", "continent", "province", "race", "culture"}
 # Fields that say where a note is: the map shows a note that isn't on it at the place they name.
 PLACE_FIELDS = {"location", "inside", "province", "seen_in"}
+# Link fields that may hold plain words too: a standing that is no trade ("scion") has no note. The checker
+# still looks at where their links go.
+WORDS_TOO = {"profession"}
 # The colour links to a trait wear: on dark themes, on light ones. A trait not listed gets its own.
 GREEN, BLUE, PURPLE, TEAL, ORANGE = (
     ("#86CF86", "#2A692A"),
@@ -35,7 +38,7 @@ GREEN, BLUE, PURPLE, TEAL, ORANGE = (
 COLOURS = {
     **dict.fromkeys(["settlement", "region", "continent", "landmark", "realm"], GREEN),
     **dict.fromkeys(["character", "deity"], BLUE),
-    **dict.fromkeys(["faction", "house", "organisation", "culture"], PURPLE),
+    **dict.fromkeys(["faction", "house", "organisation", "culture", "profession"], PURPLE),
     **dict.fromkeys(["range", "waterway", "feature"], TEAL),
     **dict.fromkeys(["event", "era", "chronicle"], ORANGE),
 }
@@ -65,7 +68,7 @@ def field(key, raw):
     value, comment = split_comment(raw)
     is_list = value.startswith("[")
     out = {}
-    if key in cv.FIELD_TARGETS:
+    if key in cv.FIELD_TARGETS and key not in WORDS_TOO:
         out["type"] = "list<link>" if is_list else "link"
         out["to"] = sorted(cv.FIELD_TARGETS[key])
     elif comment and "|" in comment and not comment.lower().startswith("e.g"):

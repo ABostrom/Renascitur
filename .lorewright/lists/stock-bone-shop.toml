@@ -1,0 +1,14 @@
+# On the shelves of a bone shop. `{8-12*}` is rolled, then multiplied by how dear the shop is.
+values = [
+  "bone needles, {1-3*} sp the packet",
+  "tooth knife, {18-28*} sp",
+  "bone comb, {3-6*} sp",
+  "hide shield, {8-12*} gp",
+  "sinew cord, {4-8*} sp the coil",
+  "chitin plate, {5-9*} gp each",
+  "carved beads, {1-3*} sp each",
+  "drinking horn, {6-12*} sp",
+  "fish-hooks, {1-2*} cp each",
+  "a jaw, whole, not named until asked, {6-15*} gp",
+  "marrow broth, {1-2*} cp the bowl",
+]

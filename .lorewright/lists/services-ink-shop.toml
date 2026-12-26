@@ -1,0 +1,6 @@
+# What a ink shop does besides sell.
+values = [
+  "writes a letter, {2-4*} sp",
+  "cuts pens, {3-6*} cp",
+  "checks a licence's seal, {5-9*} sp",
+]

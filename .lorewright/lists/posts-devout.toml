@@ -1,12 +1,12 @@
 # Posts among the devout of the forge.
 values = [
-  "Flamecaller",
-  "Ashwarden",
-  "Emberkeeper",
+  "[[Flamecaller]]",
+  "[[Ashwarden]]",
+  "[[Emberkeeper]]",
   "acolyte",
 ]
 [weights]
-"Flamecaller" = 2
-"Ashwarden" = 2
-"Emberkeeper" = 1.5
+"[[Flamecaller]]" = 2
+"[[Ashwarden]]" = 2
+"[[Emberkeeper]]" = 1.5
 "acolyte" = 2

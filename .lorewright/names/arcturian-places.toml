@@ -2,7 +2,7 @@
 # How the Uftine name their people is not settled, so no person patterns here: the generator reports the gap.
 
 for = ["Arcturian places"]
-given = ["place", "family", "keeper", "what", "band"]
+given = ["place", "family", "keeper", "what", "band", "sign"]
 
 [parts]
 a = ["Shade", "Ice", "Rime", "Thorn", "White", "Pine", "Seal", "Whale", "Hoar", "Long", "Grey", "Wolf", "Snow", "Fjord"]
@@ -58,6 +58,10 @@ company = ["The {a}{b} {co}"]
 "workplace.watchtower" = ["{keeper}'s Watch"]
 "workplace.chapel" = ["{keeper}'s Chapel"]
 "workplace.house of birth" = ["{keeper}'s House"]
+
+# Shops hang out a sign (lookup.sign, by the kind of shop).
+shop = ["The {a}{b} {sign}"]
+"shop.kept" = ["The {a}{b} {sign}", "{keeper}'s {sign}"]
 
 # Things. `keeper` is the owner's first name, `what` the kind of thing (worded in lookup.what).
 "weapon.plain" = ["{place} {what}"]
@@ -142,6 +146,33 @@ company = ["The {a}{b} {co}"]
 "book of days" = ["Book of Days"]
 "lord's token" = ["Token"]
 "small bell" = ["Bell"]
+
+[lookup.sign]
+"smithy" = ["Anvil", "Hammer", "Forge"]
+"armourer" = ["Helm", "Shield", "Rivet"]
+"bowyer" = ["Arrow", "Bowstring"]
+"general-store" = ["Barrel", "Basket", "Shelf"]
+"provisioner" = ["Ladle", "Loaf", "Larder"]
+"tailor" = ["Needle", "Thimble", "Bobbin"]
+"leatherworker" = ["Boot", "Awl", "Buckle"]
+"apothecary" = ["Mortar", "Phial", "Leech"]
+"chandler" = ["Wick", "Taper", "Tallow"]
+"bookshop" = ["Quill", "Page", "Bookmark"]
+"jeweller" = ["Ring", "Pearl", "Clasp"]
+"curio-shop" = ["Magpie", "Cabinet", "Keyhole"]
+"pawnshop" = ["Scales", "Ticket", "Ledger"]
+"stable" = ["Bridle", "Mare", "Horseshoe"]
+"trading-post" = ["Ledger", "Scales", "Bale"]
+"lamp-shop" = ["Lamp", "Lantern", "Flame"]
+"spice-shop" = ["Pepper-Mill", "Cardamom", "Tea-Chest"]
+"ink-shop" = ["Qalam", "Ink-Well"]
+"glass-shop" = ["Goblet", "Lens", "Bead"]
+"carpet-shop" = ["Loom", "Shuttle", "Knot"]
+"rune-shop" = ["Chisel", "Rune", "Tablet"]
+"bone-shop" = ["Jawbone", "Tooth", "Antler"]
+"carving-shop" = ["Chisel", "Mask", "Paddle"]
+"fur-shop" = ["Pelt", "Fox", "Mitten"]
+"bell-shop" = ["Clapper", "Bell-Rope"]
 
 [rules]
 forbid = ["aaa|eee|iii|ooo|uuu|lll|rrr|sss|nnn|ttt"]

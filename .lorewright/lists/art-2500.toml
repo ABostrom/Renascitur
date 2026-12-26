@@ -1,0 +1,10 @@
+# Works of art worth 2500 gp.
+values = [
+  "gold chain set with a fire opal",
+  "painting by an old master",
+  "velvet mantle sewn with moonstones",
+  "platinum bracelet set with a sapphire",
+  "gold music box",
+  "circlet set with four aquamarines",
+  "rope of small pink pearls",
+]

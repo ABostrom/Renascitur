@@ -1,0 +1,17 @@
+# What is wrong with a magic item, for the GM. The note keeps it off the public site (hidden_fields).
+values = [
+  "it can't be given away, only stolen or taken from the dead",
+  "whoever carries it is remembered wrongly, a little more each month",
+  "it wants its last bearer back, and pulls towards the grave",
+  "its bearer can't sleep under the same roof two nights running",
+  "every use costs a day that somebody else remembers and the bearer doesn't",
+  "candles go out around it, one more each week",
+  "it tells whoever made it where it is",
+  "wounds it closes open again on somebody the bearer loves",
+  "the bearer can no longer say the name of the last person they harmed",
+  "it answers to anybody who knows its true name, and a few do",
+  "it works a little less for each lie its bearer tells",
+  "the bearer casts the shadow of the one before",
+  "it was made to be used once, and is counting",
+  "nothing planted by its bearer comes up",
+]
