@@ -28,12 +28,16 @@ _continent = { copy = "location.continent", else = { copy = "_region.continent" 
 _culture = { group = "cultures", of = ["{location}", "{location.controlled_by}", "{_region}", "{_region.controlled_by}", "{_continent}"] }
 
 # What. A ruin's own `past` says what ended it; an event leads to another sort.
-_old = { on = "{its.nature}", cases = { ruin = "ruin" } }
-_fell = { on = "{_old}", cases = { ruin = { on = "{its.past}", cases = { "*Schism*" = "schism", "*plague*" = "plague", "*siege*" = "siege", "*burned*" = "fire", "*single night*" = "disappearance", "*undermined*" = "collapse", "*robbed*" = "raid", "*lost its light*" = "failing of the wards", "*flooded*" = "flood", "*sealed*" = "plague" } } } }
-_after = { on = "{its.kind}", cases = { "battle|siege|raid|rising" = "quarrel|harm|making", "betrayal|feud|fall of a family|trial" = "fighting|quarrel", "founding|treaty|discovery" = "quarrel|fighting" }, else = "fighting|quarrel|making" }
-_among = { on = "{_old}", cases = { ruin = "ends a place" }, else = { on = "{location.components}", cases = { region = "befalls a country" }, else = { on = "{its.components}", cases = { event = "{_after}" } } } }
-# A town that burned once doesn't burn again in every run.
+# A town that burned once doesn't burn again in every run, and a place falls only once: what happened there since
+# happened in a ruin.
 _had = { query = 'event && location == "{location}"', field = "kind", n = 99 }
+_before = { query = 'event && location == "{location}"', one = true }
+_old = { on = "{its.nature}/{_before}", cases = { "ruin/" = "ruin" } }
+_since = { on = "{location.nature}/{_before}", cases = { "ruin/" = "blank", "ruin/*" = "yes" } }
+_schism = { query = 'landmark && name == "{it}" && links_to == "Psychic Schism"' }
+_fell = { on = "{_old}", cases = { ruin = { on = "{its.past}+{_schism}", cases = { "+*" = { on = "{_schism}", cases = { "*" = "schism" } } }, else = { on = "{its.past}", cases = { "*Schism*" = "schism", "*plague*" = "plague", "*siege*" = "siege", "*burned*" = "fire", "*single night*" = "disappearance", "*undermined*" = "collapse", "*robbed*" = "raid", "*lost its light*" = "failing of the wards", "*flooded*" = "flood", "*sealed*" = "plague" } } } } }
+_after = { on = "{its.kind}", cases = { "battle|siege|raid|rising" = "quarrel|harm|making", "betrayal|feud|fall of a family|trial" = "fighting|quarrel", "founding|treaty|discovery" = "quarrel|fighting" }, else = "fighting|quarrel|making" }
+_among = { on = "{_old}{_since}", cases = { ruin = "ends a place", yes = "in a ruin" }, else = { on = "{location.components}", cases = { region = "befalls a country" }, else = { on = "{its.components}", cases = { event = "{_after}" } } } }
 kind = { on = "{_fell}", cases = { schism = "last night", "plague|siege|fire|disappearance|collapse|raid|failing of the wards|flood" = "{_fell}" }, else = { list = "event-kinds", within = ["{_among}"], not = ["{its.kind}", "{_had}"], else = { list = "event-kinds", within = ["{_among}"], not = ["{its.kind}"] } } }
 _sort = { on = "{kind}", cases = { "battle|siege|raid|rising" = "fighting", "betrayal|feud|fall of a family|trial" = "quarrel", "founding|treaty|discovery" = "making" }, else = "harm" }
 
@@ -50,12 +54,13 @@ _was_in = { on = "{its.components}", cases = { event = { copy = "its.participant
 _near = { query = '{_bodies} && links_to == "{_region}"', chance = 0.7, else = { query = '{_bodies} && links_to == "{_continent}"' } }
 _blamed = { on = "{_fell}", cases = { schism = "no" }, else = "{_dated}" }
 _one = { on = "{_blamed}", cases = { yes = { on = "{_self}", cases = { "*" = "{_self}" }, else = { on = "{_was_in}", cases = { "*" = "{_was_in}" }, else = { on = "{_sort}", cases = { "fighting|quarrel" = "{_near}" }, else = { copy = "location.controlled_by", chance = 0.5 } } } } } }
-_other = { on = "{_one.name}/{_sort}", cases = { "/fighting|/quarrel" = "blank", "*/fighting|*/quarrel" = { query = '{_bodies} && links_to == "{_region}"', not = ["{_one}", "{_one.parent_faction}"], chance = 0.6, else = { query = '{_bodies} && links_to == "{_continent}"', not = ["{_one}", "{_one.parent_faction}"] } } } }
+_other = { on = "{_one}/{_sort}", cases = { "/fighting|/quarrel" = "blank", "*/fighting|*/quarrel" = { query = '{_bodies} && links_to == "{_region}"', not = ["{_one}", "{_one.parent_faction}"], chance = 0.6, else = { query = '{_bodies} && links_to == "{_continent}"', not = ["{_one}", "{_one.parent_faction}"] } } } }
 participants = { value = ["{_one}", "{_other}"] }
 
 # When. A Great House is kept out of anything before 4A 100: whether the Houses are older than the Empire isn't settled.
 _house = { on = "{_one.components}+{_other.components}", cases = { "*house*" = "100" }, else = "12" }
-_cause_year = { range = ["max({its.end:last}, {its.date:last})", "max({its.end:last}, {its.date:last})"] }
+_last = { on = "{_since}", cases = { yes = "{_before.date}" } }
+_cause_year = { range = ["max({its.end:last}, {its.date:last}, {_last:last})", "max({its.end:last}, {its.date:last}, {_last:last})"] }
 _least = { on = "{_cause_year}", cases = { ">0" = { range = ["min(max({_cause_year} + 1, {_house}), 256)", "min(max({_cause_year} + 1, {_house}), 256)"] } }, else = "{_house}" }
 _most = { on = "{_cause_year}", cases = { ">0" = { range = ["min(max({_cause_year} + 40, {_least} + 10), 256)", "min(max({_cause_year} + 40, {_least} + 10), 256)"] } }, else = "238" }
 _year = { on = "{_dated}", cases = { yes = { on = "{_fell}", cases = { schism = "1" }, else = { range = ["{_least}", "{_most}"] } } } }

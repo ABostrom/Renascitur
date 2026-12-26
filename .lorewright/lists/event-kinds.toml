@@ -34,3 +34,4 @@ values = [
 "making" = ["founding", "treaty", "discovery"]
 "befalls a country" = ["battle", "raid", "rising", "betrayal", "feud", "famine", "plague", "flood", "treaty"]
 "ends a place" = ["battle", "siege", "raid", "betrayal", "fire", "plague", "famine", "flood", "failing of the wards", "collapse", "disappearance"]
+"in a ruin" = ["battle", "raid", "betrayal", "feud", "disappearance", "discovery"]
