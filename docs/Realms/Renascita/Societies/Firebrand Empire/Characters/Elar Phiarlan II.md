@@ -26,8 +26,10 @@ spouse: ''
 parents:
   - "[[Elar Phiarlan]]"
 children: []
-friends: []
-rivals: []
+friends:
+  - "[[Andromeda Lyrandar]]"
+rivals:
+  - "[[Andromeda Lyrandar]]"
 profession: "assassin"
 created: '2026-12-26'
 updated: '2026-12-26'
