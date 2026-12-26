@@ -29,7 +29,7 @@ The Celestar, are a distinct race evolved from [[Solaran|Solarans]]. Known for t
 ## Appearance
 
 - Radiant golden skin, with glowing markings and ethereal features.  
-- Horns that grow together into a closed ring, with a small sun burning in the middle of it. The light of it blinds them.  
+- Horns that rise above the head and grow together there into a closed ring, with a small sun burning in the middle of it. The light of it blinds them.  
 - Often adorned in robes or armor imbued with celestial sigils.
 
 ---
