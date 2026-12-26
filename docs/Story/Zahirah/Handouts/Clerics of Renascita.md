@@ -59,7 +59,7 @@ The [[Pantheon Of Noxar]]. Not all of them are evil, and some of them are worse.
 | [[Iskarra]], the Liberator | Conquest, and rescue at the last moment | War, Order | The ambitious |
 | [[Tiamat]], the Deceiver | Trickery and twisted fate | Trickery | Those who like the odds rigged |
 | [[Isolde]], the Wailing Soul | Fear and pain | Death, Twilight | The grieving and the vengeful |
-| [[Lillith]], the Mistress | Desire and temptation | Trickery, Life | Those who want, and want more |
+| [[Ilvane]], the Mistress | Desire and temptation | Trickery, Life | Those who want, and want more |
 | [[Morbus]], the Blight Spreader | Disease and decay | Death | Hard to play well. Talk to the DM |
 
 ## Faiths Without a God

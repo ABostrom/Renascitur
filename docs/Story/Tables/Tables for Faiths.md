@@ -136,6 +136,14 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 2 | Luck is owed to whoever has just run out of it |
 | 3 | A man who never loses is cheating someone |
 
+### What they hold to be true: Ilvane
+
+| d3 | |
+|---|---|
+| 1 | Wanting is the only honest thing about a person |
+| 2 | Shame is a lock that someone else put on your door |
+| 3 | Enough is a word used by people who have plenty |
+
 ### What they hold to be true: Irasandra
 
 | d4 | |
@@ -168,14 +176,6 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 1 | Rage is grief that has stood up |
 | 2 | A clean loss is worse than a dirty win |
 | 3 | Whatever you can take was always yours |
-
-### What they hold to be true: Lillith
-
-| d3 | |
-|---|---|
-| 1 | Wanting is the only honest thing about a person |
-| 2 | Shame is a lock that someone else put on your door |
-| 3 | Enough is a word used by people who have plenty |
 
 ### What they hold to be true: Magnus
 
