@@ -50,6 +50,7 @@ The [[Saurian|Saurians]] lived through all of it. The Solarans had made them to 
 4. **Everything useful was reused.** Walls became foundations, and tools became holy relics. Words stayed in use after their meaning went.
 5. **What was remembered turned into myth.** Through the Second and [[The Third Age|Third]] Ages there were still tales of shining people who came down from the sun. Some of them said the sun people had reached too far and brought their end on themselves. That wasn't true, but nobody was left to say so.
 6. **The Schism killed the myths.** The [[Psychic Schism]] took so many people that the tales went with them: the old who knew them, the young who would have learned them, and most of the places where they had been written down. Hardly anyone now alive has heard that there was a people before.
+7. **Even the turning of souls was forgotten.** The Solarans knew that every [[soul]] comes back, and built their whole way of life on it. In the Fourth Age people don't know it, and don't suspect it. The [[Ferrun]] are the exception: they still know.
 
 ## Their Children
 The Solarans did leave descendants. Thousands of years of deserts, jungles and deep places have changed them so much, in body as well as custom, that nobody would take them for one people, and they don't know it themselves. The [[Arcanii]], the [[Ferrun]], the [[Mokuun]] and the [[Velastri]] all come from Solaran survivors, and so do the [[Rahalan Nomads]].
