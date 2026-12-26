@@ -40,6 +40,7 @@ cities:
   - "[[Dahaneh]]"
   - "[[Bandar-e Marjan]]"
   - "[[Sang-e Akhar]]"
+  - "[[Nokhost]]"
 mountains:
   - "[[Kaldar Range]]"
   - "[[Muzari Heights]]"
