@@ -10,7 +10,7 @@ spoken-language:
 - "[[Serethi]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-06'
+updated: '2026-12-26'
 ---
 
 # Celestar
@@ -29,6 +29,7 @@ The Celestar, are a distinct race evolved from [[Solaran|Solarans]]. Known for t
 ## Appearance
 
 - Radiant golden skin, with glowing markings and ethereal features.  
+- Horns that grow together into a closed ring, with a small sun burning in the middle of it. The light of it blinds them.  
 - Often adorned in robes or armor imbued with celestial sigils.
 
 ---
