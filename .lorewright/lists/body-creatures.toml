@@ -1,0 +1,8 @@
+# What the people of a faction are in a fight: a sort in creatures.toml. A body that isn't here goes by its scale.
+[groups]
+outlaws = ["VPVD"]
+cultists = ["Souls of the Devourer"]
+hobgoblins = ["Weavers of Agony"]
+vampires = ["Velkhar Dominion"]
+machines = ["Prima Machine"]
+mages = ["Thraysian Magocracy", "Majlis of Arcane Sovereignty", "The Silsila", "The Glyphwardens", "The Inscripted Order", "Athenaeum of Arcane Arts and Sciences"]

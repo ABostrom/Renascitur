@@ -1,0 +1,6 @@
+# What fiends are doing when the players come on them.
+values = [
+  "they are collecting on a bargain",
+  "they have been called up by somebody who has since run away",
+  "they offer terms before they offer violence",
+]

@@ -21,5 +21,5 @@ ehthumbs.db
 desktop.ini
 .DS_Store
 
-# Rules text from the books, for this PC only (scripts/magic_items.py): never commit it.
+# Rules text from the books, for this PC only (scripts/magic_items.py, scripts/creatures.py): never commit it.
 /docs/Rulebooks/

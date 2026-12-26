@@ -1,0 +1,6 @@
+# What machines are doing when the players come on them.
+values = [
+  "they are guarding a thing that was taken away long ago",
+  "they take the players for the ones they were told to keep out",
+  "they repeat one order, and part of it is missing",
+]

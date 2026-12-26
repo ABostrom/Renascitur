@@ -1,0 +1,7 @@
+# What cultists are doing when the players come on them.
+values = [
+  "they are halfway through a rite, and it is working",
+  "they are moving something heavy under a cloth",
+  "they are waiting for a sign, and the players look like it",
+  "they have a new member who has changed their mind",
+]

@@ -50,6 +50,8 @@ FIELD_TARGETS = {
     "sought_by": {"character", "faction", "house", "organisation"},
     "found_with": {"item", "artifact"},
     "seen_at": {"event"},
+    "monsters": {"monster"},
+    "reward": {"item"},
     "lost_in": {"event", "landmark", "settlement", "region"},
     "made_at": {"settlement", "landmark", "region"},
     "profession": {"profession", "tradition"},

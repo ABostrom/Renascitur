@@ -1,0 +1,6 @@
+# What mages are doing when the players come on them.
+values = [
+  "they are trying to close something they opened",
+  "they are taking measurements, and one of the numbers is a person",
+  "they are packing in a hurry",
+]

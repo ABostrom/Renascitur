@@ -1,0 +1,130 @@
+# A fight, made out of what the notes say is there: a ruin's dangers, somebody's scheme, a faction at odds with whoever
+# rules the place, or else what lives in that country. It is made for a party's level and size: a campaign's own
+# (`party_level` on its note), or give them with `--pin encounter.0.party_level=9`.
+# The creatures are the books', by name and page. The XP a fight should come to is from the free D&D rules (SRD 5.2,
+# Wizards of the Coast, CC-BY-4.0).
+description = "A fight for a party's level, made out of the dangers, schemes and rivals the notes have there"
+makes = ["scene"]
+context = false
+folder = "Story/Encounters"
+
+[from.settlement]
+[from.region]
+[from.landmark]
+[from.feature]
+[from.range]
+[from.character]
+[from.faction]
+[from.house]
+[from.organisation]
+
+[fields]
+kind = "encounter"
+
+# Where: the place it starts from, or a ruin in that country with something in it.
+_base = { on = "{its.components}", cases = { "settlement|region|landmark|feature|range" = "{it}", character = { copy = "its.location", else = "{_home}" }, "faction|house|organisation" = "{_home}" }, else = { copy = "here.settlement", else = { copy = "here.near_region" } } }
+# Nobody's note says where: the seat of the body they belong to, its towns, those of the body above it, then the
+# country of whoever it is at odds with.
+_theirs = { on = "{its.components}", cases = { character = { copy = "its.affiliation", one = true }, organisation = "{it}", "faction|house" = "{it}" } }
+_home = { copy = "its.location", else = { copy = "_theirs.seats_of_power", one = true, else = { query = '(settlement || region) && controlled_by == "{_theirs}"', else = { copy = "_theirs.parent_faction.seats_of_power", one = true, else = { query = 'settlement && controlled_by == "{_theirs.parent_faction}"', else = { query = 'region && controlled_by == "{_theirs.rival_factions}"', else = { query = 'region && links_to == "{_theirs}"', else = { query = 'region && controlled_by != ""' } } } } } } } }
+_region = { on = "{_base.components}", cases = { region = "{_base}" }, else = { copy = "_base.province" } }
+_odds = { on = "{_base.components}", cases = { region = "wide", settlement = "wide" } }
+_site = { on = "{_odds}", cases = { wide = { query = 'landmark && province == "{_region}" && dangers != ""', chance = 0.6, else = { query = 'landmark && province == "{_region}" && (nature == ruin || nature == lair)', chance = 0.4 } } } }
+location = { on = "{_site}", cases = { "*" = "{_site}" }, else = "{_base}" }
+_ruler = { copy = "location.controlled_by", else = { copy = "_region.controlled_by" } }
+_continent = { copy = "location.continent", else = { copy = "_region.continent" } }
+_culture = { group = "cultures", of = ["{location}", "{_ruler}", "{_region}", "{_continent}"] }
+
+# Why: the first of these the notes can answer.
+_danger = { on = "{location.components}", cases = { landmark = { copy = "location.dangers", one = true } } }
+_foe = { on = "{its.components}", cases = { character = "{it}" }, else = { query = 'character && scheme != "" && living_status != deceased && location == "{_base}"', chance = 0.6 } }
+_body = { on = "{its.components}", cases = { "faction|house|organisation" = "{it}" }, else = { on = "{_ruler}", cases = { "*" = { query = '(faction || organisation) && rival_factions contains "{_ruler}"', chance = 0.35 } } } }
+_cause = { on = "{its.components}", cases = { character = "person", "faction|house|organisation" = "body" }, else = { on = "{_danger}", cases = { "*" = "danger" }, else = { on = "{_foe}", cases = { "*" = "person" }, else = { on = "{_body}", cases = { "*" = "body" }, else = "country" } } } }
+
+# Who: a sort of creature this world has (a group in creatures.toml).
+_country = { on = "{_culture}", cases = { Velkhar = { table = { vampires = 4, restless = 3, wild = 2 } }, Mokoweri = { table = { dinosaurs = 4, wild = 2, growing = 2, slaads = 2 } }, Arcturian = { table = { wild = 4, restless = 2, aberrations = 2 } }, Dwarven = { table = { aberrations = 3, elementals = 2, oozes = 1, wild = 1 } }, Thraysian = { table = { aberrations = 3, wild = 3, outlaws = 2, machines = 1, elementals = 1 } }, Rahalan = { table = { aberrations = 3, wild = 3, elementals = 1 } } }, else = { table = { aberrations = 4, wild = 3, outlaws = 2, restless = 1 } } }
+_town = { on = "{location.components}", cases = { settlement = { on = "{_culture}", cases = { Velkhar = { table = { vampires = 4, restless = 1, outlaws = 1 } } }, else = { table = { outlaws = 4, aberrations = 3, restless = 1, oozes = 1 } } } } }
+_from_danger = { on = "{_danger}", cases = { "*aberration*|*copies voices*|*scratches on the inside*|*not even birds*" = "aberrations", "*bandit*|*salvage*|*deserter*|*VPVD*|*caravan*" = "outlaws", "*dead*|*still the year*|*in the ice*|*tables laid*|*cold ash*|*ghost*" = "restless", "*slaad*" = "slaads", "*vines*|*roots*" = "growing", "*wol*|*beast*|*nest of*" = "wild", "*ward*|*wakes when touched*|*orc-work*|*machine*" = "machines", "*cult*|*shrine*" = "cultists", "*fog*" = { table = { restless = 1, vampires = 1 } }, "*vampire*" = "vampires" }, else = "aberrations" }
+_from_person = { group = "body-creatures", of = ["{_foe.affiliation}"], else = { on = "{_foe.profession}", cases = { "*captain*|*magistrate*|*landowner*" = "soldiers", "*scholar*|*physician*" = "mages", "*Priest*" = "cultists" }, else = "outlaws" } }
+_from_body = { group = "body-creatures", of = ["{_body}"], else = { on = "{_body.scale}", cases = { "cult|religion" = "cultists", "guild" = "outlaws" }, else = "soldiers" } }
+_sort = { on = "{_cause}", cases = { danger = "{_from_danger}", person = "{_from_person}", body = "{_from_body}" }, else = { on = "{_town}", cases = { "*" = "{_town}" }, else = "{_country}" } }
+_among = { on = "{_sort}", cases = { cultists = "cultists|aberrations", vampires = "vampires|restless", slaads = "slaads|dinosaurs|growing", hobgoblins = "hobgoblins|aberrations" }, else = "{_sort}" }
+_leads = { on = "{_sort}", cases = { vampires = "vampires|restless", slaads = "slaads|dinosaurs", hobgoblins = "hobgoblins|aberrations" }, else = "{_sort}" }
+
+# On what ground: only what lives wild goes by it.
+_terrain = { on = "{location.components}", cases = { feature = { copy = "location.kind", one = true }, range = "mountains", settlement = "urban" }, else = { on = "{_region.climate}", cases = { "*frigid*" = "glacier" }, else = { copy = "_region.terrain", one = true } } }
+_land = { on = "{_terrain}", cases = { "glacier|tundra" = "arctic", "coast|estuary|fjords" = "coastal", "desert|dunes|wasteland|craters" = "desert", "forest|jungle" = "forest", "plains|lowlands|river" = "grassland", "foothills|hills|highlands|valleys|escarpment|gorge|cliffs" = "hill", "mountains|volcanic|volcano" = "mountain", swamp = "swamp", "caverns|cavern|ruins" = "underdark", "reef|trench" = "underwater", urban = "urban" } }
+_where = { on = "{_sort}", cases = { "wild|growing|dinosaurs" = "{_land}" } }
+
+# For whom, and how hard. The books say what XP that is.
+party_level = { query = 'campaign && party_level != "" && (setting contains "{_base}" || setting contains "{_region}")', field = "party_level", else = { query = 'campaign && party_level != ""', field = "party_level", else = { range = [3, 8] } } }
+party_size = { query = 'campaign && party_size != "" && (setting contains "{_base}" || setting contains "{_region}")', field = "party_size", else = { query = 'campaign && party_size != ""', field = "party_size", else = "4" } }
+difficulty = { table = { low = 2, moderate = 4, high = 2 } }
+challenge = { on = "{party_level}", cases = { "<5" = "0 to 4", "5-10" = "5 to 10", "11-16" = "11 to 16", ">16" = "17 and up" } }
+_each = { on = "{difficulty}", cases = { low = { on = "{party_level}", cases = { "1" = "50", "2" = "100", "3" = "150", "4" = "250", "5" = "500", "6" = "600", "7" = "750", "8" = "1000", "9" = "1300", "10" = "1600", "11" = "1900", "12" = "2200", "13" = "2600", "14" = "2900", "15" = "3300", "16" = "3800", "17" = "4500", "18" = "5000", "19" = "5500", "20" = "6400" } }, high = { on = "{party_level}", cases = { "1" = "100", "2" = "200", "3" = "400", "4" = "500", "5" = "1100", "6" = "1400", "7" = "1700", "8" = "2100", "9" = "2600", "10" = "3100", "11" = "4100", "12" = "4700", "13" = "5400", "14" = "6200", "15" = "7800", "16" = "9800", "17" = "11700", "18" = "14200", "19" = "17200", "20" = "22000" } } }, else = { on = "{party_level}", cases = { "1" = "75", "2" = "150", "3" = "225", "4" = "375", "5" = "750", "6" = "1000", "7" = "1300", "8" = "1700", "9" = "2000", "10" = "2300", "11" = "2900", "12" = "3700", "13" = "4200", "14" = "4900", "15" = "5400", "16" = "6100", "17" = "7200", "18" = "8700", "19" = "10700", "20" = "13200" } } }
+_budget = { range = ["{_each} * {party_size}", "{_each} * {party_size}"] }
+# One creature is never more than a level above the party, or above it at all at levels 1 and 2, when one
+# blow can kill: the XP of that challenge.
+_cap = { on = "{party_level}", cases = { "1" = "200", "2" = "450", "3" = "1100", "4" = "1800", "5" = "2300", "6" = "2900", "7" = "3900", "8" = "5000", "9" = "5900", "10" = "7200", "11" = "8400", "12" = "10000", "13" = "11500", "14" = "13000", "15" = "15000", "16" = "18000", "17" = "20000", "18" = "22000", "19" = "25000", "20" = "33000" } }
+
+# How many of them at most: every one more is another turn against the party. The books warn of more than two to a
+# character, and new characters fall to a blow or two, so at levels 1 and 2 there is never more than one to each.
+_crowd = { on = "{party_level}", cases = { "<3" = "{party_size}" }, else = { range = ["{party_size} * 2", "{party_size} * 2"] } }
+
+# One alone, one with others behind it, or a band of the same.
+_shape = { on = "{_sort}", cases = { "outlaws|soldiers|cultists|mages|hobgoblins" = { table = { led = 4, band = 1 } } }, else = { table = { alone = 2, led = 4, band = 2 } } }
+_least = { on = "{_shape}", cases = { alone = { range = ["{_budget} * 6 / 10", "{_budget} * 6 / 10"] }, led = { range = ["{_budget} * 3 / 10", "{_budget} * 3 / 10"] }, band = { range = ["{_budget} / {_crowd}", "{_budget} / {_crowd}"] } } }
+_most = { on = "{_shape}", cases = { alone = { range = ["min({_budget}, {_cap})", "min({_budget}, {_cap})"] }, led = { range = ["min({_budget} * 6 / 10, {_cap})", "min({_budget} * 6 / 10, {_cap})"] }, band = { range = ["min({_budget} / 2, {_cap})", "min({_budget} / 2, {_cap})"] } } }
+creature = { list = "creatures", within = ["{_leads}", "{_where}"], costs = ["{_least}", "{_most}"], else = { list = "creatures", within = ["{_leads}"], costs = ["{_least}", "{_most}"], else = { list = "creatures", within = ["{_leads}"], costs = ["{_most} / 3", "{_most}"], else = { list = "creatures", within = ["{_leads}"], costs = ["{_most} / 9", "{_most}"], else = { list = "creatures", within = ["{_leads}"], costs = [10, "{_most}"] } } } } }
+_worth = { cost = "creatures", of = "{creature}" }
+_count = { on = "{_shape}", cases = { band = { range = ["min({_budget} / {_worth}, {_crowd})", "min({_budget} / {_worth}, {_crowd})"] } }, else = "1" }
+_left = { range = ["{_budget} - {_worth} * {_count}", "{_budget} - {_worth} * {_count}"] }
+# One alone stays alone, unless it is less than the fight should be.
+_short = { range = ["{_least} - {_worth}", "{_least} - {_worth}"] }
+_room = { on = "{_shape}", cases = { alone = { on = "{_short}", cases = { ">0" = "{_left}" }, else = "blank" } }, else = "{_left}" }
+_seats = { range = ["{_crowd} - {_count}", "{_crowd} - {_count}"] }
+_seated = { on = "{_seats}", cases = { ">0" = "{_seats}" } }
+_mate1 = { list = "creatures", within = ["{_among}", "{_where}"], costs = ["{_room} / {_seated}", "{_room} * 7 / 10"], not = ["{creature}"], else = { list = "creatures", within = ["{_among}"], costs = ["{_room} / {_seated}", "{_room}"], not = ["{creature}"], else = { list = "creatures", within = ["{_among}"], costs = ["{_room} / {_seated} / 2", "{_room}"], not = ["{creature}"], else = { list = "creatures", within = ["{_among}"], costs = ["{_room} / {_seated} / 9", "{_room}"], not = ["{creature}"] } } } }
+_worth1 = { cost = "creatures", of = "{_mate1}" }
+_two = { on = "{_mate1}", cases = { "*" = { table = { yes = 2, no = 3 } } } }
+_count1 = { on = "{_two}", cases = { yes = { range = ["max(1, min({_room} / {_worth1} / 2, {_seats} / 2))", "max(1, min({_room} / {_worth1} / 2, {_seats} / 2))"] }, no = { range = ["min({_room} / {_worth1}, {_seats})", "min({_room} / {_worth1}, {_seats})"] } } }
+_room2 = { on = "{_mate1}", cases = { "*" = { range = ["{_room} - {_worth1} * {_count1}", "{_room} - {_worth1} * {_count1}"] } } }
+_seats2 = { range = ["{_seats} - {_count1}", "{_seats} - {_count1}"] }
+_seated2 = { on = "{_seats2}", cases = { ">0" = "{_seats2}" } }
+_mate2 = { on = "{_mate1}", cases = { "*" = { list = "creatures", within = ["{_among}", "{_where}"], costs = ["{_room2} / {_seated2}", "{_room2}"], not = ["{creature}", "{_mate1}"], else = { list = "creatures", within = ["{_among}"], costs = ["{_room2} / {_seated2}", "{_room2}"], not = ["{creature}", "{_mate1}"] } } } }
+_worth2 = { cost = "creatures", of = "{_mate2}" }
+_count2 = { range = ["min({_room2} / {_worth2}, {_seats2})", "min({_room2} / {_worth2}, {_seats2})"] }
+
+_cr = { group = "creature-challenge", of = ["{creature}"] }
+_book = { group = "creature-books", of = ["{creature}"] }
+_cr1 = { group = "creature-challenge", of = ["{_mate1}"] }
+_book1 = { group = "creature-books", of = ["{_mate1}"] }
+_cr2 = { group = "creature-challenge", of = ["{_mate2}"] }
+_book2 = { group = "creature-books", of = ["{_mate2}"] }
+_line = { on = "{creature}", cases = { "*" = "{_count} {creature}, challenge {_cr}, {_book}" } }
+_line1 = { on = "{_mate1}", cases = { "*" = "{_count1} {_mate1}, challenge {_cr1}, {_book1}" } }
+_line2 = { on = "{_mate2}", cases = { "*" = "{_count2} {_mate2}, challenge {_cr2}, {_book2}" } }
+creatures = { value = ["{_line}", "{_line1}", "{_line2}"] }
+_total1 = { range = ["{_worth1} * {_count1}", "{_worth1} * {_count1}"], else = "0" }
+_total2 = { range = ["{_worth2} * {_count2}", "{_worth2} * {_count2}"], else = "0" }
+_total = { range = ["{_worth} * {_count} + {_total1} + {_total2}", "{_worth} * {_count} + {_total1} + {_total2}"] }
+xp = "{_total} of {_budget}"
+
+# What is going on.
+situation = { on = "{_danger}", cases = { "*" = { list = "encounter-doing-{_sort}+encounter-doing" } }, else = { list = "encounter-doing-{_sort}+encounter-doing-{_sort}+encounter-doing" } }
+twist = { list = "encounter-twists" }
+ground = { list = "encounter-ground+encounter-ground-{_land}+encounter-ground-{_land}", n = 2 }
+way_out = { list = "encounter-ways-out+encounter-ways-out-{_sort}+encounter-ways-out-{_sort}" }
+stakes = { list = "job-stakes" }
+_keeper = { on = "{location.nature}", cases = { lair = { copy = "location.controlled_by", one = true } } }
+npcs = { on = "{_cause}", cases = { person = { value = ["{_foe}"] } }, else = { value = ["{_keeper}"] } }
+factions = { on = "{_cause}", cases = { body = "{_body}", person = { copy = "_foe.affiliation", one = true } } }
+drawn_from = { on = "{_cause}", cases = { danger = "{location}", person = "{_foe}", body = "{_body}" }, else = "{_region}" }
+
+# The strongest are this world's own, with a note of their own. People have names already.
+_people = { on = "{_sort}", cases = { "outlaws|soldiers|cultists|mages|hobgoblins" = "yes" }, else = "no" }
+_own = { on = "{_people}/{_shape}", cases = { "no/alone|no/led" = { on = "{_worth}", cases = { ">=7200" = "yes" } } } }
+# A whole hoard is worth weeks of coin to a new party: a named monster has one, a hard fight mostly does, few others do.
+_odds_hoard = { on = "{_own}", cases = { yes = "sure" }, else = { on = "{_sort}", cases = { "wild|growing|oozes|dinosaurs|slaads" = "slim" }, else = "{difficulty}" } }
+_hoard = { on = "{_odds_hoard}", cases = { sure = "yes", high = { table = { yes = 2, no = 1 } }, slim = { table = { yes = 1, no = 5 } } }, else = { table = { yes = 1, no = 3 } } }
+name = { names = "Common", kind = "encounter", parts = { place = "{location}" } }

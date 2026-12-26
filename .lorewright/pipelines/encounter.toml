@@ -1,0 +1,31 @@
+# A fight for a party, from a place, a person or a faction: who is there and why, the strongest of them as a monster
+# of the world's own, and the hoard they have. `--pin encounter.0.party_level=9` says who it is for.
+description = "A fight scaled to a party, made out of the notes: creatures, a monster of the world's own at higher levels, and a hoard"
+
+[[stage]]
+id = "encounter"
+generator = "encounter"
+
+[[stage]]
+id = "monster"
+generator = "monster"
+from = "encounter"
+when = { field = "_own", is = "yes" }
+link_back = "monsters"
+optional = true
+
+[[stage]]
+id = "reward"
+generator = "treasure"
+from = "encounter"
+when = { field = "_hoard", is = "yes" }
+link_back = "reward"
+optional = true
+
+[[stage]]
+id = "items"
+generator = "magic-item"
+from = "reward"
+n = [0, 2]
+link_back = "found_with"
+optional = true

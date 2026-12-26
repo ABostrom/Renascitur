@@ -76,6 +76,11 @@ NOTES = {
         ("Stones, by what each is worth", "gems"), ("Works of art, by what each is worth", "art"),
         ("A people's lesser works, 25 or 250 gp", "art-low"), ("A people's great works, 750 gp and up", "art-high"),
         ("What ties a work of art to the lore", "art-tie")]),
+    "Tables for Encounters": ("What is out there, and what it is doing. The `encounter` generator puts them together for a party's level.", [
+        ("What they are doing", "encounter-doing"), ("What makes it worse", "encounter-twists"), ("The ground", "encounter-ground"),
+        ("A way out other than killing them all", "encounter-ways-out"), ("What a monster was once", "monster-once"),
+        ("What it wants", "monster-wants"), ("Signs that it is near", "monster-signs"), ("How it goes about things", "monster-habits"),
+        ("What undoes it", "monster-weaknesses"), ("What people say of it", "monster-known-for")]),
 }
 
 
@@ -85,8 +90,8 @@ def lists() -> dict[str, tuple[list[str], dict[str, float]]]:
     for path in glob.glob(os.path.join(LISTS, "*.toml")):
         with open(path, "rb") as f:
             data = tomllib.load(f)
-        # The books' magic items by the hundred are for generators, not for a die.
-        if data.get("values") and not os.path.basename(path).startswith(("magic-item-", "magic-items-")):
+        # The books' magic items and creatures by the hundred are for generators, not for a die.
+        if data.get("values") and not os.path.basename(path).startswith(("magic-item-", "magic-items-", "creature")):
             found[os.path.basename(path)[:-5]] = (data["values"], data.get("weights", {}))
     return found
 
