@@ -2,7 +2,8 @@
 components: [faction]
 status: draft
 tags: []
-aliases: []
+aliases:
+  - Kel Illen
 scale: tribe
 continent: "[[Qethusiyya]]"
 realm: "[[Renascita]]"
@@ -17,6 +18,8 @@ created: '2023-06-18'
 updated: '2026-12-26'
 ---
 In the heart of the vast deserts surrounding the mystical city of [[Eltabarr]] lies the nomadic and enigmatic culture of the Rahalans. Governed by the principles of matriarchy and reverence for their elders, the Rahalans have cultivated a society deeply rooted in spiritual connections and a harmonious relationship with nature.
+
+*Rahalan* is a Thraysian word. It means travellers, and it is what the cities have always called them. Among themselves they are the *Kel Illen*, the people of the green (see [[#Illen, the Green]]). They answer to both. A Rahalan who tells a stranger the second name has decided to trust them.
 
 # Clans and Motherships
 

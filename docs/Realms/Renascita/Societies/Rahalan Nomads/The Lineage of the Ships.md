@@ -116,6 +116,7 @@ The names are in the old tongue of the Rahalans. The beasts are given above.
 | Word | Meaning |
 |---|---|
 | Kel | those of; the people of a ship's line |
+| Kel Illen | the people of the green; the Rahalans' own name for themselves |
 | n' | of; lost from the ships' names long ago |
 | Adrar | mountain |
 | Adu | wind |
