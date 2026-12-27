@@ -44,15 +44,11 @@ Water is their element and autumn their season. The Kyojin are a quiet people wh
 
 ### The old Kyojin
 
-They were a kind people, and they took care over things. A Kyojin carpenter thanked the tree for its time before he cut it. When the house went up, every post stood the way it had grown, with the root end down and the north side facing north.
+In the First Age the north of [[Pyrosia]] was all forest, and the Kyojin lived in it under many lords. They built in wood. Before a carpenter cut a tree he would stand with his hand against it and thank it for its time, and the thanks were not hurried, for some of those trees had been four hundred years in the growing. He marked the side that had faced the north. When the house was raised, each post stood as it had stood in the forest, root end down and north side to the north, and on windy nights the people who slept there could hear the whole wood moving in the walls.
 
-A bowl that had been mended three times was the one they brought out for guests. Somebody at the table could usually say who had mended it, and when.
+In the hall of the lords of Kurosato there was a bowl. It was a plain brown thing, and a child had broken it. Somebody mended it with a seam of gold. It was broken again at a wedding, and again in the winter of the long snow, and each time it was mended, until there was very nearly as much seam in it as there was bowl. The lords of Kurosato ate from silver when they were alone. When a guest came whom they loved, they sent for the bowl.
 
-They walked out every year to watch the leaves come down. They knew that good things end, and they thought it was beautiful, and some of them cried anyway.
-
-They looked after the world and whoever happened to be near them in it. They believed that the love people put into a thing stays in it, and that this was what made an old thing worth more than a new one.
-
-They lived under many lords, in the north of [[Pyrosia]], around their World Tree, [[Yōkuro no Ki]]. They were one people until [[The Kyojin Schism]], early in [[The Second Age]].
+Their World Tree was [[Yōkuro no Ki]]. They were one people until [[The Kyojin Schism]], early in [[The Second Age]].
 
 - Deeply spiritual, with shamanistic traditions and reverence for the [[Machinery of Death]].  
 - Emphasis on honor, family, and the balance of life and death.
