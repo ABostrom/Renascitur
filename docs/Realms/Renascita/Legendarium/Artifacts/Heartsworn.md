@@ -3,22 +3,22 @@ components: [artifact]
 status: draft
 tags: []
 aliases:
-  - "Blade of Sune"
+  - "Blade of Delaram"
 era_of_creation: ''
-created_by: "[[Sune]]"
+created_by: "[[Delaram]]"
 current_location: ''
 material: []
 historical_bearers: []
 created: '2026-12-06'
-updated: '2026-12-06'
+updated: '2026-12-27'
 ---
 ## Description
-This is a beautifully crafted longsword with a golden hilt and a blade that glows with a soft pink light. It was created by Sune, the goddess of love and beauty, as a gift to her most devoted champion. The Heartsworn Blade is said to be infused with Sune's divine power, and it has the ability to inspire feelings of love and devotion in those who wield it. The sword is incredibly sharp, and it is said to never dull or chip, no matter how much it is used in battle. The Heartsworn Blade is a symbol of love, beauty, and devotion, and it is said to be one of the most powerful weapons in all of Renascitur.
+This is a beautifully crafted longsword with a golden hilt and a blade that glows with a soft pink light. It was created by Delaram, the goddess of love, as a gift to her most devoted champion. The Heartsworn Blade is said to be infused with Delaram's divine power, and it has the ability to inspire feelings of love and devotion in those who wield it. The sword is incredibly sharp, and it is said to never dull or chip, no matter how much it is used in battle. The Heartsworn Blade is a symbol of love, beauty, and devotion, and it is said to be one of the most powerful weapons in all of Renascitur.
 
 ## Powers / Properties
 Weapon (shortsword), Artifact (requires attunement by a creature of good alignment)
 
-The Heartsworn Blade is a finely crafted shortsword made of a bright golden metal that glows with a radiant light. Its hilt is adorned with glittering gems, and its blade is etched with intricate symbols of love and devotion. The blade is said to have been crafted by Sune herself and bestowed upon her most loyal champions to aid them in their quest for true love and beauty.
+The Heartsworn Blade is a finely crafted shortsword made of a bright golden metal that glows with a radiant light. Its hilt is adorned with glittering gems, and its blade is etched with intricate symbols of love and devotion. The blade is said to have been crafted by Delaram herself and bestowed upon her most loyal champions to aid them in their quest for true love and beauty.
 
   - Damage: 1d8 radiant
   - Properties: Finesse, Light

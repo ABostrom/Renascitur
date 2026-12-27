@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 # Tables for Faiths
 
@@ -120,6 +120,15 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 2 | Mercy must be seen to cost something |
 | 3 | A coward may still be honest, and that will do to begin with |
 
+### What they hold to be true: Delaram
+
+| d4 | |
+|---|---|
+| 1 | Beauty is the one thing worth being late for |
+| 2 | Nobody is ruined by love, only by hiding it |
+| 3 | A plain thing cherished outshines a fine thing owned |
+| 4 | A name read aloud is never quite lost |
+
 ### What they hold to be true: Dorian
 
 | d3 | |
@@ -211,14 +220,6 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 2 | No harbour is safe, only not yet drowned |
 | 3 | Calm weather is the god drawing breath |
 | 4 | Everyone is owed one storm |
-
-### What they hold to be true: Sune
-
-| d3 | |
-|---|---|
-| 1 | Beauty is the one thing worth being late for |
-| 2 | Nobody is ruined by love, only by hiding it |
-| 3 | A plain thing cherished outshines a fine thing owned |
 
 ### What they hold to be true: Tiamat
 

@@ -46,7 +46,7 @@ The [[Pantheon Of Luxar]]. Most were mortals once, and rose.
 | [[Dorian]], the Weaver | Knowledge and magic, the keeper of the [[Weave]] | Knowledge, Arcana | Scholars and mages, the few who admit it |
 | [[Fernando]], the Trickster | Luck, chance, and the truth that comes out anyway | Trickery, Knowledge | Gamblers, wanderers, liars with a conscience |
 | [[Aubrek]], the Broker | Trade, deals, wealth | Trickery, Order | Merchants, which in [[Zahirah]] means everyone |
-| [[Sune]], the Lover | Love, beauty, passion | Life, Light, Peace | Artists, poets, lovers |
+| [[Delaram]], the Lover | Love, and people finding each other again | Life, Light, Peace | Lovers and artists in the Empire; in [[Thraysia]], anyone looking for somebody |
 
 ## The Gods of Shadow
 The [[Pantheon Of Noxar]]. Not all of them are evil, and some of them are worse.
