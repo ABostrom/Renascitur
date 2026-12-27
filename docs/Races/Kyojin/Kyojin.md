@@ -44,13 +44,15 @@ Water is their element and autumn their season. The Kyojin are a quiet people wh
 
 ### The old Kyojin
 
-Before they split, the Kyojin were one people under many lords. A family held its land from a lord, the lord held his from a greater one, and all of them owed service in return. Warriors swore their oaths in the names of their dead.
+They were a kind people, and they took care over things. A Kyojin carpenter thanked the tree for its time before he cut it. When the house went up, every post stood the way it had grown, with the root end down and the north side facing north.
 
-Everything else came second to the dead. The Kyojin knew that a [[soul]] goes on to another life and remembers nothing of the last one, so the family did the remembering. Every house kept a room with the names of everyone who had lived there, and what each of them had done. A lord who let his household's names be forgotten could lose his land for it, and nobody would speak up for him.
+A bowl that had been mended three times was the one they brought out for guests. Somebody at the table could usually say who had mended it, and when.
 
-Their World Tree was [[Yōkuro no Ki]], in the north of [[Pyrosia]].
+They walked out every year to watch the leaves come down. They knew that good things end, and they thought it was beautiful, and some of them cried anyway.
 
-It ended early in [[The Second Age]] (see [[The Kyojin Schism]]). The [[Leonin]] kept the lords and the rites. The [[Orc|Orcs]] kept the shamans.
+They looked after the world and whoever happened to be near them in it. Of all the [[Elder Races]] they understood [[Luminis]] best. The [[Solaran|Solarans]] studied it. A Kyojin who was asked what it was might pass you the bowl.
+
+They lived under many lords, in the north of [[Pyrosia]], around their World Tree, [[Yōkuro no Ki]]. They were one people until [[The Kyojin Schism]], early in [[The Second Age]].
 
 - Deeply spiritual, with shamanistic traditions and reverence for the [[Machinery of Death]].  
 - Emphasis on honor, family, and the balance of life and death.
