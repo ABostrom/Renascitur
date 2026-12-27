@@ -38,7 +38,7 @@ Riding home one evening, his scouts caught a band of raiders mounted on scarabs.
 
 They hunted it by night for ten days, cutting its supplies and killing its commanders. Then the whole horde, a mass of insects, came over the horizon, and he saw that it wouldn't be enough. He took a few of his people into the camp and cut the scarab lord's throat in his tent.
 
-He was on his way out when the scarab lord rose again as a lich. Everything within a mile of the camp turned to ash. Only the [[Spear of Leonidus|spear]] was left. Nobody has destroyed the scarab lord since.
+He was on his way out when the scarab lord rose again as a lich. Everything within a mile of the camp turned to ash. Only the [[Spear of Leonidus|spear]] was left. They say it is waiting for whoever will finish the scarab lord.
 
 ## Connections
 - [[Spear of Leonidus]]
