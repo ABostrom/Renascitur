@@ -26,4 +26,4 @@ He resides in the realm of [[Thargrun]]
 - **The [[Tidebound]].** They follow no gods. Their logs do have a word for a certain kind of storm, the kind with laughing in it, and the ships that meet one don't put out again until they've given something away.
 
 > [!note]- Behind the screen
-> Before he was a god he was Tiger D. Saul, the Pirate King, a [[Races/Kyojin/Leonin/Leonin|Leonin]] with an iron fist who ruled the pirate isles from his ship, the Wanderer. A council of eight answered to him. He always came straight to the point, shared everything he owned and laughed at the wrong moments. He had a dog called Nugget.
+> Before he was a god he was Tiger D. Saul, the Pirate King, a [[Races/Kyojin/Leonin/Leonin|Leonin]] with an iron fist who ruled the pirate isles from his ship, the Wanderer. A council of eight answered to him. He always came straight to the point, shared everything he owned and laughed at the wrong moments. He had a dog called Nugget. He won the [[Spear of Leonidus]], the spear of his people, from [[Gulask]] in a duel, one against one.
