@@ -14,7 +14,7 @@ updated: '2026-12-27'
 ---
 # God of Luck and Truth, The Trickster
 
-Fernando is revered as the god of luck, chance, and truth. He is the patron deity of gamblers, adventurers, and seekers of truth. Fernando is often depicted as a mischievous, quick-witted figure with a twinkle in his eye. He is known for his ability to bring good fortune to those who deserve it, and to expose the truth in the most unexpected ways.
+Fernando is revered as the god of luck, chance, and truth. He is the patron deity of gamblers, adventurers, and seekers of truth. His symbol is a playing card lying face down. He is known for his ability to bring good fortune to those who deserve it, and to expose the truth in the most unexpected ways.
 
 He resides in the realm of [[Imperium]]
 

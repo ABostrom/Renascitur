@@ -21,6 +21,8 @@ updated: '2026-12-27'
 
 People fear Isolde and speak of her as vengeful and bitter. They say that she rules Umbra Terra with an iron fist, that she takes pleasure in suffering, and that she can inflict torment with just a thought.
 
+Her symbol is a candle that has just been put out, with the smoke still rising.
+
 She resides in the realm of [[Veltharyn]]
 
 ## Stories People Tell

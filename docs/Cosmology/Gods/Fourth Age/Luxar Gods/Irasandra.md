@@ -14,6 +14,8 @@ updated: '2026-12-27'
 
 # Goddess of Nature and Life, The Earth Mother
 
+Her symbol is a branch in leaf, and it has to be alive. Nobody carves it or paints it. Every shrine to her has something growing in it.
+
 ## Stories People Tell
 
 - **[[Mokoweri]].** Here she isn't a story, because everyone can see the tree. The [[Saurian|Saurians]] and the villages by the great river sing that a woman walked into it once to hold a door shut, and never came out. They don't pray to her for much. They ask her how she is.

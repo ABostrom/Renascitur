@@ -31,6 +31,8 @@ updated: '2026-12-27'
 >
 > **Aberrations, not undead.** In this world a cleric's light is turned on the aberrant. Every cleric feature and spell that names undead names aberrations instead: *Turn Undead* is **Turn Aberration**, and the rest follow suit.
 >
+> **Your god has a symbol and no face.** Nobody makes statues or portraits of the gods. Each one has a symbol, and that is what you carry, carve or draw. The Lightbringer's is a single upright stroke with a light at the top.
+>
 > **Kneel to a god of light.** In this campaign your cleric serves one of the [[#The Gods of Light|Gods of Light]]. Each lists the domains that suit it, where its clerics come from, and the trouble it brings with it. The shadow gods and the godless faiths are here so you know what else people pray to. Anything can be bent to fit your character: talk to the DM.
 
 ## The Gods of Light

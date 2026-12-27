@@ -58,6 +58,8 @@ During Vecna’s prime he became aware of the eldritch entity and the power they
 
 Still the army of flesh and steel wasn’t enough. Kas and Vecna fought over the proposed solutions and there fall to darkness. Eventually the Hexweave pylons were constructed and they bound [[Ishna]] to the negative energy plane.
 
+His symbol is an hourglass lying on its side.
+
 ## Stories People Tell
 
 - **The [[Velkhar Dominion]].** The people of his own world are gone, and this is the nearest he has to a home. [[Vaelira]] was dying in the [[Psychic Schism]] when he found her and showed her how to survive it. The Velkhar speak of him as a teacher. Before a long night's work they set out one extra pen.
