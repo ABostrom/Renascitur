@@ -12,13 +12,19 @@ residence: "[[Infernum]]"
 era_of_emergence: "[[The Second Age]]"
 worshipped_by: []
 created: '2023-06-18'
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 # Goddess of Desire, The Mistress
 
 Ilvane comes to people as whatever they want most. Those who pray to her say she has never refused anyone. She is always veiled in her shrines, because no two of her worshippers have seen the same face.
 
 She resides in the realm of [[Infernum]].
+
+## Stories People Tell
+
+- **The [[Velastri]].** Their oldest story is about a guest whom everyone loved. It doesn't say what she did. At a Velastri table the host counts the people before anyone eats, and if there is one more than there should be, the whole family gets up and leaves.
+- **The [[Firebrand Empire]].** Actors and courtesans keep her veiled statue. They teach each other never to pray for anybody by name. A widow did, and her husband came home for one night. In the morning she remembered what she had agreed to.
+- **[[Thraysia]].** There is a perfume seller whose stall smells of whatever you have lost. She doesn't ask for money. People who bought from her will tell you it was worth it, and they'll tell you again, and they won't let go of your sleeve.
 
 > [!note]- Behind the screen
 > - **What she enjoys.** She ruins people for the pleasure of it. She likes them to destroy whatever they love most with their own hands, and to want to do it. Then she drops the disguise and watches them understand.

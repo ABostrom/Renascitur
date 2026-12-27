@@ -10,7 +10,7 @@ residence: ''
 era_of_emergence: ''
 worshipped_by: []
 created: '2023-06-18'
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 # God of Knowledge, The Weaver
 
@@ -27,6 +27,13 @@ Despite his vast knowledge and power, Dorian is a relatively reclusive god. He p
 Dorian is also the patron deity of the city of Arcanum, which is known throughout the land for its renowned magical academy. The wizards and sorcerers of Arcanum offer prayers and sacrifices to Dorian in exchange for his blessings and guidance.
 
 He resides in the realm of [[Sigmora]]
+
+## Stories People Tell
+
+- **The city of Arcanum.** The scholars of its academy say he was a mage who read a book that he should have left shut, and that it read him back. Forty-two is chalked over the door of every examination hall. It's supposed to be the answer to something, and nobody can remember the question.
+- **The [[Stormbound]].** The [[Windscribes]] know him as an old man's voice in the thunder. He answers questions a little while before anyone asks them, so they write down everything they hear and wait for the question to turn up.
+- **[[Thraysia]].** A tilsimar draws a stroke they didn't mean to, and the glyph comes out better than the one they were taught. They say that the Weaver nudged the pen. Then they burn the page, because the glyph isn't licensed.
+- **The [[Firebrand Empire]].** Students find a note in the margin of a book, with exactly what they needed to know. It is in their own handwriting, and they have never opened the book before.
 
 > [!note]- Behind the screen
 > - **What he read.** The text was [[Vecna|Vecna's]] own research into how [[Ishna]] came to be, with his original notes on [[Arcanometry]] and the origins of the [[Weave]]. For one moment he understood the universe and everything in it, and the answer he came away with was forty-two. Reading it bound Dorian's [[soul]] to the Weave itself.
