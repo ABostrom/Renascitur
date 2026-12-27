@@ -44,5 +44,6 @@ It was still dark when they got there. She did it three times, evenly spaced, th
 - **[[Arcturia]].** On the ice he is a golden lion. The hunters who follow his tracks through a whiteout always come to somebody's fire. They leave him the first cut of the kill, and they have never heard of the Empire's god.
 
 > [!note]- Behind the screen
+> - **His death.** He died killing [[Tau, Sin Manifest|Tau]] at the [[Obsidian Fortress]], in the last battle of the [[Night War]]. His body was never recovered (see [[Hyperion, The Fallen]]).
 > - **His champion.** He chose [[Gulask]] as his [[Chosen of the Twilight|champion]], and Gulask knew.
 > - **In Thraysia.** The Thraysian story is close to what he really did in those years. It has happened again since, at a warding stone, to a cleric who believed in nothing until that night (see [[Clerics of Renascita]]).

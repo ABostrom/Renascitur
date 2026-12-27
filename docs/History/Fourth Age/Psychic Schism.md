@@ -10,10 +10,11 @@ era: "[[The Fourth Age]]"
 location: ''
 participants: []
 caused_by: []
-caused: []
+caused:
+  - "[[Night War]]"
 chronicled_in: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-27'
 ---
 After the psychic schism, great swathes of the population were killed. The world reacted in utter terror at the devastation and destruction of civilization as they knew it. 
 
