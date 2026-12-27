@@ -23,6 +23,8 @@ Human is the archetype. A human is either from the main realm, a [[Terran]], or 
 
 ## Origins
 
+Humans are the only [[Elder Races|Elder Race]] that began in [[Renascita]]. It was their world before [[The World Trees Take Root|the World Trees came up]] and the other three arrived.
+
 The [[Solaran|Solarans]], the [[Grundthain]] and the [[Kyojin]] were each one people once, and each of them broke apart. Humans never did, because they were never one people to begin with. They have always been at odds with each other. They fight, they come to terms, and a generation later they fall out about something else.
 
 That is why [[Valtor]] chose them.

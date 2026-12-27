@@ -9,7 +9,7 @@ inside: ''
 nature: ''
 controlled_by: ''
 created: '2023-11-12'
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 
 %% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%
@@ -24,7 +24,7 @@ updated: '2026-12-26'
     - **[[Irasandra]]**: A name used in modern times after Iris Andras merged with the tree.
     - **The Luminous Grove**: A poetic name used by scholars.
 
-[[Irasandra]], the colossal tree that graces the island of [[Mokoweri]], stands as a monumental testament to the forgotten era of [[Solaran]] science and their struggle to control aberrant [[soul]] experiments. It grew on the island as a World Tree long before the Solarans came to it, and it was the [[Solaran]] scientist [[Iris Andras]] who remade it.
+[[Irasandra]], the colossal tree that graces the island of [[Mokoweri]], stands as a monumental testament to the forgotten era of [[Solaran]] science and their struggle to control aberrant [[soul]] experiments. It came up on the island as a World Tree, and the Solarans first came into the world through it. It was the [[Solaran]] scientist [[Iris Andras]] who remade it.
 
 
 ### Grove Warden

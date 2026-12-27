@@ -11,11 +11,12 @@ timelines:
 era: "[[The First Age]]"
 location: ''
 participants: []
-caused_by: []
+caused_by:
+  - "[[The World Trees Take Root]]"
 caused: []
 chronicled_in: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-27'
 ---
 
 Each of the Four Primal Forces chose a mortal race to bless and guide: [[Solaran|Solarans]] by [[Aelion]], [[Grundthain]] by [[Tharamos]], [[Kyojin]] by [[Sylara]], and [[Human|Humans]] by [[Valtor]]. These races became stewards of creation.
