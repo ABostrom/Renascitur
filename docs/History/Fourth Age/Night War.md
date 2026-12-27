@@ -27,7 +27,9 @@ Nobody declared the Night War, and for the first few years nobody called it that
 
 The usual date is the year that the first city closed its ring of wards, and everyone inside it slept through until morning. In [[Lion's Rest]] they will tell you which city that was. At [[Magnus's Rest]] they will tell you, with some patience, that they had been holding their own gates for a thousand nights before anybody had heard of the Lightbringer.
 
-Either way there was one more march after it. Unimus took his army into the Scorched Wastes, to the [[Obsidian Fortress]], and died there. The Empire remembers it as the victory that ended the war. The [[Aberrations|creatures]] still come every night, and people who live a long way from a wall have been known to ask which war that was.
+Either way there was one more march after it. Unimus took his army into the Scorched Wastes, to the [[Obsidian Fortress]], and died there. His work was done by then, people say. The wards were up and they held. But nobody in the Empire will tell you that the night was beaten. The [[Aberrations|creatures]] still come up to the edge of the light as soon as it gets dark, and they have a great deal of time.
+
+On the walls there is a form of words for changing the watch, and it goes back to the first winter after he died. The one going off says, "It wins in the end." The one coming on says, "It can wait," and takes the lamp.
 
 ## The Last Ward
 
