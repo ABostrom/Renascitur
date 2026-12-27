@@ -23,6 +23,8 @@ role:
 role_of: "[[Firebrand Empire|the Firebrand Empire]]"
 titles:
   - "[[Emperors]]"
+children:
+  - "[[Duo - Second Emperor]]"
 magic: []
 created: '2024-12-29'
 updated: '2026-12-27'
