@@ -20,8 +20,9 @@ He resides in the realm of [[Imperium]]
 ## Stories People Tell
 
 - **The [[Firebrand Empire]].** Here everyone knows he was a man before he was a god, and the families of the first legions are proud of how little he started with. He had one lit spear. In the worst of the [[Night War]] he went from cellar to cellar, knocking, until there were enough people walking behind him to hold a wall. On the longest night of the year every house puts a lamp outside its door, and nobody asks who is knocking before they open it.
-- **[[Thraysia]].** Nobody here calls him an emperor. He is the Lampbearer, and caravan guards tell of him where [[The Pardah|the pardah]] wears thin. The last lamp in the line belongs to a man none of them hired. In the morning they count the lamps, and there is one fewer than there was in the night.
+- **[[Thraysia]].** Nobody here calls him an emperor. They call him the Lightbringer, and the story is about the first years of the [[Night War]], when people were lost on the roads after dark and hid from each other as much as from the [[Aberrations|aberrants]]. He went out into the night to find them. He brought them in to one warding stone, strangers from a dozen places, and stayed with them until morning. Caravaners still tell it at [[The Pardah|the pardah-stones]], quietly, when the ward is weak and people are starting to panic. A tilsimar will tell you it was the stone that saved them.
 - **[[Arcturia]].** On the ice he is a golden lion. The hunters who follow his tracks through a whiteout always come to somebody's fire. They leave him the first cut of the kill, and they have never heard of the Empire's god.
 
 > [!note]- Behind the screen
 > - **His champion.** He chose [[Gulask]] as his [[Chosen of the Twilight|champion]], and Gulask knew.
+> - **In Thraysia.** The Thraysian story is close to what he really did in those years. It has happened again since, at a warding stone, to a cleric who believed in nothing until that night (see [[Clerics of Renascita]]).

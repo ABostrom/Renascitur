@@ -30,13 +30,13 @@ He resides in the realm of [[Sigmora]]
 
 ## Stories People Tell
 
-- **The city of Arcanum.** The scholars of its academy say he was a mage who read a book that he should have left shut, and that it read him back. Forty-two is chalked over the door of every examination hall. It's supposed to be the answer to something, and nobody can remember the question.
+- **The city of Arcanum.** The scholars of its academy say he was a mage who read a book that he should have left shut, and for a moment he understood all of it. Every student there has one night like that. It all makes sense, they sit up writing until dawn, and in the morning they can't read a word of it. The masters keep those pages in a locked room, in case somebody ever can.
 - **The [[Stormbound]].** The [[Windscribes]] know him as an old man's voice in the thunder. He answers questions a little while before anyone asks them, so they write down everything they hear and wait for the question to turn up.
 - **[[Thraysia]].** A tilsimar draws a stroke they didn't mean to, and the glyph comes out better than the one they were taught. They say that the Weaver nudged the pen. Then they burn the page, because the glyph isn't licensed.
 - **The [[Firebrand Empire]].** Students find a note in the margin of a book, with exactly what they needed to know. It is in their own handwriting, and they have never opened the book before.
 
 > [!note]- Behind the screen
-> - **What he read.** The text was [[Vecna|Vecna's]] own research into how [[Ishna]] came to be, with his original notes on [[Arcanometry]] and the origins of the [[Weave]]. For one moment he understood the universe and everything in it, and the answer he came away with was forty-two. Reading it bound Dorian's [[soul]] to the Weave itself.
+> - **What he read.** The text was [[Vecna|Vecna's]] own research into how [[Ishna]] came to be, with his original notes on [[Arcanometry]] and the origins of the [[Weave]]. For one moment he understood the universe and everything in it. Reading it bound Dorian's [[soul]] to the Weave itself.
 > - **He has always been the god.** Time comes out of the Weave, so a soul bound to it is bound to all of time. Once Dorian became the god of the Weave he had been its god in the past as well, ages before he was born.
 > - **His death.** [[Ishna]] killed the god of the Weave at the [[Psychic Schism]]. The mortal Dorian was alive at that moment, in the last days of [[The Third Age]], and barely surviving. He went on to become the god who had just been killed.
 > - **The trick.** It is a circle, and he made it that way to beat Ishna. Whenever Ishna kills him, the mortal Dorian is still alive and still on his way to becoming the god. So he can't be killed for good, and there is always a god of the Weave.
