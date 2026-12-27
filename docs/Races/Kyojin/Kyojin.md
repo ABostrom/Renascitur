@@ -23,6 +23,7 @@ The Kyojin are a primal and spiritual race deeply connected to the cycles of lif
 ## Origins
 
 - Born in [[Woudum]], embodying spirit and harmony.  
+- Came to [[Renascita]] through [[Yōkuro no Ki]] to be shepherds to the living and the dead, and to raise a natural world there.  
 - Divided into clans that would give rise to descendants like [[Orc|Orcs]] and [[Leonin]].
 
 ---
