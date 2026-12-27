@@ -14,11 +14,11 @@ spoken-by:
 script: ''
 still_spoken: ''
 created: '2025-05-24'
-updated: '2026-12-06'
+updated: '2026-12-27'
 ---
 
 
-Elyssan is the ancient and sacred root language of the [[Solaran]], the first race of [[the First Age]]. Once the spoken tongue of a radiant civilization, Elyssan now survives primarily as a **liturgical, scholarly, and written language**, forming the basis for various dialects that evolved over millennia.
+Elyssan is the ancient and sacred root language of the [[Solaran]], the first great civilisation of [[the First Age]]. Once the spoken tongue of a radiant civilization, Elyssan now survives primarily as a **liturgical, scholarly, and written language**, forming the basis for various dialects that evolved over millennia.
 
 ---
 
