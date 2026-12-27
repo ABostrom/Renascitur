@@ -10,7 +10,7 @@ spoken-language:
 - "[[Natsugen]]"
 related-cultures: []
 created: '2023-06-18'
-updated: '2026-12-09'
+updated: '2026-12-27'
 ---
 
 # Kyojin
@@ -40,6 +40,14 @@ Water is their element and autumn their season. The Kyojin are a quiet people wh
 
 > [!note]- Behind the screen: open threads
 > Rivers carry their dead, and shamans walk souls home. Their great rite falls with the leaves. The Leonin keep autumn as an ordered harvest, the Orcs as the storm season.
+
+### The old Kyojin
+
+Before they split, the Kyojin were one people under many lords. A family held its land from a lord, the lord held his from a greater one, and all of them owed service in return. Warriors swore their oaths in front of their dead, because a promise made to the living could be argued with later.
+
+Everything else came second to looking after the dead. Every house kept a room for them. The family ate there on the days that mattered, told them the news and asked what they thought. A lord who let his household's dead be neglected could lose his land for it, and nobody would speak up for him.
+
+It ended early in [[The Second Age]] (see [[The Kyojin Schism]]). The [[Leonin]] kept the lords and the rites. The [[Orc|Orcs]] kept the talking.
 
 - Deeply spiritual, with shamanistic traditions and reverence for the [[Machinery of Death]].  
 - Emphasis on honor, family, and the balance of life and death.

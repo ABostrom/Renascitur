@@ -15,7 +15,7 @@ spoken-language:
 - "[[Vahlun]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-06'
+updated: '2026-12-27'
 ---
 
 # Leonin
@@ -40,6 +40,7 @@ The Leonin are a noble and proud race descended from the [[Kyojin]], known for t
 
 ## Culture
 
+- Strict about doctrine. A rite is done the way it is written, and an oath means exactly what it says.  
 - Wise and honorable, guardians of tradition and empire’s cultural heritage.  
 - Skilled fighters and leaders.
 

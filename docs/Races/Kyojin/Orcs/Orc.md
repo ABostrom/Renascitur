@@ -10,7 +10,7 @@ spoken-language:
 - "[[Orcish]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-06'
+updated: '2026-12-27'
 ---
 
 # Orcs
@@ -35,6 +35,7 @@ Orcs are a fierce and powerful race descended from the primal [[Kyojin]]. They a
 
 ## Culture
 
+- Led by their shamans in anything to do with the dead. No two shamans do it the same way, and nobody expects them to.  
 - Spiritual and tribal, valuing strength and community.  
 - Skilled craftsmen and hunters with a deep respect for the natural world.
 
