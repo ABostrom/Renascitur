@@ -27,7 +27,7 @@ children: []
 friends: []
 rivals: []
 created: '2026-12-26'
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 # Gulask
 
@@ -40,7 +40,7 @@ His parents were nobody in particular. He made his name as a scout, alone in the
 
 He was next in line to be grand protector, but he had to prove himself to the chieftain first. The elders had foreseen an unholy relic, the Deathmoon Orb, and sent him to destroy it. It was one of [[The Fragments of Vecna]].
 
-He carried the [[Spear of Leonidus]] when the company fought Nevada Prysm in the arena.
+He carried the [[Spear of Leonidus]] when the company fought Nevada Prysm in the arena. The Pirate King, [[Saul|Tiger D. Saul]], wanted it for his own people and offered his sword in exchange. Gulask refused. They fought a duel over it, one against one, and Saul took the spear.
 
 > [!note]- Behind the screen
 > [[Unimus]] had chosen him as a [[Chosen of the Twilight|champion]], and he knew it.
@@ -48,8 +48,8 @@ He carried the [[Spear of Leonidus]] when the company fought Nevada Prysm in the
 ## Connections
 - [[Spear of Leonidus]]
 - [[Unimus]]
+- [[Saul]]
 - [[The Blakesly Saga]]
 
 ## Open Questions
-- Whether he took the Pirate King's sword in exchange for the spear.
 - Whether he ever reached the orb.
