@@ -20,7 +20,7 @@ reveals:
   - "[[Magnesium Devouts]]"
   - "[[Tidebound]]"
 created: '2026-12-13'
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 # Clerics of Renascita
 
@@ -91,6 +91,7 @@ He still passes as one more faithless cleric with a qalam. Since that night the 
   - Unimus is the Empire's god, and the Empire bans soul magic. Every answered prayer makes him a heretic in his own god's empire.
   - Unimus's corpse walks as [[Hyperion, The Fallen|Hyperion]], one of the [[Quintumvirate|God Hand]]. Unimus himself did not fall; only his body was taken. A cleric of Unimus will one day face his god's face on Ishna's side.
   - [[Lightbringer]] was forged from the stones that fell after the Schism, the [[Lux Lapis]]: the souls of the good dead (secret).
+- **Settled (27 Dec): Thraysia doesn't know who the Lightbringer was.** People there have no idea that he was the Empire's first emperor, and wouldn't believe it if somebody told them.
 - **Settled (13 Dec): Joel's central challenge and secret is keeping his god magic hidden.** Every scene where he heals or turns an aberration is a chance to be seen doing what no faithless cleric can.
 - **Settled (13 Dec): Joel's backstory.** He was a faithless cleric for a while. His temple was slaughtered. He left, and saved people at a warding stone in the night, the way the Lightbringer gathered people in the night in the early Night War. That night was his turn to faith in Unimus. All undead-facing cleric features and spells target aberrations instead (Turn Aberration and so on).
 - **Open:** where his temple stood, who slaughtered it and why; which warding stone (a [[The Pardah|pardah]]-stone on the road north?); who the people he saved are, and where they are now.
