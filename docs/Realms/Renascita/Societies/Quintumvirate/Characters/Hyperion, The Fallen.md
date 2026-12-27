@@ -21,11 +21,11 @@ gender: ''
 role: []
 magic: []
 created: '2023-06-18'
-updated: '2026-12-09'
+updated: '2026-12-27'
 ---
 # Hyperion, The Fallen
 
-Hyperion is the corpse of [[Unimus]], claimed by [[Ishna]] and raised as one of the [[Quintumvirate]], taking the place of [[Tau, Sin Manifest]]. Unimus himself did not fall: only his body was taken.
+Hyperion is the corpse of [[Unimus]], who died at the [[Obsidian Fortress]] at the end of the [[Night War]]. It was claimed by [[Ishna]] and raised as one of the [[Quintumvirate]], taking the place of [[Tau, Sin Manifest]]. Unimus himself did not fall: only his body was taken.
 
 > [!note]- Behind the screen: open threads
 > **Open:** Hyperion as the name of the risen Unimus is not certain.
