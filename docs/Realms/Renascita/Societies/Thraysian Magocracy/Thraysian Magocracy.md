@@ -33,4 +33,4 @@ Thraysia ends at the edge of the deep desert. Nobody has settled beyond the last
 
 ### The Majlis of Arcane Sovereignty
 
-At the helm of Eltabarr's governance are three grand sorcerers, each hailing from the city's dominant races: the Elves, Tieflings, and Humans. [[Aelar Amakiir]], the Verdant Sage, brings the wisdom of the Elves and their deep connection to nature. [[Zariel Mephista]], known as the Infernal Diplomat, embodies the resilience and ambition of the Tieflings. [[Farid al-Hakim]], the Arcane Architect, represents the ingenuity and adaptability of Humans. Together they form the [[Majlis of Arcane Sovereignty|Majlis]] and guide Eltabarr through the currents of time, ensuring its prosperity and safeguarding its mystical secrets.
+Three grand sorcerers sit on the [[Majlis of Arcane Sovereignty|Majlis]] in [[Eltabarr]], one from each of the city's great peoples. [[Aelar Amakiir]], the Verdant Sage, sits for the [[Arcanii]], [[Zariel Mephista]], the Infernal Diplomat, for the [[Velastri]], and [[Farid al-Hakim]], the Arcane Architect, for the [[Human|humans]]. Nothing is settled until all three agree.

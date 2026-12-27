@@ -9,262 +9,102 @@ inside: ''
 nature: ''
 controlled_by: ''
 created: '2023-11-12'
-updated: '2026-12-06'
+updated: '2026-12-27'
 ---
-### The Research Complex
-The laboratories in the obsidian causeway are a haunting testament to the ambitious experiments that once took place within their shadowy confines. These chambers are constructed of sleek, polished obsidian stone, a stark contrast to the vibrant, thriving jungle that surrounds them. Each laboratory is a self-contained unit with its own set of controls and equipment.
+Beyond the [[Embered Caverns]], where the causeway ends, there is a door that still opens for anyone who walks up to it. On the other side the lamps come on. They come on one after another down the length of a black glass corridor, with a small sound like a tongue being clicked, as they have for every person who ever came to work here in the morning.
 
-you arrive at the heart of the obsidian labyrinth—an extraordinary place known as the [[Solaran]] Research Complex. Here, long-forgotten experiments and arcane studies have left an indelible mark on the subterranean landscape. The complex sprawls before you, a testament to the brilliance and ambition of the [[Solaran]] civilization.
+The [[Solaran|Solarans]] built these laboratories under [[Mokoweri]] to find out what was happening to the souls of the dead, and whether it could be stopped. [[Iris Andras]] had charge of it. They were clever, and kind to each other, and they were running out of time. There are still cups on the desks.
 
-**Atmosphere:** The air inside the complex is laden with an eerie stillness, broken only by the soft hum of dormant machinery and the occasional flicker of bioluminescent plants. Shadows stretch and blend together, creating an otherworldly atmosphere that teems with the whispers of ancient knowledge.
+> [!tip] At the table
+> The air is dry, and nothing smells old. Under the glass floor there are machines, and some of them are running. The corridors move: doors that were on the left on the way in are on the right on the way out, and always lead somewhere sensible, if you are a member of staff.
 
-**Terrain:** Gleaming obsidian walkways snake through the complex, winding their way past forgotten laboratories and chambers filled with the remnants of experiments gone awry. Glassy floors reveal the intricate machinery concealed beneath, while towering pillars of obsidian provide a stark contrast to the soft, pulsating glow of bioluminescent flora.
+## The Study of Living Things
 
-**Challenge:** The [[Solaran]] Research Complex is a place of mystery and danger. It holds secrets that may offer great rewards to those who dare to explore, but it also presents challenges that demand wit and bravery. Deciphering the forgotten lore of the [[Solaran|Solarans]] and navigating the complex's ever-shifting pathways are tasks that test both your intellect and courage.
+The first room is a garden. Daylight has been brought down from the surface through long shafts, and after so many years without a gardener the beds have climbed out of their boxes and up the walls. Every kind of plant that grew in the jungle in those days is here somewhere. The first ones are in crystal cylinders along the far side, each with a label in the same neat hand, and beside one of them somebody has written *sorry, dropped this, it's fine*.
 
-1.: One of the first laboratories you come across contains preserved samples of ancient flora from [[Mokoweri]], encased in crystalline cylinders. These samples represent the rich biodiversity of the jungle. Enigmatic diagrams, notes, and holographic displays litter the room, showcasing the [[Solaran|Solarans]]' fascination with understanding the jungle's secrets.
-    
-2. **Fauna Alteration Chamber**: Another laboratory is fitted with imposing containment chambers, the size of which suggests that large creatures were once subjected to experiments. Large tables with straps for restraints hint at the kinds of experiments carried out here. In the corners of the room, you find ancient data slates detailing attempts to enhance the abilities of local wildlife.
-    
-3. **[[Solaran]] Tech Workshop**: In this chamber, rows of advanced tools and intricate [[Solaran]] machinery line the walls. The workbenches are still cluttered with partially disassembled devices, suggesting that work was abruptly halted. Some [[Solaran]]-made weapons, including energy blades and pistols, lie on a central table, awaiting further completion.
-    
-4. **Crystallography Lab**: Crystal prisms and lenses of various sizes are scattered throughout this laboratory. They were used to harness and amplify the jungle's energy, focusing it for various experiments. As you study the equipment, you can see the [[Solaran|Solarans]]' intent to harness the jungle's raw power for their own purposes.
-    
+**Found here**
+- **The codex of hybrid species.** A book of drawings, beautifully done, that shows how to make one animal out of two.
+- **Serums.** A rack of vials that lend whoever drinks them strength, or toughness, or sharper senses, for a while.
+- **Data shards** on how the growth of the [[Saurian|Saurians]] was held in check; on the making of the Saurians and the [[Slaad|slaads]]; and on Iris Andras's life's work, [[Irasandra]].
 
-These laboratories stand as solemn remnants of the [[Solaran]] civilization's scientific curiosity and perhaps a warning against the potential consequences of meddling with the natural world. The once-bustling chambers now remain frozen in time, awaiting curious explorers willing to decipher their secrets.
+## The Fauna Chamber
 
+This is the largest of the rooms, a dome with a jungle in it, and a desert, and a lake, laid side by side with nothing between them but a shimmer in the air. The insects that you can hear are a recording. High up there is a walkway with a rail, worn smooth in one place where somebody liked to lean.
 
-### Biological Study Lab 
-Venturing deeper into the [[Solaran]] Research Complex, you find yourself within the heart of their biological study lab. This chamber is a testament to the [[Solaran|Solarans]]' mastery of life sciences, where they sought to understand the intricacies of the world's flora and fauna on an intimate level.
+Below the walkway is a row of tables. They are very well made, and they have straps on them. The straps are of different lengths. The smallest would go round a wrist no thicker than two fingers.
 
-**Atmosphere:** The air here is permeated with an earthy, organic scent, carrying hints of ancient plant life. Soft, natural light filters in through carefully designed apertures, casting gentle illumination upon rows of exotic plants in various stages of growth. It's a tranquil and almost reverent atmosphere.
+**Voran Blackclaw** worked here, a big, slow-moving Solaran with brown skin and golden stripes, who frightened new assistants until they had known him for a day. He used to sit with the animals in the evenings. He was the best there was at finding what more a creature could be, and bringing it out.
 
-**Terrain:** The lab's layout consists of elevated platforms and meandering pathways, all meticulously designed to provide the perfect conditions for nurturing and observing a wide array of botanical specimens. Vines adorned with bioluminescent flowers drape gracefully from the ceiling, offering both beauty and illumination.
+**Found here**
+- **Saurian egg crystals.** They glow, and hold the pattern of the first ones that were made.
+- **The anomaly extractor.** It draws aberrant energy out of a living thing. Used well, it can weaken an aberration, or put an end to it.
+- **Data shards** on the finding of the [[Eversoul Grove]].
 
-1. **[[Solaran]] Codex of Hybrid Species:** A meticulously illustrated tome detailing the creation of hybrid creatures through biological experimentation. This knowledge could be used to create unique allies or minions.
-2. **Bio-Arcane Enhancements:** Vials containing serums developed by [[Solaran]] bioengineers. When consumed, these serums grant temporary enhancements such as increased strength, resilience, or sensory perception.
+## The Workshop
 
-#### Things to find:
-- Data shards on developing the [[Saurian]] growth containment
-- Data shards on developing the [[Slaad|slaads]] and [[Saurian|saurians]]
-- Data shards on Life's Work - [[Irasandra]]
+The benches are covered in things half taken apart, with the screws laid out beside them in the order in which they would have gone back. On the middle table is a set of blades and pistols that nobody finished.
 
+**Dr. Sylvaris Lunarsong** ran it, tall and thin, deep blue, with silver hair that he was always tying back with whatever came to hand. He talked without stopping, and thought that anything could be made into something else.
 
-### Fauna Alteration Chamber
-Venturing further into the enigmatic depths of the [[Solaran]] Research Complex, you find yourself within the Fauna Alteration Chamber—a testament to the [[Solaran|Solarans]]' audacious experiments in reshaping life itself. This chamber pulsates with a sense of untamed vitality and boundless curiosity.
+**Found here**
+- **Data crystals.** Plans, histories, spells; a great deal of what the Solarans knew. Somebody who could read them might learn a new skill from one, or a lost craft.
+- **Data shards** on putting aberrant energy into a living thing; Iris Andras's personal log; and workshop entry 128.
 
-**Atmosphere:** The air in this chamber is charged with a unique energy—a mix of primal vitality and arcane experimentation. Bioluminescent moss clings to the walls, casting an otherworldly glow that dances upon the surfaces. The room resonates with the sounds of simulated natural habitats, a symphony of chirping insects, and the distant calls of creatures long gone.
+## The Crystal Room
 
-**Terrain:** The chamber's central feature is a vast, domed enclosure filled with diverse, interconnected ecosystems. Lush jungles, arid deserts, and serene lakes coexist side by side, separated by shimmering barriers of energy. Elevated catwalks and platforms afford visitors a vantage point from which to observe the intricate dance of life within.
+Crystals stand here from the floor to the ceiling, each with its own colour and its own faint note, and there are lines cut in the floor to lead the power from one to the next. They were tuned to one another. If you cross the room you change the chord.
 
+**Anara Elmsong** did the tuning. She was slight and quick, with green skin that caught the light, and wore flowers in her hair until they fell apart. She would ask the jungle's pardon under her breath before she drew on it, and was teased for that.
 
-1. **[[Saurian]] Egg Crystals:** Glowing crystalline eggs containing the essence of ancient [[Solaran]]-engineered [[Saurian|saurians]]. 
-2. **Anomaly Extractor:** A powerful device used by [[Solaran]] scientists to extract and purify aberrant energy from creatures. When wielded properly, it can weaken or even dispel aberrant entities.
+**Found here**
+- **Arcanometric command crystals.**
+- **Prototypes** for the living parts of the tree.
+- **Data shards** on turning one energy into another, on obsidian as a conductor, and on bringing aberrant energy back into harmony.
 
-#### Things to find:
--  Discovery of the [[Eversoul Grove]]
+## The Logs
 
-### Tech Workshop
-Venturing deeper into the mysterious [[Solaran]] Research Complex, you find yourself standing at the threshold of the Tech Workshop—an astonishing display of the [[Solaran|Solarans]]' mastery over both magic and machinery. Here, a symphony of gears, ethereal energies, and enigmatic devices play out a narrative of invention and exploration.
+**Saurian growth. First trial.** Young animals, native stock. We have altered the pattern and followed it with an infusion, to encourage the brain and toughen the body. Results are better than we had hoped. They learn quickly, they heal quickly, and they are less troubled by heat. We shall have to watch them for some years. V.B. reports that one of them has begun to wait by the door at the time he usually comes.
 
-**Atmosphere:** The air within the workshop is filled with a palpable sense of innovation, almost as if the very walls pulse with creative energy. Luminescent crystals set in intricate patterns on the ceiling provide a soft, ever-shifting illumination that casts dramatic shadows across the room. The echoes of the [[Solaran|Solarans]]' scientific fervor reverberate here.
+**Log 1. Dr. Lorian Althari: energy.** I have been through the older machines to see how they do it. The power goes in as one thing and comes out as another, and nobody ever wrote down why, because at the time everybody knew. We will have to work it out again from the beginning.
 
-**Terrain:** The workshop unfolds in a series of interconnected chambers, each dedicated to a different aspect of [[Solaran]] technology. Glistening conduits and arcane glyphs line the walls, and ethereal machinery hums with an eager readiness. Countless arcane interfaces and crystalline consoles dot the floors, inviting investigation.
+**Log 2. Iris Andras: infusion in plants.** Exposed a tray of seedlings to the energy from an aberrant [[soul]]. They grew a month in a night. By the second morning no two of them were the same plant. I don't understand it yet. I kept one on my desk, and have now moved it off my desk.
 
-1. **[[Solaran]] Data Crystals:** Crystal shards containing vast repositories of [[Solaran]] knowledge, including advanced technological blueprints, magical insights, and historical records. Accessing these crystals could grant the players new skills or technological advancements.
+**Log 3. Elsira Thorne: reversal.** We have tried to draw it out again from the Saurians who took it badly. We can take it out. We can't put them back as they were. I should like it recorded that I asked for more time.
 
-#### Things to find:
-- **Tech Workshop Research Log Entry #128**
-- Data shards on developing the aberrant energy infusion
-- Iris Andras' personal log
+**Log 4. Dr. Lorian Althari: obsidian.** [[Solaran Obsidian]] will carry anything we put through it, and what comes out at the far end is cleaner than what went in. Nobody touch the sample. This may be the part that we were missing.
 
+**Log 5. Iris Andras: harmony.** We have been trying to cut the wrongness out. Suppose that it can be brought back into tune? First results are small, and I checked them four times, and they are real.
 
-### Crysallography Lab
+**Workshop entry 128. Sylvaris Lunarsong.** The gates work! We now have them at all the main sites on the island, and I have been to lunch on the other side of the mountain and come back before my tea was cold. They are locked against anybody who shouldn't be using them. If there is ever an attack in earnest, we can have every village out in the time it takes to walk through a door. The infusion apparatus is also finished, and does the same thing twice running, which is more than can be said for me.
 
-As you step into the Crystallography Lab, you are enveloped in a world where the arcane meets the material in an intricate dance of precision and purpose. The [[Solaran|Solarans]]' relentless quest for understanding and harnessing the power of crystals is on full display in this chamber.
+## The Finding of the Grove
 
-**Atmosphere:** The atmosphere in the Crystallography Lab is serene yet charged with a subtle mysticism. The walls are adorned with shimmering, multi-faceted crystals, each emitting a distinct hue and resonating with a faint, harmonious hum. The air carries a faint scent of ethereal energy, creating an ambiance of quiet contemplation.
+*Iris Andras, three entries.*
 
-**Terrain:** The lab is divided into several interconnected sections, each dedicated to a different aspect of crystal research. Elaborate crystalline structures, some reaching from floor to ceiling, dominate the room. Arcane diagrams and inscriptions are etched into the floor, tracing pathways of magical energies between the crystals.
+**One.** We broke through into open air this morning, past the last of the ember galleries. I had stopped to shake a stone out of my boot, and when I looked up the others had all gone quiet. There is a valley. There is a tree in it. I have been trying for an hour to put down what it is like, and I've crossed out everything except that its roots go into the Weave. I mean that they go *in*. I put my hand on one, and followed it down, and at some point I was no longer touching wood.
 
-1. **Arcanometric Command Crystals** 
-2. Biosynthetic Trre Prototypes for the Tree containment system
+**Two.** I have called it the Eversoul Grove. Nothing in here has been harmed. Whatever is loose in the world and getting at the souls of our dead, it can't get at anything here. I've taken cuttings. If I could make a tree that did for a whole island what this one does for a valley, no one on Mokoweri would ever have to be afraid of dying.
 
-These discoveries provide a blend of valuable resources, powerful artifacts, and knowledge that can enhance the players' abilities and further their understanding of [[Solaran]] science and magic.
+**Three.** It can be copied. I have had the pattern for weeks. I have been checking it over and over in the hope of finding a mistake, because of what it says at the end. It needs somebody.
 
-#### Things to find
-- Data shards on Energy transmuation
-- Data shards on obsidian as an energy conductor
-- Data shards on harmonizing aberrant energy
+## Life's Work
 
-#### **Scientist in the Workshop**:
+*Iris Andras.*
 
-- **Name**: Dr. Sylvaris Lunarsong
-- **Appearance**: Dr. Sylvaris is a tall and slender [[Solaran]] with deep blue skin. His large, inquisitive eyes gleam with a hint of intrigue. A shock of radiant silver hair cascades down his back. He wears [[Solaran]] lab attire adorned with a sash of richly colored fabric, indicating his expertise.
-- **Personality**: Dr. Sylvaris is an eccentric scientist, known for his unquenchable curiosity. He is driven by a desire to understand the [[Solaran]] machinery, and he's an expert in repurposing, upgrading, and creating new devices. He's quick to engage in complex discussions about [[Solaran]] technology, always enthusiastic to share his insights.
+**Entry 437.** The matrix is finished, and it won't start. We've given it sunlight, and heat, and every energy that we have a name for. It sits there. It is perfect, and there's nobody home.
 
-**Scientist in the Crystallography Lab**:
+I wrote that as a joke, and have been looking at it for some time.
 
-- **Name**: Anara Elmsong
-- **Appearance**: Anara is a graceful and agile [[Solaran]], her skin a shimmering iridescent green. Her bright eyes reflect the colors of the crystal prisms she works with. Her hair is braided with intricately woven flora. Her robes are adorned with small, sparkling gemstones.
-- **Personality**: Anara is a contemplative scientist, dedicated to harnessing the power of [[Mokoweri]]'s energy. She possesses an almost spiritual reverence for the jungle's essence. She is known for her deep insights into crystallography and her ability to manipulate the raw energy that flows within the jungle, making her a key figure in the exploration of [[Solaran]] power sources.
+**Entry 442.** Anara lent me all her crystals. We set them round it in a ring and tuned them to the island itself, and at dusk the entire room began to sing. Sylvaris cried, and said that it was dust. For about as long as it takes to breathe in, I thought that it had moved.
 
-**Scientist in the Fauna Alteration Chamber**:
+It hadn't moved.
 
-- **Name**: Voran Blackclaw
-- **Appearance**: Voran is a stout and imposing [[Solaran]], his skin a deep brown with golden stripes. His formidable presence often masks his gentle nature. He wears robust, reinforced attire suitable for hands-on work in the alteration chamber.
-- **Personality**: Voran is a compassionate scientist who has dedicated his life to understanding and enhancing [[Mokoweri]]'s fauna. He often spent time bonding with the creatures he worked with, which set him apart from his peers. He is renowned for his work in unlocking the latent potential of the jungle's wildlife, making them more resilient and formidable.
+**Entry 446.** I know what it wants. I have known since the Grove. I have been very busy ever since, so as not to have time to write it down.
 
-These scientists were once at the forefront of [[Solaran]] experimentation, driven by their collective pursuit of knowledge and innovation. Their unique personalities and expertise were instrumental in the progress of the [[Solaran]] civilization's understanding of [[Mokoweri]] and its boundless potential.
+It wants a [[soul]]. Not the energy of one. It has to be a person, and they have to be willing, and they don't come back. I went through the list of everybody I could ask. It's a short list, and they would all have said yes, every one of them, without putting down what they were holding. So I won't be asking.
 
-Iris Andras, a name of legend among the [[Solaran]] scholars and explorers. As the overseer of the entire research complex deep in the heart of [[Mokoweri]], she stands as a paragon of [[Solaran]] intellect and discovery. Here's a detailed description of Iris Andras:
+**Entry 450.** Everything is written up. Voran has the keys. I have watered the thing on the windowsill, and somebody will need to do that on alternate days.
 
-#### Iris Andras, Overseer of [[Solaran]] Research Complex:
+It's very quiet in here this morning. The crystals started up by themselves when I came in, one at a time, all down the room, as the lamps do. I believe that it knows me. I had supposed that I'd be frightened, and I've been standing here with my shoes in my hand, waiting for it, and what I keep thinking of is that valley, and how nobody planted it.
 
-- **Appearance**: Iris possesses an aura of grace and wisdom. Her skin is a vibrant shade of emerald green, reflecting her deep connection to the jungle. Her striking yellow eyes radiate a sense of unyielding determination, often reflecting the spark of enlightenment that comes with each discovery. Her hair, a blend of verdant hues, is intricately woven with leaves and blossoms, denoting her position.
-- **Attire**: She dons robes of nature-inspired colors, embroidered with intricate [[Solaran]] patterns that tell the stories of her many journeys and findings. Around her neck, she wears a pendant that shimmers like the sun, an emblem of her status.
-- **Personality**: Iris Andras is a woman of profound intellect and curiosity. She is passionate about the mysteries that shroud the jungle, and her scientific zeal is tempered by a profound reverence for the life that inhabits [[Mokoweri]]. She's both a mentor and a guide to the scientists under her leadership, fostering an environment of collaboration and innovation.
-- **Leadership**: As the overseer, she holds the collective wisdom of the [[Solaran]] civilization. She is known for her ability to blend the ancient knowledge with the ever-evolving discoveries, driving progress while respecting the values and traditions of her ancestors. Iris Andras seeks to protect and nurture the secrets of the [[Solaran|Solarans]], even as she unlocks new doors to understanding.
-
-[[Iris Andras]] is not only a guardian of knowledge but also a bridge between the past and the future of [[Solaran]] civilization, guiding the scientists in their quest to harness the boundless potential of [[Mokoweri]]. Her legacy will forever be entwined with the secrets of the jungle and the noble pursuit of enlightenment.
-
-#### research logs
-_Subject: [[Saurian]] Growth Enhancement_
-
-_Objective: To experiment with the augmentation of indigenous [[Saurian]] species for increased intelligence and resilience._
-
-_Procedure: A group of juvenile [[Saurian|Saurians]] was selected as subjects. A blend of genetic modification and arcanometric infusion was applied to stimulate neural development and physical resilience._
-
-_Findings: The initial results are promising. Augmented [[Saurian|Saurians]] exhibit increased intelligence, faster learning, and resilience to environmental challenges. Long-term monitoring is necessary._
-
-**Research Log #1 - Dr. Lorian Althari - [[Solaran]] Energy Transmutation**
-
-_Date: [Date]_
-
-_Objective: To understand [[Solaran]] energy transmutation processes for potential applications._
-
-_Procedure: An analysis of [[Solaran]] machinery and artifacts was conducted to identify energy transmutation techniques. Experiments were aimed at replicating these processes._
-
-_Findings: Preliminary results indicate that [[Solaran|Solarans]] harnessed arcanometric energy and transmuted it into different forms, which powered various devices. We need to delve deeper into the energy conversion methods._
-
----
-
-**Research Log #2 - Iris Andras - Aberrant [[Soul]] Infusion**
-
-_Date: [Date]_
-
-_Objective: To investigate aberrant [[soul]] infusion effects on indigenous flora._
-
-*Procedure: Samples of indigenous flora were exposed to aberrant [[soul]]-infused arcanometric energy. Growth and behavior were monitored over time.
-
-_Findings: Aberrant [[soul]] infusion results in accelerated growth and unpredictable mutations. Understanding the mechanisms behind these changes will require further study._
-
----
-
-**Research Log #3 - Elsira Thorne - [[Saurian]] Augmentation and Reversal**
-
-_Date: [Date]_
-
-*Objective: To develop a method to reverse aberrant [[soul]]-infused alterations in [[Saurian|Saurians]].
-
-*Procedure: Augmented [[Saurian|Saurians]] were subjected to controlled arcanometric energy extraction procedures. The effects of these extractions on the reversal of aberrant alterations were observed.
-
-_Findings: Significant obstacles persist in reversing aberrant alterations. We must explore alternative methods to restore [[Saurian|Saurians]] to their natural state._
-
----
-
-**Research Log #4 - Dr. Lorian Althari - Obsidian as Energy Conductor**
-
-_Date: [Date]_
-
-_Objective: To assess the potential of [[Solaran]] obsidian in reversing aberrant [[soul]] infusion._
-
-*Procedure: [[Solaran Obsidian]] samples were subjected to high-intensity arcanometric energy applications. Observations were made regarding energy absorption and redirection.
-
-_Findings: [[Solaran]] obsidian possesses unique energy-conducting properties. It may be a key component in reversing aberrant [[soul]] infusions by channeling and purifying arcanometric energy._
-
----
-
-**Research Log #5 - Iris Andras - Harmonizing Aberrant Energy**
-
-_Date: [Date]_
-
-*Objective: To find a method to harmonize and stabilize aberrant [[soul]]-infused energy.
-
-*Procedure: Experiments were conducted to explore the potential for using [[Solaran]] technology to harmonize aberrant energy. Arcanometric devices were adapted for this purpose.
-
-_Findings: Preliminary findings show that [[Solaran]] technology may provide a pathway to harmonizing aberrant energy. Further research is necessary to perfect this technique._
-
-
-
-
-
-### Life's Work - [[Irasandra]]
-**Experiment Log 437: Uniting Essence**
-
-Today's experiment involved infusing the newly developed life-generating matrix with a synthesized blend of [[Solaran]] energy signatures. Despite the significant advances we've made in harnessing elemental energy, the matrix remains stubbornly inert. Each time, the result is the same—no discernible response. The matrix lacks a vital component.
-
-In my pursuit of this mysterious missing link, I have reviewed countless [[Solaran]] texts, delving deep into the annals of ancient wisdom. It becomes increasingly evident that the matrix requires more than just energy; it yearns for a [[soul]]—an essence to bind its potential to the essence of life. Such a revelation is both daunting and exhilarating. The fusion of our [[Solaran]] science with the essence of [[Mokoweri]] itself beckons as a profound undertaking. I will proceed cautiously.
-
-**Experiment Log 442: Ethereal Resonance**
-
-After days of tireless contemplation, I have devised a novel approach to imbuing the life-generating matrix with the essence it craves. Utilizing an array of crystals attuned to the harmonics of the world itself, I have endeavored to create a resonant field—a bridge between the tangible and the ethereal.
-
-The experiment is underway, and the room is aglow with an otherworldly radiance. The crystals, harmonizing with the deep energies of [[Mokoweri]], appear to respond to my endeavors. However, the matrix remains obstinately passive. The resonance I seek eludes me, slipping away like a fleeting memory.
-
-**Experiment Log 446: Pioneering the Ineffable**
-
-Every experiment brings me closer to understanding, yet the essence remains beyond my grasp. Frustration gnaws at my resolve, but I must persist. The world tree that [[Mokoweri]] deserves—no, requires—cannot be left to languish as an unfinished dream.
-
-The key lies not only in the science of [[Solaran]] design but also in the wisdom of the natural world. Forging the final connection requires a profound sacrifice—a union of [[soul]] and essence, of mortal and immortal. I cannot evade the truth any longer; it has become a resolute certainty. I alone must bind with the world tree. My essence must become its essence, and our destinies will intertwine as one.
-
-**Experiment Log 450: The Final Confluence**
-
-Today marks the culmination of my life's work—a sacrifice of self for the sake of the world. With a heavy heart but an unwavering determination, I stand before the life-generating matrix. It shimmers with an ethereal light, welcoming me, understanding the gravity of the choice we both make.
-
-As I step into the resonance field, the crystals hum in a harmonious chorus. The matrix awakens, pulsing with newfound vitality. My essence merges with its intricate lattice, and I am filled with an indescribable sense of unity. The world tree accepts my sacrifice, and I become the guardian of [[Mokoweri]], the eternal Grove Shaper.
-
-Through this sacrifice, we achieve a connection unattainable through science alone. I will safeguard [[Mokoweri]] with my boundless devotion, ensuring the harmony between [[Solaran]] knowledge and the sanctity of this island's life. Our destinies are now inseparable, forever entwined in a tapestry of existence that transcends time and understanding.
-
-
-
-### Discovery of the Eversoul Grove
-**Scientific Log Entry #1**
-
-Remarkable progress today! Deep within the embered caverns of [[Mokoweri]], I've stumbled upon a subterranean chamber of untold beauty and significance. The bioluminescent flora here pulsates with a vibrant, otherworldly energy, their roots extending deep into the essence of the world itself.
-
-This is the heart of [[Mokoweri]], a place where life and [[Weave|the weave]] coalesce in a harmonious symphony. The plants here are unlike any I've ever encountered—imbued with the very essence of the world. Their existence is a testament to the intricate balance that binds all living things.
-
-But what captivates me most is the ancient tree at the center of this chamber. It radiates a serene aura, its roots extending into [[Weave|the weave]] itself. This tree, a natural wonder, seems to hold the key to understanding the profound connection between life, [[Weave|the weave]], and the [[machinery of death]].
-
-This discovery may well be the missing piece I've sought in my quest to protect [[Solaran]] souls. The potential for further study and experimentation is boundless.
-
-**Scientific Log Entry #2**
-
-My exploration of the underground chamber continues to yield extraordinary results. I've named this place the "Eversoul Grove" for its potential to safeguard [[Solaran]] souls for all eternity.
-
-The essence of this place resonates with [[Weave|the weave]], creating an environment where life flourishes in harmony. I've collected numerous samples of the bioluminescent flora and have conducted experiments to understand their unique properties. The potential for [[soul]] protection is immense.
-
-The tree at the heart of the grove is unlike any other. Its roots extend deep into [[Weave|the weave]], and I suspect it holds the key to unlocking the secrets of [[soul]] preservation. I've gathered samples from this ancient tree, which I believe will serve as the blueprint for the creation of the world Gaian tree.
-
-My research here has been nothing short of transformative, and I am filled with a sense of purpose. The Eversoul Grove may well be the key to ensuring the eternal protection of [[Solaran]] souls.
-
-**Scientific Log Entry #3**
-
-Today marks a turning point in my research. After months of meticulous study and experimentation, I've come to a profound realization: the Eversoul Grove holds within it the blueprint for safeguarding [[Solaran]] souls, but it requires more than mere replication. It requires a bond—a connection with [[Weave|the weave]] itself.
-
-As I stand in the presence of the ancient tree, I can sense its connection to [[Weave|the weave]], the pulse of life that flows through it. This is more than a scientific endeavor; it is a calling, a destiny. To create the Eversoul Grove, I must become one with [[Weave|the weave]].
-
-This decision is not made lightly, for it is an irreversible transformation. Yet, the fate of the [[Solaran]] people hangs in the balance. I must embrace this path, binding myself to the heart of [[Mokoweri]]'s life force. Only then can I hope to protect the souls of my people for all eternity.
-
-
-
-**Tech Workshop Research Log Entry #128**
-
-The gateways we have been developing in the tech workshop are showing promise as tools for instant transportation across [[Mokoweri]]. By employing arconometric crystals and intricate calibrations, we have successfully created a network of interconnected gateways that span key locations on the island. This achievement is a testament to the ingenuity of [[solaran]] technology.
-
-These gateways not only facilitate rapid travel but also enhance our ability to respond to aberrant incursions swiftly. We have fortified them with arcanometric security measures to prevent unauthorized access. Additionally, they serve as a crucial means of evacuating vulnerable communities in the event of a large-scale aberrant assault.
-
-Our machinery for constructing experiments involving aberrant energy has reached a level of sophistication that allows for controlled and repeatable testing. This is of paramount importance as we seek to unravel the mysteries of abberant energy and develop countermeasures to protect [[Mokoweri]] and its inhabitants.
-
-The synergy of our research endeavors in the tech workshop promises to fortify our island against the ever-encroaching threat of aberrant forces. We remain vigilant in our pursuit of knowledge and innovation to safeguard our homeland.
+I took them off because of the roots. It seemed rude to
