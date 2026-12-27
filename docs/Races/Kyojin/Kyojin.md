@@ -50,7 +50,7 @@ A bowl that had been mended three times was the one they brought out for guests.
 
 They walked out every year to watch the leaves come down. They knew that good things end, and they thought it was beautiful, and some of them cried anyway.
 
-They looked after the world and whoever happened to be near them in it. Of all the [[Elder Races]] they understood [[Luminis]] best. The [[Solaran|Solarans]] studied it. A Kyojin who was asked what it was might pass you the bowl.
+They looked after the world and whoever happened to be near them in it. They believed that the love people put into a thing stays in it, and that this was what made an old thing worth more than a new one.
 
 They lived under many lords, in the north of [[Pyrosia]], around their World Tree, [[Yōkuro no Ki]]. They were one people until [[The Kyojin Schism]], early in [[The Second Age]].
 
