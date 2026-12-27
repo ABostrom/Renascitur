@@ -19,7 +19,7 @@ updated: '2026-12-06'
 
 ![[Aubrek]]
 
-![[Sune]]
+![[Delaram]]
 
 ![[Bahamut]]
 

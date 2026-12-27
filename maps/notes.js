@@ -1,6 +1,14 @@
 // Written by scripts/map_index.py. Don't edit by hand.
 window.VAULT_NOTES = [
 {
+"name": "Aburut",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Provinces/Al-Ramal/Aburut.md",
+"place": true
+},
+{
 "name": "Aeloria",
 "components": [
 "settlement"
@@ -868,6 +876,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Nokhost",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Qethusiyya/Cities/Nokhost.md",
+"place": true
+},
+{
 "name": "Obsidian Fortress",
 "components": [
 "landmark"
@@ -906,6 +922,38 @@ window.VAULT_NOTES = [
 "waterway"
 ],
 "path": "Realms/Renascita/Geography/Islands/Thundrakar/Ormsblood.md",
+"place": true
+},
+{
+"name": "Per Ab",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/Per Ab.md",
+"place": true
+},
+{
+"name": "Per Akhet",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Per Akhet.md",
+"place": true
+},
+{
+"name": "Per Mu",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/Per Mu.md",
+"place": true
+},
+{
+"name": "Pirate Isles",
+"components": [
+"region"
+],
+"path": "Realms/Renascita/Geography/Islands/Pirate Isles/Pirate Isles.md",
 "place": true
 },
 {
@@ -1122,6 +1170,14 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Locations/Sanguine Bridge.md",
+"place": true
+},
+{
+"name": "Sekhet Ruuth",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/Sekhet Ruuth.md",
 "place": true
 },
 {
@@ -1426,6 +1482,22 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Cities/Lux Oescus/Locations/The Labyrinth.md",
+"place": true
+},
+{
+"name": "The Leavers' Ring",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/The Leavers' Ring.md",
+"place": true
+},
+{
+"name": "The Long Ridge",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/The Long Ridge.md",
 "place": true
 },
 {
@@ -1911,6 +1983,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Andromeda Lyrandar",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Andromeda Lyrandar.md",
+"place": false
+},
+{
 "name": "Animus",
 "components": [
 "faction"
@@ -1940,6 +2020,14 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Quintumvirate/Characters/Arachnie, The Matriarch of Pain.md",
+"place": false
+},
+{
+"name": "Arawen",
+"components": [
+"tradition"
+],
+"path": "Realms/Renascita/Societies/Rahalan Nomads/Traditions/Arawen.md",
 "place": false
 },
 {
@@ -1975,6 +2063,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Arcturian",
+"components": [
+"culture"
+],
+"path": "Realms/Renascita/Societies/Arcturian/Arcturian.md",
+"place": false
+},
+{
 "name": "Ardanus",
 "components": [
 "character"
@@ -2007,6 +2103,22 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Ashwarden",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Ashwarden.md",
+"place": false
+},
+{
+"name": "Astarion's Spyglass",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Astarion's Spyglass.md",
+"place": false
+},
+{
 "name": "Astral Weaving",
 "components": [
 "tradition"
@@ -2023,11 +2135,19 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Attack on Aeloria",
+"components": [
+"event"
+],
+"path": "History/Fourth Age/Attack on Aeloria.md",
+"place": false
+},
+{
 "name": "Aubrek",
 "components": [
 "deity"
 ],
-"path": "Cosmology/Gods/Third Age/Luxar Gods/Aubrek.md",
+"path": "Cosmology/Gods/Fourth Age/Luxar Gods/Aubrek.md",
 "place": false
 },
 {
@@ -2055,11 +2175,19 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Bael",
+"name": "Baelok",
 "components": [
-"deity"
+"character"
 ],
-"path": "Cosmology/Gods/Third Age/Noxar Gods/Bael.md",
+"path": "Realms/Renascita/Legendarium/Characters/Baelok.md",
+"place": false
+},
+{
+"name": "Baerdain",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Baerdain.md",
 "place": false
 },
 {
@@ -2067,7 +2195,7 @@ window.VAULT_NOTES = [
 "components": [
 "deity"
 ],
-"path": "Cosmology/Gods/Third Age/Luxar Gods/Bahamut.md",
+"path": "Cosmology/Gods/Fourth Age/Luxar Gods/Bahamut.md",
 "place": false
 },
 {
@@ -2076,6 +2204,14 @@ window.VAULT_NOTES = [
 "event"
 ],
 "path": "History/Battle of Eternal Night.md",
+"place": false
+},
+{
+"name": "Battle Sister",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Battle Sister.md",
 "place": false
 },
 {
@@ -2116,6 +2252,14 @@ window.VAULT_NOTES = [
 "artifact"
 ],
 "path": "Realms/Renascita/Legendarium/Artifacts/Bloodbane.md",
+"place": false
+},
+{
+"name": "Bone Carver",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Bone Carver.md",
 "place": false
 },
 {
@@ -2188,6 +2332,14 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Broxiz Tharashk.md",
+"place": false
+},
+{
+"name": "Butcher",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Butcher.md",
 "place": false
 },
 {
@@ -2359,6 +2511,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Craftsperson",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Craftsperson.md",
+"place": false
+},
+{
 "name": "Creation of Hephaestus, Forgeborn Prime",
 "components": [
 "event"
@@ -2439,6 +2599,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Delaram",
+"components": [
+"deity"
+],
+"path": "Cosmology/Gods/Fourth Age/Luxar Gods/Delaram.md",
+"place": false
+},
+{
 "name": "Denisovan",
 "components": [
 "language"
@@ -2452,6 +2620,22 @@ window.VAULT_NOTES = [
 "faction"
 ],
 "path": "Realms/Renascita/Societies/Devouts of Muradin/Devouts of Muradin.md",
+"place": false
+},
+{
+"name": "Dhaarga Orien",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Dhaarga Orien.md",
+"place": false
+},
+{
+"name": "Dimensional Loop",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Dimensional Loop.md",
 "place": false
 },
 {
@@ -2475,7 +2659,7 @@ window.VAULT_NOTES = [
 "components": [
 "deity"
 ],
-"path": "Cosmology/Gods/Third Age/Luxar Gods/Dorian.md",
+"path": "Cosmology/Gods/Fourth Age/Luxar Gods/Dorian.md",
 "place": false
 },
 {
@@ -2492,6 +2676,14 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Legendarium/Characters/Drak'thar the Obsidian Guardian.md",
+"place": false
+},
+{
+"name": "Dreamweaver",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Dreamweaver.md",
 "place": false
 },
 {
@@ -2535,6 +2727,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Earth Mother",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Earth Mother.md",
+"place": false
+},
+{
 "name": "Eclipsed Civilisations Initiative",
 "components": [
 "organisation"
@@ -2564,6 +2764,14 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Elar Phiarlan.md",
+"place": false
+},
+{
+"name": "Elar Phiarlan II",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Elar Phiarlan II.md",
 "place": false
 },
 {
@@ -2679,6 +2887,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Emberkeeper",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Emberkeeper.md",
+"place": false
+},
+{
 "name": "Emperors",
 "components": [
 "title"
@@ -2708,6 +2924,22 @@ window.VAULT_NOTES = [
 "cosmic-force"
 ],
 "path": "Cosmology/Cosmic Functions/Entropy.md",
+"place": false
+},
+{
+"name": "Eovard",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Eovard.md",
+"place": false
+},
+{
+"name": "Erolith's Compass",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Erolith's Compass.md",
 "place": false
 },
 {
@@ -2751,6 +2983,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Farmer",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Farmer.md",
+"place": false
+},
+{
 "name": "Fateweaver's Staff",
 "components": [
 "artifact"
@@ -2763,7 +3003,7 @@ window.VAULT_NOTES = [
 "components": [
 "deity"
 ],
-"path": "Cosmology/Gods/Third Age/Luxar Gods/Fernando.md",
+"path": "Cosmology/Gods/Fourth Age/Luxar Gods/Fernando.md",
 "place": false
 },
 {
@@ -2824,6 +3064,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Fisher",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Fisher.md",
+"place": false
+},
+{
 "name": "Flamebound",
 "components": [
 "race"
@@ -2837,6 +3085,14 @@ window.VAULT_NOTES = [
 "faction"
 ],
 "path": "Realms/Renascita/Societies/Dwarven Holds/The Flamebound of Magnus' Rest/Flamebound of Magnus' Rest.md",
+"place": false
+},
+{
+"name": "Flamecaller",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Flamecaller.md",
 "place": false
 },
 {
@@ -2912,6 +3168,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Gaia Vessel",
+"components": [
+"technology"
+],
+"path": "Realms/Renascita/Societies/Rahalan Nomads/Gaia Vessel.md",
+"place": false
+},
+{
 "name": "Gherra Tharashk",
 "components": [
 "character"
@@ -2968,6 +3232,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Gravedigger",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Gravedigger.md",
+"place": false
+},
+{
 "name": "Great Elementals",
 "components": [
 "index"
@@ -2984,6 +3256,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Grove Shaper",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Grove Shaper.md",
+"place": false
+},
+{
 "name": "Grundthain",
 "components": [
 "race"
@@ -2992,11 +3272,35 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Guard",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Guard.md",
+"place": false
+},
+{
+"name": "Gulask",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Gulask.md",
+"place": false
+},
+{
 "name": "Hallen Cannith",
 "components": [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Hallen Cannith.md",
+"place": false
+},
+{
+"name": "Healer",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Healer.md",
 "place": false
 },
 {
@@ -3013,6 +3317,14 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Legendarium/Characters/Hephaestus.md",
+"place": false
+},
+{
+"name": "Hesra",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Hesra.md",
 "place": false
 },
 {
@@ -3136,6 +3448,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Hunter",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Hunter.md",
+"place": false
+},
+{
 "name": "Hyperion, The Fallen",
 "components": [
 "character"
@@ -3197,6 +3517,22 @@ window.VAULT_NOTES = [
 "race"
 ],
 "path": "Races/Solarans/Ilithid.md",
+"place": false
+},
+{
+"name": "Ilvane",
+"components": [
+"deity"
+],
+"path": "Cosmology/Gods/Fourth Age/Noxar Gods/Ilvane.md",
+"place": false
+},
+{
+"name": "Imperial",
+"components": [
+"culture"
+],
+"path": "Realms/Renascita/Societies/Firebrand Empire/Imperial.md",
 "place": false
 },
 {
@@ -3272,6 +3608,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Innkeeper",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Innkeeper.md",
+"place": false
+},
+{
 "name": "Invention of Arcanometry",
 "components": [
 "event"
@@ -3280,11 +3624,19 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Iolas' Sextant",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Iolas' Sextant.md",
+"place": false
+},
+{
 "name": "Irasandra",
 "components": [
 "deity"
 ],
-"path": "Cosmology/Gods/Third Age/Luxar Gods/Irasandra.md",
+"path": "Cosmology/Gods/Fourth Age/Luxar Gods/Irasandra.md",
 "place": false
 },
 {
@@ -3320,11 +3672,36 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Isolde",
+"name": "Iskarra",
 "components": [
 "deity"
 ],
-"path": "Cosmology/Gods/Third Age/Noxar Gods/Isolde.md",
+"path": "Cosmology/Gods/Fourth Age/Noxar Gods/Iskarra.md",
+"place": false
+},
+{
+"name": "Isolde",
+"components": [
+"deity",
+"character"
+],
+"path": "Cosmology/Gods/Fourth Age/Noxar Gods/Isolde.md",
+"place": false
+},
+{
+"name": "Isolde's Brooch",
+"components": [
+"item"
+],
+"path": "Realms/Renascita/Legendarium/Items/Isolde's Brooch.md",
+"place": false
+},
+{
+"name": "Junxiang",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Junxiang.md",
 "place": false
 },
 {
@@ -3357,6 +3734,22 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Legendarium/Characters/Kasabian.md",
+"place": false
+},
+{
+"name": "Kasbin Jorasco",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Kasbin Jorasco.md",
+"place": false
+},
+{
+"name": "Kaveth",
+"components": [
+"deity"
+],
+"path": "Cosmology/Gods/Fourth Age/Noxar Gods/Kaveth.md",
 "place": false
 },
 {
@@ -3448,6 +3841,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Lander Heatham",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Lander Heatham.md",
+"place": false
+},
+{
 "name": "Languages",
 "components": [
 "index"
@@ -3461,6 +3862,22 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Legendarium/Characters/Larendrammagar.md",
+"place": false
+},
+{
+"name": "Leon d'Vitruvius",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Leon d'Vitruvius.md",
+"place": false
+},
+{
+"name": "Leonidus",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Leonidus.md",
 "place": false
 },
 {
@@ -3504,19 +3921,19 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Lillith",
-"components": [
-"deity"
-],
-"path": "Cosmology/Gods/Third Age/Noxar Gods/Lillith.md",
-"place": false
-},
-{
 "name": "Lion's Rest Ab Solara",
 "components": [
 "artifact"
 ],
 "path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Lion's Rest Ab Solara.md",
+"place": false
+},
+{
+"name": "Lotus",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Lotus.md",
 "place": false
 },
 {
@@ -3636,7 +4053,7 @@ window.VAULT_NOTES = [
 "components": [
 "deity"
 ],
-"path": "Cosmology/Gods/Third Age/Luxar Gods/Magnus.md",
+"path": "Cosmology/Gods/Fourth Age/Luxar Gods/Magnus.md",
 "place": false
 },
 {
@@ -3688,6 +4105,22 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Merchant",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Merchant.md",
+"place": false
+},
+{
+"name": "Miner",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Miner.md",
+"place": false
+},
+{
 "name": "Mokoweran",
 "components": [
 "language"
@@ -3712,27 +4145,19 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Mokoweri Leaf",
+"components": [
+"resource"
+],
+"path": "Realms/Renascita/Legendarium/Natural Resources/Mokoweri Leaf.md",
+"place": false
+},
+{
 "name": "Mokuun",
 "components": [
 "race"
 ],
 "path": "Races/Solarans/Variants/Mokuun.md",
-"place": false
-},
-{
-"name": "Moloch",
-"components": [
-"deity"
-],
-"path": "Cosmology/Gods/Third Age/Noxar Gods/Moloch.md",
-"place": false
-},
-{
-"name": "Morbus",
-"components": [
-"deity"
-],
-"path": "Cosmology/Gods/Third Age/Noxar Gods/Morbus.md",
 "place": false
 },
 {
@@ -3756,7 +4181,7 @@ window.VAULT_NOTES = [
 "components": [
 "deity"
 ],
-"path": "Cosmology/Gods/Second Age/Muradin.md",
+"path": "Cosmology/Gods/Third Age/Muradin.md",
 "place": false
 },
 {
@@ -3784,11 +4209,35 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Murder on the Night Lady",
+"components": [
+"campaign"
+],
+"path": "Story/Murder on the Night Lady/Murder on the Night Lady.md",
+"place": false
+},
+{
 "name": "Nafsar",
 "components": [
 "tradition"
 ],
 "path": "Realms/Renascita/Legendarium/Magic/Arcane/Nafsar.md",
+"place": false
+},
+{
+"name": "Nameless",
+"components": [
+"deity"
+],
+"path": "Cosmology/Gods/Fourth Age/Noxar Gods/Nameless.md",
+"place": false
+},
+{
+"name": "Narek",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Narek.md",
 "place": false
 },
 {
@@ -3805,6 +4254,14 @@ window.VAULT_NOTES = [
 "index"
 ],
 "path": "Realms/Renascita/Legendarium/Magic/Nature/Nature.md",
+"place": false
+},
+{
+"name": "Navigator",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Navigator.md",
 "place": false
 },
 {
@@ -3924,7 +4381,7 @@ window.VAULT_NOTES = [
 "components": [
 "index"
 ],
-"path": "Cosmology/Gods/Third Age/Pantheon Of Luxar.md",
+"path": "Cosmology/Gods/Fourth Age/Pantheon Of Luxar.md",
 "place": false
 },
 {
@@ -3932,7 +4389,7 @@ window.VAULT_NOTES = [
 "components": [
 "index"
 ],
-"path": "Cosmology/Gods/Third Age/Pantheon Of Noxar.md",
+"path": "Cosmology/Gods/Fourth Age/Pantheon Of Noxar.md",
 "place": false
 },
 {
@@ -3965,6 +4422,14 @@ window.VAULT_NOTES = [
 "index"
 ],
 "path": "Realms/Planes.md",
+"place": false
+},
+{
+"name": "Priest",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Priest.md",
 "place": false
 },
 {
@@ -4050,9 +4515,18 @@ window.VAULT_NOTES = [
 {
 "name": "Rahalan Nomads",
 "components": [
-"faction"
+"faction",
+"culture"
 ],
 "path": "Realms/Renascita/Societies/Rahalan Nomads/Rahalan Nomads.md",
+"place": false
+},
+{
+"name": "Rain Bringer",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Rain Bringer.md",
 "place": false
 },
 {
@@ -4069,6 +4543,14 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Thraysian Magocracy/Sultanate of Zahirah/Characters/Razan Sharal.md",
+"place": false
+},
+{
+"name": "Reef-pilot",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Reef-pilot.md",
 "place": false
 },
 {
@@ -4104,11 +4586,35 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Rotor of Return",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Rotor of Return.md",
+"place": false
+},
+{
 "name": "Rune Magic",
 "components": [
 "tradition"
 ],
 "path": "Realms/Renascita/Legendarium/Magic/Arcane/Rune Magic.md",
+"place": false
+},
+{
+"name": "Runesmith",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Runesmith.md",
+"place": false
+},
+{
+"name": "Ruttna",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Legendarium/Characters/Ruttna.md",
 "place": false
 },
 {
@@ -4120,11 +4626,35 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Sailor",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Sailor.md",
+"place": false
+},
+{
 "name": "Salt Hardened Steel",
 "components": [
 "resource"
 ],
 "path": "Realms/Renascita/Legendarium/Natural Resources/Metals/Salt Hardened Steel.md",
+"place": false
+},
+{
+"name": "Salvager",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Salvager.md",
+"place": false
+},
+{
+"name": "Sand Seeker",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Sand Seeker.md",
 "place": false
 },
 {
@@ -4140,7 +4670,7 @@ window.VAULT_NOTES = [
 "components": [
 "deity"
 ],
-"path": "Cosmology/Gods/Third Age/Noxar Gods/Saul.md",
+"path": "Cosmology/Gods/Fourth Age/Noxar Gods/Saul.md",
 "place": false
 },
 {
@@ -4176,6 +4706,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Scholar",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Scholar.md",
+"place": false
+},
+{
 "name": "Science",
 "components": [
 "technology"
@@ -4189,6 +4727,22 @@ window.VAULT_NOTES = [
 "organisation"
 ],
 "path": "Realms/Renascita/Societies/Dwarven Holds/The Flamebound of Magnus' Rest/Orders/Scorchguard.md",
+"place": false
+},
+{
+"name": "Scout",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Scout.md",
+"place": false
+},
+{
+"name": "Scribe",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Scribe.md",
 "place": false
 },
 {
@@ -4272,6 +4826,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Smith",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Smith.md",
+"place": false
+},
+{
 "name": "Sol",
 "components": [
 "celestial"
@@ -4344,6 +4906,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Soldier",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Soldier.md",
+"place": false
+},
+{
 "name": "Soul",
 "components": [
 "essay"
@@ -4381,6 +4951,14 @@ window.VAULT_NOTES = [
 "faction"
 ],
 "path": "Realms/Renascita/Societies/Souls of the Devourer/Souls of the Devourer.md",
+"place": false
+},
+{
+"name": "Spear of Leonidus",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Spear of Leonidus.md",
 "place": false
 },
 {
@@ -4480,14 +5058,6 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Sune",
-"components": [
-"deity"
-],
-"path": "Cosmology/Gods/Third Age/Luxar Gods/Sune.md",
-"place": false
-},
-{
 "name": "Sunforged Anvil",
 "components": [
 "artifact"
@@ -4517,6 +5087,110 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Quintumvirate/Characters/Syuul, The Devourer.md",
+"place": false
+},
+{
+"name": "Tables for Customs and Tales",
+"components": [
+"essay"
+],
+"path": "Story/Tables/Tables for Customs and Tales.md",
+"place": false
+},
+{
+"name": "Tables for Encounters",
+"components": [
+"essay"
+],
+"path": "Story/Tables/Tables for Encounters.md",
+"place": false
+},
+{
+"name": "Tables for Factions",
+"components": [
+"essay"
+],
+"path": "Story/Tables/Tables for Factions.md",
+"place": false
+},
+{
+"name": "Tables for Faiths",
+"components": [
+"essay"
+],
+"path": "Story/Tables/Tables for Faiths.md",
+"place": false
+},
+{
+"name": "Tables for History",
+"components": [
+"essay"
+],
+"path": "Story/Tables/Tables for History.md",
+"place": false
+},
+{
+"name": "Tables for Hoards",
+"components": [
+"essay"
+],
+"path": "Story/Tables/Tables for Hoards.md",
+"place": false
+},
+{
+"name": "Tables for People",
+"components": [
+"essay"
+],
+"path": "Story/Tables/Tables for People.md",
+"place": false
+},
+{
+"name": "Tables for Shops",
+"components": [
+"essay"
+],
+"path": "Story/Tables/Tables for Shops.md",
+"place": false
+},
+{
+"name": "Tables for the Road",
+"components": [
+"essay"
+],
+"path": "Story/Tables/Tables for the Road.md",
+"place": false
+},
+{
+"name": "Tables for Things",
+"components": [
+"essay"
+],
+"path": "Story/Tables/Tables for Things.md",
+"place": false
+},
+{
+"name": "Tables for Towns",
+"components": [
+"essay"
+],
+"path": "Story/Tables/Tables for Towns.md",
+"place": false
+},
+{
+"name": "Tables for Villains and Jobs",
+"components": [
+"essay"
+],
+"path": "Story/Tables/Tables for Villains and Jobs.md",
+"place": false
+},
+{
+"name": "Tafukt n'Ehod",
+"components": [
+"tradition"
+],
+"path": "Realms/Renascita/Societies/Rahalan Nomads/Traditions/Tafukt n'Ehod.md",
 "place": false
 },
 {
@@ -4592,11 +5266,51 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "The Attempted Execution of Cyrus",
+"components": [
+"event"
+],
+"path": "History/Fourth Age/The Attempted Execution of Cyrus.md",
+"place": false
+},
+{
 "name": "The Blackiron Collective",
 "components": [
 "faction"
 ],
 "path": "Realms/Renascita/Societies/The Blackiron Collective/The Blackiron Collective.md",
+"place": false
+},
+{
+"name": "The Blakesly Saga",
+"components": [
+"campaign"
+],
+"path": "Story/The Blakesly Saga/The Blakesly Saga.md",
+"place": false
+},
+{
+"name": "The Blakesly Side Story",
+"components": [
+"campaign"
+],
+"path": "Story/The Blakesly Side Story/The Blakesly Side Story.md",
+"place": false
+},
+{
+"name": "The Buried Age",
+"components": [
+"essay"
+],
+"path": "History/First Age/The Buried Age.md",
+"place": false
+},
+{
+"name": "The Celestar Settle in Imperium",
+"components": [
+"event"
+],
+"path": "History/First Age/The Celestar Settle in Imperium.md",
 "place": false
 },
 {
@@ -4616,11 +5330,35 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "The Chronolometer",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/The Chronolometer.md",
+"place": false
+},
+{
 "name": "The Codex of Iron",
 "components": [
 "artifact"
 ],
 "path": "Realms/Renascita/Legendarium/Artifacts/The Codex of Iron/The Codex of Iron.md",
+"place": false
+},
+{
+"name": "The Council of Eight",
+"components": [
+"faction"
+],
+"path": "Realms/Renascita/Societies/The Council of Eight/The Council of Eight.md",
+"place": false
+},
+{
+"name": "The Doors to the Elements",
+"components": [
+"event"
+],
+"path": "History/First Age/The Doors to the Elements.md",
 "place": false
 },
 {
@@ -4661,6 +5399,14 @@ window.VAULT_NOTES = [
 "era"
 ],
 "path": "History/First Age/The First Age.md",
+"place": false
+},
+{
+"name": "The First Green World",
+"components": [
+"event"
+],
+"path": "History/First Age/The First Green World.md",
 "place": false
 },
 {
@@ -4709,6 +5455,14 @@ window.VAULT_NOTES = [
 "era"
 ],
 "path": "History/Fourth Age/The Fourth Age.md",
+"place": false
+},
+{
+"name": "The Fragments of Vecna",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/The Fragments of Vecna.md",
 "place": false
 },
 {
@@ -4768,11 +5522,51 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "The Last Soulocron",
+"components": [
+"chronicle"
+],
+"path": "Realms/Renascita/Legendarium/Chronicles/The Last Soulocron.md",
+"place": false
+},
+{
 "name": "The Last War",
 "components": [
 "deity"
 ],
-"path": "Cosmology/Gods/Second Age/The Last War.md",
+"path": "Cosmology/Gods/Third Age/The Last War.md",
+"place": false
+},
+{
+"name": "The Lineage of the Ships",
+"components": [
+"essay"
+],
+"path": "Realms/Renascita/Societies/Rahalan Nomads/The Lineage of the Ships.md",
+"place": false
+},
+{
+"name": "The Making of Solaran Obsidian",
+"components": [
+"event"
+],
+"path": "History/First Age/The Making of Solaran Obsidian.md",
+"place": false
+},
+{
+"name": "The Mariners Guild",
+"components": [
+"faction"
+],
+"path": "Realms/Renascita/Societies/The Mariners Guild/The Mariners Guild.md",
+"place": false
+},
+{
+"name": "The Night Lady",
+"components": [
+"technology"
+],
+"path": "Realms/Renascita/Legendarium/Technology/The Night Lady.md",
 "place": false
 },
 {
@@ -4816,6 +5610,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "The Raising of the Line",
+"components": [
+"event"
+],
+"path": "History/First Age/The Raising of the Line.md",
+"place": false
+},
+{
 "name": "The Salt-Blessed",
 "components": [
 "tradition"
@@ -4837,6 +5639,14 @@ window.VAULT_NOTES = [
 "celestial"
 ],
 "path": "Realms/Renascita/Sky/Constellations/The Serpent's Coil.md",
+"place": false
+},
+{
+"name": "The Severance",
+"components": [
+"event"
+],
+"path": "History/First Age/The Severance.md",
 "place": false
 },
 {
@@ -4901,6 +5711,22 @@ window.VAULT_NOTES = [
 "celestial"
 ],
 "path": "Realms/Renascita/Sky/Constellations/The Sword of Ardanus.md",
+"place": false
+},
+{
+"name": "The Tale of Tin Asuf",
+"components": [
+"myth"
+],
+"path": "Realms/Renascita/Legendarium/Myths/The Tale of Tin Asuf.md",
+"place": false
+},
+{
+"name": "The Things the Rahalans Carry",
+"components": [
+"essay"
+],
+"path": "Realms/Renascita/Societies/Rahalan Nomads/The Things the Rahalans Carry.md",
 "place": false
 },
 {
@@ -4976,11 +5802,19 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Threnna",
+"components": [
+"deity"
+],
+"path": "Cosmology/Gods/Third Age/Threnna.md",
+"place": false
+},
+{
 "name": "Tiamat",
 "components": [
 "deity"
 ],
-"path": "Cosmology/Gods/Third Age/Noxar Gods/Tiamat.md",
+"path": "Cosmology/Gods/Fourth Age/Noxar Gods/Tiamat.md",
 "place": false
 },
 {
@@ -5029,6 +5863,15 @@ window.VAULT_NOTES = [
 "index"
 ],
 "path": "History/Timeline.md",
+"place": false
+},
+{
+"name": "Tin Asuf",
+"components": [
+"deity",
+"character"
+],
+"path": "Cosmology/Gods/Second Age/Tin Asuf.md",
 "place": false
 },
 {
@@ -5180,7 +6023,7 @@ window.VAULT_NOTES = [
 "components": [
 "deity"
 ],
-"path": "Cosmology/Gods/Third Age/Luxar Gods/Unimus.md",
+"path": "Cosmology/Gods/Fourth Age/Luxar Gods/Unimus.md",
 "place": false
 },
 {
@@ -5258,9 +6101,10 @@ window.VAULT_NOTES = [
 {
 "name": "Vecna",
 "components": [
-"deity"
+"deity",
+"character"
 ],
-"path": "Cosmology/Gods/Third Age/Noxar Gods/Vecna.md",
+"path": "Cosmology/Gods/Fourth Age/Noxar Gods/Vecna.md",
 "place": false
 },
 {
@@ -5304,11 +6148,27 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Velkhar",
+"components": [
+"culture"
+],
+"path": "Realms/Renascita/Societies/Velkhar Dominion/Velkhar.md",
+"place": false
+},
+{
 "name": "Velkhar Dominion",
 "components": [
 "faction"
 ],
 "path": "Realms/Renascita/Societies/Velkhar Dominion/Velkhar Dominion.md",
+"place": false
+},
+{
+"name": "Venenox",
+"components": [
+"resource"
+],
+"path": "Realms/Renascita/Legendarium/Natural Resources/Venenox.md",
 "place": false
 },
 {
@@ -5376,6 +6236,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Vorastri",
+"components": [
+"race"
+],
+"path": "Races/Solarans/Vorastri.md",
+"place": false
+},
+{
 "name": "VPVD",
 "components": [
 "faction"
@@ -5392,11 +6260,27 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Wayfinder",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Wayfinder.md",
+"place": false
+},
+{
 "name": "Weave",
 "components": [
 "cosmic-force"
 ],
 "path": "Cosmology/Cosmic Functions/Weave.md",
+"place": false
+},
+{
+"name": "Weaver",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Weaver.md",
 "place": false
 },
 {
@@ -5440,11 +6324,27 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Yaeger",
+"components": [
+"profession"
+],
+"path": "Realms/Renascita/Societies/Professions/Yaeger.md",
+"place": false
+},
+{
 "name": "Yoren Silverhand",
 "components": [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Firebrand Empire/Characters/Yoren Silverhand.md",
+"place": false
+},
+{
+"name": "Zarai",
+"components": [
+"character"
+],
+"path": "Realms/Renascita/Societies/Rahalan Nomads/Characters/Zarai.md",
 "place": false
 },
 {
