@@ -9,7 +9,7 @@ aat-race-tier: ''
 spoken-language: []
 related-cultures: []
 created: '2026-12-06'
-updated: '2026-12-09'
+updated: '2026-12-27'
 ---
 # Human
 
@@ -22,6 +22,10 @@ Human is the archetype. A human is either from the main realm, a [[Terran]], or 
 - [[Elasi]]: the humans of the planes
 
 ## Origins
+
+The [[Solaran|Solarans]], the [[Grundthain]] and the [[Kyojin]] were each one people once, and each of them broke apart. Humans never did, because they were never one people to begin with. They have always been at odds with each other. They fight, they come to terms, and a generation later they fall out about something else.
+
+That is why [[Valtor]] chose them.
 
 ## Appearance
 
