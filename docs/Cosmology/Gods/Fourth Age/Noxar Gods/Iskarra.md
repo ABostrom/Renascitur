@@ -11,7 +11,7 @@ residence: "[[Infernum]]"
 era_of_emergence: "[[The Second Age]]"
 worshipped_by: []
 created: '2023-06-18'
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 # Goddess of Conquest, The Liberator
 
@@ -21,6 +21,12 @@ She resides in the realm of [[Infernum]].
 
 ## History
 She was one of the [[Vorastri]]. She commanded the armies of Infernum in [[The Forge Wars]], and stood with [[Vecna]], [[Kasabian|Kas]] and [[Hephaestus]] at the head of the war against [[Ishna]]. She drove Ishna's forces off one world after another, and people came out of hiding and knelt to thank her. When the war ended she was a god.
+
+## Stories People Tell
+
+- **The [[Vorastri]].** In [[Infernum]] they tell it straight, and with admiration. She never lost a battle, and she kept everything she saved.
+- **The [[Firebrand Empire]].** Towns on the frontier tell of a red banner on the hill at dawn, and the besiegers gone. They carve a spear over the gate in thanks. Travellers notice that nobody born in those towns ever leaves, and that the people there don't seem to have thought about it.
+- **[[Thraysia]].** There is a story about a guest who put out a fire and was given the best room in the house. She still has it. The family sleeps in the yard and says how lucky they were.
 
 > [!note]- Behind the screen
 > - **What the kneeling meant.** In the tongue of Infernum a spoken oath binds, and kneeling to Iskarra counts as signing. She freed whole worlds and owned everyone on them. That is how she rose.

@@ -19,14 +19,14 @@ Delaram is the goddess of love and of people finding each other again. Every peo
 
 She resides in the realm of [[Solirion]].
 
-## Stories of Her Blessings
+## Stories People Tell
 
-- **[[Thraysia]].** Travellers tell of an inn that they only ever found once. The woman who keeps it asks who you are looking for, and in the morning you know which road to take. People write the names of the missing on the walls of real inns, and somebody reads them out after dark. It's an old custom, and nobody can say who started it.
+- **[[Thraysia]].** Here they say that she kept an inn once, on a caravan road, in the worst years. Travellers will tell you that she still does. They only ever found it once. The woman who keeps it asked who they were looking for, and in the morning they knew which road to take. People write the names of the missing on the walls of real inns, and somebody reads them out after dark.
 - **The [[Firebrand Empire]].** Most people only know her as the Lover, a beautiful statue at weddings. The legions' families tell it another way. A letter arrives years late, from a soldier everyone had given up on, and he comes up the road behind it.
 - **The dwarven holds.** Miners who have been dug out of a collapse say that they heard a woman calling their names through the rock, and crawled towards her. They don't call her a god. They call her the Caller, and when somebody is lost below, the whole shift shouts the name.
 - **[[Arcturia]].** On the coldest night of the year a door is left off the latch and a place is laid. Every village knows of somebody who walked in out of the snow after the family had buried an empty coffin.
 
 > [!note]- Behind the screen
-> - **Who she was.** Delaram kept an inn on a caravan road in Thraysia when the [[Psychic Schism]] came. Every day people arrived at her door who had lost everyone they knew. She wrote the names of the missing on her walls, and each night she read them all aloud until somebody answered. Thousands of families found each other that way. Nobody tells this story now, not even in Thraysia.
+> - **Who she was.** Delaram kept an inn on a caravan road in Thraysia when the [[Psychic Schism]] came. Every day people arrived at her door who had lost everyone they knew. She wrote the names of the missing on her walls, and each night she read them all aloud until somebody answered. Thousands of families found each other that way. Thraysia has kept some of it. Nobody anywhere tells the rest.
 > - **The name nobody answered to.** She had written one name on the wall for herself. She read it out every night with the others, and nobody ever answered.
 > - **The [[Nameless]].** In the same years, in the same country, he was rubbing names out while she was writing them down.

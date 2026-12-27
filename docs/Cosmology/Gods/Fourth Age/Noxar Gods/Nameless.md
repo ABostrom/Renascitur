@@ -10,15 +10,19 @@ residence: ''
 era_of_emergence: ''
 worshipped_by: []
 created: '2023-06-18'
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 # God of Secrets, The Nameless
 
 Nobody knows what this god is called or where they came from. Their shrines are blank walls. People write down something they can never tell anyone, press the page to the wall and burn it.
 
-The assassins' guilds of the [[Firebrand Empire]] worship them too, in a way of their own.
-
 They reside in the realm of [[Nihilum]]
+
+## Stories People Tell
+
+- **[[Thraysia]].** Grandmothers tell of a scribe who knew so much that he frightened himself, and who wrote down everybody's name but his own. It is a story for children. Nobody has ever connected it with the shrines, and scholars who start to wonder tend to lose the thread.
+- **The [[Firebrand Empire]].** The assassins' guilds pray at the blank wall. A contract comes to them as an empty page, and the name shows when they hold it over a flame. An assassin who prays well is seen by a dozen witnesses, and every one of them describes somebody else.
+- **[[Arcturia]].** A widow wakes up one morning with a light heart and can't say what she was so sad about. The village agrees not to tell her. They paint one wall of her house white, and don't say why when she asks.
 
 > [!note]- Behind the screen
 > - **Who he was.** Merzad al-Hibr, Merzad of the Ink, a scribe from [[Thraysia]].

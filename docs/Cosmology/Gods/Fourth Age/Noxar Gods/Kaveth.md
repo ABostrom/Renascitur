@@ -11,7 +11,7 @@ residence: "[[Infernum]]"
 era_of_emergence: "[[The Second Age]]"
 worshipped_by: []
 created: '2023-06-18'
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 # God of Rage, The Berserker
 
@@ -21,6 +21,12 @@ He resides in the realm of [[Infernum]].
 
 ## History
 Kaveth was a nobody in Infernum, a [[Vorastri]] clerk who kept another devil's ledger. One night he killed his master with his bare hands. He went on to kill the lords of Infernum one after another, and it made him a god.
+
+## Stories People Tell
+
+- **The [[Vorastri]].** In [[Infernum]] everyone knows he was a clerk. It isn't told aloud. Masters don't keep the same clerk for very long, and they never shout at one in front of the others.
+- **The [[Firebrand Empire]].** Convicts and pit fighters tell it. A man in chains is beaten until he can't stand, and then he stands. The chains break. The story always ends there, and the older prisoners will say that he didn't stop at the chains.
+- **[[Arcturia]].** A hunter with his belly open kills the bear with his bare hands and walks home. His family won't let him in until he has said each of their names through the door. Some of them can't.
 
 > [!note]- Behind the screen
 > - **Why he kills devils.** When he killed his master, every soul his master owned became his. After that he saw no point in bargaining. A bargain wins one soul, and a dead lord leaves thousands.
