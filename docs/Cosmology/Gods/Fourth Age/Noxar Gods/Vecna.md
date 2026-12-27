@@ -38,33 +38,40 @@ updated: '2026-12-27'
 ---
 # God of Death, The Anima Mea
 
-Vecna is a mysterious and enigmatic deity, worshipped by those who seek to understand the secrets of life and death. He is said to hold the power of the [[soul]], able to manipulate and control the very essence of life itself.
+In a city that is long since lost, on a world that is gone, there was a class of people whom nobody was allowed to touch, and Vecna was born among them. His mother, [[Hesra]], taught him magic. He taught himself the rest. He had a gift for making things, and he came to see that the working of a spell and the working of a machine could be drawn on the same sheet of paper. He called it [[Arcanometry]]: magic laid out in shapes and angles, so exactly that it could be bound into the fabric of the world and left to run.
 
-Vecna was born as a human, centuries ago as a member of the untouchable caste of a city on a distant world, long since lost. He was initially trained by his mother, Hesra, in the art of magic.
-He was naturally gifted in the ways of the arcane and in the ways of technology and alchemy.
+He gave it away. That was how he rose. The lamps of the city were his, and its water, and its medicine, and people who had once crossed the street to keep his shadow off them sent their children to him to be taught. They had an age of learning and plenty, and they knew whom to thank for it.
 
-Through his own unique understanding of the cosmos, Vecna created his own form of technology, which combined science, magic and alchemy to create wondrous devices of power. He called this [[Arcanometry]] - the study of combining Magic into geometric shapes and patterns to create powerful magical equations which could be bound into the very fabric of reality.
+He is the god of death now. Those who want to understand it pray to him, and those who want a little longer. His symbol is an hourglass lying on its side.
 
-Vecna slowly rose to power through his generosity, wisdom, and advanced understanding of the interplay between science and magic.
+He resides in the realm of [[Nihilum]].
 
-His creation’s fueled an age of enlightenment and the people of his city grew prosperous.
+## The Binding of Ishna
 
-He resides in the realm of [[Nihilum]]
+He was at the height of his powers when he learned that there was something in the dark, and what it was. He made war on [[Ishna]] and on the [[Aberrations|aberrations]] that came with them, and he found that Ishna could turn anything that lived. So he built soldiers that didn't. He raised an army of steel and an army of the dead, and marched them out across the planes, and it was not enough.
 
+[[Kasabian|Kas]] had been his friend before he was his general. They quarrelled over what to do next, and there was no good answer to quarrel about, and it was the ruin of them both. In the end the [[Hexweave Pylons]] were built, and Ishna was bound.
 
+## Until the Apricots
 
-## Binding [[Ishna]]
-During Vecna’s prime he became aware of the eldritch entity and the power they represented. The magician waged war on [[Ishna]] and their eldritch [[aberrations]]. Realising the powers that he wielded, he turned to necromancy and engineering to construct an army of warforged and the undead. Afterall, these constructs were the only entities Ishna couldn’t corrupt. 
+*From [[Thraysia]], where physicians leave an empty chair beside the dying.*
 
-Still the army of flesh and steel wasn’t enough. Kas and Vecna fought over the proposed solutions and there fall to darkness. Eventually the Hexweave pylons were constructed and they bound [[Ishna]] to the negative energy plane.
+Nadim had been with the old woman since sunset, and there was nothing more in his bag that would help her. A little after midnight she opened her eyes and looked at the empty chair.
 
-His symbol is an hourglass lying on its side.
+"No," she said to it. "Absolutely not."
+
+He knew what he had been taught. He got up quietly and went out, and shut the door, and sat down in the passage with his back to the wall. It is rude to listen. But it was a thin door, and she had sold carpets for fifty years.
+
+"Until the apricots," he heard her say. Then there was a silence, about as long as a man might take to say something reasonable. "I don't care what's usual." Another. "The *blossom*? What would I do with blossom? Can I eat it?" A longer one. "And who looks after you? No. I thought not. You're very thin." After that her voice dropped, and he couldn't make out the words, and once he was almost sure that he heard her laugh.
+
+When it was light he went in. She was sitting up, and wanted soup.
+
+She had eleven weeks. She was rude to everybody, and taught her granddaughter to haggle, and settled a quarrel with her sister that had been going since they were girls. On the morning the first apricots were ripe she sent for Nadim. She didn't need his bag, she told him. She only wanted somebody to carry the chair over to the window, where it would get the sun, and to set out two plates.
 
 ## Stories People Tell
 
 - **The [[Velkhar Dominion]].** The people of his own world are gone, and this is the nearest he has to a home. [[Vaelira]] was dying in the [[Psychic Schism]] when he found her and showed her how to survive it. The Velkhar speak of him as a teacher. Before a long night's work they set out one extra pen.
 - **The [[Firebrand Empire]].** A dead soldier gets up to hold a gate until sunrise, and lies down again when the wall is safe. The priests call it blasphemy. The legions bury him with full honours, and don't write down why.
-- **[[Thraysia]].** Physicians leave a chair empty beside a dying patient. If the patient starts to argue with it, they go out and shut the door, because somebody is bargaining for more time and it's rude to listen.
 - **The [[Animus]].** They say that he was never a god at all, and that he would be embarrassed by the candles.
 
 > [!note]- Behind the screen

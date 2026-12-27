@@ -18,11 +18,24 @@ Nobody knows what this god is called or where they came from. Their shrines are 
 
 They reside in the realm of [[Nihilum]]
 
+## The White Wall
+
+*[[Arcturia]]. It isn't told to strangers, and it is never told in front of Halla.*
+
+She was out early, on the first fine morning of the thaw, with a bucket in each hand. She called good morning across the yard. Brenna had not heard her voice since before midwinter, and she put down what she was carrying. Halla said what a lovely day it was. She said that she had slept like a stone. And did Brenna happen to know whose they were, the little boots beside her door? She had nearly gone over them.
+
+Brenna said that they were hers. Her youngest was always leaving things about. She picked them up and carried them home, and stood behind her own door for a while holding them.
+
+There was a grey smear on the wall of Halla's kitchen, as if someone had pressed a sheet of paper there and set light to it. Beside it, on the doorpost and along the plaster, there were some cuts made with a knife, one above another, six of them, each a bit higher than the last.
+
+They talked it over that evening at the headman's house, and it didn't take long. In the morning four of them came with lime and brushes and whitened the whole wall from one end to the other. Halla made them tea. She asked them what it was for, and Brenna said that it had looked as though it wanted doing.
+
+"Well, it's very clean," said Halla. She stood in front of it with her head on one side. After a moment she put out her hand, low down, about as high as a child of six, and laid it flat against the wet wall, and seemed to be waiting for something. Then she laughed, and showed them her white palm, and asked them what she had come over here for.
+
 ## Stories People Tell
 
 - **[[Thraysia]].** Grandmothers tell of a scribe who knew so much that he frightened himself, and who wrote down everybody's name but his own. It is a story for children. Nobody has ever connected it with the shrines, and scholars who start to wonder tend to lose the thread.
 - **The [[Firebrand Empire]].** The assassins' guilds pray at the blank wall. A contract comes to them as an empty page, and the name shows when they hold it over a flame. An assassin who prays well is seen by a dozen witnesses, and every one of them describes somebody else.
-- **[[Arcturia]].** A widow wakes up one morning with a light heart and can't say what she was so sad about. The village agrees not to tell her. They paint one wall of her house white, and don't say why when she asks.
 
 > [!note]- Behind the screen
 > - **Who he was.** Merzad al-Hibr, Merzad of the Ink, a scribe from [[Thraysia]].

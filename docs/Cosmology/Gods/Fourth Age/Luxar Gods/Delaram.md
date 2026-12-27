@@ -29,6 +29,15 @@ She resides in the realm of [[Solirion]].
 - **[[Arcturia]].** On the coldest night of the year a door is left off the latch and a place is laid. Every village knows of somebody who walked in out of the snow after the family had buried an empty coffin.
 
 > [!note]- Behind the screen
-> - **Who she was.** Delaram kept an inn on a caravan road in Thraysia when the [[Psychic Schism]] came. Every day people arrived at her door who had lost everyone they knew. She wrote the names of the missing on her walls, and each night she read them all aloud until somebody answered. Thousands of families found each other that way. Thraysia has kept some of it. Nobody anywhere tells the rest.
-> - **The name nobody answered to.** She had written one name on the wall for herself. She read it out every night with the others, and nobody ever answered.
+> **The wall**
+>
+> By the second winter after the [[Psychic Schism]] she was running out of wall. The guests believed that the names had begun behind the counter, with a man who wanted somewhere to write his sister down. By now they went up the stairs and along the ceiling over the beds, in charcoal and lampblack and whatever people had about them, and when the rain came in on the south side she went round afterwards with a cloth and wrote again any that had run.
+>
+> She read them every night. When everybody had eaten, and the door was barred, she took down the lamp and began at the counter. In the first year it had taken her an hour. Now the lamp had to be filled again before she was done. Mostly nobody spoke. But there would come a night when she read out some name, Farid, say, the dyer's son, from the street with the fig tree, and at the back of the room a cup would go over. Then she would stop, and hold the light up high so that they could find each other, and turn her face to the wall until they had finished.
+>
+> Beside the kitchen door, at the height of her own eyes, there was one that she had written before any of the others. She came to it about halfway through. She read it in the same voice as the rest, and left the same small silence after it, no longer than she would have left for anybody's, since that would not have been fair; and then she went on to the next.
+>
+> **What nobody knows**
+> - **Who she was.** Delaram kept that inn on a caravan road in Thraysia, and thousands of families found each other there. Thraysia remembers some of it. Nobody anywhere tells the rest.
+> - **The name.** Nobody ever answered to it.
 > - **The [[Nameless]].** In the same years, in the same country, he was rubbing names out while she was writing them down.
