@@ -25,9 +25,20 @@ titles:
   - "[[Emperors]]"
 magic: []
 created: '2024-12-29'
-updated: '2026-12-19'
+updated: '2026-12-27'
 ---
-- **Appearance**: Tertia is depicted as a regal [[Races/Kyojin/Leonin/Leonin|Leonin]] with a mane of silvery-white, symbolizing her wisdom and fairness. Her eyes are a soft blue, and she is dressed in robes of deep purple, representing justice and the rule of law.
-- **Quote**: "The strength of an empire lies not in its swords, but in the justice of its laws."
-- **Life Achievement**: Tertia codified the empire's laws, creating a system of justice that would endure for generations. She established the imperial courts and was revered for her fairness and dedication to the welfare of her people.
-- **Spouse**: **Consort Magnus** - A [[Races/Kyojin/Leonin/Leonin|Leonin]] scholar and philosopher, Magnus was known for his contributions to the empire's legal and educational systems. He was Tertia's most trusted advisor and partner in governance.
+Before Tertia, the law in the [[Firebrand Empire]] was whatever the oldest person in the room could remember. She is the only empress to have ruled in her own right, and she wrote it down.
+
+She was a [[Races/Kyojin/Leonin/Leonin|Leonin]] with a silver-white mane and soft blue eyes, and she wore a judge's purple before there were any judges. She set up the imperial courts and gave them one book to work from, and it is still the book they use. A good half of it was argued out across the breakfast table with her consort, Magnus, who was a philosopher. He wasn't [[Magnus|that Magnus]]. He was asked it so often that he is said to have had a card printed.
+
+> "The strength of an empire lies not in its swords, but in the justice of its laws."
+
+## The Well Rope
+
+The first case in the book is about a rope. Two neighbours had bought it between them for the well that they shared, and years later they fell out, over something that neither would tell the court. One of them went out in the night and cut it through the middle and took his half home.
+
+It was his. Everybody agreed about that. He had paid for exactly half, and could prove it, and he stood up in front of the empress with it coiled over his arm. Neither piece would reach the water.
+
+Tertia sent them away for nine days while she thought about it. Her judgment is two lines long, and young advocates are made to spend a year on it. He was to splice the rope himself. And until the splice had been tested to the satisfaction of his neighbour, he was to draw her water for her, morning and evening, on whatever rope he could find.
+
+The clerk has added at the bottom that the neighbour took fourteen years to be satisfied, and that by the end of it he was generally asked to stay for supper.

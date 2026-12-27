@@ -15,12 +15,12 @@ Seven emperors of the [[Firebrand Empire]] are laid in the Tomb of Emperors, dee
 
 They say the mason came to Duo to ask how long the first sarcophagus ought to be. It was a fair question, and there was nobody else left to put it to. Duo had doubled the Empire by then, and buried most of the people he had done it with. He got up out of his chair and held out his hand, palm down, to show how tall his father had been, and it was well above his own head. The mason, who could see quite well that Duo was the tallest man in the room, wrote down the measure and said nothing about it.
 
-It is the largest of the seven.
+It is the largest of the seven, and there has never been anyone in it. That was never kept from people. Unimus didn't come home from the war, and every child in the Empire can tell you so. When Duo was asked what ought to be carved on the lid, he said that his father's work was finished, and they could leave it plain.
 
 At the very centre of the tomb there is an [[Ab Solara]], and it is the only way in or out.
 
 > [!note]- Behind the screen
-> - **The empty sarcophagus.** Duo knew there was nothing to put in it. Unimus fell at the [[Obsidian Fortress]] and his body walks as [[Hyperion, The Fallen|Hyperion]].
+> - **Where the body is.** Everyone knows that the sarcophagus is empty. They don't know that his body was taken at the [[Obsidian Fortress]], and walks as [[Hyperion, The Fallen|Hyperion]].
 > - **Open: the gate.** Either Duo's builders found the Ab Solara already under the ground, or it was brought there and set in place.
 
 ## Avenue of Sovereigns
