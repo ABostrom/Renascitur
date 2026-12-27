@@ -20,57 +20,70 @@ importance: major
 gender: female
 spouse: "[[Ketharion]]"
 created: '2026-12-24'
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 ## Description
 
-Tin Asuf, She of the Wild, is the wanderer the [[Rahalan Nomads|Rahalans]] say led them out of the flood and gave them their ships (see [[The Tale of Tin Asuf]]). Every clan describes her differently, but she always carries a walking stick and a small lamp.
+Tin Asuf, She of the Wild, is the one who went on walking. The [[Rahalan Nomads|Rahalans]] tell their children how she picked up twelve strangers on her way out of the flood, saw every one of them safe aboard a ship, and went off with nothing but a stick and one small lamp (see [[The Tale of Tin Asuf]]). No two clans agree on what she looked like. They all agree about the state of her feet.
 
 ## Domain
 
-She watches over the lost, the exiled and anyone who can't go home.
+She belongs to anyone who can't go home: the exile, the outcast, the child who let go of a hand in the market, the last of a people. Nobody asks her to end the road. They ask her for company on it.
 
 ## Worship
 
-She has no temples or priests. The Rahalans think of her as an ancestor and would be surprised to hear her called a god.
+There are no temples and no priests, and a Rahalan would be puzzled to hear her called a god. She is an old relation who is expected and hasn't come yet.
 
-At dusk each ship leaves a cup of water out for her on its lowest branch. Strangers who come in alone from the desert are given water before they are asked their name, in case one of them is her. Rahalans who are lost say her name aloud before choosing a direction.
+A cup of water is left out for her on the lowest branch of every ship at dusk. A stranger who comes in alone off the sand is given water before a name is asked, in case. People who are truly lost say her name out loud, once, and then choose a direction. It is thought rude to say it twice, since she will have heard you the first time.
 
 ## History
 
-Nobody has seen her in living memory. The oldest songs expect her to return, and the later ones don't mention it.
+She has not answered in a very long while. The oldest songs speak of her as someone who might come round the next dune, and somewhere in the middle of them, without remark, that stops.
 
 ## Behind the Screen
 
-### Her Life in Solara
-Tin Asuf was a [[Solaran]] who grew starships and looked after the animals they carried to new worlds. She was married to [[Ketharion]], the high priest of [[Solara]].
+### The Keeper of the Beasts
+
+She was a [[Solaran]], and she grew ships. When the starships went out to empty worlds they carried living things with them, two of this and a dozen of that, and somebody had to raise the hulls from seed, and somebody had to know what a frightened oryx will do in the dark. She did both. She came to temple festivals with straw on her robe. Her husband was [[Ketharion]], the high priest of [[Solara]], nine feet tall and the gentlest man in the city, and he used to pick it off her during the hymns.
 
 ### The Fall of Solara
-When the [[Endless Sun]] broke, Ketharion led the people of the city out through the last working gate of the [[Ab Solara]]. There was no room for the animals, so she stayed behind to free them. He gave her the altar lamp from his temple, which held the old flame of [[Aelion]]. The gate closed behind him, and each of them believed the other had died.
+
+When the [[Endless Sun]] broke, Ketharion had a city to empty. The gates of the [[Ab Solara]] were failing one after another, and he stood at the last of them and sent his people through. There was no room for animals. She had known there wouldn't be. She was already in the beast houses, opening doors.
+
+They had a few minutes. He gave her the lamp from the altar, the old flame of [[Aelion]] that had burned in that temple since before there was a city around it. She told him his people would need it. He said that he knew the way, and she didn't. There was a piece of straw on her shoulder, and he took it off. Then he went through with the last of them and the gate closed, and neither ever learned that the other had lived.
 
 ### The Twelve
-She left the city on foot with whatever animals would follow. Along the way she gathered up the people who hadn't reached a gate, and by the end there were thousands of them. The land was dying and the animals were turning into aberrants a few at a time.
 
-She had one way left to get them out. A seed of the World Tree can be grown inside a willing person, as [[Iris Andras]] had shown on [[Mokoweri]]. Tin Asuf already carried one, and she had twelve more. Twelve [[Solaran]] women agreed to take them. The seeds can't be corrupted, so into each of the twelve she also put one of the last clean animals.
+She walked out of the city with whatever would follow her. The land was dying as she crossed it. There were people in it too, field hands and travellers and a few who had run the wrong way, and she stopped for every one she saw, until there were thousands of them strung out behind her. Each morning more of the beasts had turned, and she could do nothing for them except be quick.
 
-The seeds kept the women alive through the crossing. As they went she taught them how to become a ship, and how to raise more ships after that. Then she went first. She was the original ship, and the twelve followed her.
+She had one way left to save the rest. A seed of the World Tree will grow in a living person who is willing, as [[Iris Andras]] had shown on [[Mokoweri]], and what is in the seed can't be corrupted. She was carrying one already. She had twelve more, the last there were. She told the people round the fires what it was she needed, and that there would be no coming back from it, and before it was light twelve women had come to find her. They were strangers to each other. To each she gave a seed, and with it one of the last clean animals, to be kept where the rot couldn't get at it.
 
-They grew fast, on everything the seeds had stored, until they were large enough to take everyone aboard. They launched as Solara came down behind them. The other worlds had already gone dark, so they turned back and landed on [[Renascita]], in the desert. The landing broke them and none of them flew again. The people they had carried became the [[Rahalan Nomads|Rahalans]].
+She taught them on the road, as they walked: how to put down a root, how to turn a leaf to the sun, how one day to raise a daughter. When she had told them everything she knew about becoming a ship she went first, so that they could see it done. She was the first ship of all, and the twelve came after her.
 
-Eleven of the twelve are long dead, and today's ships are their descendants. The twelfth was the scorpion. [[Ishna]] corrupted her, and she became [[Arachnie, The Matriarch of Pain]].
+They grew quickly, on everything the seeds had stored. They took the thousands aboard and rose as Solara came down behind them. But the other worlds had already gone dark, one after another, and there was nowhere to go. They turned back to [[Renascita]] and came down hard in the desert, and none of them ever flew again. The people they carried became the Rahalans.
 
-### Her Ascension
-Something had followed them out of Solara, a hunger drawn to light. The other ships were stranded and full of people.
+Eleven of the twelve are long dead, and the ships that sail today are their descendants. The twelfth had carried the scorpion. [[Ishna]] corrupted her, and she became [[Arachnie, The Matriarch of Pain]].
 
-Tin Asuf had taken the worst of the landing and was dying. She had saved thousands of lives, and the [[Luminis]] of it was enough to raise her to godhood, as it did [[Muradin]]. She left the wreck of her ship in her own shape again, lit the altar lamp and walked away into the desert, so that the hunger would follow her instead of them.
+### The Lamp
 
-### Why She Doesn't Come
-The hunger went on following her. If she had gone to the ships she would have led it to them, so she stayed away.
+Something had followed them out of Solara. It was a hunger, and it had been made from a sun, and it wanted light.
+
+There is a bird that nests on open ground. When something comes hunting she runs out in front of it, dragging one wing as if it were broken, and lets it chase her until it is a long way from the nest. Tin Asuf had raised a great many of them.
+
+She had taken the worst of the landing, and she was dying. Around her in the dark lay twelve ships that couldn't move, full of people who had only just stopped screaming. There was a weight of [[Luminis]] on her by then, from every one of those thousands of lives, and it was enough, as it had been for [[Muradin]]. She got up out of the wreck of herself in her own old shape. She had every fire on the ships covered. Then she lit the altar lamp, held it up where it could be seen for miles, and walked back the way they had come.
+
+She called out twice. *Don't follow me*, to the ships. Then she turned round, and said to the thing in the dark, *Follow me.*
+
+### Why She Didn't Come
+
+It followed her, and it went on following her. She could never go to the ships without bringing it to them. From time to time over the years the clans would see a small light a long way out, moving, and she would see twelve, and later twenty, and later more than that, and she would count them, and keep walking.
 
 ### Her Death
-Tin Asuf was one of the old gods who were killed when [[Ishna]] came through at the end of [[The Third Age]]. The [[Rahalan Nomads|Rahalans]] don't know it. They still say her name and leave the water out, but there is no god there to hear them in the way there was.
+
+She was one of the old gods who were killed when Ishna came through at the end of [[The Third Age]]. The Rahalans don't know it. The cup is still filled at dusk, and in the morning somebody still pours it back.
 
 ### Threads
-- **What the clans heard.** She called *don't follow me* to the ships and *follow me* to the hunger. The wolf clans and the lion clans each remember half of it.
+
+- **What the clans heard.** She did say both things. The wolf clans and the lion clans are each half right.
 - **Her name.** Tin Asuf is what other people called her. Her own name is lost. Ketharion knew it, and Ketharion was a [[Divine Soul]] and has been born again.
-- **Ketharion.** He died on Mokoweri without learning that she had lived.
+- **Ketharion.** He died on Mokoweri without learning that she had lived. They both went on saving people until the end.
