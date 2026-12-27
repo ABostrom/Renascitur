@@ -43,13 +43,13 @@ Water is their element and autumn their season. The Kyojin are a quiet people wh
 
 ### The old Kyojin
 
-Before they split, the Kyojin were one people under many lords. A family held its land from a lord, the lord held his from a greater one, and all of them owed service in return. Warriors swore their oaths in front of their dead, because a promise made to the living could be argued with later.
+Before they split, the Kyojin were one people under many lords. A family held its land from a lord, the lord held his from a greater one, and all of them owed service in return. Warriors swore their oaths in the names of their dead.
 
-Everything else came second to looking after the dead. Every house kept a room for them. The family ate there on the days that mattered, told them the news and asked what they thought. A lord who let his household's dead be neglected could lose his land for it, and nobody would speak up for him.
+Everything else came second to the dead. The Kyojin knew that a [[soul]] goes on to another life and remembers nothing of the last one, so the family did the remembering. Every house kept a room with the names of everyone who had lived there, and what each of them had done. A lord who let his household's names be forgotten could lose his land for it, and nobody would speak up for him.
 
 Their World Tree was [[Yōkuro no Ki]], in the north of [[Pyrosia]].
 
-It ended early in [[The Second Age]] (see [[The Kyojin Schism]]). The [[Leonin]] kept the lords and the rites. The [[Orc|Orcs]] kept the talking.
+It ended early in [[The Second Age]] (see [[The Kyojin Schism]]). The [[Leonin]] kept the lords and the rites. The [[Orc|Orcs]] kept the shamans.
 
 - Deeply spiritual, with shamanistic traditions and reverence for the [[Machinery of Death]].  
 - Emphasis on honor, family, and the balance of life and death.
