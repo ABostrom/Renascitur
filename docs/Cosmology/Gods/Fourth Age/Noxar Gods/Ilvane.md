@@ -20,10 +20,25 @@ Ilvane comes to people as whatever they want most. Those who pray to her say she
 
 She resides in the realm of [[Infernum]].
 
+## The Cloth on the Mirror
+
+*A wardrobe mistress in [[Lion's Rest]], to a new girl.*
+
+That one's hers. You leave the cloth on it. You can ask her for things, everybody does, only you ask from here, and you keep it small. Ask her for a full house. Ask her for the gentleman in the box to look at you and not at Clodia. She's never said no to anybody.
+
+You don't ask her for a person. Hold still, there's a pin in that.
+
+We had a dresser called Marta, when I was no older than you. Her husband drowned, right at the start of the spring, and before the blossom was over she came up here by herself and took the cloth off, and said his name. And up he came. We all heard him on the stairs. His hair was still wet. He wanted to know what there was for supper, and she laughed so much that we could hear it down on the stage. She had him the whole night. I'd never heard two people so happy, and I went home and cried, if you want to know, because I hadn't anybody.
+
+In the morning he'd gone, and she was sitting where you are, brushing out a wig. Quite calm. She said that he had been so kind about it. I said, about what, Marta? And it took her a minute. You could see her going back for it, like somebody going back for their gloves.
+
+She had two little girls. They used to sleep up here in the costume baskets while the show was on.
+
+There. Turn round. Put the cloth straight when you go down, would you, it's slipped a bit at the corner. You look lovely.
+
 ## Stories People Tell
 
 - **The [[Velastri]].** Their oldest story is about a guest whom everyone loved. It doesn't say what she did. At a Velastri table the host counts the people before anyone eats, and if there is one more than there should be, the whole family gets up and leaves.
-- **The [[Firebrand Empire]].** Actors and courtesans keep a covered mirror for her. They teach each other never to pray for anybody by name. A widow did, and her husband came home for one night. In the morning she remembered what she had agreed to.
 - **[[Thraysia]].** There is a perfume seller whose stall smells of whatever you have lost. She doesn't ask for money. People who bought from her will tell you it was worth it, and they'll tell you again, and they won't let go of your sleeve.
 
 > [!note]- Behind the screen

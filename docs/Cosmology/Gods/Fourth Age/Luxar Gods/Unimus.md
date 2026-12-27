@@ -13,13 +13,33 @@ updated: '2026-12-27'
 ---
 # God of War, The Lightbringer
 
-Unimus is revered as the god of war, bravery, and heroism. He is the patron deity of soldiers, knights, and defenders. His symbol is a single upright stroke with a light at the top. In the [[Firebrand Empire]] people see a spear in it. In [[Thraysia]] they see a lamp. There is a golden statue of him in [[Lion's Rest]], among the other emperors, and nobody prays to it. He is known for his unwavering courage and his ability to inspire others to fight for what is right. Unimus was also the first emperor of the [[Firebrand Empire]], and is celebrated by its people as a symbol of their strength and unity.
+Unimus is the god of the people who stay awake so that others can sleep. Soldiers pray to him, and night watchmen, and anyone who has ever been left to mind a door. His symbol is a single upright stroke with a light at the top. In the [[Firebrand Empire]] people see a spear in it, and in [[Thraysia]] they see a lamp, and neither has ever thought to ask the other.
 
-He resides in the realm of [[Imperium]]
+He was the first emperor of the Firebrand Empire before he was anybody's god. There is a golden statue of him in [[Lion's Rest]], in the row with the other emperors. Nobody prays to it.
+
+He resides in the realm of [[Imperium]].
+
+## The Knock
+
+*As they tell it in the Firebrand Empire, on the longest night of the year.*
+
+There were nine of them in the root cellar under the mill, and they had been down there since there were leaves on the trees. Pia was seven. She had been told what to do if the door ever moved, which was to put her hand over her brother's mouth and count the turnips.
+
+Nobody had knocked on a door in that country for years. The things that came at night didn't, and people had given it up as well. So when it came, three knocks, evenly spaced, not one of them knew what to do about it. Then a voice said that it was only him, and that he was sorry about the hour.
+
+Her grandfather called out that they wouldn't open. The voice said that was quite right, and he wouldn't either. If it was no trouble he would just sit down on the step until they had made up their minds.
+
+They could see the light of him under the door. It came in across the floor as far as the turnips, and it didn't flicker. All that night there were things moving at the edge of the yard, and now and then he would get up, and there would be a noise, and he would sit down again. Towards morning Pia heard him yawn. She had thought a good deal about what was outside the door, in all the months she had been afraid of it, and it had never once come into her head that it might be tired.
+
+She took her hand off her brother's mouth, and went up the steps, and let him in.
+
+He was the largest person she had ever seen, a [[Races/Kyojin/Leonin/Leonin|Leonin]] with ash all through his gold mane, and he had to bend nearly double to look inside. He counted them. "Nine," he said. "That's good. There are eleven more at the next farm, but they don't care for my voice. I wonder if one of you would do the knocking?"
+
+It was still dark when they got there. She did it three times, evenly spaced, the way she had heard it done.
 
 ## Stories People Tell
 
-- **The [[Firebrand Empire]].** Here everyone knows he was a man before he was a god, and the families of the first legions are proud of how little he started with. He had one lit spear. In the worst of the [[Night War]] he went from cellar to cellar, knocking, until there were enough people walking behind him to hold a wall. On the longest night of the year every house puts a lamp outside its door, and nobody asks who is knocking before they open it.
+- **The longest night.** In the [[Firebrand Empire]] every house puts a lamp outside its door that night, and nobody asks who is knocking before they open it. The families of the first legions like to say that theirs was the cellar.
 - **[[Thraysia]].** They call him the Lightbringer. Nobody here knows that he was the [[Firebrand Empire]]'s first emperor, and they wouldn't believe it if they were told. The story is about the first years of the [[Night War]], when people were lost on the roads after dark and hid from each other as much as from the [[Aberrations|aberrants]]. He went out into the night to find them. He brought them in to one warding stone, strangers from a dozen places, and stayed with them until morning. Caravaners still tell it at [[The Pardah|the pardah-stones]], quietly, when the ward is weak and people are starting to panic. A tilsimar will tell you it was the stone that saved them.
 - **[[Arcturia]].** On the ice he is a golden lion. The hunters who follow his tracks through a whiteout always come to somebody's fire. They leave him the first cut of the kill, and they have never heard of the Empire's god.
 
