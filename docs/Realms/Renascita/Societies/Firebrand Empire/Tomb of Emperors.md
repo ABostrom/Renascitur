@@ -11,9 +11,9 @@ controlled_by: "[[Firebrand Empire]]"
 created: '2024-12-29'
 updated: '2026-12-27'
 ---
-Seven emperors of the [[Firebrand Empire]] lie in the Tomb of Emperors, deep under the ground, and the first of them isn't there. It was built by his son [[Duo - Second Emperor|Duo]], late in a long reign, when the [[Night War]] was already something that old soldiers talked about. Each emperor since has been given a chamber of their own, and guards to go with it.
+Seven emperors of the [[Firebrand Empire]] are laid in the Tomb of Emperors, deep under the ground. It was built by [[Duo - Second Emperor|Duo]], the son of the first of them, in the later years of his reign, when the [[Night War]] was already something that old soldiers talked about. Each emperor since has been given a chamber of their own, and guards to go with it.
 
-They say the mason came to Duo to ask how long the first sarcophagus ought to be. It was a fair question, and there was nobody else left to put it to. Duo had doubled the Empire by then, and buried most of the people he had done it with. He got up out of his chair and held out his hand, palm down, to show how tall his father had been, and it was well above his own head. The mason, who could see quite well that he was the tallest man in the room, wrote down the measure and said nothing about it.
+They say the mason came to Duo to ask how long the first sarcophagus ought to be. It was a fair question, and there was nobody else left to put it to. Duo had doubled the Empire by then, and buried most of the people he had done it with. He got up out of his chair and held out his hand, palm down, to show how tall his father had been, and it was well above his own head. The mason, who could see quite well that Duo was the tallest man in the room, wrote down the measure and said nothing about it.
 
 It is the largest of the seven.
 
@@ -32,7 +32,7 @@ At the very centre of the tomb there is an [[Ab Solara]], and it is the only way
 
 1. **Chamber of [[Unimus]], the First Emperor**
     
-    - **Description**: The oldest chamber, and the plainest. The walls are carved with the early wars and the joining of the lands under [[Unimus - First Emperor|Unimus]]. The sarcophagus is the largest in the tomb, and it is empty.
+    - **Description**: The oldest chamber, and the plainest. The walls are carved with the early wars and the joining of the lands under [[Unimus - First Emperor|Unimus]]. The sarcophagus is the largest in the tomb.
     - **Security**: This chamber is guarded by a pair of **Stone Sentinels**, massive statues that animate if anyone approaches the sarcophagus without proper authorization. The room also features a **Temporal Lock**, which can freeze intruders in time for a brief period.
 2. **Chamber of Duo, the Second Emperor**
     
