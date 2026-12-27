@@ -17,6 +17,8 @@ updated: '2026-12-27'
 
 Iskarra is brave, glorious, and generous to anyone on their knees. Generals pray to her, and so do besieged towns that have run out of other ideas. She carries a spear, and any ground she plants it in is hers.
 
+Her symbol is a spear with its point in the ground. From a distance it is easy to mistake for the Lightbringer's.
+
 She resides in the realm of [[Infernum]].
 
 ## History

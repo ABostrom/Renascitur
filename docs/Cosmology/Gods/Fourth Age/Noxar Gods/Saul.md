@@ -18,6 +18,8 @@ Saul is a god of chaos and destruction, unleashing the fury of the elements upon
 
 He resides in the realm of [[Thargrun]]
 
+His symbol is a cup turned upside down, with nothing left in it.
+
 ## Stories People Tell
 
 - **The [[Pirate Isles]].** They remember a king. He shared out everything he owned and laughed at the wrong moments. If a dog barks on an empty sea, the helmsman turns the ship at once and asks no questions. The dog was called Nugget, and a sailor's last biscuit is still his.

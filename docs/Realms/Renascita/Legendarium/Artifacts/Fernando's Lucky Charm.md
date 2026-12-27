@@ -9,10 +9,10 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2026-12-06'
-updated: '2026-12-06'
+updated: '2026-12-27'
 ---
 ## Description
-Fernando, the God of Luck and Truth, The Trickster, is known for his mischievous nature and his love of games of chance. He is often depicted with a sly smile and a deck of cards, symbolizing his mastery over luck and fate. To honor him, his followers crafted Fernando's Lucky Charm, a legendary artifact that enhances the luck and fortune of its wielder.
+Fernando, the God of Luck and Truth, The Trickster, is known for his mischievous nature and his love of games of chance. His symbol is a playing card lying face down. To honor him, his followers crafted Fernando's Lucky Charm, a legendary artifact that enhances the luck and fortune of its wielder.
 
 Fernando's Lucky Charm is a small amulet made of polished silver, with an image of a four-leaf clover engraved on it. When worn by its owner, the amulet glows with a faint light, and the owner gains an aura of good fortune. Luck seems to favor the owner of the amulet, and they are able to perform incredible feats of skill and dexterity, such as landing critical hits, dodging attacks, and finding hidden treasures. However, the amulet also has a mischievous side, and may occasionally play tricks on the owner, such as causing them to stumble or drop their items.
 

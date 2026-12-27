@@ -17,6 +17,8 @@ updated: '2026-12-27'
 
 Kaveth wears a crown of broken horns, and none of them grew there. His followers hold that whatever you can take is yours. They rise by killing whoever stands above them, and wear a piece of them afterwards.
 
+His symbol is a ring of broken horns with a gap in it.
+
 He resides in the realm of [[Infernum]].
 
 ## History

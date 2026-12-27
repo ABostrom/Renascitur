@@ -13,7 +13,7 @@ updated: '2026-12-27'
 ---
 # God of War, The Lightbringer
 
-Unimus is revered as the god of war, bravery, and heroism. He is the patron deity of soldiers, knights, and defenders. Unimus is often depicted as a fierce, imposing figure with a sword or a shield in his hand. He is known for his unwavering courage and his ability to inspire others to fight for what is right. Unimus was also the first emperor of the [[Firebrand Empire]], and is celebrated by its people as a symbol of their strength and unity.
+Unimus is revered as the god of war, bravery, and heroism. He is the patron deity of soldiers, knights, and defenders. His symbol is a single upright stroke with a light at the top. In the [[Firebrand Empire]] people see a spear in it. In [[Thraysia]] they see a lamp. There is a golden statue of him in [[Lion's Rest]], among the other emperors, and nobody prays to it. He is known for his unwavering courage and his ability to inspire others to fight for what is right. Unimus was also the first emperor of the [[Firebrand Empire]], and is celebrated by its people as a symbol of their strength and unity.
 
 He resides in the realm of [[Imperium]]
 

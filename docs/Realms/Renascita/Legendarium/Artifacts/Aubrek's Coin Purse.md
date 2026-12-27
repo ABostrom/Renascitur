@@ -10,10 +10,10 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2026-12-06'
-updated: '2026-12-06'
+updated: '2026-12-27'
 ---
 ## Description
-Aubrek, the God of Trade and Commerce, The Broker, is known for his cunning and his love for wealth. He is often depicted with a golden coin in hand, symbolizing his power over the economy. To honor him, his followers crafted Aubrek's Coinpurse, a legendary artifact that enhances the wealth and prosperity of its wielder.
+Aubrek, the God of Trade and Commerce, The Broker, is known for his cunning and his love for wealth. His symbol is a coin cut in two. To honor him, his followers crafted Aubrek's Coinpurse, a legendary artifact that enhances the wealth and prosperity of its wielder.
 
 Aubrek's Coinpurse is made of supple leather and embroidered with intricate golden threads. It has a large central compartment and several smaller pockets, all enchanted to hold more coins and valuables than they should be able to. When held by its owner, the purse seems to have a gravitational pull towards wealth, drawing it towards the owner's hands. Additionally, the owner of the purse gains a sharp mind for trade and commerce, able to make shrewd deals and wise investments.
 

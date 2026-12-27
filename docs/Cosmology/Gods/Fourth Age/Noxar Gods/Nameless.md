@@ -14,7 +14,7 @@ updated: '2026-12-27'
 ---
 # God of Secrets, The Nameless
 
-Nobody knows what this god is called or where they came from. Their shrines are blank walls. People write down something they can never tell anyone, press the page to the wall and burn it.
+Nobody knows what this god is called or where they came from. Their shrines are blank walls, and an empty space is the only symbol they have. People write down something they can never tell anyone, press the page to the wall and burn it.
 
 They reside in the realm of [[Nihilum]]
 

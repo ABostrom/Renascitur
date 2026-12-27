@@ -14,13 +14,13 @@ updated: '2026-12-27'
 ---
 # God of Knowledge, The Weaver
 
-Dorian is revered as the god of knowledge, wisdom, and magic. He is the patron deity of scholars, wizards, and seekers of arcane lore. Dorian is often depicted as a mysterious, contemplative figure with a book or a wand in his hand. 
+Dorian is revered as the god of knowledge, wisdom, and magic. He is the patron deity of scholars, wizards, and seekers of arcane lore. His symbol is a loop of thread with no ends. 
 
 Dorian, the Weaver, is the god of knowledge and magic. He was once Dorian Blakesly, a famous mortal mage who sought to uncover the secrets of the universe. In his quest for knowledge, he stumbled upon an ancient text that revealed the inner workings of [[Weave|the weave]], the magical energy that flows through all things.
 
 With this newfound knowledge, Dorian ascended to godhood and became the custodian of [[Weave|the weave]] itself. He is known as the Weaver because he has the power to shape and manipulate [[Weave|the weave]] to his will.
 
-As the god of knowledge, Dorian values learning and discovery above all else. He is often depicted holding a book or scroll, symbolising his endless pursuit of knowledge. He is also associated with magic and spell craft, and many wizards and sorcerers call upon his name when casting spells.
+As the god of knowledge, Dorian values learning and discovery above all else. He is also associated with magic and spell craft, and many wizards and sorcerers call upon his name when casting spells.
 
 Despite his vast knowledge and power, Dorian is a relatively reclusive god. He prefers to observe and learn from a distance rather than intervene in the affairs of mortals. However, when the balance of magic is threatened, he will not hesitate to take action to preserve it.
 
