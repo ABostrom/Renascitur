@@ -9,7 +9,7 @@ aat-race-tier: "[[Elder Races]]"
 spoken-language: "[[Karathic]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-09'
+updated: '2026-12-27'
 ---
 
 # Grundthain
@@ -22,6 +22,7 @@ The Grundthain are towering beings of elemental power and harmony, intrinsically
 ## Origins
 
 - Born in the plane of [[Thargrun]], connected deeply to primal elemental forces.  
+- Nothing lasts in Thargrun. The Grundthain came to [[Renascita]] through [[Dürrenholt]] because they wanted to build something permanent.  
 - Divided into elemental clans: Frost, Fire, Storm, and Hill Giants.
 
 ---
