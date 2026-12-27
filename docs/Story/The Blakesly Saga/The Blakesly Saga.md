@@ -7,7 +7,7 @@ setting: []
 leads_to: ''
 follows: ''
 created: '2026-12-26'
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 # The Blakesly Saga
 
@@ -28,7 +28,7 @@ They sailed as the Iron Mast Company, on a ship called the *Andiamo*.
 | [[Lotus]] | The girl who asked why |
 | [[Lander Heatham]] | A physician who worked for Blakesly and studied under him. He carried the [[Book of Vile Darkness]] |
 | [[Ruttna]] | A [[Gnome]] whom a dead tree's spores took in, and changed, when he was a child. He was at the citadel when [[Baelok]] died, and left with Vecna's eye (see [[The Blakesly Side Story]]) |
-| [[Gulask]] | An [[Orc]] from the mountain sanctuary of Ja'Malra, sent to destroy an orb his elders had foreseen. He carried the [[Spear of Leonidus]] |
+| [[Gulask]] | An [[Orc]] from the mountain sanctuary of Ja'Malra, sent to destroy an orb his elders had foreseen. He carried the [[Spear of Leonidus]] until the Pirate King won it from him |
 | [[Baerdain]] | Apprentice to [[Magnus|Magnus Hammerfell]], who joined at Westgate |
 
 Hired crew of the *Andiamo*: Jacinda Ardurn at the helm, Hobson Werry the navigator, Hilda Scarson the surgeon, Kathryn Miller the cook, Sasha Ironfist on deck and Troy Firebrand, an old [[Races/Kyojin/Leonin/Leonin|Leonin]] cannoneer.
@@ -43,7 +43,7 @@ Hired crew of the *Andiamo*: Jacinda Ardurn at the helm, Hobson Werry the naviga
 4. **The abbey.** They buy a second-hand boat from [[Aubrek|Aubrek Drallion]] and sail to an abbey on an island, where priests of Vecna are guarding the [[Book of Vile Darkness]]. They kill the priests and take it. A travelling mercenary called Bayleaf is there too. They humiliate him and Ruttna steals his shoes, and he never forgives them.
 5. **Fernando.** They kill the pirate lord [[Fernando|Fernando Magellan]] and take his map and [[Erolith's Compass]].
 6. **The box.** They want the book sealed away. Magnus Hammerfell, in the dwarven enclave at Westgate, will forge a box for it if they bring him a heart of fire from a mountain in the [[Pirate Isles]]. He warns them not to wake what lives there. The heart of fire turns out to be the dragon.
-7. **The Pirate King.** [[Saul|Tiger D. Saul]] summons them aboard the *Wanderer* about his stolen compass. Eovard is voted on to the council, and Nevada Prysm dies in the arena.
+7. **The Pirate King.** [[Saul|Tiger D. Saul]] summons them aboard the *Wanderer* about his stolen compass. Eovard is voted on to the council, and Nevada Prysm dies in the arena. Saul sees [[Gulask]] fight with the [[Spear of Leonidus]] and wants it back for his people. Gulask won't trade it, so they duel for it, and Saul takes it.
 8. **The slaad.** The death [[Slaad|slaad]] bound in the book gets loose. Blakesly goes after it, and comes back half dead with a bloody gem cut out of its head. The rest is in [[Breaking of the Hexweave Seal]]. [[Muradin]] casts Baerdain out for his part in it, and the dwarves of Westgate do the same.
 9. **The sky opens.** A rift tears across the sky. Blakesly tries to carry the company to the Silverhand vault under the city, and the spell throws them [[Betrayal of Vecna|somewhere else first]], then 250 years on.
 10. **The vault.** The city is dead and full of plague. They get past what is left of it to the vault, where the guardian is failing, and find the [[Renascitur Pylon]] behind it with its lich destroyed and one of [[Ishna|Ishna's]] creatures drinking from it. They kill it, and Blakesly stays behind to guard the pylon. He gives Lander a talisman of [[The Promethium Order]] and sends the company to find his old teacher, [[Larendrammagar]].
