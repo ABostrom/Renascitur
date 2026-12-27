@@ -19,46 +19,27 @@ allied_factions:
   - "[[Flamebound of Magnus' Rest]]"
 rival_factions: []
 created: '2025-05-26'
-updated: '2026-07-20'
+updated: '2026-12-27'
 ---
-The [[Dwarf|dwarves]] of [[Uftine]] are known collectively as the [[Icebound]]—those who are bound to the glacier not just in body, but in purpose. This identity defines their culture, their duty, and their [[soul]]. Among them, the term Icebreakers refers more specifically to those who carve the frozen stone, forge in the cold, and mine the glacier’s deep veins. They are artisans, engineers, and delvers who shape the silence beneath Uftine.
-  
->They are stoic, highly disciplined, and bound by deep tradition.
+If you ask one of the [[Icebound]] a question, you should be prepared to wait. It isn't rudeness. They are thinking about it. I once asked a stonecutter in [[Uftine]] whether he thought it would snow, and he put down his tools and looked at the sky for so long that it did.
 
-They channel the teachings of [[Muradin]], the ancient [[Grundthain]], through a refined form of [[Icebound]] Rune Magic—blending frost, pressure, and silence with the power of runic invocation. They also honour [[Magnus]], the newer dwarven god, as the divine successor who continues [[Muradin]]’s legacy of endurance and craft.
+They are the [[Dwarf|dwarves]] of the far north, and they have cut their city into the side of a glacier. The ones who do the cutting are called Icebreakers, and the whole of Uftine rests on their judgment, since a gallery opened in the wrong place this year will bring down somebody's kitchen in fifty. An Icebreaker's apprentice spends the first winter with an ear against the wall. "Hold fast," they are told, "and break nothing but the ice."
 
+## The Thane
 
-Though they do not know it, the [[Icebound]]’s elemental rune tradition resonates deeply with the Great Elemental [[Zaratan]], the Unmoving Stone. This affinity expresses itself in their runes of pressure, their glacial patience, and their enduring resistance to corruption. Like all dwarven clans, this connection was not of their choosing—and remains largely unknown to them.
+One person rules them, the Icebound Thane, and at present it is [[Gromdir Stillhand]]. He has a council, the [[Fracturecast]], to advise him, and when they have finished he decides. He is old, with frost in the veins of his hands, and he speaks so seldom that people remember the occasions. I was shown the bench where he once told a man that he was sorry.
 
-> “Hold fast, break nothing but the ice.” — Icebreaker Proverb
+## Iceforging
 
-## Leadership: The [[Icebound]] Thane
+Elsewhere a smith is somebody who hits things. In Uftine heat is used once, to rough out the shape, and after that the work is done by cold and weight and time. The piece goes into glacial brine, and then under the presses, and then on to a shelf in the dark. This is [[Iceforging]], and it can't be hurried. Some blades lie on the shelf for thirty years, and it's quite usual for a smith to begin one that a grandchild will finish. They write down who it is meant for, and I am told that they are often right.
 
-Uftine is ruled by a singular leader known as the [[Icebound]] Thane, the embodiment of stillness, memory, and burden. The current Icebound Thane is [[Gromdir Stillhand]], a frost-veined elder with a mind like bedrock and a silence that commands reverence. He serves as both sovereign and spiritual anchor—his word carries the weight of ice millennia deep.
-  
-Their rune magic embraces:
-- **Pressure over heat**
-- **Stillness over spark**
-- **Memory over change**
+The steel is dense and glassy and very nearly unbreakable. It is also said to keep sounds. A widow in the lower galleries has a small knife of her husband's, and she let me hold it to my ear. I heard somebody humming.
 
-### Coldsmithing
+## The Glacier Mother
 
-[[Iceforging]] is the sacred art of the [[Icebound]]:
-- Metals are tempered through frost-pressure rather than fire
-- Ice is used as both mold and medium for rune channeling
-- Their alloys are dense, crystalline, and nearly unbreakable
+They speak of the Glacier Mother as one might of an aunt who lives upstairs. She isn't a god, they say, and nobody prays to her. She remembers things. They have a great respect for [[Muradin]] and for [[Magnus]], as one has for good workmen. [[Aberrations|Aberrants]] they will hold back, or shut in, for as long as it takes, and they think it reckless of other people to be always trying to kill them.
 
-### The Uftine Express
+The railway that people call the [[Uftine Express]] is theirs as well. The rails are warmed by runes to keep the ice off, and it runs to [[Draumhavn]], [[Thundrakar]] and [[Magnus's Rest]]. It is the only thing in Uftine that is ever in a hurry.
 
-An extension of the [[Deep Road]], the [[Uftine Express]] is a marvel of subterranean glacial engineering:
-- Heated rune-rails resist ice creep
-- Pressure valves and wind-vents harmonize tunnel flow
-- Regularly connects to [[Draumhavn]], [[Thundrakar]], and [[Magnus's Rest]]
-
-
-## Beliefs
-
-- The [[Icebound]] do not worship, but they revere the **Glacier Mother**, a symbolic manifestation of endurance, clarity, and memory
-- They believe ice remembers—every crack, fracture, and whisper etched into its ancient mass
-- [[Aberrations]] are seen as **entropy given form**—to be held, not destroyed
-- Their reverence for [[Muradin]] and [[Magnus]] is tied to their belief in preservation through craftsmanship and silence
+> [!note]- Behind the screen
+> - **[[Zaratan]].** The Icebound didn't choose the stillness that runs through everything they make. It comes from the Great Elemental whose corrupted part [[Muradin]] sealed under the city, in [[The Pulsecore]]. Most of them have no idea. The Thane and the Fracturecast know what is down there.
