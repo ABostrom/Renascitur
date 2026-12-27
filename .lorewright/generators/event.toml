@@ -20,9 +20,10 @@ caused_by = "it"
 era = "its.era"
 
 [fields]
-# Where.
+# Where. A house older than the Empire has a past away from its seat too.
+_older = { group = "older-houses", of = ["{it}"] }
 _seat = { copy = "its.location", else = { copy = "its.seats_of_power", one = true, else = { copy = "its.seat_city", else = { copy = "its.primary_seat", else = { query = '(settlement || region) && controlled_by == "{it}"', else = { copy = "its.parent_faction.seats_of_power", one = true, else = { query = 'region && links_to == "{it}"' } } } } } } }
-location = { on = "{its.components}", cases = { region = { query = 'settlement && province == "{it}" && name != Solara && name != Runehart', chance = 0.55, else = { query = 'landmark && province == "{it}" && nature != ruin && nature != lair && !shop && !publish == false', chance = 0.4, else = "{it}" } }, "faction|house|organisation" = "{_seat}", event = { copy = "its.location", else = { query = 'settlement && linked_from == "{it}"', else = { query = 'settlement && links_to == "{it}"', gap = "nobody has said where {it} happened" } } } }, else = { copy = "here.settlement", else = { copy = "here.near_region" } } }
+location = { on = "{its.components}", cases = { region = { query = 'settlement && province == "{it}" && name != Solara && name != Runehart', chance = 0.55, else = { query = 'landmark && province == "{it}" && nature != ruin && nature != lair && !shop && !publish == false', chance = 0.4, else = "{it}" } }, "faction|house|organisation" = { on = "{_older}", cases = { yes = { list = "old-coast", chance = 0.5, else = "{_seat}" } }, else = "{_seat}" }, event = { copy = "its.location", else = { query = 'settlement && linked_from == "{it}"', else = { query = 'settlement && links_to == "{it}"', gap = "nobody has said where {it} happened" } } } }, else = { copy = "here.settlement", else = { copy = "here.near_region" } } }
 _region = { on = "{location.components}", cases = { region = "{location}" }, else = { copy = "location.province" } }
 _continent = { copy = "location.continent", else = { copy = "_region.continent" } }
 _culture = { group = "cultures", of = ["{location}", "{location.controlled_by}", "{_region}", "{_region.controlled_by}", "{_continent}"] }
@@ -63,8 +64,13 @@ _one = { on = "{_blamed}/{kind}", cases = { "yes/fall of a family" = "blank", "y
 _other = { on = "{_one}/{_sort}", cases = { "/fighting|/quarrel" = "blank", "*/fighting|*/quarrel" = { query = '{_bodies} && links_to == "{_region}"', not = ["{_one}", "{_one.parent_faction}"], chance = 0.6, else = { query = '{_bodies} && links_to == "{_continent}"', not = ["{_one}", "{_one.parent_faction}"] } } } }
 participants = { value = ["{_one}", "{_other}"] }
 
-# When. A Great House is kept out of anything before 4A 100: whether the Houses are older than the Empire isn't settled.
-_house = { on = "{_one.components}+{_other.components}", cases = { "*house*" = "100" }, else = "12" }
+# When. Most Great Houses came with the Empire, so they are kept out of anything before 4A 100. `older-houses` has the
+# rest. Lion's Rest was built by the first emperor, so nothing happens there before then either.
+_old_one = { group = "older-houses", of = ["{_one}"] }
+_old_other = { group = "older-houses", of = ["{_other}"] }
+_young = { on = "{_old_one}/{_one.components}/{_old_other}/{_other.components}/", cases = { "/*house*/*/*/" = "yes", "*/*/house*/" = "yes" } }
+_built = { on = "{location}/{location.inside}", cases = { "Lion's Rest/*|*/Lion's Rest" = "yes" } }
+_house = { on = "{_young}{_built}", cases = { "*yes*" = "100" }, else = "12" }
 _last = { on = "{_since}", cases = { yes = "{_before.date}" } }
 _cause_year = { range = ["max({its.end:last}, {its.date:last}, {_last:last})", "max({its.end:last}, {its.date:last}, {_last:last})"] }
 _least = { on = "{_cause_year}", cases = { ">0" = { range = ["min(max({_cause_year} + 1, {_house}), 256)", "min(max({_cause_year} + 1, {_house}), 256)"] } }, else = "{_house}" }
