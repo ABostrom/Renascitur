@@ -47,6 +47,8 @@ Before they split, the Kyojin were one people under many lords. A family held it
 
 Everything else came second to looking after the dead. Every house kept a room for them. The family ate there on the days that mattered, told them the news and asked what they thought. A lord who let his household's dead be neglected could lose his land for it, and nobody would speak up for him.
 
+Their World Tree was [[Yōkuro no Ki]], in the north of [[Pyrosia]].
+
 It ended early in [[The Second Age]] (see [[The Kyojin Schism]]). The [[Leonin]] kept the lords and the rites. The [[Orc|Orcs]] kept the talking.
 
 - Deeply spiritual, with shamanistic traditions and reverence for the [[Machinery of Death]].  

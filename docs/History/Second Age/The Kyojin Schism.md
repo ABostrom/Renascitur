@@ -17,7 +17,7 @@ created: '2025-04-20'
 updated: '2026-12-27'
 ---
 
-A spiritual divide fractures the [[Kyojin]] people. One faction embraces celestial order and discipline, becoming the **[[Races/Kyojin/Leonin/Leonin|Leonin]]**. The other embraces primal chaos and raw spiritualism, becoming the **[[Orc|Orcs]]**. This split severs their connection to [[Sylara]] and marks the decline of their shared World Tree.
+A spiritual divide fractures the [[Kyojin]] people. One faction embraces celestial order and discipline, becoming the **[[Races/Kyojin/Leonin/Leonin|Leonin]]**. The other embraces primal chaos and raw spiritualism, becoming the **[[Orc|Orcs]]**. This split severs their connection to [[Sylara]] and marks the decline of their shared World Tree, [[Yōkuro no Ki]].
 
 It began with the dead. After [[Collapse of Solara|Solara fell]], the rites the Kyojin had always kept stopped working, and the dead they looked after began to go wrong.
 
