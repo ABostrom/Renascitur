@@ -3,7 +3,7 @@ components: [event]
 status: draft
 tags: []
 aliases: []
-aat-event-start-date: 1000
+aat-event-start-date: 400
 aat-render-enabled: true
 timelines:
   - first-age
@@ -12,12 +12,17 @@ era: "[[The First Age]]"
 location: ''
 participants: []
 caused_by: []
-caused: []
+caused:
+  - "[[The Elder Races Are Blessed]]"
 chronicled_in: []
 created: '2025-04-20'
-updated: '2026-12-08'
+updated: '2026-12-27'
 ---
 
-The great World Trees—such as [[Mokoruuth]]—emerge in sacred sites across the world. These ancient living conduits bind [[soul]], nature, and magic into one vast, interconnected lattice.
+Three World Trees came up in [[Renascita]], each in a place where it crossed one of the outer planes. A tree stood in both worlds at once. They held Renascita fast to the planes around it, the way roots hold a bank together, and they were also a way through.
+
+Three peoples came through them. [[Mokoruuth]] brought the [[Solaran|Solarans]], [[Dürrenholt]] the [[Grundthain]] and [[Yōkuro no Ki]] the [[Kyojin]]. The [[Human|humans]] had no tree, because they were already here.
+
+These ancient living conduits bind [[soul]], nature, and magic into one vast, interconnected lattice.
 
 Their roots reach down into the [[Machinery of Death]] itself. Souls bound for new lives rise through them and wait in the canopy, until their season comes and they drift down into a waiting body.

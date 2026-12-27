@@ -10,7 +10,7 @@ ruled_by: ''
 connected_to: []
 inhabited_by: []
 created: '2023-06-18'
-updated: '2026-12-19'
+updated: '2026-12-27'
 ---
 
 ## Overview
@@ -22,5 +22,7 @@ The world grows colder to the north. [[Arcturia]] lies under ice and frost, and 
 ## Inhabitants
 
 ## Connections
+
+Three World Trees once held Renascita to the outer planes. Each stood where it crossed one of them: [[Mokoruuth]] on [[Mokoweri]], [[Dürrenholt]] in [[Arcturia]] and [[Yōkuro no Ki]] in the north of [[Pyrosia]].
 
 ## History
