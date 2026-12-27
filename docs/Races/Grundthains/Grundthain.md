@@ -22,7 +22,7 @@ The Grundthain are towering beings of elemental power and harmony, intrinsically
 ## Origins
 
 - Born in the plane of [[Thargrun]], connected deeply to primal elemental forces.  
-- Nothing lasts in Thargrun. The Grundthain came to [[Renascita]] through [[Dürrenholt]] because they wanted to build something permanent.  
+- Thargrun is a place of chaos, without any order that a person could rely on. The Grundthain came to [[Renascita]] through [[Dürrenholt]] because they wanted to build something permanent.  
 - Divided into elemental clans: Frost, Fire, Storm, and Hill Giants.
 
 ---
@@ -41,17 +41,19 @@ Earth is their element and deep winter their season. Stone outlasts the cold, an
 > [!note]- Behind the screen: open threads
 > The forges are lit hottest at midwinter, and the dead go back to the anvil.
 
-### The old Grundthain
+### The first spring
 
-If a Grundthain said they'd be there at first light, they were there at first light. If there was a blizzard, they set off the night before.
+Hethra's mother had taught her to read the sky. A ring around the moon meant rain. Red in the west meant wind, and a green dusk meant snow before morning. They were beautiful rules, handed down from mother to daughter for longer than anyone in [[Thargrun]] could remember, and in ninety years Hethra had not known one of them to hold.
 
-They were a literal people. When somebody asked one how they were, they thought about it and then gave the answer. They didn't lie or cheat, and they didn't steal. Each of those was a step off your own path, and they couldn't see where a person expected to end up by taking it.
+She taught them to her sons all the same. In the evenings she sat the four of them along the wall with their great feet swinging, and she would point, and they would shout the answers back to her: rain, wind, snow. In the morning they ran out to see. And whatever the sky had done in the night, the smallest would come back in and tell her, very seriously, that he must have got it wrong.
 
-They were slow to choose. Once they had chosen, they saw it through, even when it went badly, because the answer might be over the next hill. The people who laid the floor of a hall knew that their grandchildren would put the roof on.
+There was no ring around the moon on the night the water came.
 
-A Grundthain would tell you once that you were their friend. They saw no reason to say it again, and forty years later it was still true.
+She was old when she came through [[Dürrenholt|the tree]]. The new world lay white and very quiet. The [[Human|humans]] who lived there told her not to worry, because the snow would be gone by spring, and she asked them what spring was. They laughed, until they saw her face. Then a woman knelt down and showed her with pebbles, laying them out on the snow one by one. So many days of cold. So many of thaw. Here the first green, and here the lambs. It came every year, the woman said.
 
-They built things to last. They couldn't think why anyone would build a thing any other way, whether it was a friendship or a table.
+Hethra had been taught beautiful rules before. But she kept the pebbles, and every evening she took one away. The light stayed a little longer, and then a little longer than that. The ice drew back from the edges of the stream. On the morning of the last pebble she went out in the dark and stood with it closed in her hand, and the sun came up over the hill where it had come up the day before, and in the wet black earth beside her boot there was something green.
+
+She looked at it for a long time. She thought of four boys running out to see what the sky had done, and of the smallest coming back in to tell her, very seriously, that this time he had got it right. And Hethra, who had not wept on the morning after the water, nor on any morning since, knelt down in the mud beside that one green shoot and wept until the sun was high.
 
 - Elemental clans hold ancient traditions and elemental worship.  
 - Guardians of natural cycles, resisting corruption by [[Ishna]].
