@@ -32,4 +32,4 @@ The [[Night War]] ended here. [[Unimus - First Emperor|Unimus]] led his army ove
 > - [[Dorian]], in secret.
 > - Perhaps an ancient gold dragon.
 >
-> The plan was the Yaegers'. They had lore from the old world, and from it they had worked out how to take down the [[Quintumvirate|God Hand]]. What the plan was remains open, and so does what became of the Yaeger.
+> The plan was the Yaegers'. They had lore from the old world, and from it they had worked out how to take down the [[Quintumvirate|God Hand]]. It worked on Tau. But all of them had underestimated [[Ishna]], and none of them foresaw that Ishna would take Unimus's body and raise it in Tau's place as [[Hyperion, The Fallen|Hyperion]]. What the plan was remains open, and so does what became of the Yaeger.
