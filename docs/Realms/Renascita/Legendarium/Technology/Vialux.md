@@ -4,7 +4,7 @@ status: draft
 tags: []
 aliases: []
 era_of_invention: "[[The Fourth Age]]"
-invented_by: ''
+invented_by: "[[Duo - Second Emperor]]"
 discipline: ''
 created: '2023-06-18'
 updated: '2026-12-28'
@@ -50,6 +50,8 @@ Some villages carry their dead down to the road, and leave them to lie for one n
 
 ## History
 
-There was no lapis before the [[Psychic Schism]], and so no Vialux. In the years after it, people hardly went as far as the next village, since anyone caught between one light and another after sunset was unlikely to arrive. The [[Night War]] put wards on the farms and then on the town walls. The road carried them across the country in between.
+There was no lapis before the [[Psychic Schism]], and so no Vialux. In the years after it, people hardly went as far as the next village, since anyone caught between one light and another after sunset was unlikely to arrive. The [[Night War]] put wards on the farms and then on the town walls.
+
+[[Duo - Second Emperor|Duo]] had the road built, for his legions. He nearly doubled the Empire, and an army that has to be behind walls by sunset covers very little ground. On the Vialux it could march all night. The merchants came after the soldiers, and there are a great many more of them on it now.
 
 An older highway, [[The Sparkway]], ran from the Westgate Lantern down to [[Port Favilla]] in [[The Third Age]]. It is a ruin now. One arch of its bridge is still standing in [[Kindlewater]].
