@@ -41,11 +41,15 @@ expects or is wrong about something.
 - Let people talk, and let them not quite answer.
 - Start where the interest is: "Three he had bled, because it was printed." Not every time, or that becomes the tic.
 - **When it lands, stop.** Nothing hung on the end (", and went back for them twice"), and no clever remark on top. A
-  riddle after a good beat kills the beat.
+  riddle after a good beat kills the beat. Nor the reason why: show him write the name and stop, not "so that...".
+- **Things don't know, tell or argue.** An angry man is angry with whoever wrote the book, not with the book.
+- **An ending can't lean on something hurried past.** If the last line needs the reader to remember a thing, give that
+  thing its own moment when it first comes, and say plainly at the end what is there.
 - **Remember the way people remember:** what they saw, then what it cost them, and the facts only as they're needed.
   Nobody lies awake thinking of a page number.
-- **Amounts belong to feelings.** People are vague about miles and years, and exact about what they love, fear or have
-  lost. A shepherd knows how many ewes died and which they were. Any other exact fact draws the eye like a gun on the
+- **Amounts belong to feelings.** People are vague about miles and years, and exact about what they love, fear, have
+  lost or are proudest of. Today's count is clear for a week and then gone; an anniversary or a personal best stays for
+  life. Would *this* person still know it by now? A shepherd knows how many ewes died and which they were. Any other exact fact draws the eye like a gun on the
   wall, so use it very rarely, and have it go off.
 - An odd word has to be the exact one. Odd for its own sake is worse than plain.
 

@@ -13,7 +13,7 @@ within = 4              # ...with another such sentence this close before it
 always = 3              # or this many in one sentence, whatever is round it
 say = "chained with 'and': which of these caused, prevented or interrupted another?"
 
-[tacked_on]             # ", and went back for them twice"
+[tacked_on]             # ", and went back for them twice", ", so that the next man would know"
 on = true
 say = "it has landed, and then something is hung on the end: cut it, or give it a sentence of its own"
 

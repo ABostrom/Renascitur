@@ -122,6 +122,8 @@ def plain_report(s, names):
 
 def tail(s):
     """Ends on a short ", and went back for them twice": a second action hung on after the sentence has landed."""
+    if re.search(r", so that [^,;:]+[.!?\"']*$", s):  # the reason, given after the moment has made it plain
+        return True
     m = re.search(r", and ([^,;:]+)[.!?\"']*$", s)
     w = words(m[1]) if m else []
     return bool(w) and len(w) <= 9 and w[0].islower() and w[0] not in NOT_A_VERB and s.count(",") < 3
