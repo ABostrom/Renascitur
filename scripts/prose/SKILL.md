@@ -40,6 +40,13 @@ expects or is wrong about something.
 - Choose the detail only this person would notice, or only this trade would know.
 - Let people talk, and let them not quite answer.
 - Start where the interest is: "Three he had bled, because it was printed." Not every time, or that becomes the tic.
+- **When it lands, stop.** Nothing hung on the end (", and went back for them twice"), and no clever remark on top. A
+  riddle after a good beat kills the beat.
+- **Remember the way people remember:** what they saw, then what it cost them, and the facts only as they're needed.
+  Nobody lies awake thinking of a page number.
+- **Amounts belong to feelings.** People are vague about miles and years, and exact about what they love, fear or have
+  lost. A shepherd knows how many ewes died and which they were. Any other exact fact draws the eye like a gun on the
+  wall, so use it very rarely, and have it go off.
 - An odd word has to be the exact one. Odd for its own sake is worse than plain.
 
 ## Appraising
