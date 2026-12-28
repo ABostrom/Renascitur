@@ -37,30 +37,58 @@ Scholars have noticed that in all his writings, which run to a great many volume
 
 ## On the Diseases of Sheep
 
-The letter came while Hob was eating his supper. The innkeeper carried it across to him in both hands, as if it might spill, and set it down beside the bread. Nobody in the room said a word. They had all seen the lion on the seal. Hob wiped his fingers on his coat. He had never been sent a letter before, but he knew who this one was from, and he thought of the book under his bed at home.
+The letter came while Hob was eating his supper. The innkeeper carried it across the room in both hands, as though it might spill, and the talk stopped table by table as the lion on the seal went past. Hob wiped his fingers on his coat before he touched it. In fifty-one years nobody had ever sent him a letter, but only one man in the world used that seal, and he could have only one reason for writing to a drover.
 
-He took it out to the yard, where there was still some light, and only the sheep to see his face. It was a short letter, and very polite. The emperor hoped that Hob was in good health, and his flock too. He wondered whether Hob had finished with the book.
+Under the bed at home, wrapped in a flour sack, was the emperor's book.
 
-Hob read it twice, looking for the part that said what they were going to do to him.
+"Bad news?" said the innkeeper, who hadn't gone away.
 
-He had only meant to write in it once. The book said to bleed a ewe that had begun to walk in circles. He had bled three of them, and buried three. The fourth he kept in the barn, out of the wind, and fed from his own hand, and she lived. It seemed a wicked thing to leave the page as it was for the next man to read, so he found a stub of lead and put it right. Only afterwards, with the lead still in his fingers, did he see the lion stamped at the foot of the page.
+"I owe somebody," said Hob.
 
-In the morning he sent his son on to the sales with the flock, and went home for the book. It was sixteen days' walk to the city, and he wore his good coat. He laid the book on the desk in the emperor's library, and told the clerk his name. Then he took off his hat, and stood against the wall to wait for the guards.
+He read it outside among the sheep, holding it up to what was left of the light. Long words gave him trouble, so he expected to find the threat in one of those, and went back for them twice. There wasn't one. The emperor hoped that he was well. The emperor hoped, too, that the winter had been kind to his flock, and wondered, if it was no trouble, whether he had finished with *On the Diseases of Sheep*.
 
-The clerk wrote him out a receipt.
+If it was no trouble! A man who meant to let you off would have shouted.
 
-The next autumn the innkeeper brought him a parcel, in both hands, and set it down beside the bread. It was the same book. Hob turned to the page about the ewes, and found that somebody had written underneath him. The writing was large and black and plain, and the pen had been pressed so hard that he could feel the words through the back of the paper.
+And how could he be finished with it, when he had ruined it? Page forty told you to bleed a ewe that walked in circles. Whoever wrote that had never stood in the snow at four in the morning and watched one do it, round and round, treading a ring down to the grass. Three he had bled, because it was printed, and a printed thing must be true. Three he had buried. With the fourth he had lost his temper. He had hauled her into the barn, out of the wind, and sat up nine nights with her great daft head in his lap, dribbling warm milk into her from a rag, until on the tenth morning she trod on his hand and went to look for breakfast.
 
-*How long did you keep her out of the wind?*
+So he had told the book. That was how it felt at the time. He had fetched a stub of lead and told page forty exactly what he thought of it, all down the margin and along the bottom, as far as the little gold lion in the corner, where he remembered who he was talking to.
 
-Hob felt in his pocket for the lead. *Nine days*, he wrote. There was some room left on the page, so he put down what he had fed her as well. Then he turned over, and saw that the book was wrong about foot rot too.
+He could always burn it. Most of that winter he lay beside Marta with his ears stretched for horses, and thought about burning it. Barns caught fire; nobody could blame a man for that. But somewhere there would be another copy, and another fool in the snow with a ewe going round, and he would bleed her because it was printed, and think it was his own fault when she died.
 
-It went back to the city with the carter, and the autumn after that it was waiting for him at the inn. It went to and fro like that every year. The emperor wanted to know how to tell a cough from a chill, and what the bad foot smelled of, and whether it was the same with goats. Hob knew nothing about goats. He walked over the hill and asked a man who kept some. When the two of them ran out of margin, the book came back to him with clean pages sewn in.
+In spring, once the lambing was done, he said that he was going to the city to see about a ram.
 
-People had seen the lion on the parcels. One morning a woman came up the track to his gate, leading a lame mule. Hob told her that he was only a drover. She said she knew that, and went on standing there with the mule until he put down his breakfast and came out to look at its foot. After her there was generally somebody at the gate. They brought him cows, and dogs, and once a goose wrapped in a shawl, and whatever he learned from them went into the book.
+"That's sixteen days," said Marta. "What's the matter with the rams here?"
 
-Hob's beard turned grey. His son took over the flock, and walked at the front of it. The black writing never changed at all.
+He had no answer to that, so he kissed her, which frightened them both. At the gate he gave his son the dog's whistle to mind.
 
-In the twentieth year the parcel was heavier. Hob opened it at the table, and the whole room got up to look. It was a new book, properly printed, and twice as thick as the old one. He went through it for the emperor's questions, but they had been taken out. There were only the answers, and his own name at the front.
+The clerk at the emperor's library could hardly have been twenty. He undid the flour sack as if he had been handed a fish. Hob watched him find page forty, and watched his eyebrows go up. When the boy turned over and found page forty-one, Hob looked at the ceiling instead, where somebody had gone to the trouble of painting all the stars.
 
-Inside the cover was a slip of paper. The emperor had lent him the book. There was a line at the bottom for the day it was due, and he had left it empty.
+"I'll have to take this upstairs," said the clerk.
+
+There was a bench, but Hob didn't like to use it. He stood by the wall with his hat in his hands while the sun from the high windows crept the whole length of the floor and started up the shelves on the other side. Nobody came with chains. Nobody came at all. By noon he had his speech about the ewe quite ready, and by evening he had lost the beginning of it.
+
+What the clerk brought down to him, in the end, was a receipt. Hob carried it home for sixteen days without once daring to fold it.
+
+The parcel came while he was eating his supper, a year to the week after the letter, and this time the innkeeper didn't even pretend to go away. Inside was the book. Hob turned to page forty with his eyes half shut. His own words were still there, every rude one, and squeezed in underneath them was somebody else's writing, big and black and square, driven so hard into the paper that it stood up on the other side.
+
+*What was in the milk?*
+
+Nobody had ever asked Hob how he did a thing. He looked at it until the gravy set. Salt was the answer, a pinch of it, and a spoon of black treacle; but you had to know why the treacle, and to explain the treacle you had to go back to his father, and the bad year, and the mare.
+
+"Have you any lead?" he asked the innkeeper. "And a candle. And you'd better bring more bread."
+
+He had only got as far as the mare when they sent him up to bed.
+
+So it began, and for nineteen autumns it didn't stop. Off went the book with the wool carts, and back it came with its margins full of black questions. How did you tell a cough from a chill? What did foot rot smell of, exactly? Was it the same in goats? Hob hadn't the least idea about goats, which annoyed him so much that he walked over the hill to a man who kept them, and argued with him until he found out. When the margins were used up, clean pages came sewn in.
+
+A lion on a parcel doesn't go unnoticed. One wet morning there was a woman at the gate with a lame mule, a perfect stranger, who had walked eleven miles because she'd heard that the emperor asked Hob Arrin for advice.
+
+"I'm a drover," said Hob.
+
+"I know what you are," she said. "What's wrong with my mule?"
+
+It was a stone, and a nasty one. By midsummer there were cows at the gate, and dogs, and a goose in a shawl whose owner wouldn't say what had happened to it. He put them all in the book.
+
+His beard went white. The black writing never altered by a stroke. Then came an autumn when the parcel weighed twice what it should have done, and what slid out beside the bread wasn't the book at all, or not the one he knew. It had new boards, and it smelled of ink. *On the Diseases of Sheep*, it said on the front, *and of Goats, Cattle, Mules, and One Goose, by Hob Arrin.*
+
+The questions had all been taken out. He found that he missed them. Page after page there was nothing but his own voice, going on about treacle, and he had almost reached the end before he came across the big black writing again, on a slip of paper inside the back cover. This book, it said, belonged to the emperor's library. It was lent to Hob Arrin. Below that was a line for the day he had to bring it back, which the emperor had left empty.
