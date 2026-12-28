@@ -28,7 +28,7 @@ All eight rulers have been Leonin, and the first of them is worshipped as [[Unim
 ## Values and Beliefs
 
 - **Light.** The Light Ward, set with [[Lux Lapis]], is the oldest thing most villages own. The whole place turns out to polish it, and nobody lets a shadow fall across it. A lamp is pinched out and never blown.
-- **Service.** Nobody is born a citizen. [[Citizenship]] is earned, and it is what a great many families want most in the world. The [[The 12 Great Houses|great houses]] have a large say in who is given it.
+- **Belonging.** Most people here are citizens, because their parents were. Newcomers are called the [[Stained]] until they have earned their [[Citizenship]], and the [[The 12 Great Houses|great houses]] have a large say in who does. The first emperor turned nobody away.
 - **The law.** [[Tertia - Third Empress|Tertia]] had it written down in one book, and the courts still work from that book.
 - **Magic is heresy.** People fear the inquisitors of [[House Medani]] nearly as much as they fear the dark. It isn't thought wise to talk of a neighbour who has been taken, or to praise a spell, even in a story. Queen Lyra, the wife of [[Unimus - First Emperor|Unimus]], was a sorceress, and children who ask what she did are told to sit down.
 
