@@ -55,7 +55,7 @@ On the day of her last test nobody would stand up with her, neither pupil nor ma
 
 "And you are a coward," said the girl.
 
-He opened her face from the brow to the jaw. She hit him once, and he was dead before he reached the boards. She waited a little in the quiet, in case there was anyone who wanted to say something. Then she put her hand to the hem of her robe, and felt that they were all there, and went out by the gate she had come in at. It was snowing. She stopped on the step and stood for some time looking down the mountain, first one way along the road and then the other, as though it might still be possible to see which way somebody had gone.
+He opened her face from the brow to the jaw. She hit him once, and he was dead before he reached the boards. The other masters were kneeling along the wall, as they did for every test, and not one of them got up. The rule of the house allowed for it. It was a very old rule, and none of them had ever thought to see it used. She waited a little in the quiet, in case there was anyone who wanted to say something. Then she put her hand to the hem of her robe, and felt that they were all there, and went out by the gate she had come in at. It was snowing. She stopped on the step and stood for some time looking down the mountain, first one way along the road and then the other, as though it might still be possible to see which way somebody had gone.
 
 She called herself Lotus after that. She sailed with the company that travelled with [[Dorian|Dorian Blakesly]].
 

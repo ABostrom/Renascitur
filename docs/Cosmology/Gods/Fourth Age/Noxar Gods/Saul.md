@@ -30,7 +30,7 @@ He resides in the realm of [[Thargrun]].
 
 **Fourth watch.** Foremast gone. Both boats gone. Cargo sound.
 
-**Fifth watch.** A dog barking, to the north-east, where there is no land. Turned the ship. Nobody waited for the order.
+**Fifth watch.** A dog barking, to the north-east, where the chart has no land. She will not hold her course under what sail is left, so I have let her head fall off towards it. Nobody waited for the order.
 
 **Sixth watch.** Rocks to starboard, very close, where we would have been.
 

@@ -33,15 +33,15 @@ On the walls there is a form of words for changing the watch, and it goes back t
 
 ## The Last Ward
 
-Ottla had slept in her boots since she was six years old. Everyone did. You laced them loosely, so that your feet wouldn't swell, and tied the ends in a bow that could be pulled tight on the way to the door.
+Ottla had slept in her boots since she was six years old. Everyone did. You laced them loosely, so that your feet wouldn't swell, and tied the ends in a bow that could be pulled tight on the way to the door. Her brother Wil slept in his on the other side of the hearth. They had been the two youngest, and they were the two who were left.
 
 She was thirty, and a mason, on the evening they set the last stone in the north wall. The whole city had come up to see it done. The Lightbringer held the lamp for them, because he was tall, and when the mortar was in he put his palm against the ward to feel it take, and the light went away from his hand in both directions, along the wall and round behind the rooftops, until it met itself somewhere over by the river gate. No one cheered. They were listening. Out in the fields the things came up as far as the edge of the light, as they did every night, and stopped.
 
-It was hours before anyone thought of going to bed. Ottla sat on the side of hers for a while. Then she undid the bows, and pulled off one boot and then the other, and stood them by the door, and lay awake most of the night being astonished by the blanket.
+It was hours before anyone thought of going to bed. Ottla sat on the side of hers for a while. Wil had gone straight off, and his bare feet were sticking out from the end of the blanket. She hadn't seen them since he was a little boy. Then she undid her own bows, and pulled off one boot and then the other, and stood them by the door next to his, and lay awake for most of the night being astonished by the sheets.
 
-In the spring he marched, and eleven thousand went with him. They went out through the river gate singing. She had put new nails in her brother's soles herself.
+In the spring he marched, and eleven thousand went with him. They went out through the river gate singing. She had put new nails in Wil's soles herself.
 
-It was past midsummer when the first of them came back up the road. There were not many, and they were not singing, and at the front, where he should have been, they had left a space. Ottla looked along the line for her brother until the end of it had gone by. All that day people stood about in the streets, and nobody seemed able to say it to anybody else.
+It was past midsummer when the first of them came back up the road. There were not many, and they were not singing, and at the front, where he should have been, they had left a space. Ottla looked along the line for Wil until the end of it had gone by, and then went on looking at the road. All that day people stood about in the streets, and nobody seemed able to say it to anybody else.
 
 At dusk the wards came up along the wall, every one of them, as bright as they had been on the night he lit them. She watched until she was sure. Then she went home and sat down on the side of the bed, and put her boots on, and tied the bows.
 

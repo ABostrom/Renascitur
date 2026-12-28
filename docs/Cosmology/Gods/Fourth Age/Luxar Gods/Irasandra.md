@@ -20,15 +20,19 @@ Her symbol is a branch in leaf, and it has to be alive. Nobody carves it or pain
 
 *A Thraysian story. Well-diggers tell it to their apprentices, usually around noon.*
 
-Samira had dug forty wells and found water in nineteen of them, and she said that anyone who claimed better was selling something. When the old well failed at the last halt before the deep sand, they sent for her, and she came with her nephew and a spade, and walked up and down for two days with her hands behind her back. On the third morning the boy found a green shoot coming up out of the middle of the road, in a wheel rut, where nothing had ever grown. He was about to put the spade in.
+Samira had dug forty wells and found water in nineteen of them, and she said that anyone who claimed better was selling something. When the old well failed at the last halt before the deep sand, the caravan masters put their money together and sent for her. She went out with her nephew and two hired men, and a camel carrying water for twelve days' work and the road home. You decide that before you start, because by the end you won't be fit to.
 
-She made him stop. She got down on her knees, which took her some time, and went round the thing with a spoon, and lifted it out with its little ball of earth still whole. Then she asked for the water skin. There was one cup left in it. She poured that into a bowl and stood the shoot in the bowl, and put the bowl in the shade of her own hat.
+She spent the first two of them walking up and down with her hands behind her back. On the third morning the boy found a green shoot coming up out of the middle of the road, in a wheel rut, where nothing had ever grown. He was about to put the spade in.
 
-Her nephew told her that had been their water.
+She made him stop. She got down on her knees, which took her some time, and went round the thing with a spoon, and lifted it out with its little ball of earth still whole. She set it in a bowl, and poured her own cup of water over it, and put the bowl in the shade of her hat. The hired men looked at each other. They could count skins as well as she could.
+
+Her nephew told her that was drinking water.
 
 "It's her floor we're digging up," said Samira. "You ask people to move first."
 
-They dug all that day and into the next. He had stopped speaking to her by then, partly from temper and partly because his tongue had begun to stick. At fourteen arm's-lengths the spade came up dark. He looked at it. He put out his hand and laid it flat against the side of the hole, and kept it there. And up above them on the road, under the hat, the shoot had put out a second leaf.
+They dug where it had been standing. The sand ran, and they had to stop and shore the sides with planks from the old well-head. It was dry at six arm's-lengths, and it was dry at ten. Every evening when the water was shared out she gave the shoot a mouthful of hers, and nobody said anything about it, and by the ninth day nobody was saying anything at all. On the morning of the twelfth there was the road home left in the skins, and nothing over. The hired men began to load the camel. Samira didn't argue with them; it was what she would have done. She sent the boy down for the tools.
+
+He was a long time about it. At the bottom he had put out a hand to steady himself, and taken it away again, and looked at it. Then he laid it flat against the side of the hole and kept it there. And up above him on the road, under the hat, the shoot had put out a second leaf.
 
 ## Stories People Tell
 
