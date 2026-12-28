@@ -1,0 +1,86 @@
+---
+name: prose
+description: Write and appraise story prose for the vault. Use before writing or revising any scene, tale or narrative passage, and when a passage is said to read flat, rushed, choppy, listy or like AI. Points at weak sentences among their neighbours, and at rhythm, tempo and tension across paragraphs.
+---
+
+# Prose
+
+Our stories fail in one particular way. A moment opens, then the next sentences step out of it and list what
+happened: he did this, and did that, and did the other. Every sentence is correct and none of them needed anyone in
+particular to be there. This skill is for catching that, and for writing so that it doesn't happen.
+
+## What we measured
+
+We ran our drafts beside Brandon Sanderson's *Warbreaker* and eight older novels (Hardy, Dunsany, Mirrlees, MacDonald,
+Grahame, George Eliot). Three things set the weak drafts apart:
+
+- **The words were the likeliest ones.** 4.9 bits a token, against 5.3 to 5.6 for Sanderson and 5.4 to 6.4 for the
+  older books. Fewer different words, too.
+- **Three sentences in four began with who did it** (He, She, Hob, The clerk). In the books it is about half.
+- **Things were joined with "and"**, where the books say what caused, stopped or spoiled what. Sanderson hardly ever
+  puts two "and"s in one sentence.
+
+Short sentences are not the fault. Sanderson's average twelve words. His work because somebody in them wants, doubts,
+expects or is wrong about something.
+
+## Before writing
+
+1. **Whose head?** Know what they want, what they're afraid of, what they are wrong about, and how they'd say it.
+   Narration takes on their voice: "her great daft head", not "her head".
+2. **What is the reader waiting to find out?** Hold it back. Open on the moment something happens and let the
+   background come when it's needed.
+3. **Which two or three moments matter?** Those get room: talk, objects, time passing, a thought that goes wrong.
+   Everything between them gets a sentence or two. Never give every event the same helping.
+4. Check the facts against the vault, and that these people could really be in this room.
+
+## Writing a sentence that couldn't be in any other story
+
+- Give the action a mind. "He told page forty exactly what he thought of it", not "he wrote the correction down".
+- Let one thing cause, stop or interrupt the next. If "and" could join them in any order, it's a list.
+- Choose the detail only this person would notice, or only this trade would know.
+- Let people talk, and let them not quite answer.
+- Start where the interest is: "Three he had bled, because it was printed." Not every time, or that becomes the tic.
+- An odd word has to be the exact one. Odd for its own sake is worse than plain.
+
+## Appraising
+
+```
+python scripts/prose/appraise.py draft.md --surprise
+python scripts/prose/appraise.py "docs/.../Note.md" --section "The first spring" --surprise
+```
+
+It lists every sentence with its length and opening, then says which are worth another look and why, going by the
+sentences round them. Then it sets the whole passage beside the books. (`--surprise` needs
+`pip install onnxruntime tokenizers numpy`. Leave it off if they can't be had. The tool needs Python 3.11 or later.)
+
+**Tempo and tension** need a reader. Go through the finished draft as somebody who has never seen it, and write one
+line for each paragraph in a scratch file:
+
+```
+mode | story time | tension 0-5 | what the reader is waiting to learn (blank if nothing)
+scene | a minute | 3 | what does the emperor want?
+summary | nineteen years | 2 | where is this going?
+```
+
+Modes are `scene`, `summary`, `inside` (a thought), `memory`, or whatever fits. Be honest: put down the question the
+page raises, not the one that was meant. Then add `--map scratch.map` to see the curve. Look for:
+
+- a scene of a few words between two summaries (a moment opened and dropped)
+- summary after summary
+- tension that never moves, or a middle with nothing left to wonder about
+- a curve that only climbs. A story needs somewhere to breathe out before the end.
+
+## Mending
+
+1. Take each flag with the paragraph it's in and the ones either side. Ask what it's *for* there. Some are right:
+   plain, likely words after a big moment can be the best thing on the page. Leave those.
+2. Don't patch a listed run by splitting it or swapping a conjunction. Ask what the person was thinking as they did it,
+   which of the actions matters, and cut the rest.
+3. If a passage has more than a handful of flags, write it again from the person's side. Don't edit it line by line.
+4. Read it aloud from the top. Anything you'd stumble over goes, whatever the numbers say.
+
+**Never write to the numbers.** They say where to look. A passage can sit inside every range and be dull, and
+the best paragraph in a story may be flagged twice.
+
+The limits are in `rules.toml`. When a kind of sentence is caught that shouldn't be, or a new fault keeps turning up,
+change the rule there.

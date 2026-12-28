@@ -253,7 +253,7 @@ person: start people, faiths and rumours from the town's note.
 
 ## Writing stories
 
-Before writing or revising a story, scene or any narrative passage, read `.claude/skills/prose/SKILL.md`. Its
+Before writing or revising a story, scene or any narrative passage, read `scripts/prose/SKILL.md`. Its
 `appraise.py` points at weak sentences among their neighbours, and at rhythm, tempo and tension across paragraphs.
 
 ## Reasoning about connections (Lorewright CLI)
