@@ -9,7 +9,7 @@ residence: ''
 era_of_emergence: ''
 worshipped_by: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-28'
 ---
 # God of Trickery, The Deceiver
 
@@ -20,3 +20,6 @@ She resides in the realm of [[Veltharyn]]
 ## History
 
 Tiamat began as the aberrant dragon born in [[The Fall of the Endless Sun]]. The [[Solaran]] champion [[Ardanus]] slew its physical form in [[The First Age]], and it became a god. Its tail hangs in the night sky as [[The Dragon's Tail]], beside [[The Sword of Ardanus]].
+
+> [!note]- Behind the screen
+> Ardanus was reborn too. He is [[Bahamut]], the platinum dragon.

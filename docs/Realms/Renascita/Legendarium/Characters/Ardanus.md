@@ -9,7 +9,7 @@ nature: ''
 role:
   - champion
 created: '2026-12-06'
-updated: '2026-12-06'
+updated: '2026-12-28'
 ---
 # Ardanus
 
@@ -32,5 +32,8 @@ Ardanus fought the aberrant dragon born in [[The Fall of the Endless Sun]] and s
 ### Ardanus's answer
 
 > You looked inside them and found no sun because you looked with the eyes of the thing that ate it. Aelion's light was never in the meat, wyrm. It was in the choosing. I choose. You wanted a dark sky? Look up, and be remembered in it.
+
+> [!note]- Behind the screen
+> He was reborn as the platinum dragon, and is the god [[Bahamut]].
 
 ## Connections
