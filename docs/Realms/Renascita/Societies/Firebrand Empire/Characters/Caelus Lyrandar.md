@@ -25,7 +25,7 @@ gender: ''
 role: []
 magic: []
 created: '2025-04-25'
-updated: '2026-07-20'
+updated: '2026-12-27'
 ---
 ## Title
 - Overseer of [[Raining Bay|The Raining Bay]]
@@ -37,4 +37,4 @@ updated: '2026-07-20'
 - [[Human]]
 
 ## Description
-Harbormaster Caelus Lyrandar is the appointed Overseer of the [[Raining Bay]], a prominent human noble and younger brother of [[Esravash Lyrandar]]. They govern the city in service to the regional Imperator and maintain the delicate balance between imperial mandate and local power.
+Harbormaster Caelus Lyrandar is the appointed Overseer of the [[Raining Bay]], a prominent human noble and the nephew of [[Esravash Lyrandar]]. They govern the city in service to the regional Imperator and maintain the delicate balance between imperial mandate and local power.
