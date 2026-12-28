@@ -9,7 +9,7 @@ inside: ''
 nature: ''
 controlled_by: ''
 created: '2023-11-12'
-updated: '2026-12-27'
+updated: '2026-12-28'
 ---
 The Obsidian Fortress, the formidable stronghold of General [[Tau, Sin Manifest|Tau]] and the central bastion of [[Ishna]]'s forces during the [[Night War]], is located in a desolate and inhospitable region of [[Pyrosia]] known as the Scorched Wastes. This harsh, barren expanse of land stretches for miles in every direction, with little sign of life or vegetation.
 
@@ -22,3 +22,12 @@ Massive obsidian spires and battlements adorn the fortress, giving it an ominous
 General Tau's stronghold is surrounded by a formidable moat of molten lava, a natural barrier that deters all but the most daring intruders. Bridge-like pathways made of reinforced obsidian span the molten abyss, granting access to the inner sanctum to those who dare to approach.
 
 The [[Night War]] ended here. [[Unimus - First Emperor|Unimus]] led his army over the obsidian bridges, broke into the inner sanctum and fought Tau in it, and he never came home. The few who did could not agree on what they had seen.
+
+> [!note]- Behind the screen
+> Unimus didn't go into the inner sanctum alone. With him were:
+> - [[Esravash Lyrandar|Esravash]].
+> - A [[Yaeger]] of high rank, whose name is not known.
+> - [[Dorian]], in secret.
+> - Perhaps an ancient gold dragon.
+>
+> Who else was with them remains open.
