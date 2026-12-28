@@ -47,7 +47,8 @@ expects or is wrong about something.
 - **Nobody does a thing because the story needs it.** Ask what this person would really do with the pencil in their hand.
   A drover writes a warning, not a memorial; the dead ewe comes in as his proof.
 - **Find the thing they'd do, and let it carry the feeling.** Nobody can list what they feel, and nobody would. A man who is
-  angry with a false remedy crosses it out until the paper tears.
+  angry with a false remedy crosses it out. Then stop at what he'd really do: he wouldn't rip an emperor's book, and no
+  printer would keep the mistake in to show it crossed out.
 - **Anything written or said is for somebody.** It holds only what that person could use. A note to a stranger can't name
   the ewe; let the reader, who has met her, hear it underneath.
 - **An ending can't lean on something hurried past.** If the last line needs the reader to remember a thing, give that
