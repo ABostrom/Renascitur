@@ -55,7 +55,9 @@ Three ewes. He could have told the emperor which corner of the field each of the
 
 When the next one started to circle he threw the book across the barn. He got her down in the straw, out of the wind, and sat up with her head in his lap, night after night, dribbling warm milk into her from a rag, because it was the only thing he could think of that wasn't a knife. He put treacle in it. His father had once given treacle to a mare. And one morning he woke with a crick in his neck, and she was standing over him, wanting her breakfast.
 
-He ought to have left it at that. But the book was lying open in the muck where it had landed, still telling people to fetch a knife, and Hob picked it up and argued with it. He had a stub of lead in his pocket for marking fleeces. He wrote down what it had cost him, all three of them, by name if they had one. He told it about the milk. He used some words that he wouldn't have used in front of Marta. He was well down the margin before he noticed the small gold lion in the corner.
+He ought to have left it at that. But the book was still lying in the muck where it had landed, open at the same page. Some man had sat down in a warm room to write that. Hob wondered if he had ever met a sheep.
+
+He had a stub of lead in his pocket for marking fleeces. *Nan*, he wrote, in the margin. He had to stop for a bit after that. The one with the torn ear had never had a name, so he put down the ear. He put down that the young one had held still. By the time he got to the milk he was using words that he wouldn't have used in front of Marta, and he was nearly at the bottom of the page before he noticed the small gold lion in the corner.
 
 All that winter he lay awake with his ears stretched for horses. He could always burn it. Barns caught fire; nobody could blame a man for that. But there would be another copy somewhere, and some other fool would be standing in the snow with it, looking at a ewe he was fond of. Every night he got as far as that.
 
@@ -99,4 +101,14 @@ His beard went white. It was his son who drove the flock to the sales now, and H
 
 Inside the cover, in the big black writing, was a slip to say that the book was lent to Hob Arrin. The line for the day he had to bring it back had been left empty.
 
-The emperor's questions had all been taken out. Hob found that he missed them. He turned to the ewes, to see what had been done about the language. Nothing had. Every word of it was there, the milk and the treacle and the mare. And at the top of the page, set by themselves where a man with a knife in his hand would have to read them first, were Nan, and the one with the torn ear, and the young one who had held still.
+The emperor's questions had all been taken out. Hob found that he missed them. He turned to the page about the ewes. He had been rude on that page, all those years ago, and he wanted to see what they had done about it.
+
+The part about the knife was gone. In its place it told you to get her into the straw, out of the wind, and how to warm the milk, and how much treacle. Somebody had even put in the mare.
+
+And above all that, at the very top, they had printed what he wrote on the night he threw the book across the barn.
+
+*Nan.*
+
+*The one with the torn ear.*
+
+*The young one, who held still.*
