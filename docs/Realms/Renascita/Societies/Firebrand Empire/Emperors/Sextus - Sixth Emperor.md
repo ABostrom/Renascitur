@@ -55,9 +55,9 @@ Three ewes. He could have told the emperor which corner of the field each of the
 
 When the next one started to circle he threw the book across the barn. He got her down in the straw, out of the wind, and sat up with her head in his lap, night after night, dribbling warm milk into her from a rag, because it was the only thing he could think of that wasn't a knife. He put treacle in it. His father had once given treacle to a mare. And one morning he woke with a crick in his neck, and she was standing over him, wanting her breakfast.
 
-He ought to have left it at that. But the book was still lying in the muck where it had landed, open at the same page. Some man had sat down in a warm room to write that. Hob wondered if he had ever met a sheep.
+He ought to have left it at that. But there the wretched thing lay, in the muck where it had landed, open at the same page. *Bleed freely*, it said. *Repeat as necessary.*
 
-He had a stub of lead in his pocket for marking fleeces. *Nan*, he wrote, in the margin. He had to stop for a bit after that. The one with the torn ear had never had a name, so he put down the ear. He put down that the young one had held still. By the time he got to the milk he was using words that he wouldn't have used in front of Marta, and he was nearly at the bottom of the page before he noticed the small gold lion in the corner.
+He had a stub of lead in his pocket for marking fleeces. *Nan*, he wrote, straight across the top of it. He had to stop for a bit after that. The one with the torn ear had never had a name, so he put down the ear. He put down that the young one had held still. By the time he got to the milk he was using words that he wouldn't have used in front of Marta, and he was nearly at the bottom of the page before he noticed the small gold lion in the corner.
 
 All that winter he lay awake with his ears stretched for horses. He could always burn it. Barns caught fire; nobody could blame a man for that. But there would be another copy somewhere, and some other fool would be standing in the snow with it, looking at a ewe he was fond of. Every night he got as far as that.
 
