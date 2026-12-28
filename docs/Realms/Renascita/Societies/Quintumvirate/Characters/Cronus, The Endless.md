@@ -5,8 +5,7 @@ tags: []
 aliases: []
 race: ''
 culture: ''
-affiliation:
-  - "[[Quintumvirate]]"
+affiliation: []
 house: ''
 location: ''
 continent: ''
@@ -20,7 +19,11 @@ alignment: ''
 gender: ''
 role: []
 magic: []
+publish: false
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-28'
 ---
 ## Cronus, The Endless
+
+> [!note]- Behind the screen
+> Cronus is no longer one of the [[Quintumvirate|God Hand]]. [[Tiamat]] has the place.
