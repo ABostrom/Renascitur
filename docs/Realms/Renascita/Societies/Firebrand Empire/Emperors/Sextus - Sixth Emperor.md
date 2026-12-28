@@ -57,7 +57,9 @@ When the next one started to circle he threw the book across the barn. He got he
 
 He ought to have left it at that. But there the wretched thing lay, in the muck where it had landed, open at the same page. *Bleed freely*, it said. *Repeat as necessary.*
 
-He had a stub of lead in his pocket for marking fleeces. *Dont bleed her*, he wrote, straight across the top of it. *I bled three good ewes and lost them all. Keep her warm and give her milk.* That filled the space, but he hadn't got to the treacle yet, so he turned the book sideways and went on down the margin. By then he was using words that he wouldn't have used in front of Marta. He was nearly at the bottom of the page before he noticed the small gold lion in the corner.
+He had a stub of lead in his pocket for marking fleeces. He put a line through it. He put another line through it, harder, and kept going until the lead tore the paper.
+
+There was some margin left underneath. *Keep her warm*, he wrote. *Give her milk off a rag.* He was looking for somewhere to put the rest when he noticed the small gold lion in the corner.
 
 All that winter he lay awake with his ears stretched for horses. He could always burn it. Barns caught fire; nobody could blame a man for that. But there would be another copy somewhere, and some other fool would be standing in the snow with it, looking at a ewe he was fond of. Every night he got as far as that.
 
@@ -77,9 +79,9 @@ What the clerk brought down to him, in the end, was a receipt. He carried it all
 
 Autumn came round, and the sales, and the same table at the same inn. This time the innkeeper didn't even pretend to go away. It was a parcel. Under the string and the lion was the book.
 
-Hob opened it with his eyes half shut. His own words were still there, every rude one. Squeezed in underneath them was somebody else's writing, big and black and square, driven so hard into the paper that it stood up on the other side.
+Hob opened it with his eyes half shut. The torn place was still there, and his own words. Squeezed in underneath them was somebody else's writing, big and black and square, driven so hard into the paper that it stood up on the other side.
 
-*What was in the milk?*
+*Only milk?*
 
 Nobody had ever asked Hob how he did a thing. He looked at it until the gravy set. Treacle was the answer; but you had to know why treacle, and to explain that you had to go back to his father, and the bad year, and the mare.
 
@@ -101,8 +103,6 @@ His beard went white. It was his son who drove the flock to the sales now, and H
 
 Inside the cover, in the big black writing, was a slip to say that the book was lent to Hob Arrin. The line for the day he had to bring it back had been left empty.
 
-The emperor's questions had all been taken out. Hob found that he missed them. He turned to the page about the ewes. The part about the knife was gone. In its place it told you about the straw, and keeping her out of the wind, and how much treacle. But they had kept the top of the page for this:
+The emperor's questions had all been taken out. Hob found that he missed them. The treacle was there, and his father, and the mare. Then he turned to the page about the ewes.
 
-*Don't bleed her. I bled three good ewes and lost them all. Keep her warm and give her milk.*
-
-Somebody had seen to the spelling. The rest was just as he wrote it.
+The old remedy was still there, word for word, with a thick black line printed through it.
