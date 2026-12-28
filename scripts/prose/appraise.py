@@ -35,6 +35,11 @@ MIND = ("thought think knew know known wondered wonder felt feel feeling hoped h
         "believed remembered remember forgot supposed suppose seemed seem meant mean would could should might must ought "
         "decided realised understood sure certain doubt expected imagined liked loved hated ashamed proud glad sorry worse "
         "better").split()
+NOT_A_VERB = set(PRONOUNS + ARTICLES + ("not nobody none nothing if when then so in on at by for with all what how who "
+                                        "perhaps now only never").split())
+NUMBERS = re.compile(r"\b(\d+|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen|twenty|thirty|forty|fifty|sixty"
+                     r"|seventy|eighty|ninety|hundred|thousand|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|\w+tieth)"
+                     r"(-\w+)?\b", re.I)
 COMPARE = re.compile(r"\b(as if|as though|like an?|than|as \w+ as)\b", re.I)
 
 # Tenth and ninetieth percentile of 700-word passages with little dialogue. "Modern" is Brandon Sanderson's Warbreaker
@@ -50,6 +55,8 @@ REFERENCE = {
     "longest subject run": ("4.0 to 8.0", "2.0 to 6.0"),
     "'and' per 100 words": ("1.1 to 2.4", "2.1 to 6.6"),
     "chains (2+ and) %": ("0.0 to 4.8", "7 to 47"),
+    "tacked-on ending %": ("0.0 to 3.2", "0.0 to 10.0"),
+    "exact amounts": ("1.0 to 5.0", "0.0 to 5.0"),
     "subordinate per 100": ("1.5 to 3.9", "1.9 to 4.1"),
     "different words /100": ("73 to 77", "68 to 76"),
     "plain report %": ("24 to 45", "13 to 33"),
@@ -113,6 +120,13 @@ def plain_report(s, names):
     return opening(s, names) == "subject" and not (w & set(TURN) or w & set(MIND) or "?" in s or COMPARE.search(s))
 
 
+def tail(s):
+    """Ends on a short ", and went back for them twice": a second action hung on after the sentence has landed."""
+    m = re.search(r", and ([^,;:]+)[.!?\"']*$", s)
+    w = words(m[1]) if m else []
+    return bool(w) and len(w) <= 9 and w[0].islower() and w[0] not in NOT_A_VERB and s.count(",") < 3
+
+
 def features(sents):
     names = names_in(sents)
     lens = [len(words(s)) for _, s in sents]
@@ -139,6 +153,8 @@ def features(sents):
         "longest subject run": best,
         "'and' per 100 words": 100 * sum(ands) / total,
         "chains (2+ and) %": 100 * sum(a >= 2 for a in ands) / len(ands),
+        "tacked-on ending %": 100 * sum(tail(s) for _, s in sents) / len(sents),
+        "exact amounts": sum(len(NUMBERS.findall(s)) for _, s in sents),
         "subordinate per 100": 100 * subs / total,
         "different words /100": st.mean(win),
         "plain report %": 100 * sum(plain_report(s, names) for _, s in sents) / len(sents),
@@ -236,6 +252,10 @@ def flags(sents, bits, rules):
             near = any(x >= r["ands"] for x in ands[max(0, i - r["within"]):i])
             if a >= r["always"] or (a >= r["ands"] and near):
                 out.append((i, i, "and_chain"))
+    if on("tacked_on"):
+        out += [(i, i, "tacked_on") for i, (_, s) in enumerate(sents) if tail(s)]
+    if on("exact_amount"):
+        out += [(i, i, "exact_amount") for i, (_, s) in enumerate(sents) if NUMBERS.search(s)]
     if r := on("same_length"):
         i = 0
         while i < len(lens):

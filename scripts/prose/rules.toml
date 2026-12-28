@@ -13,6 +13,14 @@ within = 4              # ...with another such sentence this close before it
 always = 3              # or this many in one sentence, whatever is round it
 say = "chained with 'and': which of these caused, prevented or interrupted another?"
 
+[tacked_on]             # ", and went back for them twice"
+on = true
+say = "it has landed, and then something is hung on the end: cut it, or give it a sentence of its own"
+
+[exact_amount]          # "eleven miles", "page forty"
+on = true
+say = "an exact amount: it has to matter to whoever is counting, or come back later. Otherwise be vague"
+
 [same_opening]
 on = true
 run = 6
