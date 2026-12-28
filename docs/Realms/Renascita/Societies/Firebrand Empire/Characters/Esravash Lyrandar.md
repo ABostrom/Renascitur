@@ -24,6 +24,9 @@ gender: female
 role:
   - head
 role_of: "[[House Lyrandar]]"
+children:
+  - "[[Caelus Lyrandar]]"
+hidden_fields: [children]
 magic: []
 created: '2025-04-21'
 updated: '2026-12-27'
@@ -54,4 +57,4 @@ She took the coat with her when she went.
 > - **She is the same woman.** Esravash is a druid of the circle of the stars, and it has made her immortal. She was already head of the house, and had been for a long time, before the [[Psychic Schism]]. She is older than the [[Firebrand Empire]].
 > - **Her sister.** [[Vaelira]] vanished in the Schism, and rules the [[Velkhar Dominion]] now as a vampire. Each of the sisters knows about the other. It is the darkest thing the family has to hide, and Esravash has never told the council or the Empire.
 > - **Her children.** She can still have children, and from time to time she does. They grow old and she doesn't. The coat was one of theirs.
-> - **[[Caelus Lyrandar|Caelus]]** is her nephew.
+> - **[[Caelus Lyrandar|Caelus]]** is one of them. Everybody has been told that he is her nephew.
