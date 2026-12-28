@@ -27,9 +27,9 @@ children:
   - "[[Duo - Second Emperor]]"
 magic: []
 created: '2024-12-29'
-updated: '2026-12-27'
+updated: '2026-12-28'
 ---
-Every portrait of the first emperor was painted by somebody who had never met him, which is why they are all so alike. He is always enormous, and always gold, with amber eyes and stars on his armour, and he wears a cloak of lion's fur, which no [[Races/Kyojin/Leonin/Leonin|Leonin]] has ever been quite comfortable looking at. The people who did meet him left very few descriptions. Mostly they mention that he was tired.
+Every portrait of the first emperor was painted by somebody who had never met him, which is why they are all so alike. He is always enormous, and always gold, with amber eyes and stars on his armour, and he wears a cloak of lion's fur, which no [[Races/Kyojin/Leonin/Leonin|Leonin]] has ever been quite comfortable looking at. The people who did meet him left very few descriptions. Mostly they mention that they slept that night.
 
 He began the [[Firebrand Empire]] by walking from one lit farmhouse to the next. By the time he built [[Lion's Rest]] there were so many people walking behind him that they had to be put somewhere. He led them through the [[Night War]], and marched away to its last battle at the [[Obsidian Fortress]], and didn't come home. Afterwards he rose as [[Unimus|a god]]. His son [[Duo - Second Emperor|Duo]] had the Empire after him.
 
