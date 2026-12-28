@@ -25,3 +25,5 @@ Tiamat began as the aberrant dragon born in [[The Fall of the Endless Sun]]. The
 > Ardanus was reborn too. He is [[Bahamut]], the platinum dragon.
 >
 > The metallic dragons were her brood, until the [[Solaran|Solarans]] converted them (see [[The Buried Age]]).
+>
+> She may have been the forerunner of the [[Quintumvirate|God Hand]], before [[Ishna]] turned [[Syuul, The Devourer|Syuul]].

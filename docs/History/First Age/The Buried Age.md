@@ -54,7 +54,7 @@ The Endless Sun burned well for fifteen hundred years. Nobody alive when it fail
 
 The [[Saurian|Saurians]] lived through all of it. The Solarans had made them to withstand corruption, and they did. The Solarans had wronged them badly in the making, had come to know it, and ran out of time to put it right.
 
-The dragon that became [[Tiamat]] was born in the fall, and she had a brood. The Solarans converted some of it, partly by bioengineering, the craft that had made the Saurians. The metallic dragons come from those. Whether the dragons had any say in it remains open.
+The dragon that became [[Tiamat]] was born in the fall, and she had a brood. The Solarans converted some of it, partly by bioengineering, the craft that had made the Saurians. The metallic dragons come from those. It may have been [[Ardanus]] who made them, as a scientist, to help him against her. Whether the dragons had any say in it remains open.
 
 Everything since runs from the fall. The Solarans were good people up to the end, and then it all spilled out at once. The [[Aberrations|aberrations]] came out of it, and [[Ishna]] with a will of their own. So did the [[Rahalan Nomads]], from the ships [[Tin Asuf]] launched, and the bargains of [[Infernum]], from the Solarans who were trapped there and desperate. The [[Celestar]] shut the gate of [[Imperium]] on their own people that day and have never doubted it. In [[The Second Age]] the whole universe went to war with Ishna behind [[Vecna]], in [[The Forge Wars]].
 
