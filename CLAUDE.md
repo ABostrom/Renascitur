@@ -236,7 +236,7 @@ person: start people, faiths and rumours from the town's note.
     while (`downfall`: taken, burned or left) only with the `recovery` that follows in the same run. `lists/never-falls.toml` names the major
     places that are never lost at all, nor anything inside them. A house that still stands is never the family that fell. Endings are in
     `event-outcomes-end` and the `end-event` names, for ruins only: keep them out of the other lists.
-  - Great Houses are kept out of anything before 4A 100: whether they are older than the Empire isn't settled. Only holds, Khalgar and ruins
+  - Great Houses are kept out of anything before 4A 100: House Lyrandar is older than the Empire (Esravash led it before the Schism), and the rest aren't settled. Only holds, Khalgar and ruins
     get events in the Third Age. An event nobody has placed gets nothing lost or ruined.
   - The lists are `event-*`, `lost-things*`, `builders-*` and `tellings-*`; `threads/ruin-past` and `threads/lost` find what is still open.
 - In a generator, `cases` are tried in alphabetical order, so `"*"` comes before a word: put the general case in `else`. Only `*` is a wildcard.
