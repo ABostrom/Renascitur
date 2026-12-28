@@ -20,7 +20,7 @@ living_status: living
 nature: immortal
 importance: notable
 alignment: ''
-gender: ''
+gender: female
 role:
   - head
 role_of: "[[House Lyrandar]]"
@@ -28,7 +28,7 @@ magic: []
 created: '2025-04-21'
 updated: '2026-12-27'
 ---
-The head of [[House Lyrandar]] is a tall woman with very blue eyes and silver hair, which she wears in one tight braid. She talks about people as if they were weather, and about weather as if it were somebody that she used to know. Ships' captains who come to her for a forecast go away with a riddle, and find out what it meant on the third day out. She is supposed to dream of storms before they happen.
+The head of [[House Lyrandar]] is a tall woman of fifty or so, with very blue eyes and silver hair that she wears in one tight braid. There are a great many stairs at [[Stormhome]], and young officers who offer her an arm at the bottom generally find her waiting for them at the top. She talks about people as if they were weather, and about weather as if it were somebody that she used to know. Ships' captains who come to her for a forecast go away with a riddle, and find out what it meant on the third day out. She is supposed to dream of storms before they happen.
 
 There has been an Esravash at the head of the house for as long as anybody has kept records. In the other great houses they take it for a family name, handed down with the chair. It has been a while since anyone asked.
 
@@ -52,4 +52,6 @@ She took the coat with her when she went.
 
 > [!note]- Behind the screen
 > - **She is the same woman.** Esravash is a druid of the circle of the stars, and it has made her immortal. She was already head of the house, and had been for a long time, before the [[Psychic Schism]]. She is older than the [[Firebrand Empire]].
-> - **Her sister.** [[Vaelira]] vanished in the Schism and became something else. Both of the sisters are still alive.
+> - **Her sister.** [[Vaelira]] vanished in the Schism, and rules the [[Velkhar Dominion]] now as a vampire. Each of the sisters knows about the other. It is the darkest thing the family has to hide, and Esravash has never told the council or the Empire.
+> - **Her children.** She can still have children, and from time to time she does. They grow old and she doesn't. The coat was one of theirs.
+> - **[[Caelus Lyrandar|Caelus]]** is her nephew.
