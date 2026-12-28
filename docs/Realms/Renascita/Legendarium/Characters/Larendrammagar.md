@@ -20,7 +20,7 @@ gender: ''
 role: []
 magic: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-28'
 ---
 # Larendrammagar - The Wise 
 
@@ -30,3 +30,6 @@ updated: '2026-12-06'
 Species: Ancient Gold Dragon
 Location: [[Candle Keep]]
 Possession: [[The Chronolometer]]
+
+> [!note]- Behind the screen
+> It was [[Dorian]] who recruited him to teach Dorian. The god of the Weave came to him before the boy did. Their bond is why they were both at the [[Obsidian Fortress]] with [[Unimus - First Emperor|Unimus]].
