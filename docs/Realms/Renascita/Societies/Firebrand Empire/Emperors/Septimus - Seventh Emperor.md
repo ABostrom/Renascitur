@@ -39,7 +39,7 @@ There is a cold hall behind the river market in [[Lion's Rest]] where they bring
 
 One winter a tall Leonin in a blue cloak came to the door, late, and asked if he might take a turn. Bram supposed that he had lost somebody and couldn't find them. You got those. He gave him the stool and sat on a bucket.
 
-He came back the next week, and most weeks after that. He never talked much. He liked to be told their names, if there were names, and when there weren't he would look at their hands and try to work out what they had done for a living. He was good at it. In the end Bram got tired of the bucket and knocked together a second stool, and made it on the high side, because of the man's knees.
+He came back the next week, and most weeks after that. There were generally two men waiting for him across the street, who didn't come in, and Bram took them for his sons. He never talked much. He liked to be told their names, if there were names, and when there weren't he would look at their hands and try to work out what they had done for a living. He was good at it. In the end Bram got tired of the bucket and knocked together a second stool, and made it on the high side, because of the man's knees.
 
 He was in the crowd on the day they carried the emperor through the streets, and like everybody else he took off his hat. He didn't see much. It was a long way off, and there were a lot of plumes.
 

@@ -37,4 +37,4 @@ He came to [[Stormhome]] as a baby. It was given out that his parents had been l
 Last winter a captain who was new to the port sat down to dinner with the pair of them, and took them for brother and sister. Esravash was delighted. She laughed about it until the fruit came round. Afterwards she walked Caelus down to the door, because it was going to snow, and stopped him on the step to do up the top button of his coat, the way she always has. He is fifty-one years old. He stood still and let her.
 
 > [!note]- Behind the screen
-> He is Esravash's son. "Nephew" is what the family tells people, since she looks no older than he does, and before long she'll look younger.
+> He is Esravash's son, and he knows it. "Nephew" is what the family tells people, since she looks no older than he does, and before long she'll look younger.
