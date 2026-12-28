@@ -23,4 +23,4 @@ No people in [[Renascita]] makes a statue or a portrait of a god. Every god has 
 ![[Vecna]]
 
 > [!note]- Behind the screen: open threads
-> There is one more god here, of sleep and dreams. Who they are hasn't been settled yet, and they may be connected to the [[Dreamweaver|Dreamweavers]].
+> There is one more god here, of sleep and dreams. Who they are hasn't been settled yet, and they may be connected to the [[Dreamweaver|Dreamweavers]]. They belong with the [[Velkhar]], and the fog of [[Khalgar]] may be their dream.
