@@ -23,6 +23,21 @@ Grahame, George Eliot). Three things set the weak drafts apart:
 Short sentences are not the fault. Sanderson's average twelve words. His work because somebody in them wants, doubts,
 expects or is wrong about something.
 
+## Start in the vault
+
+A story grows out of what the vault already holds. If the notes round it are empty, fill those first, and
+leave the story until they can carry it. Don't cover a gap with something made up on the spot.
+
+1. **Read round the subject.** `lorewright refs`, `ties` and `around` on the place, the people and the age. Then the
+   notes they lead to: the culture, the trade, the faith, who rules, what is feared there, what has happened there.
+2. **Take people from the vault.** Is there somebody already written who could be in this story? If not, make them with
+   `lorewright gen` from the town or faction. Names come from `.lorewright/names/`, never out of your head, and so do
+   trades, customs and holdings from `.lorewright/lists/`. If the generator can't be run, say so and stop.
+3. **Say what it means here.** One line, before drafting: what does this story show about Renascitur that couldn't be told
+   of anywhere else? If it would work just as well in any old village, it isn't ours yet.
+4. **Give no secret away.** What only the GM knows stays out, even from a hidden note.
+5. **A stranger can follow it.** Feelings may go unsaid. What happened, to whom and why may not.
+
 ## Before writing
 
 1. **Whose head?** Know what they want, what they're afraid of, what they are wrong about, and how they'd say it.
