@@ -21,7 +21,7 @@ Ardanus was a [[Solaran]] champion of [[The First Age]] who fought [[Ishna]]'s c
 
 ## History
 
-Ardanus fought the aberrant dragon born in [[The Fall of the Endless Sun]] and slew its physical form. The dragon did not end there: it became the god [[Tiamat]]. Its tail hangs in the sky as [[The Dragon's Tail]].
+Ardanus fought the aberrant dragon born in [[The Fall of the Endless Sun]] and slew its physical form. It was one last desperate effort, made while [[Collapse of Solara|Solara was falling]]. The dragon did not end there: it became the god [[Tiamat]]. Its tail hangs in the sky as [[The Dragon's Tail]].
 
 ### The dragon's words to Ardanus
 

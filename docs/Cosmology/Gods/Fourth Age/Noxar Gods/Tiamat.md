@@ -19,7 +19,7 @@ She resides in the realm of [[Veltharyn]]
 
 ## History
 
-Tiamat began as the aberrant dragon born in [[The Fall of the Endless Sun]]. The [[Solaran]] champion [[Ardanus]] slew its physical form in [[The First Age]], and it became a god. Its tail hangs in the night sky as [[The Dragon's Tail]], beside [[The Sword of Ardanus]].
+Tiamat began as the aberrant dragon born in [[The Fall of the Endless Sun]]. The [[Solaran]] champion [[Ardanus]] slew its physical form during the [[Collapse of Solara|fall of Solara]], and it became a god. Its tail hangs in the night sky as [[The Dragon's Tail]], beside [[The Sword of Ardanus]].
 
 > [!note]- Behind the screen
 > Ardanus was reborn too. He is [[Bahamut]], the platinum dragon.
