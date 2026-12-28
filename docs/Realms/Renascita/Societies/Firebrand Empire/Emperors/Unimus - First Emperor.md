@@ -39,6 +39,6 @@ It is carved over a good many doors. Nobody has ever been able to say who he was
 
 ## Queen Lyra
 
-His wife read the stars. She was a Leonin and a sorceress, and she fought beside him for as long as there was anything to fight, and in the first years people came to her about their souls as readily as they went to him about their walls. Much of what the Empire believes, it had from her.
+His wife read the stars. She was a Leonin and a sorceress, and she fought beside him in the [[Night War]]. In the first years people came to her about their souls as readily as they went to him about their walls. Much of what the Empire believes, it had from her. When he marched on the [[Obsidian Fortress]] she stayed behind with their son.
 
 Magic has been banned in the Empire for a long time now. Every child in Lion's Rest is taught about Queen Lyra, and learns that she was wise and noble, and a child who puts up a hand to ask what it was she actually did is generally told to sit down.
