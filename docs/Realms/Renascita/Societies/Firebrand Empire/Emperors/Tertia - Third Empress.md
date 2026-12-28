@@ -35,7 +35,9 @@ She was a [[Races/Kyojin/Leonin/Leonin|Leonin]] with a silver-white mane and sof
 
 ## The Well Rope
 
-The first case in the book is about a rope. Two neighbours had bought it between them for the well that they shared, and years later they fell out, over something that neither would tell the court. One of them went out in the night and cut it through the middle and took his half home.
+Tertia had promised to hear the first case under the new law herself, whatever it turned out to be. Her ministers were hoping for a border, or at least a murder. It was about a rope.
+
+Two neighbours had bought it between them for the well that they shared, and years later they fell out, over something that neither would tell the court. One of them went out in the night and cut it through the middle and took his half home.
 
 It was his. Everybody agreed about that. He had paid for exactly half, and could prove it, and he stood up in front of the empress with it coiled over his arm. Neither piece would reach the water.
 
