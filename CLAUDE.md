@@ -251,6 +251,11 @@ person: start people, faiths and rumours from the town's note.
 - Bands go in the society's `Companies/`; items in `R/Legendarium/Items/`.
 - After editing: `lorewright gen check`, then a few runs from different peoples.
 
+## Writing stories
+
+Before writing or revising a story, scene or any narrative passage, read `.claude/skills/prose/SKILL.md`. Its
+`appraise.py` points at weak sentences among their neighbours, and at rhythm, tempo and tension across paragraphs.
+
 ## Reasoning about connections (Lorewright CLI)
 
 Before working out how notes relate by reading them one by one, ask the CLI (`lorewright`, or
