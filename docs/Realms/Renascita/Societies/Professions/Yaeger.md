@@ -26,7 +26,7 @@ A Yaeger hunts [[Aberrations|aberrants]], for money, and there is nobody better 
 
 They keep to an old ruin somewhere on [[Pyrosia]], and have done for a very long time.
 
-Nobody is born to it. There is a rite, and whoever comes through it has been changed for good. They hear what other people can't, and see in the dark, and they are faster than they ought to be. Not everyone comes through.
+Most of them began as children who lived through the night when their families didn't. The Yaegers take them in. There is a rite, and whoever comes through it has been changed for good. They hear what other people can't, and see in the dark, and they are faster than they ought to be. Not everyone comes through.
 
 In the Empire that is magic by any honest reading, and magic is heresy. A town with something living under its bridge doesn't raise the point. The reeve counts out the money without quite looking up, and the inquisitors of [[House Medani]] find that they were needed elsewhere that week. All of this holds until the bridge is safe.
 
