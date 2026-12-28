@@ -33,7 +33,7 @@ In the Empire that is magic by any honest reading, and magic is heresy. A town w
 Most of the [[Night Warriors]] are Yaegers.
 
 > [!note]- Behind the screen
-> The rite uses some of [[Vecna|Vecna's]] ancient magic, which is forbidden, and has been kept hidden. The Yaegers may also hold a few relics of the Second and Third Ages in their ruin. Whether they know whose magic it is remains open.
+> The rite uses some of [[Vecna|Vecna's]] ancient magic, which is forbidden, and has been kept hidden. It was the [[Animus]] who found it, and the Yaegers are their hunters. The Yaegers may also hold a few relics of the Second and Third Ages in their ruin. Whether they know whose magic it is, or whom they are working for, remains open.
 
 ## Tools and Dress
 
