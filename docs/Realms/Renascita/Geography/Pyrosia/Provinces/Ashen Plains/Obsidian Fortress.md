@@ -26,8 +26,10 @@ The [[Night War]] ended here. [[Unimus - First Emperor|Unimus]] led his army ove
 > [!note]- Behind the screen
 > Unimus didn't go into the inner sanctum alone. With him were:
 > - [[Esravash Lyrandar|Esravash]].
+> - [[Magnus]].
+> - [[Saul|Tiger D. Saul]], the Pirate King, before he was a god.
 > - A [[Yaeger]] of high rank, whose name is not known.
 > - [[Dorian]], in secret.
 > - Perhaps an ancient gold dragon.
 >
-> Who else was with them remains open.
+> What became of the Yaeger remains open.
