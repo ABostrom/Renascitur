@@ -46,6 +46,8 @@ expects or is wrong about something.
   done. And don't explain who he's really angry with: let the book's own words show what sort of man wrote it.
 - **Nobody does a thing because the story needs it.** Ask what this person would really do with the pencil in their hand.
   A drover writes a warning, not a memorial; the dead ewe comes in as his proof.
+- **Anything written or said is for somebody.** It holds only what that person could use. A note to a stranger can't name
+  the ewe; let the reader, who has met her, hear it underneath.
 - **An ending can't lean on something hurried past.** If the last line needs the reader to remember a thing, give that
   thing its own moment when it first comes, and say plainly at the end what is there.
 - **Remember the way people remember:** what they saw, then what it cost them, and the facts only as they're needed.
