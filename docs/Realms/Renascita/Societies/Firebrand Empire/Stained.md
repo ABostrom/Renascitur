@@ -2,13 +2,13 @@
 components: [essay]
 status: draft
 tags: []
-topic: those in the Firebrand Empire who have not earned citizenship
+topic: newcomers to the Firebrand Empire who have not earned citizenship
 created: '2023-06-18'
 updated: '2026-12-28'
 ---
 # The Stained
 
-In the [[Firebrand Empire]] anybody who has not earned [[Citizenship]] is Stained. It is not a crime or a caste, and no one has to do anything to deserve it. Since citizenship doesn't pass by birth, the Stained are simply most of the people there are.
+The Stained are the newcomers to the [[Firebrand Empire]], the people who came in from somewhere else and have not yet earned their [[Citizenship]]. Most of the Empire's people are citizens, born to citizens, and have never had to think about it.
 
 ## Where They Live
 
@@ -19,14 +19,13 @@ In the villages there is rarely room for that. The two may sit on opposite sides
 ## What It Costs Them
 
 - **At an inn.** They pay a good deal more, and sit apart. [[The Bright Tavern]] is known for it, and for the fights that come of it.
-- **Under the law.** The common people have little say in how they are ruled, and are punished hard when they object.
-- **Among citizens.** Some who were born Stained and have risen since keep quiet about it. Few things frighten a citizen more than being called Stained again.
+- **On the road.** Somebody who comes up the [[Vialux]] without papers may be left outside the door after dark.
+- **Afterwards.** Some who have earned their citizenship keep quiet about where they started.
+
+## Against the Beginning
+
+It was not always so. In the [[Night War]], [[Unimus - First Emperor|Unimus]] went from one lit farmhouse to the next, and took in whoever was there. He taught anybody who asked, of any people, how to make a Light Ward. Everyone who followed him to [[Lion's Rest]] had come from somewhere else.
 
 ## What They Do About It
 
-Most of them want to be citizens, or want it for their children. That hope is a large part of how the [[The 12 Great Houses|great houses]] keep them in hand.
-
-Others look after one another, in the mutual aid societies that turn up in many towns. A few have given up on the Empire. The [[VPVD]] promise the common man a freer life without it, and find people ready to listen.
-
-> [!note]- Behind the screen
-> The [[Souls of the Devourer]] recruit among angry labourers and the [[VPVD]], who think that they are joining a workers' revolution.
+Most of them want to be citizens. That hope is a large part of how the [[The 12 Great Houses|great houses]] keep them in hand. Others look after one another, in the mutual aid societies that turn up in many towns.

@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 # Tables for People
 
@@ -413,15 +413,15 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 ### What they want: the Empire
 
-| d9 | |
+| d13 | |
 |---|---|
-| 1-3 | Citizenship, for themselves or their children |
-| 4 | To see a son or daughter home from the frontier |
-| 5 | A place inside the walls |
-| 6 | To get a name struck from an inquisitor's list |
-| 7 | The notice of a great house |
-| 8 | A chip of Lux Lapis of their own |
-| 9 | An end to the great houses |
+| 1 | Citizenship, for themselves or their children |
+| 2-3 | To see a son or daughter home from the frontier |
+| 4-5 | A place inside the walls |
+| 6-7 | To get a name struck from an inquisitor's list |
+| 8-9 | The notice of a great house |
+| 10-11 | A chip of Lux Lapis of their own |
+| 12-13 | An end to the great houses |
 
 ### What they want: Qethusiyya
 

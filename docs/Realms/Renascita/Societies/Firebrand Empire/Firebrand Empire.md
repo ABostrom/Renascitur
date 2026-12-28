@@ -16,9 +16,9 @@ seats_of_power:
 allied_factions: []
 rival_factions: []
 created: '2023-06-18'
-updated: '2026-12-27'
+updated: '2026-12-28'
 ---
-The Firebrand Empire is a powerful and highly organised civilization that resembles the ancient Roman Empire. The Empire is ruled by an [[Emperors]] and [[The 12 Great Houses]], each of which holds significant influence over the Empire's affairs. Citizenship is not guaranteed by birthright in the Firebrand Empire; rather, it must be earned through service to the Empire and deeds worthy of recognition. This system of earned [[Citizenship]] emphasises individual achievement and meritocracy, but the great houses use it as a form of control over the common people.
+The Firebrand Empire is a powerful and highly organised civilization that resembles the ancient Roman Empire. The Empire is ruled by an [[Emperors]] and [[The 12 Great Houses]], each of which holds significant influence over the Empire's affairs. The children of citizens are citizens. Newcomers must earn their [[Citizenship]], through service to the Empire and deeds worthy of recognition, and until they do they are called the [[Stained]]. The great houses use it as a form of control. It is at odds with the Empire's early days, when [[Unimus - First Emperor|Unimus]] took in anybody who came.
 
 The Firebrand Empire is known for its strict policies against the use of magic, which is viewed as dangerous and corrupting. Magic is expressly banned in the Empire: a mage is a heretic, as [[Cyrus Odorous]] learned. The ban falls on Soul- and [[Weave]]-based magic. [[House Kundarak]]'s dwarven [[Rune Magic|rune magic]] is permitted because the dwarves are guests of the Empire as a house, and [[House Lyrandar]]'s navigation and weather magic slips through as neither Soul nor Weave, though Lyrandar live on the edge of acceptable, and keep it quiet. To protect itself from the dangers of the world, the Empire has built large walls made of a magical material called [[Lux Lapis]], which forms powerful barriers to keep out threats. The [[Lux Lapis]] also protects the Empire from the [[Aberrations|night terrors]] that inhabit their region.
 
