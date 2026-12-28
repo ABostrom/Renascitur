@@ -10,7 +10,7 @@ spoken-language:
 - "[[Valeshi]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 # Forgeborn
@@ -24,6 +24,10 @@ The Forgeborn are both undead and construct: soulbound machines created by [[Vec
 
 - Created by [[Vecna]] from his son [[Hephaestus]]’s [[soul]], becoming the [[Forgeborn Prime]].  
 - Mass-produced during the [[The Forge Wars|Forge Wars]] as unstoppable legions.
+
+### How the ranks were filled
+
+Men came to ordinary worlds and chose. Those they picked were taken away in arcane ships, across the ether, to worlds the [[Aberrations|aberrations]] had ravaged. None of it was explained to the people they were taken from. Common folk had never heard of the Forgeborn, or of the ships, or of any world but their own, and a family was left to think that its son had died, or had simply gone.
 
 ---
 
