@@ -57,7 +57,7 @@ When the next one started to circle he threw the book across the barn. He got he
 
 He ought to have left it at that. But there the wretched thing lay, in the muck where it had landed, open at the same page. *Bleed freely*, it said. *Repeat as necessary.*
 
-He had a stub of lead in his pocket for marking fleeces. *Dont bleed her*, he wrote, straight across the top of it. *I bled three and they all died. Nan was dead by morning.* That filled the space, but he hadn't got to the milk yet, so he turned the book sideways and went on down the margin. By then he was using words that he wouldn't have used in front of Marta. He was nearly at the bottom of the page before he noticed the small gold lion in the corner.
+He had a stub of lead in his pocket for marking fleeces. *Dont bleed her*, he wrote, straight across the top of it. *I bled three good ewes and lost them all. Keep her warm and give her milk.* That filled the space, but he hadn't got to the treacle yet, so he turned the book sideways and went on down the margin. By then he was using words that he wouldn't have used in front of Marta. He was nearly at the bottom of the page before he noticed the small gold lion in the corner.
 
 All that winter he lay awake with his ears stretched for horses. He could always burn it. Barns caught fire; nobody could blame a man for that. But there would be another copy somewhere, and some other fool would be standing in the snow with it, looking at a ewe he was fond of. Every night he got as far as that.
 
@@ -101,8 +101,8 @@ His beard went white. It was his son who drove the flock to the sales now, and H
 
 Inside the cover, in the big black writing, was a slip to say that the book was lent to Hob Arrin. The line for the day he had to bring it back had been left empty.
 
-The emperor's questions had all been taken out. Hob found that he missed them. He turned to the page about the ewes. The part about the knife was gone. In its place it told you to get her into the straw, out of the wind, and how to warm the milk, and how much treacle. But they had kept the top of the page for this:
+The emperor's questions had all been taken out. Hob found that he missed them. He turned to the page about the ewes. The part about the knife was gone. In its place it told you about the straw, and keeping her out of the wind, and how much treacle. But they had kept the top of the page for this:
 
-*Don't bleed her. I bled three and they all died. Nan was dead by morning.*
+*Don't bleed her. I bled three good ewes and lost them all. Keep her warm and give her milk.*
 
 Somebody had seen to the spelling. The rest was just as he wrote it.
