@@ -44,6 +44,8 @@ expects or is wrong about something.
   riddle after a good beat kills the beat. Nor the reason why: show him write the name and stop, not "so that...".
 - **Things can be hated, but they can't know.** A man can throw a book and call it names. It can't learn what it has
   done. And don't explain who he's really angry with: let the book's own words show what sort of man wrote it.
+- **Nobody does a thing because the story needs it.** Ask what this person would really do with the pencil in their hand.
+  A drover writes a warning, not a memorial; the dead ewe comes in as his proof.
 - **An ending can't lean on something hurried past.** If the last line needs the reader to remember a thing, give that
   thing its own moment when it first comes, and say plainly at the end what is there.
 - **Remember the way people remember:** what they saw, then what it cost them, and the facts only as they're needed.
