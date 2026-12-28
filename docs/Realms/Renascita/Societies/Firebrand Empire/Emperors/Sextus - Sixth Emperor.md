@@ -57,7 +57,7 @@ When the next one started to circle he threw the book across the barn. He got he
 
 He ought to have left it at that. But there the wretched thing lay, in the muck where it had landed, open at the same page. *Bleed freely*, it said. *Repeat as necessary.*
 
-He had a stub of lead in his pocket for marking fleeces. He put a line through it. He put another line through it, harder, and kept going until the lead tore the paper.
+He had a stub of lead in his pocket for marking fleeces. He put a line through it. He put another line through it, harder.
 
 There was some margin left underneath. *Keep her warm*, he wrote. *Give her milk off a rag.* He was looking for somewhere to put the rest when he noticed the small gold lion in the corner.
 
@@ -79,7 +79,7 @@ What the clerk brought down to him, in the end, was a receipt. He carried it all
 
 Autumn came round, and the sales, and the same table at the same inn. This time the innkeeper didn't even pretend to go away. It was a parcel. Under the string and the lion was the book.
 
-Hob opened it with his eyes half shut. The torn place was still there, and his own words. Squeezed in underneath them was somebody else's writing, big and black and square, driven so hard into the paper that it stood up on the other side.
+Hob opened it with his eyes half shut. His crossing-out was still there, and his own words. Squeezed in underneath them was somebody else's writing, big and black and square, driven so hard into the paper that it stood up on the other side.
 
 *Only milk?*
 
@@ -101,8 +101,6 @@ It was a stone, and a nasty one. By midsummer there were cows at the gate, and d
 
 His beard went white. It was his son who drove the flock to the sales now, and Hob who went along to sit at the table and wait for his parcel. The black writing never altered by a stroke. Then came an autumn when the parcel weighed more than it should have done, and what slid out beside the bread wasn't the book he knew. It had new boards and a smell of ink. *On the Diseases of Sheep*, it said on the front, *and of Goats, Cattle, Mules, and One Goose, by Hob Arrin.*
 
-Inside the cover, in the big black writing, was a slip to say that the book was lent to Hob Arrin. The line for the day he had to bring it back had been left empty.
+The emperor's questions had all been taken out. Hob found that he missed them. He turned to the page about the ewes. There was nothing about a knife on it any more. *Keep her warm*, it said.
 
-The emperor's questions had all been taken out. Hob found that he missed them. The treacle was there, and his father, and the mare. Then he turned to the page about the ewes.
-
-The old remedy was still there, word for word, with a thick black line printed through it.
+Inside the cover was a slip, in the big black writing. The book was lent to Hob Arrin. The line for the day he had to bring it back had been left empty.
