@@ -30,10 +30,12 @@ Most of them began as children who lived through the night when their families d
 
 In the Empire that is magic by any honest reading, and magic is heresy. A town with something living under its bridge doesn't raise the point. The reeve counts out the money without quite looking up, and the inquisitors of [[House Medani]] find that they were needed elsewhere that week. All of this holds until the bridge is safe.
 
+In the [[Night War]] the Yaegers fought beside the first Imperials. Everyone knew what was at stake in those days.
+
 Most of the [[Night Warriors]] are Yaegers.
 
 > [!note]- Behind the screen
-> The rite uses some of [[Vecna|Vecna's]] ancient magic, which is forbidden, and has been kept hidden. It was the [[Animus]] who found it, and the Yaegers are their hunters. The Yaegers may also hold a few relics of the Second and Third Ages in their ruin. Whether they know whose magic it is, or whom they are working for, remains open.
+> The rite uses some of [[Vecna|Vecna's]] ancient magic, which is forbidden, and has been kept hidden. It was the [[Animus]] who found it, and the Yaegers are their hunters. The Yaegers hold lore from the old world as well, and it gave them the plan for taking down the God Hand (see [[Obsidian Fortress]]). They may also have a few relics of the Second and Third Ages in their ruin. Whether they know whose magic it is, or whom they are working for, remains open.
 
 ## Tools and Dress
 

@@ -32,4 +32,4 @@ The [[Night War]] ended here. [[Unimus - First Emperor|Unimus]] led his army ove
 > - [[Dorian]], in secret.
 > - Perhaps an ancient gold dragon.
 >
-> What became of the Yaeger remains open.
+> The plan was the Yaegers'. They had lore from the old world, and from it they had worked out how to take down the [[Quintumvirate|God Hand]]. What the plan was remains open, and so does what became of the Yaeger.
