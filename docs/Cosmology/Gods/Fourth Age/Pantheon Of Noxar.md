@@ -4,14 +4,12 @@ status: draft
 tags: []
 aliases: []
 created: '2023-06-18'
-updated: '2026-12-27'
+updated: '2026-12-28'
 ---
 
 No people in [[Renascita]] makes a statue or a portrait of a god. Every god has a symbol instead, and shrines, tokens and prayers all use that.
 
 ![[Noxarian]]
-
-![[Tiamat]]
 
 ![[Kaveth]]
 
@@ -23,3 +21,6 @@ No people in [[Renascita]] makes a statue or a portrait of a god. Every god has 
 ![[Nameless]]
 ![[Saul]]
 ![[Vecna]]
+
+> [!note]- Behind the screen: open threads
+> There is one more god here, of sleep and dreams. Who they are hasn't been settled yet, and they may be connected to the [[Dreamweaver|Dreamweavers]].

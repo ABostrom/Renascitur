@@ -13,7 +13,7 @@ updated: '2026-12-28'
 ---
 # Ardanus
 
-Ardanus was a [[Solaran]] champion of [[The First Age]] who fought [[Ishna]]'s corruption. With his sword he slew a dragon, an aberration born in [[The Fall of the Endless Sun]]. The sword hangs in the night sky as [[The Sword of Ardanus]], beside [[The Dragon's Tail]].
+Ardanus was a [[Solaran]] champion of [[The First Age]] who fought [[Ishna]]'s corruption. With his sword he fought a dragon, an aberration born in [[The Fall of the Endless Sun]]. The sword hangs in the night sky as [[The Sword of Ardanus]], beside [[The Dragon's Tail]].
 
 ## Appearance
 
@@ -21,7 +21,7 @@ Ardanus was a [[Solaran]] champion of [[The First Age]] who fought [[Ishna]]'s c
 
 ## History
 
-Ardanus fought the aberrant dragon born in [[The Fall of the Endless Sun]] and slew its physical form. It was one last desperate effort, made while [[Collapse of Solara|Solara was falling]]. The dragon did not end there: it became the god [[Tiamat]]. Its tail hangs in the sky as [[The Dragon's Tail]].
+Ardanus fought the aberrant dragon born in [[The Fall of the Endless Sun]] in one last desperate effort, while [[Collapse of Solara|Solara was falling]]. He died in it. Its tail hangs in the sky as [[The Dragon's Tail]].
 
 ### The dragon's words to Ardanus
 
@@ -34,6 +34,8 @@ Ardanus fought the aberrant dragon born in [[The Fall of the Endless Sun]] and s
 > You looked inside them and found no sun because you looked with the eyes of the thing that ate it. Aelion's light was never in the meat, wyrm. It was in the choosing. I choose. You wanted a dark sky? Look up, and be remembered in it.
 
 > [!note]- Behind the screen
+> The dragon was [[Tiamat]], and he didn't kill her. She survived by deceit.
+>
 > He was reborn as the platinum dragon, and is the god [[Bahamut]].
 
 ## Connections

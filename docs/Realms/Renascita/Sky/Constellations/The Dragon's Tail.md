@@ -9,9 +9,8 @@ paired_with: []
 remembers:
   - "[[Ardanus]]"
   - "[[The Fall of the Endless Sun]]"
-  - "[[Tiamat]]"
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-28'
 ---
 # The Dragon's Tail
 
@@ -19,6 +18,9 @@ updated: '2026-12-06'
 This constellation resembles the tail of a dragon, snaking across the sky. According to legend, the dragon was slain by a brave hero and its tail was cast into the stars.
 
 ## Lore
-The aberrant dragon that [[Ardanus]] slew, born in [[The Fall of the Endless Sun]]. Its tail hangs beside the Sword of Ardanus. Ardanus killed only its body: the dragon became the god [[Tiamat]].
+The aberrant dragon that [[Ardanus]] fought, born in [[The Fall of the Endless Sun]]. Its tail hangs beside the Sword of Ardanus.
 
 ## Behind the Screen
+
+> [!note]- Behind the screen
+> The dragon is [[Tiamat]], and she is still alive.

@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-27'
+updated: '2026-12-28'
 ---
 # Tables for Faiths
 
@@ -220,14 +220,6 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 2 | No harbour is safe, only not yet drowned |
 | 3 | Calm weather is the god drawing breath |
 | 4 | Everyone is owed one storm |
-
-### What they hold to be true: Tiamat
-
-| d3 | |
-|---|---|
-| 1 | Every rule was somebody's joke |
-| 2 | The odds were rigged before you sat down, so rig them back |
-| 3 | A promise is only bait that talks |
 
 ### What they hold to be true: the Tidebound
 
