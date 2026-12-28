@@ -27,11 +27,11 @@ parents:
   - "[[Unimus - First Emperor]]"
 magic: []
 created: '2024-12-29'
-updated: '2026-12-27'
+updated: '2026-12-28'
 ---
 No other emperor has ever been compared with a god, and it was done to Duo every day of his life. He was the son of [[Unimus - First Emperor|Unimus]]. He was a big [[Races/Kyojin/Leonin/Leonin|Leonin]] with a deep red mane and eyes the colour of a forge, and when people met him for the first time he could see them looking for the gold.
 
-He was a soldier, and a very good one. He raised the first legions, and by the time he had finished with them the [[Firebrand Empire]] was nearly twice the size that his father had left it. His wife, the Empress Valeria, was on the field with him for most of it. Officers who had served under both would tell you, if there was nobody about, that she was the one to be afraid of.
+He was a soldier, and a very good one. He raised the first legions, and by the time he had finished with them the [[Firebrand Empire]] was nearly twice the size that his father had left it. The [[Vialux]] was his, built so that they could march at night. His wife, the Empress Valeria, was on the field with him for most of it. Officers who had served under both would tell you, if there was nobody about, that she was the one to be afraid of.
 
 > "An empire is not built on peace alone; it must be forged in the fires of battle."
 
