@@ -24,7 +24,7 @@ He resides in the realm of [[Imperium]].
 
 *[[Volgrin Flameward]] tells this to pilgrims, once they have got up.*
 
-He never saw him, to begin with. The light that took Volgrin's family had burned his eyes as well, and he had been days under the stones of his father's house when he heard that somebody was working.
+He never saw him, to begin with. The light that took Volgrin's family had burned his eyes as well, and he had been days under the stones of his father's house, licking the damp from the wall, when he heard that somebody was working.
 
 He was a dwarf child, and he knew what digging sounded like when people were in a hurry. This wasn't that. A stone would be lifted, and carried a little way, and set down, and there would be a tap or two as whoever it was made sure of it. Then the next one. Volgrin lay in the dark and listened to a man take a house apart as carefully as if he had been asked to put it up. He was propping each course before he touched the one below it, so that nothing would shift. It went on for the whole of a day.
 

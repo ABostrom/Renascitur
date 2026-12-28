@@ -39,7 +39,7 @@ He was a soldier, and a very good one. He raised the first legions, and by the t
 
 On the night before a battle Duo used to take a lamp and walk along the line. The recruits had been warned that he might, and had their kit laid out ready for him, and he never looked at it. He would stop beside one of them, and ask whether the boy's father was living.
 
-If he was, Duo wanted to hear about him. He asked what the man did for a trade, and whether he shouted, and what he was like at table. He would crouch down with the lamp on the ground between them and listen to all of it. There was a carter's son from the river country whose father could whistle two notes at once, and that one cost the army most of an hour, because the emperor wanted to know how it was done.
+Most of them couldn't get a word out. He was used to that, and he waited. If the man was living, Duo wanted to hear about him. He asked what the man did for a trade, and whether he shouted, and what he was like at table. He would crouch down with the lamp on the ground between them and listen to all of it. There was a carter's son from the river country whose father could whistle two notes at once, and that one cost the army most of an hour, because the emperor wanted to know how it was done.
 
 After a while Valeria would come down the line in her armour and stand there until he got up.
 

@@ -23,19 +23,25 @@ He resides in the realm of [[Imperium]].
 
 *As they tell it in the Firebrand Empire, on the longest night of the year.*
 
-There were nine of them in the root cellar under the mill, and they had been down there since there were leaves on the trees. Pia was seven. She had been told what to do if the door ever moved, which was to put her hand over her brother's mouth and count the turnips.
+There were nine of them at the mill, and every evening, an hour before the light went, they climbed down into the root cellar and pulled the door shut over their heads. They had been doing it since before Pia was born. She was seven. She had been told what to do if the door ever moved, which was to put her hand over her brother's mouth and count the turnips.
 
-Nobody had knocked on a door in that country for years. The things that came at night didn't, and people had given it up as well. So when it came, three knocks, evenly spaced, not one of them knew what to do about it. Then a voice said that it was only him, and that he was sorry about the hour.
+Nobody had knocked on a door after dark in that country in the whole of her life. The things that came at night didn't, and people had given it up as well. So when it came, three knocks, evenly spaced, not one of them knew what to do about it. Then a voice said that it was only him, and that he was sorry about the hour.
 
-Her grandfather called out that they wouldn't open. The voice said that was quite right, and he wouldn't either. If it was no trouble he would just sit down on the step until they had made up their minds.
+Her grandfather called out that they wouldn't open. The voice said that was quite right, and he wouldn't either. If it was no trouble he would just sit down on the step until morning.
 
-They could see the light of him under the door. It came in across the floor as far as the turnips, and it didn't flicker. All that night there were things moving at the edge of the yard, and now and then he would get up, and there would be a noise, and he would sit down again. Towards morning Pia heard him yawn. She had thought a good deal about what was outside the door, in all the months she had been afraid of it, and it had never once come into her head that it might be tired.
+They could see the light of him under the door. It came in across the floor as far as the turnips, and it didn't flicker. All that night there were things moving at the edge of the yard, and now and then he would get up, and there would be a noise, and he would sit down again. Nobody slept. Towards dawn Pia heard him yawn. She had thought a good deal about what was outside the door, in all the years that she had been afraid of it, and it had never once come into her head that it might be tired.
 
-She took her hand off her brother's mouth, and went up the steps, and let him in.
+When there was daylight in the crack, her grandfather went up with the axe, and she went up behind him.
 
-He was the largest person she had ever seen, a [[Races/Kyojin/Leonin/Leonin|Leonin]] with ash all through his gold mane, and he had to bend nearly double to look inside. He counted them. "Nine," he said. "That's good. There are eleven more at the next farm, but they don't care for my voice. I wonder if one of you would do the knocking?"
+He was the largest person she had ever seen, a [[Races/Kyojin/Leonin/Leonin|Leonin]] with ash all through his gold mane, and he stayed sitting where he was so as not to frighten anybody. He counted them as they came out. "Nine," he said. "That's good. There's a farm two miles up the road with smoke at the chimney, but they won't answer me. They might if it was a neighbour."
 
-It was still dark when they got there. She did it three times, evenly spaced, the way she had heard it done.
+The old man said that there was nobody living at the farm. They had been dead for years.
+
+"I expect they think the same of you," said the Leonin.
+
+It took her grandfather most of the morning. He put the axe down, and mended a hinge, and picked it up again. It was past noon when the two of them set off, and Pia stood on the wall to watch them. She had never seen anyone walk up that road until they were too small to see.
+
+At the usual time her mother called them in. They pulled the door shut. There were eight of them that night, and nobody said so. The light went from the crack, and then there was the other thing, the quiet, and Pia put her hand over her brother's mouth and began on the turnips. She had been through them a great many times when it came. There were three knocks, evenly spaced. It was only him, said her grandfather, and he was sorry about the hour, and could they make some room.
 
 ## Stories People Tell
 
