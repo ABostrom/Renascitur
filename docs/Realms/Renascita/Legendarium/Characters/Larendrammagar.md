@@ -32,4 +32,4 @@ Location: [[Candle Keep]]
 Possession: [[The Chronolometer]]
 
 > [!note]- Behind the screen
-> It was [[Dorian]] who recruited him to teach Dorian. The god of the Weave came to him before the boy did. Their bond is why they were both at the [[Obsidian Fortress]] with [[Unimus - First Emperor|Unimus]].
+> It was [[Dorian]] who recruited him to teach Dorian, and his own god, [[Bahamut]], who lent him. The god of the Weave came to him before the boy did. Their bond is why they were both at the [[Obsidian Fortress]] with [[Unimus - First Emperor|Unimus]].
