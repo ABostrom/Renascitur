@@ -42,7 +42,8 @@ expects or is wrong about something.
 - Start where the interest is: "Three he had bled, because it was printed." Not every time, or that becomes the tic.
 - **When it lands, stop.** Nothing hung on the end (", and went back for them twice"), and no clever remark on top. A
   riddle after a good beat kills the beat. Nor the reason why: show him write the name and stop, not "so that...".
-- **Things don't know, tell or argue.** An angry man is angry with whoever wrote the book, not with the book.
+- **Things can be hated, but they can't know.** A man can throw a book and call it names. It can't learn what it has
+  done. And don't explain who he's really angry with: let the book's own words show what sort of man wrote it.
 - **An ending can't lean on something hurried past.** If the last line needs the reader to remember a thing, give that
   thing its own moment when it first comes, and say plainly at the end what is there.
 - **Remember the way people remember:** what they saw, then what it cost them, and the facts only as they're needed.
