@@ -31,7 +31,9 @@ expects or is wrong about something.
    background come when it's needed.
 3. **Which two or three moments matter?** Those get room: talk, objects, time passing, a thought that goes wrong.
    Everything between them gets a sentence or two. Never give every event the same helping.
-4. Check the facts against the vault, and that these people could really be in this room.
+4. **What does somebody decide, and who could argue with them?** That is a scene, with both of them in it. If the only
+   real choice in the story is in a line of summary, the story is in the wrong places.
+5. Check the facts against the vault, and that these people could really be in this room.
 
 ## Writing a sentence that couldn't be in any other story
 
@@ -97,6 +99,9 @@ page raises, not the one that was meant. Then add `--map scratch.map` to see the
    which of the actions matters, and cut the rest.
 3. If a passage has more than a handful of flags, write it again from the person's side. Don't edit it line by line.
 4. Read it aloud from the top. Anything you'd stumble over goes, whatever the numbers say.
+
+When one line is turned down, don't patch the line. Read the whole story again for cause, timeline and motive: an ending
+usually fails because of something missing near the start. After two failed drafts, get a reader who hasn't seen it.
 
 **Never write to the numbers.** They say where to look. A passage can sit inside every range and be dull, and
 the best paragraph in a story may be flagged twice.

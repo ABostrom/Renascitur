@@ -39,7 +39,7 @@ Scholars have noticed that in all his writings, which run to a great many volume
 
 The letter came while Hob was eating his supper. The innkeeper carried it across the room in both hands, as though it might spill, and the talk stopped table by table as the lion on the seal went past. Hob wiped his fingers on his coat before he touched it. Nobody had ever sent him a letter. But only one man in the world used that seal, and he could have only one reason for writing to a drover.
 
-Under the bed at home, wrapped in a flour sack, was the emperor's book.
+Under the bed at home, wrapped in a flour sack, was the emperor's book. The slip inside the cover said that it was due back before the lambing.
 
 "Bad news?" said the innkeeper, who hadn't gone away.
 
@@ -49,7 +49,7 @@ He read it outside among the sheep, holding it up to what was left of the light.
 
 If it was no trouble!
 
-It was the ewes he saw, standing there. They had gone round and round in the snow until they dropped, and he'd had no more idea than a child what ailed them, which was why he had borrowed the book in the first place. The book said to bleed them. So he had bled Nan, who was old. He had bled the one with the torn ear. Then he had bled a young one who had followed him about since she was a lamb, and she had held quite still for the knife, because it was him.
+It was the ewes he saw, standing there. They had started going round in circles in the snow, round and round until they dropped, and nobody he asked had ever known one to get better. So he had gone all the way to the city for a book. He had come home as pleased as a boy, with the emperor's lion under his arm, and when it started again he had opened the book, and it said to bleed them. He bled Nan, who was old. He bled the one with the torn ear. Then he bled a young one who had followed him about since she was a lamb, and she held quite still for the knife, because it was him.
 
 Three ewes. He could have told the emperor which corner of the field each of them was in.
 
@@ -57,50 +57,68 @@ When the next one started to circle he threw the book across the barn. He got he
 
 He ought to have left it at that. But there the wretched thing lay, in the muck where it had landed, open at the same page. *Bleed freely*, it said. *Repeat as necessary.*
 
-He had a stub of lead in his pocket for marking fleeces. He put a line through it. He put another line through it, harder.
+In his pocket was the stub of lead he kept for marking fleeces. He put a line through *Bleed freely*. He put another through it, harder. There was some margin left underneath. *Keep her warm*, he wrote. *Give her milk off a rag.* He was looking for somewhere to put the treacle when he saw the small gold lion stamped in the corner of the page.
 
-There was some margin left underneath. *Keep her warm*, he wrote. *Give her milk off a rag.* He was looking for somewhere to put the rest when he noticed the small gold lion in the corner.
+It was too dark in the yard now to read the letter again. He folded it small and went in to his supper.
 
-All that winter he lay awake with his ears stretched for horses. He could always burn it. Barns caught fire; nobody could blame a man for that. But there would be another copy somewhere, and some other fool would be standing in the snow with it, looking at a ewe he was fond of. Every night he got as far as that.
+Marta had it out of his coat before he had been home an hour. She read it at the window with her lips moving.
 
-In spring, once the lambing was done, he said that he was going to the city to see about a ram.
+"Well?" she said. "You have finished with it. I've been sweeping round it since the thaw."
 
-"To the city?" said Marta. "What's the matter with the rams here?"
+Hob sent the boy out to see to the dog. He fetched the flour sack himself, opened the book at the place, and stood back from the table.
 
-He had no answer to that, so he kissed her, which frightened them both. At the gate he gave his son the dog's whistle to mind.
+Marta looked for a long time. She had warmed that milk, and carried it out to the barn in the dark.
 
-The clerk at the emperor's library looked hardly older than the boy. He undid the flour sack as if he had been handed a fish. There was still straw in the pages. Hob watched his eyebrows go up, and when they didn't come down again he looked at the ceiling instead, where somebody had gone to the trouble of painting all the stars.
+"What does a book cost?" she said.
 
-"I'll have to take this upstairs," said the clerk.
+"I didn't like to ask."
 
-There was a bench, but Hob didn't like to use it. He stood by the wall with his hat in his hands while the sun from the high windows crept the whole length of the floor and started up the shelves on the other side. Nobody came with chains. Nobody came at all. By noon he had his speech about the ewes quite ready. By evening he had lost the beginning of it.
+She cut the heel off the loaf and held it out to him. "It's only lead. It'll come off with bread."
 
-What the clerk brought down to him, in the end, was a receipt. He carried it all the way home without once daring to fold it.
+So it would. Hob stood over the page with the bread in his fist. Under his two lines the print hadn't suffered at all. You could still read every word.
 
-Autumn came round, and the sales, and the same table at the same inn. This time the innkeeper didn't even pretend to go away. It was a parcel. Under the string and the lion was the book.
+"And then what will it say?"
 
-Hob opened it with his eyes half shut. His crossing-out was still there, and his own words. Squeezed in underneath them was somebody else's writing, big and black and square, driven so hard into the paper that it stood up on the other side.
+"What it said when he lent it to you."
+
+"Three, Marta."
+
+She looked at him. Then she took the bread out of his hand, and went to find some string.
+
+It went south with the last of the wool carts. All that winter Hob lay listening for horses.
+
+Autumn came round, and the sales, and the same table at the same inn. This time the innkeeper didn't even pretend to go away. What he put down was a parcel, and under the string and the lion was the book.
+
+Hob opened it with his eyes half shut. His crossing-out was still there, and so were his own words. Underneath them, in a hand much too big for the room that was left, somebody had written in ink, pressing so hard that the letters stood up on the back of the page.
 
 *Only milk?*
 
 Nobody had ever asked Hob how he did a thing. He looked at it until the gravy set. Treacle was the answer; but you had to know why treacle, and to explain that you had to go back to his father, and the bad year, and the mare.
 
-"Have you any lead?" he asked the innkeeper. "And a candle. You'd better bring more bread, too."
+He felt in his pocket for the lead. "I'll want a candle," he told the innkeeper.
 
 He had only got as far as the mare when they sent him up to bed.
 
-So it began, and it went on for years. Off went the book with the wool carts, and back it came every autumn with its margins full of black questions. How did you tell a cough from a chill? What did foot rot smell of, exactly? Was it the same in goats? Hob hadn't the least idea about goats. It annoyed him so much that he walked over the hill to a man who kept them and argued with him until he found out. When the margins were used up, the book came back with clean pages sewn in.
+Every autumn after that the book was waiting for him at the inn, with more black ink in it. How did he tell a cough from a chill? What did foot rot smell of, exactly? Was it the same in goats? Hob hadn't the least idea about goats, which annoyed him so much that he walked over the hill to a man who kept them and argued with him until he found out. The year the margins ran out, it came back with clean pages sewn in.
 
-A lion on a parcel doesn't go unnoticed. One wet morning there was a woman at the gate with a lame mule. Hob had never seen her before in his life. She had been walking since before it was light, because she'd heard that the emperor asked Hob Arrin for advice.
+People had seen the lion. One wet morning there was a woman at the gate with a lame mule, a woman Hob had never met in his life. She had set out before it was light, she said, because the emperor himself asked Hob Arrin about animals.
 
 "I'm a drover," said Hob.
 
 "I know what you are," she said. "What's wrong with my mule?"
 
-It was a stone, and a nasty one. By midsummer there were cows at the gate, and dogs, and a goose in a shawl whose owner wouldn't say what had happened to it.
+It was a stone, and a nasty one. The week after, it was a man with a cow, and by midsummer Marta had put a bench at the gate.
 
-His beard went white. It was his son who drove the flock to the sales now, and Hob who went along to sit at the table and wait for his parcel. The black writing never altered by a stroke. Then came an autumn when the parcel weighed more than it should have done, and what slid out beside the bread wasn't the book he knew. It had new boards and a smell of ink. *On the Diseases of Sheep*, it said on the front, *and of Goats, Cattle, Mules, and One Goose, by Hob Arrin.*
+His beard went white. It was his son who drove the flock to the sales now. Hob only went along for the company, or so he told Marta, though he was always at the same table before the carts were in. The year the parcel was too heavy, he knew it before the innkeeper had let go.
 
-The emperor's questions had all been taken out. Hob found that he missed them. He turned to the page about the ewes. There was nothing about a knife on it any more. *Keep her warm*, it said.
+Inside was a book he had never seen, in stiff new boards, smelling of ink. He turned it over twice, looking for the old one.
 
-Inside the cover was a slip, in the big black writing. The book was lent to Hob Arrin. The line for the day he had to bring it back had been left empty.
+"That's your name on it," said the innkeeper.
+
+So it was. Hob looked for the ewes first. They took some finding, with every page so clean. *Keep her warm*, it said, in print. *Give her milk off a rag, with treacle in it.* He went down the page with his finger, a word at a time, and over the leaf. There was no knife in it anywhere. In the corner was a small gold lion.
+
+"It's one of his," said Hob. "When does he want it back?"
+
+The innkeeper found the slip inside the cover and held it up to the candle.
+
+"It doesn't say."
