@@ -25,7 +25,7 @@ titles:
   - "[[Emperors]]"
 magic: []
 created: '2024-12-29'
-updated: '2026-12-28'
+updated: '2026-12-29'
 ---
 Sextus lent books. Other emperors have founded academies, or at least put their names to them, but he founded so many, and so many libraries to go with them, that the men who cut the lettering used to complain. The first library that he opened was his own. He kept the ledger for that one himself until he died.
 
@@ -33,7 +33,7 @@ He was a quiet [[Races/Kyojin/Leonin/Leonin|Leonin]], dark gold with some white 
 
 > "Knowledge is the shield of the empire; with it, we defend against the darkness of ignorance."
 
-Scholars have noticed that in all his writings, which run to a great many volumes, he never once mentions [[Candle Keep]].
+Scholars have noticed that in all his writings, which run to a great many volumes, he never once mentions [[Lanternhold]].
 
 ## On the Diseases of Sheep
 

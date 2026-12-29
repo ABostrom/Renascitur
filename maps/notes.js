@@ -147,14 +147,6 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
-"name": "Candle Keep",
-"components": [
-"landmark"
-],
-"path": "Realms/Renascita/Geography/Pyrosia/Provinces/Ashen Plains/Candle Keep.md",
-"place": true
-},
-{
 "name": "Cannith Tower",
 "components": [
 "landmark"
@@ -721,6 +713,14 @@ window.VAULT_NOTES = [
 "settlement"
 ],
 "path": "Realms/Renascita/Geography/Qethusiyya/Cities/Kuhpayeh.md",
+"place": true
+},
+{
+"name": "Lanternhold",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Provinces/Ashen Plains/Lanternhold.md",
 "place": true
 },
 {
@@ -1517,19 +1517,19 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
-"name": "The Ruins of Elturel",
-"components": [
-"landmark"
-],
-"path": "Realms/Renascita/Geography/Pyrosia/Provinces/Ashen Plains/The Ruins of Elturel.md",
-"place": true
-},
-{
 "name": "The Ruins of Greyharrow",
 "components": [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Provinces/The Sundered Coast/The Ruins of Greyharrow.md",
+"place": true
+},
+{
+"name": "The Ruins of Harrowcliff",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Provinces/Ashen Plains/The Ruins of Harrowcliff.md",
 "place": true
 },
 {

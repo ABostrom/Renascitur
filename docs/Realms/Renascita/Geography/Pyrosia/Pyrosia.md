@@ -75,7 +75,7 @@ features:
   - "[[Rainwood]]"
   - "[[The Sodden Fen]]"
 created: '2023-06-18'
-updated: '2026-12-07'
+updated: '2026-12-29'
 ---
 
 
@@ -99,7 +99,7 @@ This is the content that is majority controlled by the [[Firebrand Empire]] alth
 
 ![[The Bright Tavern]]
 
-![[The Ruins of Elturel]]
+![[The Ruins of Harrowcliff]]
 
 ![[The Forge of Souls]]
 
