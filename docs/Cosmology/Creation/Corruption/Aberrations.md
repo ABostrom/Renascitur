@@ -9,7 +9,7 @@ aat-race-tier: aberrant
 spoken-language: []
 related-cultures: []
 created: '2023-06-18'
-updated: '2026-12-28'
+updated: '2026-12-29'
 ---
 # Aberrations
 
@@ -55,4 +55,5 @@ Above them all stand the five of the [[Quintumvirate|God Hand]].
 
 > [!note]- Behind the screen
 > - **The ink.** Tilsim are drawn in aberration blood, which is why [[The Pardah]] hides people instead of guarding them (see [[Glyph Magic]]).
+> - **Before the fall.** While the [[Solaran|Solarans]] were first looking into it, the corruption may have shown only in simpler forms of life and not yet in people, because [[Ishna]] wasn't fully realised.
 > - **Kept a mystery on purpose:** whether an aberration can ever be cleansed (see [[Divine Soul]]).

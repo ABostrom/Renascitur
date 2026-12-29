@@ -14,6 +14,8 @@ aliases:
 
 A Divine Soul exists outside the [[Machinery of Death]]. When one dies it is not taken into the cycle of rebirth. It is born again straight into a new life as that being's own soul. No other soul holds a memory, but a Divine Soul remembers, after a fashion. It can reach back into every life it has lived, though never at will. The memories come and go. Most lie out of reach until something wakes them, a smell, a word, a stretch of road walked once before, and even then what comes back is patchy: faces without names, a place known on sight, a grief with no cause it can find.
 
+Those lives don't feel like its own. They are more like voices recalling lives that somebody else lived, and they can conflict with its thoughts and challenge them. That is traumatic in its way, and it leaves a Divine Soul unsure what its own identity is.
+
 A Divine Soul gives no [[Luminis]] to the machinery. Yet in each life it lives, the souls around it gather Luminis faster, and great ages tend to gather around them.
 
 They are an anomaly in the cycle, as [[Ishna]] is, though on a far smaller scale. A Divine Soul is not a god, nor a god in the making. By the natural order they are rare, and two in the world at once rarer still. There are several, spread across the universe and its planes. They come back at different times, in different ages and in different ways, and it seems to be random. That order no longer holds. Ever since the fall of the [[Endless Sun]], [[Ishna]] has been taking them, one by one.

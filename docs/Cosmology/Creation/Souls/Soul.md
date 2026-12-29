@@ -23,6 +23,8 @@ Every life gathers Luminis, and the machinery draws it off as the soul passes th
 
 [[Ishna]] whispers to souls as they pass through the cycle. Those who listen are corrupted into [[Aberrations]], and stop moving with the wheel to feed on it instead. An aberration never dies as other things die, and never comes back. Each one is a soul lost to the machinery for good, and every life it might have lived gathers nothing for the turning. This cycle of the universe has lived too long: so many souls have been taken out of it that too little Luminis reaches the machinery for it ever to fill. Were every soul to go that way, the machinery would seize entirely and hold the world forever in its last withered hour. That is the end [[Ishna]] works towards.
 
+Nobody can lose their soul partway through a life. In the living, what can happen is the beginning of a corrupted, malformed soul.
+
 Every soul kept from the machinery drains the charge, whoever keeps it.
 
 - Ishna's gathering of [[Divine Soul|Divine Souls]] into the [[Quintumvirate|God Hand]] wore the machinery down over the ages. Corrupted and deathless, they never pass through it again.
