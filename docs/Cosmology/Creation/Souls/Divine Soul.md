@@ -16,7 +16,7 @@ A Divine Soul exists outside the [[Machinery of Death]]. When one dies it is not
 
 A Divine Soul gives no [[Luminis]] to the machinery. Yet in each life it lives, the souls around it gather Luminis faster, and great ages tend to gather around them.
 
-They are an anomaly in the cycle, as [[Ishna]] is, though on a far smaller scale. A Divine Soul is not a god, nor a god in the making. By the natural order they are rare, and two in the world at once rarer still. After each life a Divine Soul returns only in its own time. That order no longer holds. Ever since the fall of the [[Endless Sun]], [[Ishna]] has been taking them, one by one.
+They are an anomaly in the cycle, as [[Ishna]] is, though on a far smaller scale. A Divine Soul is not a god, nor a god in the making. By the natural order they are rare, and two in the world at once rarer still. There are several, spread across the universe and its planes. They come back at different times, in different ages and in different ways, and it seems to be random. That order no longer holds. Ever since the fall of the [[Endless Sun]], [[Ishna]] has been taking them, one by one.
 
 [[Ketharion]], the last Sun Speaker of [[Solara]], was one.
 
