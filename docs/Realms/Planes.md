@@ -4,9 +4,13 @@ status: draft
 tags: []
 aliases: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-29'
 ---
 
+The roots of the [[The World Trees Take Root|World Trees]] reach the outer planes. Each plane is like a branch of the tree, and there can be many realms along it.
+
+> [!note]- Behind the screen
+> The outer planes and the far worlds the [[Solaran|Solarans]] [[The Solarans Reach the Stars|travelled to]] may be much the same thing. Whether those worlds were realms along the branches remains open.
 
 ## Planes of [[Luxar]]
 ![[Imperium]]
