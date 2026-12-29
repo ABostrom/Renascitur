@@ -97,3 +97,6 @@ Their power is coveted. Their cost is often forgotten.
 
 > _“To travel the fold is to ask [[Weave|the Weave]] a question. One must be prepared for the answer.”_  
 > —Unknown Solartificer
+
+> [!note]- Behind the screen
+> It wasn't easy to put a gate close to a World Tree, because the gates tapped into the same structure in [[Weave|the Weave]] as the tree's roots (see [[Planes]]). In the First Age the nearest gate to [[Mokoruuth]] stood at the edge of [[Mokoweri]], by a port. Travellers may have gone on from the port to the Solarans' research facility in a small ship.
