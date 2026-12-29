@@ -15,7 +15,7 @@ spouse: "[[Baelok]]"
 children:
   - "[[Lotus]]"
 created: '2023-06-18'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 # Goddess of Fear and Pain, The Wailing [[Soul]]
 
@@ -23,7 +23,7 @@ People who will shout at any other god lower their voices for this one. They say
 
 Her symbol is a candle that has just been put out, with the smoke still rising. Every temple has its own account of what it means, and the priests don't care to be asked twice.
 
-She resides in the realm of [[Veltharyn]].
+She resides in the realm of [[Tasogara]].
 
 ## Stories People Tell
 

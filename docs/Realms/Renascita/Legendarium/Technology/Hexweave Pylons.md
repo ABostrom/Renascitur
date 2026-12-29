@@ -23,9 +23,9 @@ These were originally built by [[Vecna]] by consuming the souls of the inhabitan
 
 ![[Libertum Pylon]]
 
-![[Woudum Pylon]]
+![[Komorei Pylon]]
 
-![[Nihilum Pylon]]
+![[Kyomura Pylon]]
 
 ![[Infernum Pylon]]
 

@@ -692,6 +692,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Komorei",
+"components": [
+"realm"
+],
+"path": "Realms/Komorei/Komorei.md",
+"place": true
+},
+{
 "name": "Korunda Gate",
 "components": [
 "landmark"
@@ -713,6 +721,14 @@ window.VAULT_NOTES = [
 "settlement"
 ],
 "path": "Realms/Renascita/Geography/Qethusiyya/Cities/Kuhpayeh.md",
+"place": true
+},
+{
+"name": "Kyomura",
+"components": [
+"realm"
+],
+"path": "Realms/Kyomura/Kyomura.md",
 "place": true
 },
 {
@@ -865,14 +881,6 @@ window.VAULT_NOTES = [
 "waterway"
 ],
 "path": "Realms/Renascita/Geography/Qethusiyya/Rivers/Nahr-e Sarab.md",
-"place": true
-},
-{
-"name": "Nihilum",
-"components": [
-"realm"
-],
-"path": "Realms/Nihilum/Nihilum.md",
 "place": true
 },
 {
@@ -1349,6 +1357,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Tasogara",
+"components": [
+"realm"
+],
+"path": "Realms/Tasogara/Tasogara.md",
+"place": true
+},
+{
 "name": "Temple Heights",
 "components": [
 "range"
@@ -1807,14 +1823,6 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
-"name": "Veltharyn",
-"components": [
-"realm"
-],
-"path": "Realms/Veltharyn/Veltharyn.md",
-"place": true
-},
-{
 "name": "Verdant Coast",
 "components": [
 "region"
@@ -1852,14 +1860,6 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Provinces/Ember Peaks/Westgate Lantern.md",
-"place": true
-},
-{
-"name": "Woudum",
-"components": [
-"realm"
-],
-"path": "Realms/Woudum/Woudum.md",
 "place": true
 },
 {
@@ -3834,6 +3834,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Komorei Pylon",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Hexweave Pylons/Komorei Pylon.md",
+"place": false
+},
+{
 "name": "Korran Deepnail",
 "components": [
 "character"
@@ -3855,6 +3863,14 @@ window.VAULT_NOTES = [
 "race"
 ],
 "path": "Races/Kyojin/Kyojin.md",
+"place": false
+},
+{
+"name": "Kyomura Pylon",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Hexweave Pylons/Kyomura Pylon.md",
 "place": false
 },
 {
@@ -4295,14 +4311,6 @@ window.VAULT_NOTES = [
 "organisation"
 ],
 "path": "Realms/Renascita/Societies/Firebrand Empire/Orders/Night Warriors.md",
-"place": false
-},
-{
-"name": "Nihilum Pylon",
-"components": [
-"artifact"
-],
-"path": "Realms/Renascita/Legendarium/Artifacts/Hexweave Pylons/Nihilum Pylon.md",
 "place": false
 },
 {
@@ -6313,14 +6321,6 @@ window.VAULT_NOTES = [
 "index"
 ],
 "path": "World Map.md",
-"place": false
-},
-{
-"name": "Woudum Pylon",
-"components": [
-"artifact"
-],
-"path": "Realms/Renascita/Legendarium/Artifacts/Hexweave Pylons/Woudum Pylon.md",
 "place": false
 },
 {

@@ -34,13 +34,13 @@ The planes of [[Mokoruuth]], the tree of the [[Solaran|Solarans]].
 The planes of [[Yōkuro no Ki]], the tree of the [[Kyojin]].
 
 ### Light
-![[Woudum]]
+![[Komorei]]
 
 ### Home
-![[Veltharyn]]
+![[Tasogara]]
 
 ### Dark
-![[Nihilum]]
+![[Kyomura]]
 
 ## Chaos
 The planes of [[Dürrenholt]], the tree of the [[Grundthain]].
