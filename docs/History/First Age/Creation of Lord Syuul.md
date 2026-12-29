@@ -21,4 +21,5 @@ updated: '2026-12-29'
 
 [[Syuul, The Devourer|Lord Syuul]] was a [[Solaran]] and a [[divine soul]], and he had been experimenting on himself with aberrant energy. He becomes the first of the true [[Quintumvirate|God Hand]], a being of entropy.
 
-His hand was already in [[The Fall of the Endless Sun|the Sun's ruin]], but the last of the scholar in him held on until [[Ishna]] woke. Only then did the change finish.
+> [!note]- Behind the screen
+> His hand was already in [[The Fall of the Endless Sun|the Sun's ruin]], but the last of the scholar in him held on until [[Ishna]] woke. Only then did the change finish.
