@@ -40,7 +40,7 @@ updated: '2026-12-29'
 > [!note]- Behind the screen
 > **Ketharion**
 >
-> [[Ketharion]], who sealed him in, had known him as Aelarion Brightscale, the name on the logs below. One was a [[Sun Speaker]] and the other a scientist. They were friends and equals, and they built the [[Endless Sun]] side by side. Brightscale may also have worked with [[Iris Andras]] on [[Mokoweri]], in the study of aberrant corruption. The logs don't say what Brightscale was doing when it broke.
+> [[Ketharion]], who sealed him in, had known him as Aelarion Brightscale, the name on the logs below. One was to be the [[Sun Speaker]] and the other was a scientist. They were friends and equals, and they built the [[Endless Sun]] side by side. Brightscale may also have worked with [[Iris Andras]] on [[Mokoweri]], in the study of aberrant corruption. The logs don't say what Brightscale was doing when it broke.
 
 > [!note]- Behind the screen
 > **The whispers**

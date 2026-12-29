@@ -48,6 +48,10 @@ There was no ascension for him, and no light. He kept his watch in a few small r
 > [!note]- Behind the screen
 > One of the player characters is Ketharion reborn, revealed in play. His final journal, written in hope to a future he knew his soul would reach, was a letter to himself.
 >
+> Before the [[Endless Sun]], he wasn't the Sun Speaker yet. There was no Sun Speaker then, and there hadn't been one for a while. Ketharion was growing into the role, and the Endless Sun may have been where he felt he could prove himself. When he took the office remains open.
+>
+> He and Aelarion Brightscale were both Divine Souls. It was the first time in a very long time that two had been born so close together, and it was an early sign that something was awry. Why it happened remains open.
+>
 > [[Syuul, The Devourer|Syuul]] was once Aelarion Brightscale, a scientist, and Ketharion's friend and equal. They built the [[Endless Sun]] side by side. Ketharion didn't know that Brightscale was experimenting on himself. This was who Ketharion [[Imprisonment of Lord Syuul|lured into the vault]], and then kept watch over until he died. His final journal puts the fall down to his people's hubris, and says nothing about Brightscale.
 >
 > The [[Kyojin]] had refused him a piece of their World Tree for the Sun. When Aelarion came back with one, Ketharion wondered how he had managed it. Aelarion had stolen it (see [[Endless Sun]]). Ketharion had his doubts and let it pass.
