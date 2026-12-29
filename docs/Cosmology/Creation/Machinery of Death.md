@@ -8,7 +8,7 @@ aliases:
 opposed_by: ''
 related_forces: []
 created: '2023-06-18'
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 
@@ -27,7 +27,9 @@ Every other people has its own rites for the dead, and its own idea of what wait
 
 Known in select circles as the Animus Machina in the [[Firebrand Empire]] and among the [[Arcanii]] and [[Velastri]] of [[Thraysian Magocracy]] it is called Alat Altanasukh and among the ancient people of [[Solaran]] it was called - The Divine Sun.
 
-> [!note]- Behind the screen: open threads
+> [!note]- Behind the screen
+> **Open threads**
+>
 > **Kept a mystery on purpose:** how the extraction fails since the Schism. The three accounts above are in-world guesses and none is the truth. Only the effect is known: souls keep part of their Luminis, and the rest is lost.
 >
 > **The keeper.** The machinery did have a keeper, [[Threnna]], a goddess who stood in neither pantheon. [[Ishna]] captured her at the end of [[The Third Age]], when the [[Breaking of the Hexweave Seal|seal broke]], and nobody has tended it since. In the end Ishna tortured her to death, and the machinery grew weaker still. That is part of why it fails. It doesn't say how.

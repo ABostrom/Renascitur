@@ -8,7 +8,7 @@ cultures_of_origin: []
 related_events: []
 chronicled_in: []
 created: '2025-05-25'
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 > [!note] Behind the screen
@@ -16,10 +16,14 @@ updated: '2026-12-26'
 
 Each member of the [[Pantheon Of Noxar]] and [[Pantheon Of Luxar]] chooses and invokes their right to a champion on [[Renascita]]. These champions slowly absorb fragments of the gods' essence. These mortals eventually become [[Umbralyn]], and are the only beings capable of rebinding [[Ishna]]
 
-> [!note]- Behind the screen: open threads
+> [!note]- Behind the screen
+> **Open threads**
+>
 > **Open:** the [[Umbralyn]] may be retired.
 
-> [!note]- Behind the screen: the champions
+> [!note]- Behind the screen
+> **The champions**
+>
 > At the end of [[The Third Age]] these were the champions:
 > - [[Baerdain]] for [[Magnus]]. He half knew.
 > - [[Gulask]] for [[Unimus]]. He knew.

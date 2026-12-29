@@ -37,17 +37,23 @@ updated: '2026-12-29'
 
 **The Release:** When the players inadvertently released Lord Syuul, the carefully maintained balance of [[Mokoweri]] began to unravel. His very presence has caused the delicate ecosystems, sustained by **[[Irasandra]]**, to wither and die. The life force that the ancient Gaian tree draws upon is being corrupted by Syuul’s psionic aura, which pulses with raw aberrant energy. The island’s natural cycles are failing, and even the mighty [[Saurian|Saurians]], created to resist aberrant energy, find themselves tested as the corruption spreads.
 
-> [!note]- Behind the screen: Ketharion
+> [!note]- Behind the screen
+> **Ketharion**
+>
 > [[Ketharion]], who sealed him in, had known him as Aelarion Brightscale, the name on the logs below. One was a [[Sun Speaker]] and the other a scientist. They were friends and equals, and they built the [[Endless Sun]] side by side. Brightscale may also have worked with [[Iris Andras]] on [[Mokoweri]], in the study of aberrant corruption. The logs don't say what Brightscale was doing when it broke.
 
-> [!note]- Behind the screen: the whispers
+> [!note]- Behind the screen
+> **The whispers**
+>
 > The [[Endless Sun]] was Brightscale's idea, and he couldn't finish it. He heard [[Ishna|Ishna's]] whispers, and they encouraged him to experiment on himself, because it would give him the knowledge he lacked. He did it in secret. Neither [[Ketharion]] nor [[Iris Andras]] knew.
 >
 > He had also stolen a piece of [[Yōkuro no Ki]] for the machine and lied to Ketharion about it (see [[Endless Sun]]).
 >
 > The knowledge was a trap. What he learned worked, and the machine ran, but it left Ishna a way in. He didn't know that.
 
-> [!note]- Behind the screen: Aeloria
+> [!note]- Behind the screen
+> **Aeloria**
+>
 > Once free, Syuul attacked [[Aeloria]] with the help of one of its own Elders, [[Elder Kirex|Kirex]] (see [[Attack on Aeloria]]).
 
 **Current State:** Lord Syuul is a **psionic demigod**, a being whose mind can twist reality, subdue the wills of others, and warp the natural world. The air around him crackles with invisible psionic energy, distorting light and sound. Those who encounter him feel their minds being unraveled—paranoia, delusions, and madness take root in anyone too close for too long. His physical form, once noble, is now a grotesque fusion of [[Solaran]] and illithid traits: elongated limbs, pallid skin stretched thin over alien musculature, and a head dominated by writhing tentacles.

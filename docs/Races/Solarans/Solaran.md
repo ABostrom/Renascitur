@@ -9,7 +9,7 @@ aat-race-tier: elder
 spoken-language: "[[Elyssan]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 
 # Solaran
@@ -43,7 +43,9 @@ The Solarans are an ancient and advanced civilization deeply connected to celest
 
 Fire is their element and high summer their season, the long day that never wants to end. Their hunger for answers never cools, and they chase each question as if the light might go out before they reach the end of it. No people has known more, and none has been less able to leave a thing alone. They built suns rather than let a day close, and they dread the turning more than anyone.
 
-> [!note]- Behind the screen: open threads
+> [!note]- Behind the screen
+> **Open threads**
+>
 > Midsummer is their holiest day; lives are kept in chambers of memory; the [[Divine Soul|Ba Ntr]] are raised as lamps for their people.
 
 - Valuing knowledge, wisdom, and cosmic harmony.  

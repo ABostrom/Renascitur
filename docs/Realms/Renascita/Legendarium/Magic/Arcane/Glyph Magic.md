@@ -13,7 +13,7 @@ society: ''
 realm: "[[Renascita]]"
 era: ''
 created: '2025-05-17'
-updated: '2026-12-13'
+updated: '2026-12-29'
 ---
 
 ## Description
@@ -36,7 +36,9 @@ Thraysia is one of the only cultures in the world that uses magic in any form. E
 ### The Bareheaded
 Below the sirrat lies a rumour so deep that even maji treat it as myth: the [[Nafsar|bareheaded]], who cast magic directly from the soul with no glyph at all, and no kolah. Those who stumble on it are found and erased like anyone who learns the sirrat.
 
-> [!warning] Behind the screen: the great secret
+> [!warning] Behind the screen
+> **The great secret**
+>
 > The great secret of the sirrat is that **anyone can be a tilsimar**. Tilsim needs no gift and no bloodline. All it takes is the ink, a hand that can draw or inscribe, and the knowledge of how it is done. That is why the sirrat is forbidden and why the Order's redactors exist: the Majlis's power rests on the people of the Magocracy never learning that the magic ruling them is something they could do themselves. It is also why the Sultan of Zahirah, kept ignorant of the true workings of magic, is "no mage".
 >
 > **The ink** is the other half of the secret. Tilsim-ink is made from the harvested blood of [[Aberrations|aberrations]]. The magic that orders the Magocracy is written in the blood of the corruption it claims to hold back.

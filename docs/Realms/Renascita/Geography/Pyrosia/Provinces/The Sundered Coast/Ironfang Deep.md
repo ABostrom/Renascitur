@@ -9,7 +9,7 @@ inside: ''
 nature: lair
 controlled_by: "[[Ferrousania]]"
 created: '2026-12-09'
-updated: '2026-12-09'
+updated: '2026-12-29'
 ---
 
 %% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%
@@ -28,5 +28,7 @@ The lair of an ancient iron dragon, and the hiding place of the [[Time piece of 
 
 ## Adventure Hooks
 
-> [!note]- Behind the screen: open threads
+> [!note]- Behind the screen
+> **Open threads**
+>
 > The name comes from the old maps; its place beneath Thornford, where the Ashen Range begins, is not settled.

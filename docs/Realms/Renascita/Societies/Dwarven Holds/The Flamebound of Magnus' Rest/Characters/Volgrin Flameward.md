@@ -25,7 +25,7 @@ magic: []
 titles:
   - "[[Pyrethane]]"
 created: '2025-04-19'
-updated: '2026-12-09'
+updated: '2026-12-29'
 ---
 
 > *"I was a child when the night came. [[Magnus]] gave me fire. I have never let it go."*
@@ -92,7 +92,9 @@ He is quiet, steady, and feared even among his own. Children believe he no longe
 - The oath **"By Flameward's Gaze"** is used in courts and sacred rites  
 - His sigil—a broken mountain with a flame inside—is stamped on every Radiant-forged artifact
 
-> [!note]- Behind the screen: open threads
+> [!note]- Behind the screen
+> **Open threads**
+>
 > **Open:** is the Tome of Thousand Nights a written book or a sung epic, and who first set it down?
 
 ---
