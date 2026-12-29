@@ -4,7 +4,7 @@ status: draft
 tags: []
 topic: ''
 created: '2024-12-29'
-updated: '2026-12-28'
+updated: '2026-12-29'
 aliases:
   - Divine Souls
   - Ba Ntr
@@ -41,7 +41,7 @@ The [[Saurian|Saurians]] await a Divine Soul as the golden child of [[The Prophe
 > [!note]- Behind the screen: open threads
 > Only the Solaran and Saurian names for a Divine Soul are known. Other peoples will have their own.
 > - [[Hyperion, The Fallen|Hyperion]] may be the exception among the God Hand: an empty imitation wearing Unimus's body, with no Divine Soul inside.
-> - [[Tiamat]] may be another. She hatched from the fall of the [[Endless Sun]].
+> - [[Tiamat]] may be another. Her strength came from the corruption of the [[Endless Sun]].
 > - The God Hand slow the cycle twice over. Each corrupted Divine Soul is missing from it, and the souls it slays are twisted into [[Aberrations]] and never return.
 > - Every soul may need [[Luxar]] and [[Noxar]] bound together to hold stable, a balanced pair, as the Solarans saw them.
 > - The Solarans lived long enough to watch a soul come back remembering, and took it for a sacred bloodline. The bloodline is their belief, not the truth.

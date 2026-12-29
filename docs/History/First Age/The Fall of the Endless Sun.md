@@ -3,7 +3,7 @@ components: [event]
 status: draft
 tags: []
 aliases: []
-aat-event-start-date: 8500
+aat-event-start-date: 9000
 aat-render-enabled: true
 timelines:
   - first-age
@@ -19,8 +19,8 @@ created: '2025-04-20'
 updated: '2026-12-29'
 ---
 
-The [[Endless Sun]] is corrupted by [[Ishna]]’s influence. What was meant to heal begins to unravel reality. Aberrant storms sweep across [[Solaran]] space. The age of collapse begins.
+The [[Endless Sun]] has been working for some time when it is corrupted by [[Ishna]]’s influence. What was meant to heal begins to unravel reality. Aberrant storms sweep across [[Solaran]] space. The collapse is quick. In a matter of days, or weeks at most, [[Collapse of Solara|Solara itself is gone]].
 
-A dragon was born in the fall as well, an aberration. [[Ardanus]] would die fighting it five hundred years later, in the [[Collapse of Solara]].
+The corruption reached a dragon as well, and made it far stronger than it had been. [[Ardanus]] died fighting it.
 
 From the Sun's tainted light, [[Ishna]] drew a will. What had been a hunger in the dark became a being, and its rampage would one day drive [[Vecna]] to [[The Forge Wars]].

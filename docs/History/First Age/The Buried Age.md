@@ -35,7 +35,7 @@ The great events of it, in order:
 This is by far the longest part of their history. Whole ages of Solaran life came and went inside it, and by the end there were already ruins of their own that they could not explain.
 
 ## The Afternoon
-*5500 to 8500*
+*5500 to 9000*
 
 [[Ishna Awakens|Ishna stirred]] around 5000, far out in the void, and the corruption seeped into the world over centuries. It came first as bad dreams, then as [[Ishna Corrupts Mortals|whispers and secret cults]]. The Solarans had nothing in their history to compare it to, and were slow to see it for what it was.
 
@@ -43,20 +43,25 @@ Then souls stopped coming back in the numbers they should. That was Ishna's doin
 
 Not everyone agreed to it. Some Solarans rejected the project outright. They, or their children, went underground and sealed themselves away from the world, and became the [[Ferrun]]. Whether they closed the doors before the fall or after it is open.
 
-The Endless Sun burned well for fifteen hundred years. Nobody alive when it failed had ever known the sky without it.
+The Endless Sun worked. It had been working for some time before Ishna's corruption got into it, and that may be why it did: the machine was contesting them. How long it ran first remains open. So does how Ishna could have realised anything, when they could not choose until the Sun fell.
 
 [[Syuul, The Devourer|Syuul]] was one of their most respected scientists, and nobody thought to doubt him. He had gone over to the corruption while he studied it, and he worked against his own people from inside for years.
 
 ## The Evening
-*8500 to 10000*
+*9000 to 10000*
 
-[[The Fall of the Endless Sun|The Endless Sun broke]], rotted through by [[Ishna]] with Syuul's help. The far worlds went first, one at a time, over five hundred years. [[Collapse of Solara|Solara fell]] in 9000, and Per Akhet went under when its light failed. Its people sought refuge on Mokoweri, and stayed. Elsewhere a few ships and a few gates brought home the people who were left, and their children had other names for themselves.
+[[The Fall of the Endless Sun|The Endless Sun broke]], rotted through by [[Ishna]] with Syuul's help. The far worlds went dark one after another and [[Collapse of Solara|Solara fell]] with them, all of it in 9000 and within days or weeks. Per Akhet went under when its light failed. Its people sought refuge on Mokoweri, and stayed. Elsewhere a few ships and a few gates brought home the people who were left, and their children had other names for themselves.
 
 The [[Saurian|Saurians]] lived through all of it. The Solarans had made them to withstand corruption, and they did. The Solarans had wronged them badly in the making, had come to know it, and ran out of time to put it right.
 
-The dragon [[Tiamat]] was born in the fall, and she had a brood. The Solarans converted some of it, partly by bioengineering, the craft that had made the Saurians. The metallic dragons come from those. It may have been [[Ardanus]] who made them, as a scientist, to help him against her. Whether the dragons had any say in it remains open.
-
 Everything since runs from the fall. The Solarans were good people up to the end, and then it all spilled out at once. The [[Aberrations|aberrations]] came out of it, and [[Ishna]] with a will of their own. So did the [[Rahalan Nomads]], from the ships [[Tin Asuf]] launched, and the bargains of [[Infernum]], from the Solarans who were trapped there and desperate. The [[Celestar]] shut the gate of [[Imperium]] on their own people that day and have never doubted it. In [[The Second Age]] the whole universe went to war with Ishna behind [[Vecna]], in [[The Forge Wars]].
+
+## The Dragons
+Dragons may not belong to [[Renascita]] at all. They may have travelled here across the ether, from world to world, and the Solarans had to fight them and find some way to handle them. When they first came remains open.
+
+[[Tiamat]] already existed in some form, and she had a brood. The Solarans converted some of it, partly by bioengineering, the craft that had made the [[Saurian|Saurians]]. The metallic dragons come from those. It was done before the Sun fell, because there was no time after. It may have been [[Ardanus]] who made them, as a scientist, to help him against her. Whether the dragons had any say in it remains open.
+
+When the Endless Sun was corrupted, the corruption made Tiamat far stronger. Ardanus died fighting her as Solara fell.
 
 ## How It Was Forgotten
 1. **The land covered it.** Sand came over Solara, the sea over Per Akhet and jungle over the works on Mokoweri.
