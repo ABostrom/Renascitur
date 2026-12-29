@@ -9,11 +9,13 @@ inside: ''
 nature: ''
 controlled_by: ''
 created: '2023-11-12'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 Beyond the [[Embered Caverns]], where the causeway ends, there is a door that still opens for anyone who walks up to it. On the other side the lamps come on. They come on one after another down the length of a black glass corridor, with a small sound like a tongue being clicked, as they have for every person who ever came to work here in the morning.
 
 The [[Solaran|Solarans]] built these laboratories under [[Mokoweri]] to find out what was happening to the souls of the dead, and whether it could be stopped. [[Iris Andras]] had charge of it. They were clever, and kind to each other, and they were running out of time. There are still cups on the desks.
+
+They chose somewhere remote on purpose. The jungle was dangerous even then.
 
 > [!tip] At the table
 > The air is dry, and nothing smells old. Under the glass floor there are machines, and some of them are running. The corridors move: doors that were on the left on the way in are on the right on the way out, and always lead somewhere sensible, if you are a member of staff.
