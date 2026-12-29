@@ -1,0 +1,6 @@
+# Where a Great House older than the Empire did its business in the Third Age: cities of the coast that stood before
+# the Psychic Schism and fell in it. Never a city of the Empire: those were built after the Schism.
+# The Silverhands handled money "for cities and lords up and down the coast", and had their bank in Baldur's Gate.
+values = [
+  "[[The Ruins of Baldur's Gate]]", "[[The Ruins of Vaelhaven]]", "[[The Ruins of Hearthwater]]", "[[The Ruins of Marrowmouth]]",
+]

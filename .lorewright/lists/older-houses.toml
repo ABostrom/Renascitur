@@ -1,0 +1,5 @@
+# Great Houses that are older than the Firebrand Empire, so history can put them before 4A 100 and in the Third Age.
+# Aaron, 27 December 2026: "One or two precede it". The Silverhands were bankers before the Psychic Schism, and House
+# Lyrandar "was already old when the Psychic Schism came".
+[groups]
+yes = ["House Silverhand", "House Lyrandar"]
