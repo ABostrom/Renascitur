@@ -1213,6 +1213,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Skaldrith",
+"components": [
+"realm"
+],
+"path": "Realms/Skaldrith/Skaldrith.md",
+"place": true
+},
+{
 "name": "Slagford",
 "components": [
 "landmark"
