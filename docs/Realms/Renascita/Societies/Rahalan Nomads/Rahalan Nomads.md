@@ -15,7 +15,7 @@ seats_of_power: []
 allied_factions: []
 rival_factions: []
 created: '2023-06-18'
-updated: '2026-12-26'
+updated: '2026-12-29'
 races:
   - "[[Rahalan]]"
 homeland: ''
@@ -57,13 +57,13 @@ Two things are expected of anyone who lives in the ebawel. *Asshak* is honour, s
 
 # Illen, the Green
 
-Every Rahalan has the same dream at some point. They are standing in deep grass, there is running water nearby, and the air smells of rain. Most of them have never seen any of those things. They call the place *Illen*, the green pastures, and they take it to be the garden from [[The Tale of Tin Asuf]], the one their people lived in before the sand.
+Every Rahalan has the same dream at some point. They are standing in deep grass, there is running water nearby, and the air smells of rain. Most of them have never seen any of those things. They call the place *Illen*, the green pastures, and they take it to be the garden from [[The Tale of Asuthenia]], the one their people lived in before the sand.
 
 It comes up all the time in ordinary life. Children play at being rich in Illen. Lovers promise each other a tree there. An old hunter who is close to death will say they can smell the grass.
 
 They don't agree on what it is.
 
-- **It is ahead of them.** The wolf clans believe Illen still exists and that [[Tin Asuf]] is walking there. In their telling she said *follow me*. Wolf ships go further into the deep desert than anyone else's, and some haven't come back.
+- **It is ahead of them.** The wolf clans believe Illen still exists and that [[Asuthenia]] is walking there. In their telling she said *follow me*. Wolf ships go further into the deep desert than anyone else's, and some haven't come back.
 - **It is gone.** The lion clans say it burned, that she said *don't follow me*, and that chasing it gets people killed. The desert is home now. With six ships, theirs is the view most outsiders hear.
 - **It is where the dead go.** The hyena clans say the *tedis* leads there, so nobody living has any business looking for it. They are cheerful about funerals.
 - **They won't say.** The elephant clans claim to remember it. Ask, and they change the subject.
@@ -167,7 +167,7 @@ A Gaia sails the desert as other ships sail the sea. Her roots have grown togeth
 
 #### The First Seeds
 
-Every Gaia comes down from the ancient seeds. The first ships grew from them, and each generation since has been born of the last, mother to daughter, down to the ships that sail now. The lineage is clear at its two ends. In the middle it is broken, and there are generations of ships whose names no one can give. What is known is set down in [[The Lineage of the Ships]]. What is told to children is [[The Tale of Tin Asuf]].
+Every Gaia comes down from the ancient seeds. The first ships grew from them, and each generation since has been born of the last, mother to daughter, down to the ships that sail now. The lineage is clear at its two ends. In the middle it is broken, and there are generations of ships whose names no one can give. What is known is set down in [[The Lineage of the Ships]]. What is told to children is [[The Tale of Asuthenia]].
 
 #### The Memory in the Wood
 
@@ -200,9 +200,9 @@ For the Rahalans, the Gaia vessels are more than architectural marvels; they are
 
 # Behind the Screen
 
-- **The Gaia's lineage.** The Gaia vessels come from the seeds of the World Tree on [[Mokoweri]], [[Mokoruuth]], and the [[Eversoul Grove]] that [[Iris Andras]] discovered there in the [[The First Age|First Age]]. The Sila Trees of the hidden oases are as far back as the Rahalans can trace them. How the seeds came from Mokoweri to [[Solara]] is not known. [[Tin Asuf]] carried the last twelve of them out of it. Because of that lineage nothing in a Gaia's ordinary life can corrupt her, however long she lives or however much rot she strains out of her clan.
+- **The Gaia's lineage.** The Gaia vessels come from the seeds of the World Tree on [[Mokoweri]], [[Mokoruuth]], and the [[Eversoul Grove]] that [[Iris Andras]] discovered there in the [[The First Age|First Age]]. The Sila Trees of the hidden oases are as far back as the Rahalans can trace them. How the seeds came from Mokoweri to [[Solara]] is not known. [[Asuthenia]] carried the last twelve of them out of it. Because of that lineage nothing in a Gaia's ordinary life can corrupt her, however long she lives or however much rot she strains out of her clan.
 - **A science they don't know is one.** The Rahalan are of mixed descent, in part from the [[Solaran|Solarans]], though the trace is faint after so long (see [[Rahalan]]). The Grove Shapers' craft and the rites that sustain the Gaia are ancient Solaran bioscience, practised as spirituality by people who don't know what it is.
-- **The ships are people.** The twelve first mothers were women. They were Solarans who took the last seeds into their own bodies and became the arks, so that thousands of others could live (see [[Tin Asuf]]). Tin Asuf was a ship before any of them, the original seed bearer. She taught the twelve how to go on birthing ships, each with a [[Solaran]] grove warden at its core, and she rose from it a god. None of the first ships is still sailing, and the ships of today are their descendants. Each of them still has a person at her core, because the rite has never stopped (see [[Arawen]]). The clans know who went into their own ship. They don't know it goes all the way back. They speak of a ship as a mother and of her line as a family, and have no idea how exact that is.
+- **The ships are people.** The twelve first mothers were women. They were Solarans who took the last seeds into their own bodies and became the arks, so that thousands of others could live (see [[Asuthenia]]). Asuthenia was a ship before any of them, the original seed bearer. She taught the twelve how to go on birthing ships, each with a [[Solaran]] grove warden at its core, and she rose from it a god. None of the first ships is still sailing, and the ships of today are their descendants. Each of them still has a person at her core, because the rite has never stopped (see [[Arawen]]). The clans know who went into their own ship. They don't know it goes all the way back. They speak of a ship as a mother and of her line as a family, and have no idea how exact that is.
 - **The bond has happened before.** What passes between a clan and its Gaia is close kin to what [[Iris Andras]] did when she gave herself to the World Tree and rose as [[Irasandra]]. She too called herself a Grove Shaper.
 - **The beast in the blood.** The gifts are ancient Solaran biotech, still running in the blood and the wood. Iris Andras's great work before the tree was the bio-engineering of the [[Saurian|Saurians]], and this is the same science turned about. The Saurians are beasts given minds like a person's. The Rahalans are people with a beast's mind melded into their own.
 - **The ark.** The beasts in the blood are the true beasts of the desert, as they were before the land died and its creatures turned. The Solarans hid them in the seeds, and the Gaia have kept them clean ever since. What a hawk clan carries may be the last clean hawk there is.

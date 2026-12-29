@@ -10,7 +10,7 @@ society: "[[Rahalan Nomads]]"
 realm: "[[Renascita]]"
 era: ''
 created: '2026-12-25'
-updated: '2026-12-25'
+updated: '2026-12-29'
 ---
 ## Description
 Arawen, the fruiting, is how the [[Rahalan Nomads]] bring a new ship into the world. City people call it the Blooming Ceremony. It begins when a Gaia produces a heartseed and finishes many years later, when the grown ship leaves with a clan of its own. Most Rahalans live and die without seeing one.
@@ -36,6 +36,6 @@ A Gaia never stops growing, which is why the oldest ships are the largest.
 Every ship has a Grove Shaper to look after it, and the post is held for life. Many ask to be laid in the Heartroot at the end, alongside the tamerawt their ship grew from.
 
 ## Behind the Screen
-- **Where it comes from.** [[Tin Asuf]] taught this to the twelve women who became the first ships. The Rahalans still do it the way she did, but no longer know that it came from her or from the [[Solaran|Solarans]].
+- **Where it comes from.** [[Asuthenia]] taught this to the twelve women who became the first ships. The Rahalans still do it the way she did, but no longer know that it came from her or from the [[Solaran|Solarans]].
 - **What the clan knows.** They know who their own ship grew from, and remember the name. They don't know that the first ships began the same way.
 - **Open:** how the tamerawt is chosen, and how much of the person is left in the ship.

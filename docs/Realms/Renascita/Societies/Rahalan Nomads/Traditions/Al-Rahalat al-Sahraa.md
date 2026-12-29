@@ -11,7 +11,7 @@ society: "[[Rahalan Nomads]]"
 realm: "[[Renascita]]"
 era: ''
 created: '2026-12-06'
-updated: '2026-12-24'
+updated: '2026-12-29'
 ---
 ## Description
 The Al-Rahalat al-Sahraa, the Journey of the Desert Nomads, is the traditional rite of passage of the [[Rahalan Nomads]]. That is the Thraysian name for it, and the one written in books. The Rahalans say *Asikel n'Asuf*, the journey into the wild, or just the Asikel. A young Rahalan must venture into the treacherous desert alone and return with a trophy from a fearsome creature: an aberrant beast of the clan's own line. The wolf clans hunt the twisted wolf, the hawk clans the twisted hawk. Many who attempt the rite do not return, for the dangers of the desert and its monstrous inhabitants are many.
@@ -23,7 +23,7 @@ The weapons that adventurers and warriors pay so much for are made from other be
 ## The Waking
 The journey is also when the beast in the blood comes awake (see [[Rahalan Nomads#Clans and Motherships]]). The clan's ship stirs it, and the young Rahalan walks out into the sand with it newly roused and nobody near to help. It does not always go well.
 
-The Rahalans call it *asuf*, after [[The Tale of Tin Asuf|Tin Asuf]], which is their word for the open wild and for the loneliness a person feels in it. They use it too for how much of the beast is in someone. A child has none. A good hunter has enough. Someone with too much goes quiet at the fire and sits facing the dark, and the others start to watch them.
+The Rahalans call it *asuf*, which is their word for the open wild and for the loneliness a person feels in it. They use it too for how much of the beast is in someone. A child has none. A good hunter has enough. Someone with too much goes quiet at the fire and sits facing the dark, and the others start to watch them.
 
 ## Names and Outcasts
 Rahalans are named according to their lineage. Once they succeed in the trial, they gain a second name, from the beast they killed or the profession they have chosen. Rahalans who fail their trial are considered outcasts and must leave the herd.
