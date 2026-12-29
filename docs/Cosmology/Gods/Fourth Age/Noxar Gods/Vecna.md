@@ -34,7 +34,7 @@ children:
 friends: []
 rivals: []
 created: '2023-06-18'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 # God of Death, The Anima Mea
 
@@ -44,7 +44,7 @@ He gave it away. That was how he rose. The lamps of the city were his, and its w
 
 He is the god of death now. Those who want to understand it pray to him, and those who want a little longer. His symbol is an hourglass lying on its side.
 
-He resides in the realm of [[Nihilum]].
+He resides in the realm of [[Kyomura]].
 
 ## The Binding of Ishna
 

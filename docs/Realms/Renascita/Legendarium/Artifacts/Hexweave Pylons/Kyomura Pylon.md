@@ -9,7 +9,7 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-29'
 ---
-Location: [[Nihilum]]
+Location: [[Kyomura]]
 Status: Offline

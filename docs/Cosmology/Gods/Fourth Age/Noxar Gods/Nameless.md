@@ -10,13 +10,13 @@ residence: ''
 era_of_emergence: ''
 worshipped_by: []
 created: '2023-06-18'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 # God of Secrets, The Nameless
 
 Nobody knows what this god is called or where they came from. Their shrines are blank walls, and an empty space is the only symbol they have. People write down something they can never tell anyone, press the page to the wall and burn it.
 
-They reside in the realm of [[Nihilum]]
+They reside in the realm of [[Kyomura]]
 
 ## The White Wall
 
