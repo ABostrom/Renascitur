@@ -7,10 +7,10 @@ topic: the Solarans of the First Age, and how they were forgotten
 created: '2026-12-26'
 updated: '2026-12-29'
 ---
-What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sight of it, and what each piece of it looks like today. Years count from [[Creation of the World|the making of the world]]. The peoples who came from the outer planes had many millennia behind them there before [[The World Trees Take Root|the ways opened]].
+What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sight of it, and what each piece of it looks like today. Years count from [[The World Trees Take Root|the coming of the peoples to Renascita]]. They had many millennia behind them on the outer planes, but nothing before then is recorded.
 
 ## The Morning
-*250 to 1000*
+*50 to 1000*
 
 [[Aelion]] [[The Elder Races Are Blessed|blessed]] the Solarans, and they built their first cities in the green basin where [[Solara]] would stand. They lived beside the other [[Elder Races]] in [[Golden Age of Harmony|a long peace]]. The first [[Sun Topaz]] was grown in this time. The morning ended when they finished the [[Ab Solara]].
 
