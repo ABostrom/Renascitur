@@ -7,14 +7,14 @@ setting: []
 leads_to: ''
 follows: ''
 created: '2026-12-26'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 # The Blakesly Saga
 
 The campaign that broke the world. It ran in the last days of [[The Third Age]] and ended 250 years later, in [[The Fourth Age]]. What follows comes from the campaign's own notes, so play may have gone differently in places.
 
 ## Premise
-Lord [[Dorian|Dorian Blakesly]] invites a handful of strangers to dinner at Vanderboren Manor, outside what is now [[The Ruins of Baldur's Gate]]. He tells them that a grand duke means to overthrow the city's council, and pays them to prove it. He has no proof himself, and he has not told them what he really wants.
+Lord [[Dorian|Dorian Blakesly]] invites a handful of strangers to dinner at Vanderboren Manor, outside what is now [[The Ruins of Silverquay]]. He tells them that a grand duke means to overthrow the city's council, and pays them to prove it. He has no proof himself, and he has not told them what he really wants.
 
 ## Theme
 Everybody in it is told less than they need to know. By the time the company understands what it is carrying, it has already let it out.

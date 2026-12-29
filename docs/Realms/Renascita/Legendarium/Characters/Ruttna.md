@@ -27,7 +27,7 @@ children: []
 friends: []
 rivals: []
 created: '2026-12-26'
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 # Ruttna
 
@@ -40,7 +40,7 @@ He ran into the night until he came to the biggest tree in the forest. It had be
 
 He believes that everything can be joined through the spores, and be at peace. He is still afraid of his father, and he wants his mother back.
 
-He sailed with the Iron Mast Company. He was also at the citadel when [[Baelok]] made his rescuers kill him, and it was Ruttna who took Vecna's eye. He met the others again in the vault below [[The Ruins of Baldur's Gate]], where he had to explain where he had been.
+He sailed with the Iron Mast Company. He was also at the citadel when [[Baelok]] made his rescuers kill him, and it was Ruttna who took Vecna's eye. He met the others again in the vault below [[The Ruins of Silverquay]], where he had to explain where he had been.
 
 > [!note]- Behind the screen
 > [[Vecna]] had chosen him as a [[Chosen of the Twilight|champion]], and he half knew it.

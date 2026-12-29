@@ -21,7 +21,7 @@ settlements:
   - "[[Leonford]]"
   - "[[Lumenmere]]"
 created: '2025-04-21'
-updated: '2026-12-24'
+updated: '2026-12-29'
 ---
 
 ## Overview
@@ -34,6 +34,7 @@ The political and cultural heartland of the Empire. Fertile, stable, and heavily
 
 ## Notable Locations
 - [[Candle Keep]]
+- [[The Ruins of Silverquay]]
 
 ## Notes
 Home to the capital and central bureaucracy. The seat of the High Imperator.

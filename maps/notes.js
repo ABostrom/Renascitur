@@ -1517,14 +1517,6 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
-"name": "The Ruins of Baldur's Gate",
-"components": [
-"landmark"
-],
-"path": "Realms/Renascita/Geography/Pyrosia/Provinces/Ashen Plains/The Ruins of Baldur's Gate.md",
-"place": true
-},
-{
 "name": "The Ruins of Elturel",
 "components": [
 "landmark"
@@ -1562,6 +1554,14 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Provinces/The Sundered Coast/The Ruins of Saltspire.md",
+"place": true
+},
+{
+"name": "The Ruins of Silverquay",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Pyrosia/Provinces/Ashen Plains/The Ruins of Silverquay.md",
 "place": true
 },
 {
@@ -5812,9 +5812,9 @@ window.VAULT_NOTES = [
 {
 "name": "Tiamat",
 "components": [
-"deity"
+"character"
 ],
-"path": "Cosmology/Gods/Fourth Age/Noxar Gods/Tiamat.md",
+"path": "Realms/Renascita/Societies/Quintumvirate/Characters/Tiamat.md",
 "place": false
 },
 {

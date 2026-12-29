@@ -15,7 +15,7 @@ rival_houses: []
 era_founded: ''
 era_extinct: ''
 created: '2023-06-18'
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 ## Domain
 *Hospitality*
@@ -39,6 +39,6 @@ _Responsible for trade, inns, taverns, and diplomacy within the Firebrand Empire
 House Silverhand serves a critical role within the Firebrand Empire, overseeing trade, inns, taverns, and diplomacy. Known for their domain of hospitality, they are headquartered in [[Lion's Rest]] at the [[Gatherhold]].
 
 ## History
-Before the [[Psychic Schism]] the Silverhands were bankers. They handled money, trade and brokerage for cities and lords up and down the coast, and owned a popular newspaper. Only a Silverhand knew where the vault was. It lay in the catacombs beneath the city that is now [[The Ruins of Baldur's Gate]]. The dwarves made its door, and it opens to the dwarven word for gold.
+Before the [[Psychic Schism]] the Silverhands were bankers. They handled money, trade and brokerage for cities and lords up and down the coast, and owned a popular newspaper. Only a Silverhand knew where the vault was. It lay in the catacombs beneath the city that is now [[The Ruins of Silverquay]]. The dwarves made its door, and it opens to the dwarven word for gold.
 
 Benedict Silverhand was head of the family when the city fell.
