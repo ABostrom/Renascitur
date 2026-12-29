@@ -30,3 +30,6 @@ In [[the First Age]] the three were looked on almost as the pillars of creation.
 These ancient living conduits bind [[soul]], nature, and magic into one vast, interconnected lattice.
 
 Their roots reach out into the outer planes, and down into the [[Machinery of Death]] itself. Souls bound for new lives rise through them and wait in the canopy, until their season comes and they drift down into a waiting body.
+
+> [!note]- Behind the screen
+> Most people may not have been able to see how a World Tree was faring. To them it looked like a great healthy tree, and only a [[Divine Soul]] could sense the souls waiting in its canopy.
