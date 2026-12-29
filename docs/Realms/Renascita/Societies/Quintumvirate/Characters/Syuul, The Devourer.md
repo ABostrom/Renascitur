@@ -38,7 +38,7 @@ updated: '2026-12-29'
 **The Release:** When the players inadvertently released Lord Syuul, the carefully maintained balance of [[Mokoweri]] began to unravel. His very presence has caused the delicate ecosystems, sustained by **[[Irasandra]]**, to wither and die. The life force that the ancient Gaian tree draws upon is being corrupted by Syuul’s psionic aura, which pulses with raw aberrant energy. The island’s natural cycles are failing, and even the mighty [[Saurian|Saurians]], created to resist aberrant energy, find themselves tested as the corruption spreads.
 
 > [!note]- Behind the screen: Ketharion
-> [[Ketharion]], who sealed him in, had known him as Aelarion Brightscale, the name on the logs below. Both were [[Sun Speaker|Sun Speakers]]. They were friends and equals, and they built the [[Endless Sun]] side by side. The logs don't say what Brightscale was doing when it broke.
+> [[Ketharion]], who sealed him in, had known him as Aelarion Brightscale, the name on the logs below. One was a [[Sun Speaker]] and the other a scientist. They were friends and equals, and they built the [[Endless Sun]] side by side. Brightscale may also have worked with [[Iris Andras]] on [[Mokoweri]], in the study of aberrant corruption. The logs don't say what Brightscale was doing when it broke.
 
 > [!note]- Behind the screen: Aeloria
 > Once free, Syuul attacked [[Aeloria]] with the help of one of its own Elders, [[Elder Kirex|Kirex]] (see [[Attack on Aeloria]]).
@@ -63,7 +63,7 @@ Despite his imprisonment, Syuul is not a passive villain. He is an ancient schem
 
 ### Research Log 1: Initial Infusion
 
-**[[Solaran]] Sunspeaker: Aelarion Brightscale** **Date: Cycle 412, Epoch of Twilight's Lament**
+**[[Solaran]] Scientist: Aelarion Brightscale** **Date: Cycle 412, Epoch of Twilight's Lament**
 
 **Log Entry:** Today marks the beginning of an unprecedented journey into the unknown. The Aberrant Energy, a force so chaotic and untamed, is now the subject of my personal experimentation. My aim is to harness this energy, to infuse it within myself, and understand its nature from within.
 
@@ -74,7 +74,7 @@ However, the process was not without pain. As the energy settled within me, I fe
 **Conclusion:** The experiment is a success, but the path ahead is fraught with uncertainty. I sense potential for great power, and equally great peril.
 ### Research Log 2: Advanced Integration
 
-**[[Solaran]] Sunspeaker: Aelarion Brightscale** **Date: Cycle 417, Epoch of Twilight's Lament**
+**[[Solaran]] Scientist: Aelarion Brightscale** **Date: Cycle 417, Epoch of Twilight's Lament**
 
 **Log Entry:** The past cycles have been a whirlwind of discovery and inner turmoil. The aberrant energy within me has grown stronger, more assertive. I have developed abilities that defy our traditional understanding of magic – manipulating reality in subtle but profound ways.
 
@@ -84,7 +84,7 @@ At times, I feel an overwhelming surge of chaotic emotions, as if the energy its
 
 ### Research Log 3: The Brink of Transcendence
 
-**[[Solaran]] Sunspeaker: Aelarion Brightscale** **Date: Cycle 423, Epoch of Twilight's Lament**
+**[[Solaran]] Scientist: Aelarion Brightscale** **Date: Cycle 423, Epoch of Twilight's Lament**
 
 **Log Entry:** My journey has brought me to the edge of what I thought possible. The aberrant energy is no longer a separate entity within me – we have become intertwined, a fusion of [[Solaran]] discipline and aberrant chaos.
 
