@@ -15,7 +15,7 @@ economy: ''
 population: ''
 founded_era: ''
 created: '2023-06-18'
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 %% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%
@@ -27,6 +27,9 @@ Port Zyranzaru is the largest and most important city in [[Mokoweri]]. It is loc
 The architecture of Port Zyranzaru is a unique blend of ancient ruins and organic growth. Some buildings are made from the sturdy stone walls of ancient ruins, while others are grown from giant mangrove trees. The city is a riot of colour, with murals and carvings decorating every surface.
 
 The people of Port Zyranzaru are a diverse and cosmopolitan group, with traders and travellers from all over the world passing through. However, they retain a distinct [[Mokoweri]] flavour, with a focus on community and cooperation.
+
+> [!note]- Behind the screen
+> The old walls are [[Solaran]]. People from the drowned city of [[Per Akhet]] took refuge here when it sank, and some of the families in the port descend from them. Nobody in the city knows it.
 
 ## The Tidebound Docks
 The [[Tidebound]] of [[Draumhavn]] keep a dock and workshops of their own in the harbour. [[Clan Deepforge]] services its submersibles there, and [[Clan Brinevein]] trades and salvages out of it.
