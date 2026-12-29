@@ -16,6 +16,8 @@ Each tree has three planes. Its people came from the middle one, which is their 
 >
 > In the First Age a root could also be travelled without a gate. That was the old way, the way the ancestors of the [[Solaran|Solarans]] had done it.
 >
+> The gates didn't reach the whole length of the Solarans' branch. From the furthest realms people took a ship to the nearest world that had one.
+>
 > The outer planes and the far worlds the [[Solaran|Solarans]] [[The Solarans Reach the Stars|travelled to]] may be much the same thing. Whether those worlds were realms along the branches remains open.
 
 The planes are drawn out in [[Planar Structure.canvas|Planar Structure]].
