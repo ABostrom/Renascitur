@@ -99,4 +99,4 @@ Their power is coveted. Their cost is often forgotten.
 > —Unknown Solartificer
 
 > [!note]- Behind the screen
-> It wasn't easy to put a gate close to a World Tree, because the gates tapped into the same structure in [[Weave|the Weave]] as the tree's roots (see [[Planes]]). In the First Age the nearest gate to [[Mokoruuth]] stood at the edge of [[Mokoweri]], by a port. Travellers may have gone on from the port to the Solarans' research facility in a small ship.
+> It wasn't easy to put a gate close to a World Tree, because the gates tapped into the same structure in [[Weave|the Weave]] as the tree's roots (see [[Planes]]). Before the [[Endless Sun]] was built there was no gate at [[Mokoruuth]] or at the [[Solaran Research Complex]]. The nearest stood at the edge of [[Mokoweri]], by a port. Travellers may have gone on from the port to the complex in a small ship.
