@@ -45,7 +45,7 @@ Not everyone agreed to it. Some Solarans rejected the project outright. They, or
 
 The Endless Sun worked, and it contested Ishna's corruption for as long as it ran. How long that was remains open. But Ishna had a way in from the start. They could not choose anything yet, but they could whisper, and the knowledge that finished the machine had come from the whispers. Aelarion Brightscale, whose idea it was, had got it by experimenting on himself in secret (see [[Syuul, The Devourer|Syuul]]). He didn't know it was a trap, and nor did anyone else.
 
-[[Syuul, The Devourer|Syuul]] was one of their most respected scientists, and nobody thought to doubt him. He turned later than that. The corruption took hold of him slowly, and once it had, he worked against his own people from inside for years.
+[[Syuul, The Devourer|Syuul]] was one of their most respected scientists, and nobody thought to doubt him. The corruption took hold of him slowly, and once it had, he worked against his own people from inside for years.
 
 ## The Evening
 *9000 to 10000*
