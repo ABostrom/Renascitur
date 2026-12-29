@@ -46,6 +46,8 @@ She has not answered in a very long while. The oldest songs speak of her as some
 
 She was a [[Solaran]], and she grew ships. When the starships went out to empty worlds they carried living things with them, two of this and a dozen of that, and somebody had to raise the hulls from seed, and somebody had to know what a frightened oryx will do in the dark. She did both. Her husband was [[Ketharion]], the high priest of [[Solara]], nine feet tall and the gentlest man in the city.
 
+Out among the stars the [[Solaran|Solarans]] had met drakes, which crossed the ether as they did (see [[The Buried Age#The Dragons|The Dragons]]). Every so often a drake burned an outpost or attacked a research station. Solaran society was so large that this was thought mundane. It gave her a reason to build quieter ships, ones that would aggravate the drakes less.
+
 ### The Fall of Solara
 
 When the [[Endless Sun]] broke, Ketharion had a city to empty. The gates of the [[Ab Solara]] were failing one after another, and he stood at the last of them and sent his people through. There was no room for animals. She had known there wouldn't be. She was already in the beast houses, opening doors.
@@ -85,5 +87,5 @@ She was one of the old gods who were killed when Ishna came through at the end o
 ### Threads
 
 - **What the clans heard.** She did say both things. The wolf clans and the lion clans are each half right.
-- **Her name.** Tin Asuf is what other people called her. Her own name is lost. Ketharion knew it, and Ketharion was a [[Divine Soul]] and has been born again.
+- **Her name.** Tin Asuf is what other people called her. Her own name is lost. It was Asuthenia. Ketharion knew it, and Ketharion was a [[Divine Soul]] and has been born again.
 - **Ketharion.** He died on Mokoweri without learning that she had lived. They both went on saving people until the end.

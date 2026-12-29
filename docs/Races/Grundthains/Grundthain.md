@@ -9,7 +9,7 @@ aat-race-tier: "[[Elder Races]]"
 spoken-language: "[[Karathic]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 
 # Grundthain
@@ -38,7 +38,9 @@ The Grundthain are towering beings of elemental power and harmony, intrinsically
 
 Earth is their element and deep winter their season. Stone outlasts the cold, and a Grundthain forge burns hottest when the world outside is frozen. They are stubborn and slow to trust, and they build their halls to be held rather than admired. A Grundthain's word, once given, is iron, and they keep it through the worst of the cold. To them the end of a world is only the long night before the reforging.
 
-> [!note]- Behind the screen: open threads
+> [!note]- Behind the screen
+> **Open threads**
+>
 > The forges are lit hottest at midwinter, and the dead go back to the anvil.
 
 ### The first spring

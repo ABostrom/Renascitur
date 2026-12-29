@@ -7,7 +7,7 @@ opposed_by: ''
 related_forces: []
 part_of: "[[Aeternum]]"
 created: '2025-02-01'
-updated: '2026-12-09'
+updated: '2026-12-29'
 ---
 # [[Aelion]], The First Dawn
 
@@ -36,5 +36,7 @@ Despite his wisdom, [[Aelion]] did not perceive the shadow hidden within his own
 ## Worship and Legacy
 Among the [[Solaran]], [[Aelion]] is revered as the First Light and the Eternal Guide. His ancient teachings are preserved in the [[Lex Solara]], a collection of celestial laws written in the language of [[Luxan]]. Some sects believe that rekindling the [[Celestial Flame]] could undo the flaw of [[Ishna]] and restore the perfection of the original cycle.
 
-> [!note]- Behind the screen: open threads
+> [!note]- Behind the screen
+> **Open threads**
+>
 > The [[Lex Solara]] may be no book at all (see [[Sun Speaker]]).

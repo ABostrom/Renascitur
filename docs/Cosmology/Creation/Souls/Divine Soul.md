@@ -38,7 +38,9 @@ Ba Ntr is the Solaran word for a Divine Soul, and the [[Solaran|Solarans]] rever
 
 The [[Saurian|Saurians]] await a Divine Soul as the golden child of [[The Prophecy of the Golden Dawn]].
 
-> [!note]- Behind the screen: open threads
+> [!note]- Behind the screen
+> **Open threads**
+>
 > Only the Solaran and Saurian names for a Divine Soul are known. Other peoples will have their own.
 > - [[Hyperion, The Fallen|Hyperion]] may be the exception among the God Hand: an empty imitation wearing Unimus's body, with no Divine Soul inside.
 > - [[Tiamat]] may be another. Her strength came from the corruption of the [[Endless Sun]].

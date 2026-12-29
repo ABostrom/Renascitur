@@ -9,7 +9,7 @@ aat-race-tier: ''
 spoken-language: []
 related-cultures: []
 created: '2026-12-06'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 # Human
 
@@ -35,7 +35,9 @@ That is why [[Valtor]] chose them.
 
 Air is their element and spring their season, the wind that never settles. No other people adapts as they do. Humans build new cities on the bones of the old races without a second thought, and when those fall they start again. They forget as fast as they learn, and every generation is sure it will not repeat the last one's mistakes. That certainty has raised their greatest champions, and their worst tyrants.
 
-> [!note]- Behind the screen: open threads
+> [!note]- Behind the screen
+> **Open threads**
+>
 > Humans keep few rites of their own and borrow many, and they mark beginnings more than endings.
 
 ## Abilities

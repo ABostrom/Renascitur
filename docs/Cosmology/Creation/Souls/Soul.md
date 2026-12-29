@@ -4,7 +4,7 @@ status: draft
 tags: []
 topic: ''
 created: '2023-06-18'
-updated: '2026-12-26'
+updated: '2026-12-29'
 aliases:
   - soul
 ---
@@ -38,7 +38,9 @@ Every soul kept from the machinery drains the charge, whoever keeps it.
 
 Since the Schism, a soul passes through the machinery and comes out still carrying part of the Luminis of the life before. The rest is lost, so no soul grows great on what it carries. It only grows tired. No one remembers why. It is felt in the soul, a tiredness that has no name, and the fuller the life before, the sooner it settles on the new one. The old grow heavy long before their years. It is in the bones of this age. People feel it in a grandmother who sighs at a sunrise, in a young soldier who already seems spent, and in the way so few expect anything to get better.
 
-> [!note]- Behind the screen: open threads
+> [!note]- Behind the screen
+> **Open threads**
+>
 > **Kept as mysteries on purpose:** how the extraction fails since the Schism (only the effect is known); what [[Solara]] holds when it is opened (a mending, a forced turning, or something else); the full cost of the failed extraction; whether [[Luxar]] and [[Noxar]] must bind together to make a stable soul; what became of [[Tau, Sin Manifest|Tau's]] soul.
 
 ## Divine Souls

@@ -9,7 +9,7 @@ residence: ''
 era_of_emergence: ''
 worshipped_by: []
 created: '2023-06-18'
-updated: '2026-12-09'
+updated: '2026-12-29'
 ---
 [[Ishna]] could twist and contort the souls of mortals into unnatural [[aberrations]].
 
@@ -56,5 +56,7 @@ When the world was reformed after the release of [[Ishna]] from their imprisonme
 > [!note] Behind the screen
 > The party saw the betrayal at the forge played out (see [[Betrayal of Vecna]]).
 
-> [!note]- Behind the screen: open threads
+> [!note]- Behind the screen
+> **Open threads**
+>
 > The sword [[Vecna]] gave Kas was the Blade of [[Typhon, The Archon of Death|Typhon]], reforged (see [[Kas Finds the Blade of Typhon]]).

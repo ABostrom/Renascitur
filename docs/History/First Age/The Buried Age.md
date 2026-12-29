@@ -59,7 +59,7 @@ The [[Saurian|Saurians]] lived through all of it. The Solarans had made them to 
 Everything since runs from the fall. The Solarans were good people up to the end, and then it all spilled out at once. The [[Aberrations|aberrations]] came out of it, and [[Ishna]] with a will of their own. So did the [[Rahalan Nomads]], from the ships [[Tin Asuf]] launched, and the bargains of [[Infernum]], from the Solarans who were trapped there and desperate. The [[Celestar]] shut the gate of [[Imperium]] on their own people that day and have never doubted it. In [[The Second Age]] the whole universe went to war with Ishna behind [[Vecna]], in [[The Forge Wars]].
 
 ## The Dragons
-Dragons may not belong to [[Renascita]] at all. They may have travelled here across the ether, from world to world, and the Solarans had to fight them and find some way to handle them. When they first came remains open.
+Dragons may not belong to [[Renascita]] at all. They may have travelled here across the ether, from world to world, and the Solarans had to fight them and find some way to handle them. When they first came remains open. The Solarans met them as they spread out to the stars. At first it came to no more than an outpost burned or a research station attacked, and a society so large thought it mundane.
 
 [[Tiamat]] already existed in some form, and she had a brood. The Solarans converted some of it, partly by bioengineering, the craft that had made the [[Saurian|Saurians]]. The metallic dragons come from those. It was done before the Sun fell, because there was no time after. It may have been [[Ardanus]] who made them, as a scientist, to help him against her. Whether the dragons had any say in it remains open.
 

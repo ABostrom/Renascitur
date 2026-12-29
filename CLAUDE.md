@@ -184,6 +184,8 @@ person: start people, faiths and rumours from the town's note.
   none. A local faction is an organisation in `Guilds/`. Gods, ages, races and languages have no
   generator on purpose: those are decided, not rolled.
 - `publish: false` keeps a note off the public site. Villains, hidden cults and their members get it.
+- A callout stays off the public site only when its title is exactly `Behind the screen`. Anything after those words
+  (`Behind the screen: open threads`) publishes it. Put a heading in bold on the first line inside instead.
 - The lists are also tables to roll on or choose from by hand, in `docs/Story/Tables/`.
   `scripts/table_notes.py` writes those notes from the lists (a step of `submit.py`): edit the list.
 - A people decides nearly everything: `lists/cultures.toml` says which factions and places count as
