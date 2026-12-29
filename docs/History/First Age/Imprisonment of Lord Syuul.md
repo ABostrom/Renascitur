@@ -24,3 +24,5 @@ updated: '2026-12-29'
 
 > [!note]- Behind the screen
 > Before he changed, Syuul was Aelarion Brightscale, a scientist. He and Ketharion had been friends and equals, and they built the [[Endless Sun]] together. Syuul may have come because he still trusted Ketharion. Ketharion kept watch above the vault, alone but for [[SOL-4R]], until he died.
+>
+> The egg is the golden child of [[The Prophecy of the Golden Dawn]], and being near it weakens Syuul. The [[Solaran|Solarans]] already had it ready.
