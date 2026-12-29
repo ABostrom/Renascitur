@@ -110,3 +110,6 @@ It wants a [[soul]]. Not the energy of one. It has to be a person, and they have
 It's very quiet in here this morning. The crystals started up by themselves when I came in, one at a time, all down the room, as the lamps do. I believe that it knows me. I had supposed that I'd be frightened, and I've been standing here with my shoes in my hand, waiting for it, and what I keep thinking of is that valley, and how nobody planted it.
 
 I took them off because of the roots. It seemed rude to
+
+> [!note]- Behind the screen
+> These laboratories eventually became the development pods for the [[Saurian|Saurians]]. That may have happened while the [[Endless Sun]] was being built.
