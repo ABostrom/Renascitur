@@ -29,11 +29,11 @@ friends: []
 rivals: []
 profession: "physician"
 created: '2026-12-26'
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 # Lander Heatham
 
-A surgeon from the city that is now [[The Ruins of Baldur's Gate]]. He was 47 when he left it.
+A surgeon from the city that is now [[The Ruins of Silverquay]]. He was 47 when he left it.
 
 ## Personality
 Some patients he can't let go of. He has to know what is wrong with them and he has to put it right. He has no time for the gods, whose clerics couldn't save his wife.
