@@ -7,7 +7,7 @@ era_of_invention: ''
 invented_by: "[[Solaran]]"
 discipline: arcanometric transportation
 created: '2025-04-20'
-updated: '2026-07-20'
+updated: '2026-12-29'
 ---
 *Gateways of Light, Folded [[Weave]], and [[Solaran]] Ambition*
 
@@ -15,6 +15,8 @@ updated: '2026-07-20'
 
 ## Overview  
 The **Ab Solara** were the primary transportation and communication infrastructure of the [[Solaran]]—a vast, arcano-mechanical network of gates that allowed near-instantaneous travel across continents, planes, and even distant worlds. Each gate harnessed solar and planar energy to fold the [[Weave]] itself, forming temporary corridors through reality.
+
+Some realms were hard to reach by the roots of the [[The World Trees Take Root|World Trees]], and some had had their roots cut off. The gates gave the Solarans another way to them.
 
 To the [[Solaran|Solarans]], the Ab Solara were more than mere logistics—they were a testament to their mastery of both arcane theory and cosmic mechanics.
 
