@@ -16,7 +16,7 @@ seats_of_power:
 allied_factions: []
 rival_factions: []
 created: '2025-04-20'
-updated: '2026-12-07'
+updated: '2026-12-29'
 ---
 *Ancient Architects of Light, Harmony, and [[Weave|the Weave]]*
 
@@ -87,7 +87,7 @@ But its promise was broken.
 
 ![[The Fall of the Endless Sun]]
 
-This event ignited [[The Forge Wars]]—a cataclysmic conflict that shattered [[Solaran]] society and loosed [[Ishna]]’s corruption into [[Weave|the Weave]].
+It was the beginning of the end. It shattered [[Solaran]] society, loosed [[Ishna]]’s corruption into [[Weave|the Weave]], and led in time to [[The Forge Wars]].
 
 ---
 
