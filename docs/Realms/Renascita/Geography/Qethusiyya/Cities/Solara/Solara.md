@@ -15,7 +15,7 @@ economy: ''
 population: ''
 founded_era: ''
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-29'
 ---
 *The Radiant Crown of the [[Solaran|Solarans]]*
 
@@ -80,7 +80,7 @@ Though it orbited far above, the **Endless Sun** was calibrated and monitored fr
 ---
 
 ## The Fall and [[Al-Ramal|the Dead Sands]]  
-When the Endless Sun was corrupted by [[Syuul, The Devourer|Syuul]] and fell to [[Ishna]]’s influence, Solara bore the first and greatest consequences. The resulting energy cascade devastated the Celestine Convergence. Souls unraveled. Magic fractured. Entire districts blinked out of existence.
+When the Endless Sun was corrupted by [[Ishna]], Solara bore the first and greatest consequences. The resulting energy cascade devastated the Celestine Convergence. Souls unraveled. Magic fractured. Entire districts blinked out of existence.
 
 What was once a beacon became a silent, buried wound.
 
