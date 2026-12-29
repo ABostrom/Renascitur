@@ -17,7 +17,7 @@ What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sigh
 ## The High Day
 *2000 to 5500*
 
-The gates took them [[The Solarans Reach the Stars|to other worlds]], and ships followed where there was no gate to step out of. They remade dead worlds until people could live on them. [[Per Akhet]] was built to carry the traffic, with the [[Arcane Observatory]] above it.
+The gates took them [[The Solarans Reach the Stars|to other worlds]], and ships followed where there was no gate to step out of. Those early ships may have kept to shorter journeys across the ether. They remade dead worlds until people could live on them. [[Per Akhet]] was built to carry the traffic, with the [[Arcane Observatory]] above it.
 
 It was a true golden age, and nothing was rotten underneath it. No people since have lived as well. Nobody in a Solaran city went hungry, and sickness was something their healers dealt with in an afternoon. There was no money and no crown. People studied, made things and looked after the living world, and were honoured for what they added to it. They lived for centuries, and most of them spent that time getting very good at something they loved.
 
@@ -25,7 +25,7 @@ To the other peoples of the world they were hard to tell from gods. They stepped
 
 The great events of it, in order:
 
-- **2300.** [[The First Green World]], when a living ship first brought a dead world to life.
+- **2300.** [[The First Green World]], when a ship first brought a dead world to life.
 - **2600.** [[The Doors to the Elements]] were opened.
 - **2900.** [[The Raising of the Line]] at Per Akhet.
 - **3300.** [[The Celestar Settle in Imperium]].
@@ -39,7 +39,7 @@ This is by far the longest part of their history. Whole ages of Solaran life cam
 
 [[Ishna Awakens|Ishna stirred]] around 5000, far out in the void, and the corruption seeped into the world over centuries. It came first as bad dreams, then as [[Ishna Corrupts Mortals|whispers and secret cults]]. The Solarans had nothing in their history to compare it to, and were slow to see it for what it was.
 
-Then souls stopped coming back in the numbers they should. That was Ishna's doing, but all the Solarans could see was the loss. They [[Solaran Research of the World Trees|turned to the World Trees]] to find out why, and then to building an answer. [[Iris Andras]] worked on [[Mokoweri]]. The best minds of every world were called home, and in 7000 the [[The Endless Sun Is Constructed|Endless Sun]] was lit.
+Then souls stopped coming back in the numbers they should. That was Ishna's doing, but all the Solarans could see was the loss. They [[Solaran Research of the World Trees|turned to the World Trees]] to find out why, and then to building an answer. [[Iris Andras]] worked on [[Mokoweri]]. Deep beneath [[Mokoruuth]] she found how a World Tree interacts with [[Weave|the Weave]] and with the lines that run along the world, and that let the Solarans engineer its life seeds into star vessels that could bend the Weave and outrun light. The best minds of every world were called home, and in 7000 the [[The Endless Sun Is Constructed|Endless Sun]] was lit.
 
 Not everyone agreed to it. Some Solarans rejected the project outright. They, or their children, went underground and sealed themselves away from the world, and became the [[Ferrun]]. Whether they closed the doors before the fall or after it is open.
 
@@ -89,7 +89,7 @@ The [[Ferrun]] do. They were still sealed away when the Schism came, so they nev
 | The [[Arcane Observatory]] | One faint star over Mokoweri that never moves | A star that sailors steer by |
 | The [[Endless Sun]] | [[Umbra]] | A black sun that has always been there |
 | [[Mokoruuth]], the World Tree that Iris Andras remade | [[Irasandra]] | The guardian of the island |
-| Living ships that remade worlds | The [[Gaia Vessel|ships]] of the [[Rahalan Nomads]] | Great beasts that belong to the clans |
+| Living star vessels that remade worlds | The [[Gaia Vessel|ships]] of the [[Rahalan Nomads]] | Great beasts that belong to the clans |
 | Heb Ba, the festival of souls | [[Tafukt n'Ehod]] | A gathering of the clans at the Black Noon |
 | Sun Topaz, grown by the thousand | A rare stone found by the [[Eternal Flame]] | A gift of the Flame |
 | The refuge of Per Akhet's people | The ruins and old cities of [[Mokoweri]], with the [[Mokuun]] living in them | Home |
