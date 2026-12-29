@@ -24,3 +24,5 @@ The Endless Sun still hangs in the sky, broken and corrupted. Today it is [[Umbr
 > How the Endless Sun worked, and what it was truly for, stay mysteries on purpose. The three accounts above are all in-world. Don't settle on one.
 >
 > It was Aelarion Brightscale's idea, before he became [[Syuul, The Devourer|Syuul]]. He finished it with knowledge he got by experimenting on himself, in secret, at the urging of [[Ishna|Ishna's]] whispers. [[Ketharion]] built it with him and didn't know.
+>
+> The knowledge was a trap. It worked, and it left Ishna a way in, which is why the machine ran for a while and then fell. None of the [[Solaran|Solarans]] knew, Brightscale included.

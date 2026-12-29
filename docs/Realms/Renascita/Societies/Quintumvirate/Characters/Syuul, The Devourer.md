@@ -42,6 +42,8 @@ updated: '2026-12-29'
 
 > [!note]- Behind the screen: the whispers
 > The [[Endless Sun]] was Brightscale's idea, and he couldn't finish it. He heard [[Ishna|Ishna's]] whispers, and they encouraged him to experiment on himself, because it would give him the knowledge he lacked. He did it in secret. Neither [[Ketharion]] nor [[Iris Andras]] knew.
+>
+> The knowledge was a trap. What he learned worked, and the machine ran, but it left Ishna a way in. He didn't know that.
 
 > [!note]- Behind the screen: Aeloria
 > Once free, Syuul attacked [[Aeloria]] with the help of one of its own Elders, [[Elder Kirex|Kirex]] (see [[Attack on Aeloria]]).

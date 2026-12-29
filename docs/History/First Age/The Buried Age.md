@@ -43,7 +43,7 @@ Then souls stopped coming back in the numbers they should. That was Ishna's doin
 
 Not everyone agreed to it. Some Solarans rejected the project outright. They, or their children, went underground and sealed themselves away from the world, and became the [[Ferrun]]. Whether they closed the doors before the fall or after it is open.
 
-The Endless Sun worked. It had been working for some time before Ishna's corruption got into it, and that may be why it did: the machine was contesting them. How long it ran first remains open. So does how Ishna could have realised anything, when they could not choose until the Sun fell.
+The Endless Sun worked, and it contested Ishna's corruption for as long as it ran. How long that was remains open. But Ishna had a way in from the start. They could not choose anything yet, but they could whisper, and the knowledge that finished the machine had come from the whispers. Aelarion Brightscale, whose idea it was, had got it by experimenting on himself in secret (see [[Syuul, The Devourer|Syuul]]). He didn't know it was a trap, and nor did anyone else.
 
 [[Syuul, The Devourer|Syuul]] was one of their most respected scientists, and nobody thought to doubt him. He had gone over to the corruption while he studied it, and he worked against his own people from inside for years.
 
