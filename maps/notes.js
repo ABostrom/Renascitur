@@ -2127,6 +2127,15 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Asuthenia",
+"components": [
+"deity",
+"character"
+],
+"path": "Cosmology/Gods/Second Age/Asuthenia.md",
+"place": false
+},
+{
 "name": "Athenaeum of Arcane Arts and Sciences",
 "components": [
 "organisation"
@@ -5714,11 +5723,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "The Tale of Tin Asuf",
+"name": "The Tale of Asuthenia",
 "components": [
 "myth"
 ],
-"path": "Realms/Renascita/Legendarium/Myths/The Tale of Tin Asuf.md",
+"path": "Realms/Renascita/Legendarium/Myths/The Tale of Asuthenia.md",
 "place": false
 },
 {
@@ -5863,15 +5872,6 @@ window.VAULT_NOTES = [
 "index"
 ],
 "path": "History/Timeline.md",
-"place": false
-},
-{
-"name": "Tin Asuf",
-"components": [
-"deity",
-"character"
-],
-"path": "Cosmology/Gods/Second Age/Tin Asuf.md",
 "place": false
 },
 {

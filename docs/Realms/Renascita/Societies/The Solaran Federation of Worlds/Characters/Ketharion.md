@@ -24,7 +24,7 @@ role:
   - Sun Speaker
   - The Last Sun Speaker
 magic: []
-spouse: "[[Tin Asuf]]"
+spouse: "[[Asuthenia]]"
 created: '2023-11-12'
 updated: '2026-12-29'
 ---
@@ -54,4 +54,4 @@ There was no ascension for him, and no light. He kept his watch in a few small r
 >
 > He was never the last. The people of [[Per Akhet]] had [[Per Akhet#The Refuge|taken refuge]] on the same island. But he couldn't risk opening the door on Syuul, so he never left his post, and he never found out.
 >
-> His wife, Asuthenia, lived, and rose to godhood as [[Tin Asuf]]. He died believing she had burned with the city.
+> His wife, [[Asuthenia]], lived, and rose to godhood. He died believing she had burned with the city.

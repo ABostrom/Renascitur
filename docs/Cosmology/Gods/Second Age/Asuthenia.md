@@ -24,7 +24,7 @@ updated: '2026-12-29'
 ---
 ## Description
 
-Tin Asuf, She of the Wild, is the one who went on walking. The [[Rahalan Nomads|Rahalans]] tell their children how she picked up twelve strangers on her way out of the flood, saw every one of them safe aboard a ship, and went off with nothing but a stick and one small lamp (see [[The Tale of Tin Asuf]]). No two clans agree on what she looked like. They all agree about the state of her feet.
+Asuthenia, She of the Wild, is the one who went on walking. The [[Rahalan Nomads|Rahalans]] tell their children how she picked up twelve strangers on her way out of the flood, saw every one of them safe aboard a ship, and went off with nothing but a stick and one small lamp (see [[The Tale of Asuthenia]]). No two clans agree on what she looked like. They all agree about the state of her feet.
 
 ## Domain
 
@@ -87,5 +87,4 @@ She was one of the old gods who were killed when Ishna came through at the end o
 ### Threads
 
 - **What the clans heard.** She did say both things. The wolf clans and the lion clans are each half right.
-- **Her name.** In life she was Asuthenia. Tin Asuf is the name she is worshipped by.
 - **Ketharion.** He died on Mokoweri without learning that she had lived. They both went on saving people until the end. He was a [[Divine Soul]] and has been born again.
