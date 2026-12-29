@@ -22,7 +22,7 @@ gender: ''
 role: []
 magic: []
 created: '2024-12-29'
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 ## Syuul, The Devourer
 ## The First [[Ilithid]]
@@ -36,6 +36,9 @@ updated: '2026-12-26'
 **The Sealing:** Recognizing the existential threat that Lord Syuul posed, the last remaining uncorrupted [[Solaran|Solarans]] launched a desperate operation to trap him. With the help of the [[Saurian|Saurians]] and [[Solaran]] technology, they constructed a secret containment facility deep beneath [[Mokoweri]]’s surface. Syuul was sealed away within a powerful **arcanometric crystal matrix** designed to suppress his psionic abilities and prevent his escape. His influence on the island was forgotten as the centuries passed, though the threat of his return lingered in ancient texts.
 
 **The Release:** When the players inadvertently released Lord Syuul, the carefully maintained balance of [[Mokoweri]] began to unravel. His very presence has caused the delicate ecosystems, sustained by **[[Irasandra]]**, to wither and die. The life force that the ancient Gaian tree draws upon is being corrupted by Syuul’s psionic aura, which pulses with raw aberrant energy. The island’s natural cycles are failing, and even the mighty [[Saurian|Saurians]], created to resist aberrant energy, find themselves tested as the corruption spreads.
+
+> [!note]- Behind the screen: Ketharion
+> [[Ketharion]], who sealed him in, had been his friend and his equal. They built the [[Endless Sun]] side by side, and then Syuul had a hand in ruining it.
 
 > [!note]- Behind the screen: Aeloria
 > Once free, Syuul attacked [[Aeloria]] with the help of one of its own Elders, [[Elder Kirex|Kirex]] (see [[Attack on Aeloria]]).

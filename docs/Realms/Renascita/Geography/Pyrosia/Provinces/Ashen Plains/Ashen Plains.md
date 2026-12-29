@@ -33,8 +33,9 @@ The political and cultural heartland of the Empire. Fertile, stable, and heavily
 - [[Port Ardere]]
 
 ## Notable Locations
-- [[Candle Keep]]
+- [[Lanternhold]]
 - [[The Ruins of Silverquay]]
+- [[The Ruins of Harrowcliff]]
 
 ## Notes
 Home to the capital and central bureaucracy. The seat of the High Imperator.

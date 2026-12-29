@@ -20,7 +20,7 @@ gender: ''
 role: []
 magic: []
 created: '2023-06-18'
-updated: '2026-12-28'
+updated: '2026-12-29'
 ---
 # Larendrammagar - The Wise 
 
@@ -28,7 +28,7 @@ updated: '2026-12-28'
 [[Dorian]] Blakesly's tutor as a boy
 
 Species: Ancient Gold Dragon
-Location: [[Candle Keep]]
+Location: [[Lanternhold]]
 Possession: [[The Chronolometer]]
 
 > [!note]- Behind the screen
