@@ -17,7 +17,7 @@ spoken-language:
   - "[[Thraysian Common]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 # Mokuun
@@ -32,7 +32,10 @@ The [[Mokuun]] are [[Solaran|Solarans]] who embraced nature and live in harmony 
 ## Origins
 
 - Descendants of [[Solaran|Solarans]] who rejected technology for symbiosis with nature.  
-- Inhabit the jungle island of [[Mokuun]].
+- Their ancestors came to [[Mokoweri]] for refuge when [[Solara]] fell, and they have lived on the island ever since, among the ruins and old cities left from the collapse.
+
+> [!note]- Behind the screen
+> The refuge was from [[Per Akhet]], the great port that sank off the coast. The Mokuun don't know it. They have lost the city, the Solarans and the reason their ancestors came, and think of the ruins they live in simply as old.
 
 ---
 
@@ -59,7 +62,7 @@ The [[Mokuun]] are [[Solaran|Solarans]] who embraced nature and live in harmony 
 
 ## Notes
 
-- Governance by Elders’ Council and rites that reveal their origins.  
+- Governance by Elders’ Council.  
 - Known for treetop cities built within ancient trees.
 
 ---

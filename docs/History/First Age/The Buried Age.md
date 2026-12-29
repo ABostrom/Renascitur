@@ -5,7 +5,7 @@ publish: false
 tags: []
 topic: the Solarans of the First Age, and how they were forgotten
 created: '2026-12-26'
-updated: '2026-12-28'
+updated: '2026-12-29'
 ---
 What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sight of it, and what each piece of it looks like today. Years count from [[Creation of the World|the making of the world]].
 
@@ -50,7 +50,7 @@ The Endless Sun burned well for fifteen hundred years. Nobody alive when it fail
 ## The Evening
 *8500 to 10000*
 
-[[The Fall of the Endless Sun|The Endless Sun broke]], rotted through by [[Ishna]] with Syuul's help. The far worlds went first, one at a time, over five hundred years. [[Collapse of Solara|Solara fell]] in 9000, and Per Akhet went under when its light failed. A few ships and a few gates brought home the people who were left, and their children had other names for themselves.
+[[The Fall of the Endless Sun|The Endless Sun broke]], rotted through by [[Ishna]] with Syuul's help. The far worlds went first, one at a time, over five hundred years. [[Collapse of Solara|Solara fell]] in 9000, and Per Akhet went under when its light failed. Its people sought refuge on Mokoweri, and stayed. Elsewhere a few ships and a few gates brought home the people who were left, and their children had other names for themselves.
 
 The [[Saurian|Saurians]] lived through all of it. The Solarans had made them to withstand corruption, and they did. The Solarans had wronged them badly in the making, had come to know it, and ran out of time to put it right.
 
@@ -85,4 +85,5 @@ The [[Ferrun]] do. They were still sealed away when the Schism came, so they nev
 | Living ships that remade worlds | The [[Gaia Vessel|ships]] of the [[Rahalan Nomads]] | Great beasts that belong to the clans |
 | Heb Ba, the festival of souls | [[Tafukt n'Ehod]] | A gathering of the clans at the Black Noon |
 | Sun Topaz, grown by the thousand | A rare stone found by the [[Eternal Flame]] | A gift of the Flame |
+| The refuge of Per Akhet's people | The ruins and old cities of [[Mokoweri]], with the [[Mokuun]] living in them | Home |
 | Solaran walls | The foundations of [[Port Zyranzaru]] | Good stone, and older than anyone knows |
