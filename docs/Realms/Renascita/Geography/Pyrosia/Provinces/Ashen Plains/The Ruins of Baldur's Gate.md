@@ -9,7 +9,7 @@ inside: ''
 nature: ''
 controlled_by: ''
 created: '2023-06-18'
-updated: '2026-12-28'
+updated: '2026-12-29'
 ---
 
 ## Description
@@ -25,6 +25,6 @@ Not long before the [[Psychic Schism]] a prison riot set fire to the city, the w
 > [!note]- Behind the screen
 > The Silverhand vault is in the catacombs below, with the [[Renascitur Pylon]] behind it. See [[The Blakesly Saga]].
 >
-> A citadel of the [[Animus]] stands around the ruins to protect the pylon. The [[Firebrand Empire]] and the [[Yaeger|Yaegers]] forged it together. How much the Empire knows about the Animus remains open.
+> A citadel of the [[Animus]] stands around the ruins to protect the pylon. The [[Firebrand Empire]] and the [[Yaeger|Yaegers]] forged it together. In today's Empire only the Emperor and a trusted few know that the Animus are inside, and they keep it quiet.
 
 ## Adventure Hooks
