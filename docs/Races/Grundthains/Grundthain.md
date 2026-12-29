@@ -67,7 +67,8 @@ She looked at it for a long time. She thought of four boys running out to see wh
 ## Abilities
 
 - Innate elemental powers linked to their clan.  
-- Great strength and resilience.
+- Great strength and resilience.  
+- They are long lived.
 
 ---
 
