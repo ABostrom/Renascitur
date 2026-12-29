@@ -23,4 +23,4 @@ updated: '2026-12-29'
 [[Ketharion]] lures [[Syuul, The Devourer|Lord Syuul]] to a hidden vault where a [[Divine Soul]] [[Saurian]] egg is kept. He seals Syuul inside, hoping that the divine presence might weaken his corruption over millennia.
 
 > [!note]- Behind the screen
-> They had been friends and equals, the priest and the scientist who built the [[Endless Sun]] together. Syuul may have come because he still trusted Ketharion. Ketharion kept watch above the vault, alone but for [[SOL-4R]], until he died.
+> Before he changed, Syuul was Aelarion Brightscale, a [[Sun Speaker]] like Ketharion. They had been friends and equals, and they built the [[Endless Sun]] together. Syuul may have come because he still trusted Ketharion. Ketharion kept watch above the vault, alone but for [[SOL-4R]], until he died.
