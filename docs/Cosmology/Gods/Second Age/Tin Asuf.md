@@ -20,7 +20,7 @@ importance: major
 gender: female
 spouse: "[[Ketharion]]"
 created: '2026-12-24'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 ## Description
 
@@ -44,13 +44,13 @@ She has not answered in a very long while. The oldest songs speak of her as some
 
 ### The Keeper of the Beasts
 
-She was a [[Solaran]], and she grew ships. When the starships went out to empty worlds they carried living things with them, two of this and a dozen of that, and somebody had to raise the hulls from seed, and somebody had to know what a frightened oryx will do in the dark. She did both. She came to temple festivals with straw on her robe. Her husband was [[Ketharion]], the high priest of [[Solara]], nine feet tall and the gentlest man in the city, and he used to pick it off her during the hymns.
+She was a [[Solaran]], and she grew ships. When the starships went out to empty worlds they carried living things with them, two of this and a dozen of that, and somebody had to raise the hulls from seed, and somebody had to know what a frightened oryx will do in the dark. She did both. Her husband was [[Ketharion]], the high priest of [[Solara]], nine feet tall and the gentlest man in the city.
 
 ### The Fall of Solara
 
 When the [[Endless Sun]] broke, Ketharion had a city to empty. The gates of the [[Ab Solara]] were failing one after another, and he stood at the last of them and sent his people through. There was no room for animals. She had known there wouldn't be. She was already in the beast houses, opening doors.
 
-They had a few minutes. He gave her the lamp from the altar, the old flame of [[Aelion]] that had burned in that temple since before there was a city around it. She told him his people would need it. He said that he knew the way, and she didn't. There was a piece of straw on her shoulder, and he took it off. Then he went through with the last of them and the gate closed, and neither ever learned that the other had lived.
+They had a few minutes. He gave her the lamp from the altar, the old flame of [[Aelion]] that had burned in that temple since before there was a city around it. She told him his people would need it. He said that he knew the way, and she didn't. Then he went through with the last of them and the gate closed, and neither ever learned that the other had lived.
 
 ### The Twelve
 
