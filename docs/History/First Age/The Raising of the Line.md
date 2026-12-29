@@ -4,7 +4,7 @@ status: draft
 publish: false
 tags: []
 aliases: []
-aat-event-start-date: 2900
+aat-event-start-date: 1450
 aat-render-enabled: true
 timelines:
   - first-age
@@ -16,7 +16,7 @@ caused_by: []
 caused: []
 chronicled_in: []
 created: '2026-12-26'
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 [[Per Akhet]] was joined to the [[Arcane Observatory]] by a single line, let down out of the sky and caught in the middle of the city. From then on anything too big for a gate went up the line, and starships were loaded at the top of it.
 

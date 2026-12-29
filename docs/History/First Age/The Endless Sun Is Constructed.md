@@ -3,7 +3,7 @@ components: [event]
 status: draft
 tags: []
 aliases: []
-aat-event-start-date: 7000
+aat-event-start-date: 2970
 aat-render-enabled: true
 timelines:
   - first-age

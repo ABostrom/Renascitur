@@ -10,7 +10,7 @@ spoken-language:
 - "[[Serethi]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 # Celestar
@@ -25,7 +25,7 @@ The Celestar, are a distinct race evolved from [[Solaran|Solarans]]. Known for t
 ## Origins
 
 - Diverged from [[Solaran|Solarans]] during [[the First Age]] to embrace pure celestial magic.  
-- They had [[The Celestar Settle in Imperium|settled in Imperium]] thousands of years before Solara fell.  
+- They had [[The Celestar Settle in Imperium|settled in Imperium]] more than a thousand years before Solara fell.  
 
 ---
 

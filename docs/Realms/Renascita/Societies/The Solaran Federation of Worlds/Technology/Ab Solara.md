@@ -27,7 +27,7 @@ An Ab Solara is typically composed of:
 
 - A **circular or octagonal portal ring**, etched with [[Solaran]] runes and embedded with calibrated **[[Sun Topaz]]** capacitors.
 - An **arcanometric control pedestal**, which housed planar maps, resonance settings, and security glyphs.
-- A **focusing core**, often constructed from [[Solaran Obsidian]], used to stabilize the spatial fold and contain its energetic backlash.
+- A **focusing core**, in the later gates often constructed from [[Solaran Obsidian]], used to stabilize the spatial fold and contain its energetic backlash.
 - A **fold anchor**, rooted in both magical ley convergence and a physical support lattice, ensuring the gate’s orientation across realms.
 
 Most Ab Solara stations were housed within enclosed sanctums, watchtowers, or research facilities—protected by [[Sentinel Orders]] or automated constructs.

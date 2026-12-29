@@ -23,7 +23,7 @@ The Endless Sun still hangs in the sky, broken and corrupted. Today it is [[Umbr
 > [!note]- Behind the screen
 > The Endless Sun was only ever meant to keep the [[Machinery of Death]] turning. It couldn't cure the corruption, and it couldn't bring back what had already been lost. The three accounts above are what people say about it now. How it worked stays a mystery on purpose.
 >
-> It needed a piece of each of the three World Trees. The [[Grundthain]] were pleased to be building something. The [[Kyojin]] were unwilling. Aelarion stole a piece of [[Yōkuro no Ki]] and lied to [[Ketharion]] about it. He said that he had been more persuasive, and put it down to his charm and his intellect.
+> It needed a piece of each of the three World Trees. The [[Grundthain]] were pleased to be building something, and [[Muradin]], who was still young, may have helped to build it. The [[Kyojin]] were unwilling. Aelarion stole a piece of [[Yōkuro no Ki]] and lied to [[Ketharion]] about it. He said that he had been more persuasive, and put it down to his charm and his intellect.
 >
 > It was Aelarion Brightscale's idea, before he became [[Syuul, The Devourer|Syuul]]. He finished it with knowledge he got by experimenting on himself, in secret, at the urging of [[Ishna|Ishna's]] whispers. [[Ketharion]] built it with him and didn't know.
 >

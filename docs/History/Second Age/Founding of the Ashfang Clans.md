@@ -3,7 +3,7 @@ components: [event]
 status: draft
 tags: []
 aliases: []
-aat-event-start-date: 10160
+aat-event-start-date: 3360
 aat-render-enabled: true
 timelines: [second-age, orcs]
 era: "[[The Second Age]]"
@@ -13,7 +13,7 @@ caused_by: []
 caused: []
 chronicled_in: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-29'
 ---
 
 

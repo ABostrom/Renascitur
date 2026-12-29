@@ -3,7 +3,7 @@ components: [event]
 status: draft
 tags: []
 aliases: []
-aat-event-start-date: 400
+aat-event-start-date: 200
 aat-render-enabled: true
 timelines:
   - first-age
@@ -21,7 +21,7 @@ updated: '2026-12-29'
 
 [[Renascita]] is at the centre of the universe. Three World Trees came up in it, each in a place where it crossed one of the outer planes, and connected the [[Planes|planes]] together. A tree stood in both worlds at once. They held Renascita fast to the planes around it, the way roots hold a bank together, and they were also a way through.
 
-Three peoples came through them. They had been spread out across other worlds, and they left those worlds to come inwards, where things were stable. [[Mokoruuth]] brought the [[Solaran|Solarans]], [[Dürrenholt]] the [[Grundthain]] and [[Yōkuro no Ki]] the [[Kyojin]]. The Solarans came to see the stars and explore the beauty of the world. The Grundthain wanted to build something that would last. The Kyojin came to shepherd life and death, and to raise a natural world.
+Three peoples came through them. They had many millennia behind them on the outer planes before the ways opened. They had been spread out across other worlds, and they left those worlds to come inwards, where things were stable. [[Mokoruuth]] brought the [[Solaran|Solarans]], [[Dürrenholt]] the [[Grundthain]] and [[Yōkuro no Ki]] the [[Kyojin]]. The Solarans came to see the stars and explore the beauty of the world. The Grundthain wanted to build something that would last. The Kyojin came to shepherd life and death, and to raise a natural world.
 
 The [[Human|humans]] had no tree, because they were already here.
 

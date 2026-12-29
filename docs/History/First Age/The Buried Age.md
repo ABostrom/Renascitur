@@ -7,15 +7,15 @@ topic: the Solarans of the First Age, and how they were forgotten
 created: '2026-12-26'
 updated: '2026-12-29'
 ---
-What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sight of it, and what each piece of it looks like today. Years count from [[Creation of the World|the making of the world]].
+What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sight of it, and what each piece of it looks like today. Years count from [[Creation of the World|the making of the world]]. The peoples who came from the outer planes had many millennia behind them there before [[The World Trees Take Root|the ways opened]].
 
 ## The Morning
-*500 to 2000*
+*250 to 1000*
 
 [[Aelion]] [[The Elder Races Are Blessed|blessed]] the Solarans, and they built their first cities in the green basin where [[Solara]] would stand. They lived beside the other [[Elder Races]] in [[Golden Age of Harmony|a long peace]]. The first [[Sun Topaz]] was grown in this time. The morning ended when they finished the [[Ab Solara]].
 
 ## The High Day
-*2000 to 5500*
+*1000 to 2750*
 
 The gates took them [[The Solarans Reach the Stars|to other worlds]], and ships followed where there was no gate to step out of. Those early ships may have kept to shorter journeys across the ether. They remade dead worlds until people could live on them. [[Per Akhet]] was built to carry the traffic, with the [[Arcane Observatory]] above it.
 
@@ -25,21 +25,20 @@ To the other peoples of the world they were hard to tell from gods. They stepped
 
 The great events of it, in order:
 
-- **2300.** [[The First Green World]], when a ship first brought a dead world to life.
-- **2600.** [[The Doors to the Elements]] were opened.
-- **2900.** [[The Raising of the Line]] at Per Akhet.
-- **3300.** [[The Celestar Settle in Imperium]].
-- **3800.** [[The Severance]], when the gate to [[Thargrun]] was cut.
-- **4800.** [[The Making of Solaran Obsidian]], with [[Muradin]].
+- **1150.** [[The First Green World]], when a ship first brought a dead world to life.
+- **1300.** [[The Doors to the Elements]] were opened.
+- **1450.** [[The Raising of the Line]] at Per Akhet.
+- **1650.** [[The Celestar Settle in Imperium]].
+- **1900.** [[The Severance]], when the gate to [[Thargrun]] was cut.
 
 This is by far the longest part of their history. Whole ages of Solaran life came and went inside it, and by the end there were already ruins of their own that they could not explain.
 
 ## The Afternoon
-*5500 to 9000*
+*2750 to 3000*
 
-[[Ishna Awakens|Ishna stirred]] around 5000, far out in the void, and the corruption seeped into the world over centuries. It came first as bad dreams, then as [[Ishna Corrupts Mortals|whispers and secret cults]]. The Solarans had nothing in their history to compare it to, and were slow to see it for what it was.
+[[Ishna Awakens|Ishna stirred]] around 2750, far out in the void, and the corruption seeped into the world over centuries. It came first as bad dreams, then as [[Ishna Corrupts Mortals|whispers and secret cults]]. The Solarans had nothing in their history to compare it to, and were slow to see it for what it was.
 
-Then souls stopped coming back in the numbers they should. That was Ishna's doing, but all the Solarans could see was the loss. They [[Solaran Research of the World Trees|turned to the World Trees]] to find out why, and then to building an answer. [[Iris Andras]] worked on [[Mokoweri]]. Deep beneath [[Mokoruuth]] she found how a World Tree interacts with [[Weave|the Weave]] and with the lines that run along the world, and that let the Solarans engineer its life seeds into star vessels that could bend the Weave and outrun light. The best minds of every world were called home, and in 7000 the [[The Endless Sun Is Constructed|Endless Sun]] was lit.
+Then souls stopped coming back in the numbers they should. That was Ishna's doing, but all the Solarans could see was the loss. They [[Solaran Research of the World Trees|turned to the World Trees]] to find out why, and then to building an answer. [[Iris Andras]] worked on [[Mokoweri]]. Deep beneath [[Mokoruuth]] she found how a World Tree interacts with [[Weave|the Weave]] and with the lines that run along the world, and that let the Solarans engineer its life seeds into star vessels that could bend the Weave and outrun light. [[The Making of Solaran Obsidian|Solaran Obsidian]] was made in 2960, with [[Muradin]]. The best minds of every world were called home, and in 2970 the [[The Endless Sun Is Constructed|Endless Sun]] was lit.
 
 Not everyone agreed to it. Some Solarans rejected the project outright. They, or their children, went underground and sealed themselves away from the world, and became the [[Ferrun]]. Whether they closed the doors before the fall or after it is open.
 
@@ -50,9 +49,9 @@ The Endless Sun worked, and it contested Ishna's corruption for as long as it ra
 [[Syuul, The Devourer|Syuul]] was one of their most respected scientists, and nobody thought to doubt him. The corruption took hold of him slowly, and once it had, he worked against his own people from inside for years.
 
 ## The Evening
-*9000 to 10000*
+*3000 to 3200*
 
-[[The Fall of the Endless Sun|The Endless Sun broke]], rotted through by [[Ishna]] with Syuul's help. The far worlds went dark one after another and [[Collapse of Solara|Solara fell]] with them, all of it in 9000 and within days or weeks. Per Akhet went under when its light failed. Its people sought refuge on Mokoweri, and stayed. Elsewhere a few ships and a few gates brought home the people who were left, and their children had other names for themselves.
+[[The Fall of the Endless Sun|The Endless Sun broke]], rotted through by [[Ishna]] with Syuul's help. The far worlds went dark one after another and [[Collapse of Solara|Solara fell]] with them, all of it in 3000 and within days or weeks. Per Akhet went under when its light failed. Its people sought refuge on Mokoweri, and stayed. Elsewhere a few ships and a few gates brought home the people who were left, and their children had other names for themselves.
 
 The [[Saurian|Saurians]] lived through all of it. The Solarans had made them to withstand corruption, and they did. The Solarans had wronged them badly in the making, had come to know it, and ran out of time to put it right.
 

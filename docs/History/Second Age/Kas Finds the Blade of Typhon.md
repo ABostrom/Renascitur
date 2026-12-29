@@ -3,7 +3,7 @@ components: [event]
 status: draft
 tags: []
 aliases: []
-aat-event-start-date: 11980
+aat-event-start-date: 5180
 aat-render-enabled: true
 timelines: [second-age, kas, corruption]
 era: "[[The Second Age]]"
