@@ -50,4 +50,6 @@ There was no ascension for him, and no light. He kept his watch in a few small r
 >
 > [[Syuul, The Devourer|Syuul]] was once Aelarion Brightscale, a scientist, and Ketharion's friend and equal. They built the [[Endless Sun]] side by side. Ketharion didn't know that Brightscale was experimenting on himself. This was who Ketharion [[Imprisonment of Lord Syuul|lured into the vault]], and then kept watch over until he died. His final journal puts the fall down to his people's hubris, and says nothing about Brightscale.
 >
+> He was never the last. The people of [[Per Akhet]] had [[Per Akhet#The Refuge|taken refuge]] on the same island. But he couldn't risk opening the door on Syuul, so he never left his post, and he never found out.
+>
 > His wife lived, and rose to godhood as [[Tin Asuf]]. He died believing she had burned with the city.
