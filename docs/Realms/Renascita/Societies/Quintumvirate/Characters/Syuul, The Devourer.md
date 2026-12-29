@@ -40,6 +40,11 @@ updated: '2026-12-29'
 > [!note]- Behind the screen: Ketharion
 > [[Ketharion]], who sealed him in, had known him as Aelarion Brightscale, the name on the logs below. One was a [[Sun Speaker]] and the other a scientist. They were friends and equals, and they built the [[Endless Sun]] side by side. Brightscale may also have worked with [[Iris Andras]] on [[Mokoweri]], in the study of aberrant corruption. The logs don't say what Brightscale was doing when it broke.
 
+> [!note]- Behind the screen: the whispers
+> The [[Endless Sun]] was Brightscale's idea, and he couldn't finish it. He heard [[Ishna|Ishna's]] whispers, and they encouraged him to experiment on himself, because it would give him the knowledge he lacked. He did it in secret. Neither [[Ketharion]] nor [[Iris Andras]] knew.
+>
+> The knowledge was a trap. What he learned worked, and the machine ran, but it left Ishna a way in. He didn't know that.
+
 > [!note]- Behind the screen: Aeloria
 > Once free, Syuul attacked [[Aeloria]] with the help of one of its own Elders, [[Elder Kirex|Kirex]] (see [[Attack on Aeloria]]).
 

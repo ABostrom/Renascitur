@@ -7,7 +7,7 @@ era_of_invention: ''
 invented_by: "[[Solaran]]"
 discipline: soul engineering / cosmology
 created: '2024-12-29'
-updated: '2026-12-09'
+updated: '2026-12-29'
 ---
 The Endless Sun was a machine designed to ensure balance in the universe. They believed that the finite number of souls in existence was essential to the stability of existence, and that the natural cycle of birth, life, and death was a fundamental component of that balance.
 
@@ -22,3 +22,7 @@ The Endless Sun still hangs in the sky, broken and corrupted. Today it is [[Umbr
 
 > [!note]- Behind the screen
 > How the Endless Sun worked, and what it was truly for, stay mysteries on purpose. The three accounts above are all in-world. Don't settle on one.
+>
+> It was Aelarion Brightscale's idea, before he became [[Syuul, The Devourer|Syuul]]. He finished it with knowledge he got by experimenting on himself, in secret, at the urging of [[Ishna|Ishna's]] whispers. [[Ketharion]] built it with him and didn't know.
+>
+> The knowledge was a trap. It worked, and it left Ishna a way in, which is why the machine ran for a while and then fell. None of the [[Solaran|Solarans]] knew, Brightscale included.
