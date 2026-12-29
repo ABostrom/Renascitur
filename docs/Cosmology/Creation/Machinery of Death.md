@@ -27,6 +27,8 @@ The [[Kyojin]] told it as the life of a seed on a [[The World Trees Take Root|Wo
 
 The [[Solaran|Solarans]] described the same thing as a machine, well oiled and in good order.
 
+The [[Grundthain]] may have told it as a forge, where the metal is folded to get rid of the impurities.
+
 ## Since the Schism
 
 Since the [[Psychic Schism]] the machinery no longer does its work cleanly. Souls still pass through, but they come out with part of their Luminis still clinging to them, and what is not carried on is never stored. The [[Ferrun]] are the only people of this age who still know the machinery is there, and even they can't agree where it goes. Some of their engineers say the separation has failed, and the machine draws but no longer holds. Others say the gate between worlds stands half shut, and the Luminis spills into the dark beyond it. The oldest of them say the wheel simply bleeds. All of them agree on what can be seen. The charge no longer rises, and children are born already tired (see [[Soul#The weariness|the weariness]]).
@@ -40,6 +42,6 @@ Known in select circles as the Animus Machina in the [[Firebrand Empire]] and am
 >
 > **Kept a mystery on purpose:** how the extraction fails since the Schism. The three accounts above are in-world guesses and none is the truth. Only the effect is known: souls keep part of their Luminis, and the rest is lost.
 >
-> **The water in the Kyojin telling** is [[Luminis]], though the Kyojin didn't use the word. How the [[Grundthain]] told it remains open.
+> **The water in the Kyojin telling** is [[Luminis]], though the Kyojin didn't use the word.
 >
 > **The keeper.** The machinery did have a keeper, [[Threnna]], a goddess who stood in neither pantheon. [[Ishna]] captured her at the end of [[The Third Age]], when the [[Breaking of the Hexweave Seal|seal broke]], and nobody has tended it since. In the end Ishna tortured her to death, and the machinery grew weaker still. That is part of why it fails. It doesn't say how.
