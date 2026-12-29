@@ -79,6 +79,6 @@ The binding ritual is complete. I am now one with [[Irasandra]], the living Gaia
 My newfound connection has unlocked powers beyond comprehension. I can touch every leaf, whisper through the winds, and nurture the souls of my people. [[Weave|The weave]] itself responds to my will, safeguarding [[Solaran]] souls and guiding the [[machinery of death]].
 
 > [!note]- Behind the screen: open threads
-> - **Who she worked with.** Aelarion Brightscale, who became [[Syuul, The Devourer|Syuul]], may have worked with her in the study of aberrant corruption, as well as on the [[Endless Sun]].
+> - **Who she worked with.** Aelarion Brightscale, who became [[Syuul, The Devourer|Syuul]], may have worked with her in the study of aberrant corruption. He also helped to build the [[Endless Sun]].
 > - **Why she became a god.** Nobody knows, and it is a fair question to ask of someone who helped do what was done to the [[Saurian|Saurians]].
 > - **What she remembers.** The Saurians pray to her without knowing that she made them. Whether anything in the tree remembers it, or knows that she owes them an apology, is left open.
