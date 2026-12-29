@@ -48,6 +48,6 @@ There was no ascension for him, and no light. He kept his watch in a few small r
 > [!note]- Behind the screen
 > One of the player characters is Ketharion reborn, revealed in play. His final journal, written in hope to a future he knew his soul would reach, was a letter to himself.
 >
-> [[Syuul, The Devourer|Syuul]] had been his friend and his equal. Ketharion was the priest and Syuul the scientist, and they built the [[Endless Sun]] side by side. This was who he [[Imprisonment of Lord Syuul|lured into the vault]], and then kept watch over until he died.
+> [[Syuul, The Devourer|Syuul]] was once Aelarion Brightscale, a [[Sun Speaker]] like Ketharion, and his friend and equal. They built the [[Endless Sun]] side by side. This was who Ketharion [[Imprisonment of Lord Syuul|lured into the vault]], and then kept watch over until he died. His final journal puts the fall down to his people's hubris, and says nothing about Brightscale.
 >
 > His wife lived, and rose to godhood as [[Tin Asuf]]. He died believing she had burned with the city.

@@ -38,7 +38,7 @@ updated: '2026-12-29'
 **The Release:** When the players inadvertently released Lord Syuul, the carefully maintained balance of [[Mokoweri]] began to unravel. His very presence has caused the delicate ecosystems, sustained by **[[Irasandra]]**, to wither and die. The life force that the ancient Gaian tree draws upon is being corrupted by Syuul’s psionic aura, which pulses with raw aberrant energy. The island’s natural cycles are failing, and even the mighty [[Saurian|Saurians]], created to resist aberrant energy, find themselves tested as the corruption spreads.
 
 > [!note]- Behind the screen: Ketharion
-> [[Ketharion]], who sealed him in, had been his friend and his equal. They built the [[Endless Sun]] side by side, and then Syuul had a hand in ruining it.
+> [[Ketharion]], who sealed him in, had known him as Aelarion Brightscale, the name on the logs below. Both were [[Sun Speaker|Sun Speakers]]. They were friends and equals, and they built the [[Endless Sun]] side by side. The logs don't say what Brightscale was doing when it broke.
 
 > [!note]- Behind the screen: Aeloria
 > Once free, Syuul attacked [[Aeloria]] with the help of one of its own Elders, [[Elder Kirex|Kirex]] (see [[Attack on Aeloria]]).
