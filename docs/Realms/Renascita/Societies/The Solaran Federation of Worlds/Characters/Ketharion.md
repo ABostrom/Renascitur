@@ -26,7 +26,7 @@ role:
 magic: []
 spouse: "[[Tin Asuf]]"
 created: '2023-11-12'
-updated: '2026-12-09'
+updated: '2026-12-29'
 ---
 # The Last Sun Speaker
 Ketharion is a towering figure, standing over 9 feet tall, with broad shoulders and a muscular build. His skin is a deep, rich brown, and his eyes are a piercing golden hue that seem to glow in the right light. He has a bald head with a long, thick beard that hangs down to his chest, giving him an almost regal appearance.
@@ -47,5 +47,7 @@ There was no ascension for him, and no light. He kept his watch in a few small r
 
 > [!note]- Behind the screen
 > One of the player characters is Ketharion reborn, revealed in play. His final journal, written in hope to a future he knew his soul would reach, was a letter to himself.
+>
+> [[Syuul, The Devourer|Syuul]] had been his friend and his equal. Ketharion was the priest and Syuul the scientist, and they built the [[Endless Sun]] side by side. The thing he [[Imprisonment of Lord Syuul|lured into the vault]] and sealed beneath his own rooms had been the person who knew him best.
 >
 > His wife lived, and rose to godhood as [[Tin Asuf]]. He died believing she had burned with the city.
