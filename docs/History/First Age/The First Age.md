@@ -5,7 +5,7 @@ tags: []
 aliases: []
 code: ''
 aat-event-start-date: 1
-aat-event-end-date: 10000
+aat-event-end-date: 3200
 aat-render-enabled: true
 timelines:
   - first-age
@@ -14,7 +14,7 @@ followed_by: "[[The Second Age]]"
 defining_events: []
 defining_chronicles: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-29'
 ---
 
 

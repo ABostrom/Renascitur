@@ -3,7 +3,7 @@ components: [event]
 status: draft
 tags: []
 aliases: []
-aat-event-start-date: 4700
+aat-event-start-date: 3100
 aat-render-enabled: true
 timelines:
   - first-age
@@ -15,7 +15,7 @@ caused_by: []
 caused: []
 chronicled_in: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-29'
 ---
 
 [[Muradin]] returns with newfound power and wisdom, founding [[Runehart]] deep within the [[Calderian Mountains|Calderian Peaks]]. Infused with elemental harmony and runic power, Runehart becomes a sanctuary of balance and creation.

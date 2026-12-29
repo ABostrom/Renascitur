@@ -3,7 +3,7 @@ components: [event]
 status: draft
 tags: []
 aliases: []
-aat-event-start-date: 10700
+aat-event-start-date: 3900
 aat-render-enabled: true
 timelines: [second-age, arcane-tech]
 era: "[[The Second Age]]"
@@ -13,7 +13,7 @@ caused_by: []
 caused: []
 chronicled_in: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-29'
 ---
 
 

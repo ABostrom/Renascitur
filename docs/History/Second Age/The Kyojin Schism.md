@@ -3,7 +3,7 @@ components: [event]
 status: draft
 tags: []
 aliases: []
-aat-event-start-date: 10100
+aat-event-start-date: 3300
 aat-render-enabled: true
 timelines: [second-age, kyojin, civil-war]
 era: "[[The Second Age]]"
@@ -14,7 +14,7 @@ caused:
   - "[[The Kyojin War]]"
 chronicled_in: []
 created: '2025-04-20'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 
 A spiritual divide fractures the [[Kyojin]] people. One faction embraces celestial order and discipline, becoming the **[[Races/Kyojin/Leonin/Leonin|Leonin]]**. The other embraces primal chaos and raw spiritualism, becoming the **[[Orc|Orcs]]**. This split severs their connection to [[Sylara]] and marks the decline of their shared World Tree, [[Yōkuro no Ki]].
