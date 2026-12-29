@@ -52,6 +52,8 @@ There was no ascension for him, and no light. He kept his watch in a few small r
 >
 > He and Aelarion Brightscale were both Divine Souls. It was the first time in a very long time that two had been born so close together, and it was an early sign that something was awry. Why it happened remains open.
 >
+> Being Divine Souls was something the two of them shared, and it pushed them together as friends. Aelarion could have been Sun Speaker himself. He didn't want the work or the title, and he shunned the duty because he believed Ketharion was more suited to it.
+>
 > [[Syuul, The Devourer|Syuul]] was once Aelarion Brightscale, a scientist, and Ketharion's friend and equal. They built the [[Endless Sun]] side by side. Ketharion didn't know that Brightscale was experimenting on himself. This was who Ketharion [[Imprisonment of Lord Syuul|lured into the vault]], and then kept watch over until he died. His final journal puts the fall down to his people's hubris, and says nothing about Brightscale.
 >
 > The [[Kyojin]] had refused him a piece of their World Tree for the Sun. When Aelarion came back with one, Ketharion wondered how he had managed it. Aelarion had stolen it (see [[Endless Sun]]). Ketharion had his doubts and let it pass.
