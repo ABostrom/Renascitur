@@ -20,7 +20,7 @@ They are an anomaly in the cycle, as [[Ishna]] is, though on a far smaller scale
 
 [[Ketharion]], the last Sun Speaker of [[Solara]], was one.
 
-Divine Souls are not bound to one people. One waits in a [[Saurian]] egg in the vault where [[Ketharion]] sealed [[Syuul, The Devourer|Syuul]] (see [[Imprisonment of Lord Syuul]]).
+Divine Souls are not bound to one people. One lay in a [[Saurian]] egg in the vault where [[Ketharion]] sealed [[Syuul, The Devourer|Syuul]] (see [[Imprisonment of Lord Syuul]]).
 
 ## Corrupted Divine Souls
 
