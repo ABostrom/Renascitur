@@ -16,6 +16,8 @@ Each tree has three planes. Its people came from the middle one, which is their 
 >
 > The outer planes and the far worlds the [[Solaran|Solarans]] [[The Solarans Reach the Stars|travelled to]] may be much the same thing. Whether those worlds were realms along the branches remains open.
 
+The planes are drawn out in [[Planar Structure.canvas|Planar Structure]].
+
 ## Order
 The planes of [[Mokoruuth]], the tree of the [[Solaran|Solarans]].
 
@@ -50,4 +52,4 @@ The planes of [[Dürrenholt]], the tree of the [[Grundthain]].
 ![[Thargrun]]
 
 ### Dark
-The ninth plane is unknown.
+The ninth plane has no name yet. It may be a realm of perpetual storms.
