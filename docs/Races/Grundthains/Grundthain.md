@@ -22,7 +22,7 @@ The Grundthain are towering beings of elemental power and harmony, intrinsically
 ## Origins
 
 - Born in the plane of [[Thargrun]], connected deeply to primal elemental forces.  
-- Thargrun is a place of chaos, without any order that a person could rely on. The Grundthain came to [[Renascita]] through [[Dürrenholt]] because they wanted to build something permanent.  
+- Thargrun is a place of chaos, without any order that a person could rely on. The Grundthain came to [[Renascita]] through [[Dürrenholt]] because they wanted to build something permanent. They crave order because they were born from chaos.  
 - Divided into elemental clans: Frost, Fire, Storm, and Hill Giants.
 
 ---
