@@ -44,7 +44,7 @@ She has not answered in a very long while. The oldest songs speak of her as some
 
 ### The Keeper of the Beasts
 
-She was a [[Solaran]], and she grew ships. When the starships went out to empty worlds they carried living things with them, two of this and a dozen of that, and somebody had to raise the hulls from seed, and somebody had to know what a frightened oryx will do in the dark. She did both. Her husband was [[Ketharion]], the high priest of [[Solara]], nine feet tall and the gentlest man in the city.
+Asuthenia was a [[Solaran]], and she grew ships. When the starships went out to empty worlds they carried living things with them, two of this and a dozen of that, and somebody had to raise the hulls from seed, and somebody had to know what a frightened oryx will do in the dark. She did both. Her husband was [[Ketharion]], the high priest of [[Solara]], nine feet tall and the gentlest man in the city.
 
 Out among the stars the [[Solaran|Solarans]] had met drakes, which crossed the ether as they did (see [[The Buried Age#The Dragons|The Dragons]]). Every so often a drake burned an outpost or attacked a research station. Solaran society was so large that this was thought mundane. It gave her a reason to build quieter ships, ones that would aggravate the drakes less.
 
@@ -70,7 +70,7 @@ Eleven of the twelve are long dead, and the ships that sail today are their desc
 
 Something had followed them out of Solara. It was a hunger, and it had been made from a sun, and it wanted light.
 
-There is a bird that nests on open ground. When something comes hunting she runs out in front of it, dragging one wing as if it were broken, and lets it chase her until it is a long way from the nest. Tin Asuf had raised a great many of them.
+There is a bird that nests on open ground. When something comes hunting she runs out in front of it, dragging one wing as if it were broken, and lets it chase her until it is a long way from the nest. Asuthenia had raised a great many of them.
 
 She had taken the worst of the landing, and she was dying. Around her in the dark lay twelve ships that couldn't move, full of people who had only just stopped screaming. There was a weight of [[Luminis]] on her by then, from every one of those thousands of lives, and it was enough, as it had been for [[Muradin]]. She got up out of the wreck of herself in her own old shape. She had every fire on the ships covered. Then she lit the altar lamp, held it up where it could be seen for miles, and walked back the way they had come.
 
@@ -87,5 +87,5 @@ She was one of the old gods who were killed when Ishna came through at the end o
 ### Threads
 
 - **What the clans heard.** She did say both things. The wolf clans and the lion clans are each half right.
-- **Her name.** Tin Asuf is what other people called her. Her own name is lost. It was Asuthenia. Ketharion knew it, and Ketharion was a [[Divine Soul]] and has been born again.
-- **Ketharion.** He died on Mokoweri without learning that she had lived. They both went on saving people until the end.
+- **Her name.** In life she was Asuthenia. Tin Asuf is the name she is worshipped by.
+- **Ketharion.** He died on Mokoweri without learning that she had lived. They both went on saving people until the end. He was a [[Divine Soul]] and has been born again.
