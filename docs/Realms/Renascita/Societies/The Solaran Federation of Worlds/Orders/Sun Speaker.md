@@ -1,14 +1,21 @@
 ---
-components: [organisation]
-status: stub
+components: [title]
+status: draft
 tags: []
 aliases: []
-parent_faction: "[[Solarans]]"
-realm: "[[Renascita]]"
-era_founded: ''
+held_within: "[[Solarans]]"
+holders:
+  - "[[Ketharion]]"
+current_holder: ''
 created: '2023-06-18'
 updated: '2026-12-29'
 ---
+
+## What It Is
+Sun Speaker was a title among the [[Solaran|Solarans]], held by one person at a time. The Sun Speaker had attendants around them.
+
+## Holders
+[[Ketharion]] was the last.
 
 > [!note]- Behind the screen
 > **Open threads**
