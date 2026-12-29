@@ -24,7 +24,7 @@ He resides in the realm of [[Imperium]].
 
 *From the fishing villages of [[Mokoweri]].*
 
-Tomu had been lost for nine days when he met the other boat. It was very small, and there was a man in it with a splendid hat, holding a map upside down.
+Tomu had been lost for nine days, and living on flying fish and what rain he could catch in the sail, when he met the other boat. It was very small, and there was a man in it with a splendid hat, holding a map upside down.
 
 "Thank goodness," said the man. "Could you tell me the way?"
 

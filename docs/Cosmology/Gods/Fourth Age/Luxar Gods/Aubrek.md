@@ -24,7 +24,7 @@ He resides in the realm of [[Imperium]].
 
 It is a good coat, wolf and heavy wool, and it has been in the same family for five owners. It has never had its third button.
 
-It belonged first to a woman called Sigga, in a winter when the snow came before the harvest did. They had eaten the seed corn by midwinter and were looking at the dogs. Then one night a man came up the valley with a full sledge, whistling, and opened for business in the square. He had flour and smoked fish and beans. People came out and stood round and said nothing, because nobody there had any money, and they were ashamed to say so.
+It belonged first to a woman called Sigga, in a winter when the snow came before the harvest did. They had eaten the seed corn by midwinter and were looking at the dogs. Then one night a man came up the valley with a full sledge, whistling, and opened for business in the square. He had flour and smoked fish and beans. People came out and stood round and said nothing, because nobody there had any money, and they were ashamed to say so. Some of the men had brought their axes out with them. He was alone, and it was a long way to anywhere, and there was a time, which people in that village don't care to discuss, when it might have gone differently.
 
 Sigga took off her coat and held it out to him. It was all she had.
 

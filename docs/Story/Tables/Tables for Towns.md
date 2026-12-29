@@ -5,7 +5,7 @@ tags:
   - tables
 aliases: []
 created: '2026-12-24'
-updated: '2026-12-25'
+updated: '2026-12-28'
 ---
 # Tables for Towns
 
@@ -53,7 +53,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 
 ### What is going wrong: the Empire
 
-| d10 | |
+| d11 | |
 |---|---|
 | 1 | The Light Ward is failing, and the Lux Faber want paying first |
 | 2 | An inquisitor has taken a room and has not said why |
@@ -65,6 +65,7 @@ Roll the die named at the top of a table, or read down it and take what fits. Wh
 | 8 | Raw Lux Lapis was found in a field, and three parties know |
 | 9 | A strike at the works has turned ugly, and the loudest voices are strangers |
 | 10 | A deserter from the frontier is hidden here |
+| 11 | A Yaeger did the work, and the town has found reasons not to pay |
 
 ### What is going wrong: Qethusiyya
 

@@ -5,7 +5,7 @@ publish: false
 tags: []
 topic: the Solarans of the First Age, and how they were forgotten
 created: '2026-12-26'
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sight of it, and what each piece of it looks like today. Years count from [[Creation of the World|the making of the world]].
 
@@ -53,6 +53,8 @@ The Endless Sun burned well for fifteen hundred years. Nobody alive when it fail
 [[The Fall of the Endless Sun|The Endless Sun broke]], rotted through by [[Ishna]] with Syuul's help. The far worlds went first, one at a time, over five hundred years. [[Collapse of Solara|Solara fell]] in 9000, and Per Akhet went under when its light failed. A few ships and a few gates brought home the people who were left, and their children had other names for themselves.
 
 The [[Saurian|Saurians]] lived through all of it. The Solarans had made them to withstand corruption, and they did. The Solarans had wronged them badly in the making, had come to know it, and ran out of time to put it right.
+
+The dragon [[Tiamat]] was born in the fall, and she had a brood. The Solarans converted some of it, partly by bioengineering, the craft that had made the Saurians. The metallic dragons come from those. It may have been [[Ardanus]] who made them, as a scientist, to help him against her. Whether the dragons had any say in it remains open.
 
 Everything since runs from the fall. The Solarans were good people up to the end, and then it all spilled out at once. The [[Aberrations|aberrations]] came out of it, and [[Ishna]] with a will of their own. So did the [[Rahalan Nomads]], from the ships [[Tin Asuf]] launched, and the bargains of [[Infernum]], from the Solarans who were trapped there and desperate. The [[Celestar]] shut the gate of [[Imperium]] on their own people that day and have never doubted it. In [[The Second Age]] the whole universe went to war with Ishna behind [[Vecna]], in [[The Forge Wars]].
 

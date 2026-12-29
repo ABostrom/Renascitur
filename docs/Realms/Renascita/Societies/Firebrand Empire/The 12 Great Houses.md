@@ -4,7 +4,7 @@ status: draft
 tags: []
 topic: Firebrand Great Houses - domains, political blocs, and tensions
 created: '2023-06-18'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 # The Twelve Great Houses of the Firebrand Empire
 
@@ -12,7 +12,7 @@ The [[Firebrand Empire]] is ruled by a [[Races/Kyojin/Leonin/Leonin|Leonin]] Emp
 
 Together, the Houses make up the Imperial Council — a body that advises the Emperor and wields immense soft and hard power throughout the Empire. While their domains are clearly defined, the boundaries of influence often blur, leading to shifting alliances, rivalries, and cold wars within the council chambers.
 
-Most of the Houses came with the Empire, but one or two are older. [[House Silverhand]] is one of those: the Silverhands were bankers before the [[Psychic Schism]].
+Two of the Houses are older than the Empire. The Silverhands were bankers before the [[Psychic Schism]], and [[House Lyrandar]] was already old when it came.
 
 ## Structure and Domains
 

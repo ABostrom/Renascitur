@@ -20,7 +20,7 @@ reveals:
   - "[[Magnesium Devouts]]"
   - "[[Tidebound]]"
 created: '2026-12-13'
-updated: '2026-12-27'
+updated: '2026-12-28'
 ---
 # Clerics of Renascita
 
@@ -59,7 +59,6 @@ The [[Pantheon Of Noxar]]. Not all of them are evil, and some of them are worse.
 | [[Saul]], the Maelstrom | Storms and ruin. Sailors pray to him because they have to | Tempest | Sailors and those who make their living on the sea |
 | [[Kaveth]], the Berserker | Rage and victory | War, Tempest | Warriors who want to stop being afraid |
 | [[Iskarra]], the Liberator | Conquest, and rescue at the last moment | War, Order | The ambitious |
-| [[Tiamat]], the Deceiver | Trickery and twisted fate | Trickery | Those who like the odds rigged |
 | [[Isolde]], the Wailing Soul | Fear and pain | Death, Twilight | The grieving and the vengeful |
 | [[Ilvane]], the Mistress | Desire and temptation | Trickery, Life | Those who want, and want more |
 | [[Nameless]], the god with no name | Secrets and silence | Trickery, Knowledge | Anyone with something they can never tell. Nobody knows where this god came from |

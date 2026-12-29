@@ -24,7 +24,7 @@ role:
 role_of: "[[Velkhar Dominion|Velkhar]]"
 magic: []
 created: '2023-06-18'
-updated: '2026-12-19'
+updated: '2026-12-27'
 ---
 # Vaelira
 
@@ -38,6 +38,7 @@ Vaelira was once of [[House Lyrandar]], the sister of [[Esravash Lyrandar|Esrava
 
 During the Schism, Vaelira was saved by [[Vecna]]. He guided her through a series of rituals that made her a new kind of vampire. She then spent some 250 years building the community that became the Velkhar Dominion.
 
-## Behind the Screen
-
-Inspired by Dracula, adapted to Renascitur's cosmology. Open: how Vecna came to save her (a relic, a desperate call, a chance meeting at the point of death), and what she owes him now: worship, a debt, a bargain, ongoing contact, or none of these.
+> [!note]- Behind the screen
+> - **Her sister.** Vaelira knows that Esravash is still alive, and still head of the house, and Esravash knows what became of her. Nobody outside the family has ever been told.
+> - **The pattern.** Inspired by Dracula, adapted to Renascitur's cosmology.
+> - **Open: Vecna.** How he came to save her (a relic, a desperate call, a chance meeting at the point of death), and what she owes him now: worship, a debt, a bargain, ongoing contact, or none of these.

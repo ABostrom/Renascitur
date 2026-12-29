@@ -236,7 +236,9 @@ person: start people, faiths and rumours from the town's note.
     while (`downfall`: taken, burned or left) only with the `recovery` that follows in the same run. `lists/never-falls.toml` names the major
     places that are never lost at all, nor anything inside them. A house that still stands is never the family that fell. Endings are in
     `event-outcomes-end` and the `end-event` names, for ruins only: keep them out of the other lists.
-  - Great Houses are kept out of anything before 4A 100, but for the one or two older than the Empire: `lists/older-houses.toml` (House Silverhand so far; `lists/old-coast.toml` is where else its past can happen). Nothing happens in Lion's Rest before 4A 100: the first emperor built it. Only holds, Khalgar and ruins
+  - Great Houses are kept out of anything before 4A 100, but for the two older than the Empire, House Silverhand and House Lyrandar
+    (`lists/older-houses.toml`). Those also get events in the Third Age, in cities that fell in the Schism (`lists/old-coast.toml`). The Empire's
+    cities were built after the Schism: nothing happens in them before 4A 100, except in Old Westgate, which is older. Only holds, Khalgar and ruins otherwise
     get events in the Third Age. An event nobody has placed gets nothing lost or ruined.
   - The lists are `event-*`, `lost-things*`, `builders-*` and `tellings-*`; `threads/ruin-past` and `threads/lost` find what is still open.
 - In a generator, `cases` are tried in alphabetical order, so `"*"` comes before a word: put the general case in `else`. Only `*` is a wildcard.
@@ -250,6 +252,11 @@ person: start people, faiths and rumours from the town's note.
   item's note doesn't say who has it or where it is: that is Aaron's to decide.
 - Bands go in the society's `Companies/`; items in `R/Legendarium/Items/`.
 - After editing: `lorewright gen check`, then a few runs from different peoples.
+
+## Writing stories
+
+Before writing or revising a story, scene or any narrative passage, read `scripts/prose/SKILL.md`. Its
+`appraise.py` points at weak sentences among their neighbours, and at rhythm, tempo and tension across paragraphs.
 
 ## Reasoning about connections (Lorewright CLI)
 

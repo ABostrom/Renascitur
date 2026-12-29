@@ -9,10 +9,19 @@ inside: ''
 nature: sacred / dungeon
 controlled_by: "[[Firebrand Empire]]"
 created: '2024-12-29'
-updated: '2026-07-20'
+updated: '2026-12-27'
 ---
-The **Tomb of Emperors** is an ancient, sacred site where the last seven [[Emperors]]s of the [[Firebrand Empire]] are interred. Hidden deep beneath the surface, the tomb is accessible only through the empire's stargate, which is itself concealed within the tomb. Each emperor’s crypt is a reflection of their reign, personality, and contributions to the empire, and the entire complex is protected by advanced security systems and powerful guardians.
+Seven emperors of the [[Firebrand Empire]] are laid in the Tomb of Emperors, deep under the ground. It was built by [[Duo - Second Emperor|Duo]], the son of the first of them, in the later years of his reign, when the [[Night War]] was already something that old soldiers talked about. Each emperor since has been given a chamber of their own, and guards to go with it.
 
+When the master of works brought him the finished drawings, there was one measurement that had been left blank. It was the length of the first sarcophagus. The master of works had tried the archives, and he had tried the oldest of the old soldiers, and got a different answer from each, and in the end he had been obliged to bring it to the emperor. Duo had nearly doubled the Empire by then, and buried most of the people he had done it with. He looked at the drawing for a while. Then he got up out of his chair and held out his hand, palm down, to show how tall his father had been, and it was well above his own head. The master of works, who could see quite well that Duo was the tallest man in the room, thanked him, and wrote down the measure.
+
+It is the largest of the seven, and there has never been anyone in it. That was never kept from people. Unimus didn't come home from the war, and every child in the Empire can tell you so. When Duo was asked what ought to be carved on the lid, he said that his father's work was finished, and they could leave it plain.
+
+At the very centre of the tomb there is an [[Ab Solara]], and it is the only way in or out.
+
+> [!note]- Behind the screen
+> - **Where the body is.** Everyone knows that the sarcophagus is empty. They don't know that his body was taken at the [[Obsidian Fortress]], and walks as [[Hyperion, The Fallen|Hyperion]].
+> - **Open: the gate.** Either Duo's builders found the Ab Solara already under the ground, or it was brought there and set in place.
 
 ## Avenue of Sovereigns
 
@@ -23,7 +32,7 @@ The **Tomb of Emperors** is an ancient, sacred site where the last seven [[Emper
 
 1. **Chamber of [[Unimus]], the First Emperor**
     
-    - **Description**: [[Unimus]]’ chamber is the oldest and most austere, reflecting the foundation of the empire. The walls are lined with carved reliefs depicting the early conquests and unification of the lands under his rule.
+    - **Description**: The oldest chamber, and the plainest. The walls are carved with the early wars and the joining of the lands under [[Unimus - First Emperor|Unimus]]. The sarcophagus is the largest in the tomb.
     - **Security**: This chamber is guarded by a pair of **Stone Sentinels**, massive statues that animate if anyone approaches the sarcophagus without proper authorization. The room also features a **Temporal Lock**, which can freeze intruders in time for a brief period.
 2. **Chamber of Duo, the Second Emperor**
     
@@ -52,8 +61,8 @@ The **Tomb of Emperors** is an ancient, sacred site where the last seven [[Emper
 
 ### Sanctum of Eternity
 
-- **Description**: At the center of the tomb lies the Sanctum of Eternity, where the empire’s stargate is hidden. The room is circular, with the stargate set into the floor, surrounded by a ring of stone pillars. The walls are inscribed with the names and deeds of all the emperors.
-- **Security**: The stargate itself is protected by a **Dimensional Lock**, preventing unauthorized teleportation or planar travel within the tomb. A **Guardian Spirit**, a powerful entity bound to the service of the empire, watches over the stargate and can summon reinforcements from any of the other chambers if needed.
+- **Description**: At the center of the tomb lies the Sanctum of Eternity, where the Empire’s [[Ab Solara]] is hidden. The room is circular, with the gate set into the floor, surrounded by a ring of stone pillars. The walls are inscribed with the names and deeds of all the emperors.
+- **Security**: The gate itself is protected by a **Dimensional Lock**, preventing unauthorized teleportation or planar travel within the tomb. A **Guardian Spirit**, a powerful entity bound to the service of the empire, watches over the gate and can summon reinforcements from any of the other chambers if needed.
 
 
 ## Avatar of [[Unimus]]

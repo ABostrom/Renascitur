@@ -25,9 +25,22 @@ titles:
   - "[[Emperors]]"
 magic: []
 created: '2024-12-29'
-updated: '2026-12-19'
+updated: '2026-12-27'
 ---
-- **Appearance**: Tetrus is depicted as a stern and imposing [[Races/Kyojin/Leonin/Leonin|Leonin]] with a dark brown mane streaked with silver. His green eyes are sharp and calculating, and he wears heavy, battle-worn armor, symbolizing his military prowess and relentless pursuit of victory.
-- **Quote**: "Peace is the prize of war, but war is the path to peace."
-- **Life Achievement**: Tetrus was a military genius who fortified the empire's borders and led numerous successful campaigns to secure its dominance. His reign was marked by numerous victories and the establishment of strong fortifications across the empire.
-- **Spouse**: **Lady Maris** - A [[Races/Kyojin/Leonin/Leonin|Leonin]] noblewoman known for her grace and diplomacy, Lady Maris was instrumental in forging alliances with neighboring kingdoms and ensuring the stability of the empire during Tetrus's numerous campaigns.
+If you have been inside one of Tetrus's forts then you have been inside all of them, and that was the idea. He built them right along the borders of the [[Firebrand Empire]] from a single drawing, so that a sentry posted from one end of it to the other could still find the well in the dark.
+
+He was a stern, heavy [[Races/Kyojin/Leonin/Leonin|Leonin]], dark brown going to silver, with green eyes that people remembered as doing sums. He wore the same armour through every campaign and wouldn't have the dents taken out. He won nearly all of them. The banners he brought home would have roofed a small town.
+
+> "Peace is the prize of war, but war is the path to peace."
+
+## Lady Maris
+
+His wife came from an old Leonin family and had beautiful manners, and she wrote letters. Whenever Tetrus marched on somebody, Lady Maris would write to that person's wife, or his mother, or on one occasion his cook. She would ask after the children. She would mention, since it had come up, what terms the emperor was likely to accept. It's a matter of record that several of his most famous sieges ended on the day the post arrived.
+
+Tetrus knew about it. After one of them an officer was unwise enough to congratulate him in her hearing, and he said that it had been a very well-conducted siege, and that he had enjoyed the handwriting.
+
+## The Third Step
+
+In all of the forts, the third step of the tower stair is a hand higher than the others. A man who lives there stops noticing it in a week. A man who has just come over the wall and is running up in the dark goes down on his face, with the whole garrison above him.
+
+In the towns below the forts people build their own stairs that way now, in houses that nobody has ever attacked. Ask why and they'll say that a stair doesn't feel right without it. Mind your feet.

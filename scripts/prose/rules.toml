@@ -1,0 +1,65 @@
+# What appraise.py points at. Change a number here to make a rule stricter or looser, or set `on = false`.
+# These find places to look at. A flagged sentence can be right, and a clean page can still be dull.
+
+[facts_in_a_row]        # sentences that start with who did it and only say what happened
+on = true
+run = 3
+say = "facts in a row: nobody wants, doubts, expects or compares anything here"
+
+[and_chain]             # "he did this, and did that, and did the other"
+on = true
+ands = 2                # this many in one sentence...
+within = 4              # ...with another such sentence this close before it
+always = 3              # or this many in one sentence, whatever is round it
+say = "chained with 'and': which of these caused, prevented or interrupted another?"
+
+[tacked_on]             # ", and went back for them twice", ", so that the next man would know"
+on = true
+say = "it has landed, and then something is hung on the end: cut it, or give it a sentence of its own"
+
+[exact_amount]          # "eleven miles", "page forty"
+on = true
+say = "an exact amount: it has to matter to whoever is counting, or come back later. Otherwise be vague"
+
+[same_opening]
+on = true
+run = 6
+say = "every sentence here starts with its subject"
+
+[same_length]
+on = true
+run = 4
+near = 3                # words apart
+say = "one length after another: no change of pace"
+
+[flat]                  # needs --surprise
+on = true
+bits = 4.3              # the sentence and those beside it, on average, are under this
+say = "predictable, and so is what's round it: any story could have these words"
+
+[short_endings]
+on = true
+run = 3                 # paragraphs in a row
+words = 8
+say = "paragraph after paragraph closes on a short line"
+
+# These need a --map
+
+[left_too_soon]
+on = true
+words = 90              # a scene shorter than this, with summary on both sides
+say = "a moment opened and dropped: stay in it, or fold it into the summary"
+
+[summary_run]
+on = true
+run = 2
+say = "summary after summary: nothing is happening in front of us"
+
+[level_tension]
+on = true
+run = 4
+say = "tension hasn't moved"
+
+[nothing_open]
+on = true
+say = "nothing left for the reader to want to know, and the story isn't over"

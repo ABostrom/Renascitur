@@ -9,4 +9,4 @@ values = [
   "an end to the great houses",
 ]
 [weights]
-"citizenship, for themselves or their children" = 3
+"citizenship, for themselves or their children" = 0.5

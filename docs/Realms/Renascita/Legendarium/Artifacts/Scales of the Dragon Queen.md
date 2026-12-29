@@ -9,10 +9,10 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2026-12-06'
-updated: '2026-12-06'
+updated: '2026-12-28'
 ---
 ## Description
-The Scales of the Dragon Queen are a set of powerful magical armor created by Tiamat. This armor is made from the scales of a powerful red dragon and is imbued with Tiamat's divine power. The armor is incredibly durable and provides excellent protection against physical and magical attacks. The scales of the armor also grant its wearer the ability to breathe fire, just like a true dragon. The Scales of the Dragon Queen are a symbol of power and domination, and it is said that those who wear them are granted the strength and ferocity of the dragon queen herself.
+The Scales of the Dragon Queen are a set of powerful magical armor created by Tiamat. This armor is made from the scales of a powerful red dragon and is imbued with Tiamat's power. The armor is incredibly durable and provides excellent protection against physical and magical attacks. The scales of the armor also grant its wearer the ability to breathe fire, just like a true dragon. The Scales of the Dragon Queen are a symbol of power and domination, and it is said that those who wear them are granted the strength and ferocity of the dragon queen herself.
 
 ## Powers / Properties
 *Legendary Armor (Dragon Scale Mail), requires attunement*
