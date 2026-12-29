@@ -43,7 +43,9 @@ Then souls stopped coming back in the numbers they should. That was Ishna's doin
 
 Not everyone agreed to it. Some Solarans rejected the project outright. They, or their children, went underground and sealed themselves away from the world, and became the [[Ferrun]]. Whether they closed the doors before the fall or after it is open.
 
-The Endless Sun worked, and it contested Ishna's corruption for as long as it ran. How long that was remains open. But Ishna had a way in from the start. They could not choose anything yet, but they could whisper, and the knowledge that finished the machine had come from the whispers. Aelarion Brightscale, whose idea it was, had got it by experimenting on himself in secret (see [[Syuul, The Devourer|Syuul]]). He didn't know it was a trap, and nor did anyone else.
+It was never a cure. The Sun was only meant to keep the [[Machinery of Death]] turning, and it couldn't bring back what had already been lost. To build it they needed a piece of each World Tree. The [[Grundthain]] were pleased to help, and the [[Kyojin]] were not. Aelarion Brightscale, whose idea it was, stole the Kyojin's piece and lied to [[Ketharion]] about how he came by it. The feud between Kyojin and [[Solaran|Solarans]], and between their magic and their science, starts there.
+
+The Endless Sun worked, and it contested Ishna's corruption for as long as it ran. How long that was remains open. But Ishna had a way in from the start. They could not choose anything yet, but they could whisper, and the knowledge that finished the machine had come from the whispers. Aelarion had got it by experimenting on himself in secret (see [[Syuul, The Devourer|Syuul]]). He didn't know it was a trap, and nor did anyone else.
 
 [[Syuul, The Devourer|Syuul]] was one of their most respected scientists, and nobody thought to doubt him. The corruption took hold of him slowly, and once it had, he worked against his own people from inside for years.
 

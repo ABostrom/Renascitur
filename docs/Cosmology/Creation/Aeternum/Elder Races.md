@@ -4,7 +4,7 @@ status: draft
 tags: []
 topic: ''
 created: '2023-06-18'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 **The Elder Races and Their Connection to [[Aeternum|the Aeternum]] and the Three World Trees**
 
@@ -20,7 +20,7 @@ Three of the four came from other planes. Each World Tree stood where [[Renascit
 **World Tree Connection:** **[[Mokoruuth]], the [[Solaran]] Tree**, later [[Irasandra]] (Knowledge and Understanding)  
 **Element and Season:** Fire and high summer
 
-The **[[Solaran|Solarans]]** were the first and greatest civilization of [[the First Age]], chosen by **[[Aelion]]** to be the bearers of wisdom, innovation, and celestial power. Their mastery over **solar energy** and arcane technology allowed them to build vast cities that touched the stars. However, their ambition led to the creation of the **[[Endless Sun]]**, a failed attempt to restore the celestial order after [[Ishna]]’s corruption of the **Primal Forces**.
+The **[[Solaran|Solarans]]** were the first and greatest civilization of [[the First Age]], chosen by **[[Aelion]]** to be the bearers of wisdom, innovation, and celestial power. Their mastery over **solar energy** and arcane technology allowed them to build vast cities that touched the stars. However, their ambition led to the creation of the **[[Endless Sun]]**, a failed attempt to keep the [[Machinery of Death]] turning after [[Ishna]]’s corruption of the **Primal Forces**.
 
 Their connection to [[Mokoruuth]], the Tree of Knowledge, symbolized their endless pursuit of enlightenment. When their civilization fell, [[Iris Andras]], a [[Solaran]] scientist, merged with the tree, ascending to godhood as [[Irasandra]].
 

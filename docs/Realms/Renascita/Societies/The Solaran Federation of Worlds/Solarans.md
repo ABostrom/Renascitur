@@ -81,7 +81,7 @@ Status was earned through legacy—one’s contribution to the harmony of the [[
 ---
 
 ## The Endless Sun and the Fall  
-The [[Endless Sun]] was a machine forged in solar orbit to repair the failing [[Machinery of Death]]. It was designed to regulate [[soul]] migration, prevent spiritual entropy, and maintain cosmic balance.
+The [[Endless Sun]] was a machine forged in solar orbit to keep the failing [[Machinery of Death]] turning. It was designed to regulate [[soul]] migration, prevent spiritual entropy, and maintain cosmic balance.
 
 But its promise was broken.
 

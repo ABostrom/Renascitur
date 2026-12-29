@@ -10,7 +10,7 @@ inside: ''
 nature: ''
 controlled_by: ''
 created: '2025-02-01'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 
 %% map: start. Written by `lorewright build` from the world map: edit the map, not this. %%
@@ -48,4 +48,7 @@ By the Third Age, the tree was lost to time, and the land surrounding it became 
 - Some believe the tree still exists **hidden in the shadows**, awaiting those who can find it.  
 - The [[Firebrand Empire]] forbids travel to its former site, claiming **it is cursed ground**.  
 - Spirits are said to **whisper in the winds**, calling those lost in the wilderness toward the tree.  
-- In some [[Kyojin]] myths, the tree **holds the [[soul]] of [[Sylara]]**, waiting to return balance to the world.  
+- In some [[Kyojin]] myths, the tree **holds the [[soul]] of [[Sylara]]**, waiting to return balance to the world.
+
+> [!note]- Behind the screen
+> The [[Solaran|Solarans]] needed a piece of this tree for the [[Endless Sun]], and the [[Kyojin]] were unwilling. Aelarion, who became [[Syuul, The Devourer|Syuul]], stole one. The feud between the two peoples began there, with the Kyojin's magic on one side and Solaran science on the other. How the Kyojin found out remains open.

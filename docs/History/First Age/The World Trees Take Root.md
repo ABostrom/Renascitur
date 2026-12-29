@@ -16,7 +16,7 @@ caused:
   - "[[The Elder Races Are Blessed]]"
 chronicled_in: []
 created: '2025-04-20'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 
 Three World Trees came up in [[Renascita]], each in a place where it crossed one of the outer planes. A tree stood in both worlds at once. They held Renascita fast to the planes around it, the way roots hold a bank together, and they were also a way through.
@@ -24,6 +24,8 @@ Three World Trees came up in [[Renascita]], each in a place where it crossed one
 Three peoples came through them. [[Mokoruuth]] brought the [[Solaran|Solarans]], [[Dürrenholt]] the [[Grundthain]] and [[Yōkuro no Ki]] the [[Kyojin]]. The Solarans came to see the stars and explore the beauty of the world. The Grundthain wanted to build something that would last. The Kyojin came to shepherd life and death, and to raise a natural world.
 
 The [[Human|humans]] had no tree, because they were already here.
+
+In [[the First Age]] the three were looked on almost as the pillars of creation.
 
 These ancient living conduits bind [[soul]], nature, and magic into one vast, interconnected lattice.
 

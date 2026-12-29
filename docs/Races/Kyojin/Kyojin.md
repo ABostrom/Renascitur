@@ -10,7 +10,7 @@ spoken-language:
 - "[[Natsugen]]"
 related-cultures: []
 created: '2023-06-18'
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 
 # Kyojin
@@ -49,6 +49,9 @@ In the First Age the north of [[Pyrosia]] was all forest, and the Kyojin lived i
 In the hall of the lords of Kurosato there was a bowl. It was a plain brown thing, and a child had broken it. Somebody mended it with a seam of gold. It was broken again at a wedding, and again in the winter of the long snow, and each time it was mended, until there was very nearly as much seam in it as there was bowl. The lords of Kurosato ate from silver when they were alone. When a guest came whom they loved, they sent for the bowl.
 
 Their World Tree was [[Yōkuro no Ki]]. They were one people until [[The Kyojin Schism]], early in [[The Second Age]].
+
+> [!note]- Behind the screen: the feud with the Solarans
+> It began with a theft from their World Tree (see [[Yōkuro no Ki]]).
 
 - Deeply spiritual, with shamanistic traditions and reverence for the [[Machinery of Death]].  
 - Emphasis on honor, family, and the balance of life and death.
