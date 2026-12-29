@@ -14,6 +14,8 @@ Each tree has three planes. Its people came from the middle one, which is their 
 > [!note]- Behind the screen
 > Each root of a World Tree is a passage through [[Weave|the Weave]], part of a structure that runs all through it. The gates of the [[Ab Solara]] weren't built on the roots, but they tapped into the same structure.
 >
+> In the First Age a root could also be travelled without a gate. That was the old way, the way the ancestors of the [[Solaran|Solarans]] had done it.
+>
 > The outer planes and the far worlds the [[Solaran|Solarans]] [[The Solarans Reach the Stars|travelled to]] may be much the same thing. Whether those worlds were realms along the branches remains open.
 
 The planes are drawn out in [[Planar Structure.canvas|Planar Structure]].
