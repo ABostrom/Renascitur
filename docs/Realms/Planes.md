@@ -52,4 +52,4 @@ The planes of [[Dürrenholt]], the tree of the [[Grundthain]].
 ![[Thargrun]]
 
 ### Dark
-The ninth plane has no name yet. It may be a realm of perpetual storms.
+![[Skaldrith]]
