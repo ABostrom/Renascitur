@@ -16,7 +16,12 @@ caused_by: []
 caused: []
 chronicled_in: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-29'
 ---
 
 The [[Solaran|Solarans]], curious about the divine balance, begin deep study of the World Trees. This marks the beginning of their attempts to understand and control the [[soul]]-cycle.
+
+The deepest of that work was [[Iris Andras|Iris Andras's]]. She excavated far beneath [[Mokoruuth]], and found how a World Tree interacts with [[Weave|the Weave]] and with the lines that run along the world.
+
+> [!note]- Behind the screen
+> What she found let the [[Solaran|Solarans]] engineer the tree's life seeds into star vessels, which bent the Weave to travel faster than light. Until then their ships may have kept to shorter journeys across the ether. What is left of the star vessels is the [[Gaia Vessel|ships]] of the [[Rahalan Nomads]].

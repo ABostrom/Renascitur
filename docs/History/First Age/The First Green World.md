@@ -17,8 +17,8 @@ caused_by:
 caused: []
 chronicled_in: []
 created: '2026-12-26'
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
-The [[Solaran|Solarans]] had been stepping through the [[Ab Solara]] onto dead worlds for three hundred years before they brought one to life. A living ship came down on bare rock with seeds, animals and a crew who knew they would be old before there was shade to sit in. After that the ships went out to one world after another.
+The [[Solaran|Solarans]] had been stepping through the [[Ab Solara]] onto dead worlds for three hundred years before they brought one to life. A ship came down on bare rock with seeds, animals and a crew who knew they would be old before there was shade to sit in. After that the ships went out to one world after another.
 
-What is left of those ships is the [[Gaia Vessel|ships]] of the [[Rahalan Nomads]].
+The living star vessels took over the work later, once [[Iris Andras]] had excavated beneath [[Mokoruuth]] (see [[Solaran Research of the World Trees]]). What is left of those is the [[Gaia Vessel|ships]] of the [[Rahalan Nomads]].
