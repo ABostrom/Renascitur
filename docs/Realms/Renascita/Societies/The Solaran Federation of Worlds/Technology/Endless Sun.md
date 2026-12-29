@@ -13,7 +13,7 @@ The Endless Sun was a machine designed to ensure balance in the universe. They b
 
 However, when the [[Machinery of Death]] began to falter and fewer and fewer souls completed their journey, the [[Solaran|Solarans]] recognized the catastrophic consequences that this could bring. Without souls re-entering the universe, the existing cycle would become increasingly unbalanced, until the world withered and could never end.
 
-In response, the [[Solaran|Solarans]] sought to create the Endless Sun, a new source of life energy that could sustain the universe and ensure the continued transmigration of souls. They believed that this was the only way to restore balance and prevent the impending collapse of existence. The endless sun drew it's energy from the cosmos itself. Orbiting the sun as an artificial moon drawing on the energy of the Star itself. 
+In response, the [[Solaran|Solarans]] sought to create the Endless Sun, a new source of life energy that could sustain the universe and ensure the continued transmigration of souls. They believed that this was the only way to prevent the impending collapse of existence. The endless sun drew it's energy from the cosmos itself. Orbiting the sun as an artificial moon drawing on the energy of the Star itself. 
 
 What it was truly for is still argued by the few who know it was ever built. Some say it was meant to jump-start the failing machinery. Others say the Solarans meant to force the turning themselves and remake the universe on their own terms. A third account holds that it was a second machine, gathering a store of [[Luminis]] of its own. Nobody knows which, and the Solarans are not here to ask.
 
@@ -21,7 +21,9 @@ What it was truly for is still argued by the few who know it was ever built. Som
 The Endless Sun still hangs in the sky, broken and corrupted. Today it is [[Umbra]], the black sun paired with [[Sol]], also called the Broken Sun. Most people have no idea it was ever made.
 
 > [!note]- Behind the screen
-> How the Endless Sun worked, and what it was truly for, stay mysteries on purpose. The three accounts above are all in-world. Don't settle on one.
+> The Endless Sun was only ever meant to keep the [[Machinery of Death]] turning. It couldn't cure the corruption, and it couldn't bring back what had already been lost. The three accounts above are what people say about it now. How it worked stays a mystery on purpose.
+>
+> It needed a piece of each of the three World Trees. The [[Grundthain]] were pleased to be building something. The [[Kyojin]] were unwilling. Aelarion stole a piece of [[Yōkuro no Ki]] and lied to [[Ketharion]] about it. He said that he had been more persuasive, and put it down to his charm and his intellect.
 >
 > It was Aelarion Brightscale's idea, before he became [[Syuul, The Devourer|Syuul]]. He finished it with knowledge he got by experimenting on himself, in secret, at the urging of [[Ishna|Ishna's]] whispers. [[Ketharion]] built it with him and didn't know.
 >

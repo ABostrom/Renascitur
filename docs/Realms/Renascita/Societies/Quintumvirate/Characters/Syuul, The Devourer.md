@@ -43,6 +43,8 @@ updated: '2026-12-29'
 > [!note]- Behind the screen: the whispers
 > The [[Endless Sun]] was Brightscale's idea, and he couldn't finish it. He heard [[Ishna|Ishna's]] whispers, and they encouraged him to experiment on himself, because it would give him the knowledge he lacked. He did it in secret. Neither [[Ketharion]] nor [[Iris Andras]] knew.
 >
+> He had also stolen a piece of [[Yōkuro no Ki]] for the machine and lied to Ketharion about it (see [[Endless Sun]]).
+>
 > The knowledge was a trap. What he learned worked, and the machine ran, but it left Ishna a way in. He didn't know that.
 
 > [!note]- Behind the screen: Aeloria
