@@ -9,6 +9,6 @@ ruled_by: ''
 connected_to: []
 inhabited_by: []
 created: '2023-06-18'
-updated: '2026-12-06'
+updated: '2026-12-29'
 ---
-The plane of [[Chaor]] and [[Luxar]]
+The plane of [[Concorda]] and [[Luxar]]
