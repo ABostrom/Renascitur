@@ -4,7 +4,7 @@ status: draft
 tags: []
 topic: Catalog of artifacts held in the Archive of the Ancients
 created: '2024-12-29'
-updated: '2026-07-22'
+updated: '2026-12-29'
 ---
 [[Elder Vellara]], as the keeper of the Archives of the Ancients and a scholar of [[Solaran]] technology, would oversee a treasure trove of ancient and possibly arcane technology. Given her role and the historical context of the [[Saurian|Saurians]] being created by the [[Solaran|Solarans]] as a form of biological weaponry against cosmic corruption, the archives could contain various types of technology that range from everyday utility to powerful artifacts designed for protection and healing. Here are some examples of what types of technology Elder Vellara might safeguard in the archives:
 
@@ -52,7 +52,7 @@ _The following is an enhanced and detailed transcript of the visual and audio me
 
 ---
 
-**Scene:** _The chamber, a marvel of [[Solaran]] architecture, stretches vast and majestic, its walls lined with starlit frescoes depicting the cosmos in its awe-inspiring entirety. High above, the ceiling opens into a transparent view of the galaxy, stars twinkling in quiet judgment. In the center, a holographic projection of a flickering star—the Endless Sun—pulses with a dimming light, its stability faltering. Around this projection, the [[Solaran]] Elders, celestial beings of ethereal beauty and advanced intellect, their forms slender and adorned with robes woven from stardust, gather for a final council._
+**Scene:** _The chamber, a marvel of [[Solaran]] architecture, stretches vast and majestic, its walls lined with starlit frescoes depicting the cosmos in its awe-inspiring entirety. High above, the ceiling opens into a transparent view of the galaxy, stars twinkling in quiet judgment. In the center, a holographic projection of a vast machine in orbit—the Endless Sun—pulses with a dimming light, its stability faltering. Around this projection, the [[Solaran]] Elders, celestial beings of ethereal beauty and advanced intellect, their forms slender and adorned with robes woven from stardust, gather for a final council._
 
 **Archivist Elder:** "Esteemed Elders, as we stand at the precipice of cosmic dissolution, our hearts weigh heavy with the burden of our failing creation. The Endless Sun, conceived to shield life from the encroaching darkness, now threatens to unravel under its own unstable might."
 

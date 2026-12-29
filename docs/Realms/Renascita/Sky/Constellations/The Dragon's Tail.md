@@ -10,7 +10,7 @@ remembers:
   - "[[Ardanus]]"
   - "[[The Fall of the Endless Sun]]"
 created: '2023-06-18'
-updated: '2026-12-28'
+updated: '2026-12-29'
 ---
 # The Dragon's Tail
 
@@ -18,7 +18,7 @@ updated: '2026-12-28'
 This constellation resembles the tail of a dragon, snaking across the sky. According to legend, the dragon was slain by a brave hero and its tail was cast into the stars.
 
 ## Lore
-The aberrant dragon that [[Ardanus]] fought, born in [[The Fall of the Endless Sun]]. Its tail hangs beside the Sword of Ardanus.
+The aberrant dragon that [[Ardanus]] fought, strengthened by [[The Fall of the Endless Sun]]. Its tail hangs beside the Sword of Ardanus.
 
 ## Behind the Screen
 
