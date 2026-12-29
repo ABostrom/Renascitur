@@ -8,7 +8,6 @@ race: "[[Solaran]]"
 culture: ''
 affiliation:
   - "[[Solarans]]"
-  - "[[Sun Speaker]]"
 house: ''
 location: ''
 continent: ''
@@ -23,6 +22,8 @@ gender: ''
 role:
   - Sun Speaker
   - The Last Sun Speaker
+titles:
+  - "[[Sun Speaker]]"
 magic: []
 spouse: "[[Asuthenia]]"
 created: '2023-11-12'

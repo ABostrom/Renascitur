@@ -32,7 +32,7 @@ Each people names and understands them in its own way.
 
 ### Solarans: the Ba Ntr
 
-Ba Ntr is the Solaran word for a Divine Soul, and the [[Solaran|Solarans]] revered them. To be born with an ancestor's soul was a great privilege. The Solarans were the first to notice Divine Souls. Their records describe them as rare children, born once a century under unique alignments, whom Sun Speakers raised as prophetic figures (see [[Solarans]]).
+Ba Ntr is the Solaran word for a Divine Soul, and the [[Solaran|Solarans]] revered them. To be born with an ancestor's soul was a great privilege. The Solarans were the first to notice Divine Souls. Their records describe them as rare children, born once a century under unique alignments, whom the [[Sun Speaker]] and their attendants raised as prophetic figures (see [[Solarans]]).
 
 ### Saurians: the golden child
 

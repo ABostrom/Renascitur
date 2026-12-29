@@ -49,7 +49,7 @@ Fire is their element and high summer their season, the long day that never want
 > Midsummer is their holiest day; lives are kept in chambers of memory; the [[Divine Soul|Ba Ntr]] are raised as lamps for their people.
 
 - Valuing knowledge, wisdom, and cosmic harmony.  
-- Society structured around scholars known as Sun Speakers, custodians of arcane and scientific knowledge.  
+- Society structured around the [[Sun Speaker]] and their attendants, scholars who kept arcane and scientific knowledge.  
 - Art, music, and poetry are sacred expressions tied to celestial worship and the cycles of life and death.  
 - They revere the balance of the [[Machinery of Death]] and the cycle of souls.
 

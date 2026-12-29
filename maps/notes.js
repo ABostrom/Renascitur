@@ -5061,7 +5061,7 @@ window.VAULT_NOTES = [
 {
 "name": "Sun Speaker",
 "components": [
-"organisation"
+"title"
 ],
 "path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Orders/Sun Speaker.md",
 "place": false

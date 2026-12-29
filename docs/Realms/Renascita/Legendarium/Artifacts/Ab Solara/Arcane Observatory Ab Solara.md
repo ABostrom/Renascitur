@@ -9,6 +9,6 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-29'
 ---
-The [[Ab Solara]] here once allowed elite researchers and Sun Speakers to access the geostationary facility above the material plane.
+The [[Ab Solara]] here once allowed elite researchers, the [[Sun Speaker]] and their attendants to access the geostationary facility above the material plane.

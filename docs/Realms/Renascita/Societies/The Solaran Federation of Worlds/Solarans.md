@@ -39,6 +39,8 @@ At the height of their power, the [[Solaran|Solarans]] constructed the [[Ab Sola
 ## Philosophy and Spiritual Beliefs  
 [[Solaran]] spirituality was not defined by temples or gods, but by reverence for life, the [[Weave]], and the cycles that govern existence. They believed that every [[soul]] was part of a finite and sacred continuum—recycled through death and rebirth in a dance that sustained the balance of the cosmos.
 
+Knowing that didn't settle how they felt about a death. It was a hard subject, and different people felt differently about it. There was a natural selfishness in it too.
+
 - [[Aelion]], the Everburning Light, was regarded not as a deity to be worshipped but as a cosmic force representing order, [[soul]], and illumination.
 - [[Divine Soul]]—rare [[Solaran]] children born once per century—were seen as prophetic figures, destined to bring change or rebalance the [[soul]] cycle. Their existence was a cosmic event, and their upbringing was a matter of cultural significance.
 - [[Psionic]] were strictly forbidden. To the [[Solaran|Solarans]], opening the mind beyond its natural boundaries was an invitation to [[Chaor]] and [[Noxar]], forces of aberrant madness and entropy. Those who dabbled in mind-altering powers risked corruption, both physical and spiritual.
@@ -64,14 +66,14 @@ Among the [[Solaran|Solarans]], a [[Divine Soul]] was a rare and exalted phenome
 - Anchors of the [[soul]] cycle’s rebirth  
 - Bearers of collective [[Solaran]] memory or karmic echoes  
 
-Sun Speakers often guided them, interpreting omens and preparing them for the role the universe would inevitably demand of them.
+The [[Sun Speaker]] and their attendants often guided them, interpreting omens and preparing them for the role the universe would inevitably demand of them.
 
 ---
 
 ## Society and Structure  
 [[Solaran]] society was deeply structured around knowledge, legacy, and contribution to the harmony of all things.
 
-- [[Sun Speaker]]: The spiritual leaders of [[Solaran]] culture, interpreters of the [[Weave]], and keepers of [[soul]] rites.  
+- [[Sun Speaker]]: The spiritual leader of [[Solaran]] culture, who interpreted the [[Weave]] and kept the [[soul]] rites, with attendants around them.  
 - [[Solartificers]]: Inventors and engineers who blended arcanotechnology with spiritual insight.  
 - Researchers and Scribes: Scholars who preserved the threads of history, genetics, and magic.  
 - [[Sentinel Orders]]: Guardians of [[Ab Solara]] sites, [[soul]] sanctums, and aberrant containment zones.
