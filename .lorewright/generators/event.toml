@@ -63,8 +63,8 @@ _self = { on = "{its.components}", cases = { "faction|house|organisation" = "{it
 _was_in = { on = "{its.components}", cases = { event = { copy = "its.participants", one = true } } }
 _near = { query = '{_bodies} && links_to == "{_region}"', chance = 0.7, else = { query = '{_bodies} && links_to == "{_continent}"' } }
 _blamed = { on = "{_fell}{_past}", cases = { schism = "no", yes = "yes" }, else = "{_dated}" }
-_one = { on = "{_blamed}/{kind}", cases = { "yes/fall of a family" = "blank", "yes/*" = { on = "{_self}", cases = { "*" = "{_self}" }, else = { on = "{_was_in}", cases = { "*" = "{_was_in}" }, else = { on = "{_sort}", cases = { "fighting|quarrel" = "{_near}" }, else = { copy = "location.controlled_by", chance = 0.5 } } } } } }
-_other = { on = "{_one}/{_sort}{_past}", cases = { "*yes" = "blank", "/fighting|/quarrel" = "blank", "*/fighting|*/quarrel" = { query = '{_bodies} && links_to == "{_region}"', not = ["{_one}", "{_one.parent_faction}"], chance = 0.6, else = { query = '{_bodies} && links_to == "{_continent}"', not = ["{_one}", "{_one.parent_faction}"] } } } }
+_one = { on = "{_blamed}/{kind}", cases = { "no/*" = "blank", "yes/fall of a family" = "blank" }, else = { on = "{_self}", cases = { "*" = "{_self}" }, else = { on = "{_was_in}", cases = { "*" = "{_was_in}" }, else = { on = "{_sort}", cases = { "fighting|quarrel" = "{_near}" }, else = { copy = "location.controlled_by", chance = 0.5 } } } } }
+_other = { on = "{_one}", cases = { "*" = { on = "{_sort}{_past}", cases = { "*yes" = "blank", "fighting|quarrel" = { query = '{_bodies} && links_to == "{_region}"', not = ["{_one}", "{_one.parent_faction}"], chance = 0.6, else = { query = '{_bodies} && links_to == "{_continent}"', not = ["{_one}", "{_one.parent_faction}"] } } } } } }
 participants = { value = ["{_one}", "{_other}"] }
 
 # When. Most Great Houses came with the Empire, so they are kept out of anything before 4A 100. `older-houses` has the
