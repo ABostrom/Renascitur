@@ -11,4 +11,4 @@ historical_bearers: []
 created: '2025-04-20'
 updated: '2026-12-30'
 ---
-Located at the heart of the capital, this [[Averis Solara]] served as the nexus of the global network.
+Rumors suggest a salvaged [[Solathyr]] was secretly reconstructed beneath the Crimson Spire—its calibration remains unstable.

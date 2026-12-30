@@ -17,7 +17,7 @@ The prophecy of the "golden" child is a profound element within the tapestry of 
 The golden child is a [[Divine Soul]]. Its egg was kept in the vault where [[Ketharion]] sealed [[Syuul, The Devourer|Syuul]] (see [[Imprisonment of Lord Syuul]]).
 
 > [!note]- Behind the screen
-> The golden Saurian left [[Aeloria]] with the party, through the [[Aeloria Averis Solara|Averis Solara]], in the [[Attack on Aeloria]]. It was what [[Syuul, The Devourer|Syuul]] had come for.
+> The golden Saurian left [[Aeloria]] with the party, through the [[Aeloria Solathyr|Solathyr]], in the [[Attack on Aeloria]]. It was what [[Syuul, The Devourer|Syuul]] had come for.
 
 # The Prophecy Unveiled
 

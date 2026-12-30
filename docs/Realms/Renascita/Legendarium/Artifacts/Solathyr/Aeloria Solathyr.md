@@ -12,7 +12,7 @@ created: '2025-04-20'
 updated: '2026-12-30'
 ---
 
-The once-sacred city held an [[Averis Solara]] linked to the [[Irasandra]] Grove, used to control traffic into [[Mokoweri]] before the fall.
+The once-sacred city held a [[Solathyr]] linked to the [[Irasandra]] Grove, used to control traffic into [[Mokoweri]] before the fall.
 
 > [!note]- Behind the screen
 > The party escaped through it during the [[Attack on Aeloria]].

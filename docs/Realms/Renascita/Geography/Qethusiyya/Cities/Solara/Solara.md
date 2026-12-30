@@ -41,7 +41,7 @@ Solara's architecture reflected [[Solaran]] ideology:
 - **Living gardens**, integrated into walls, ceilings, and plazas, harmonizing technology with nature
 - **Arcanometric veins** of light that ran through streets, powered by [[Sun Topaz]] and pulsing with real-time data
 
-At its heart stood the **Harmonic Spire**, a massive crystalline structure that served as the city's central conduit for magic, communication, and administration. Beneath it, the central **[[Averis Solara]]** linked Solara to every major settlement, plane, and research node.
+At its heart stood the **Harmonic Spire**, a massive crystalline structure that served as the city's central conduit for magic, communication, and administration. Beneath it, the central **[[Solathyr]]** linked Solara to every major settlement, plane, and research node.
 
 ---
 

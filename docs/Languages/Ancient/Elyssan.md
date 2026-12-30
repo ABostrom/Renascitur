@@ -42,7 +42,7 @@ Elyssan is the ancient and sacred root language of the [[Solaran]], the first gr
 
 | Word | Meaning | Seen in |
 |---|---|---|
-| averis | heart | [[Averis Solara]], the heart of the sun |
+| averis | heart | |
 | anel | soul | *Aneleia*, the festival of souls |
 | -ara | of, belonging to | [[Solara]], of the sun; *Nythara*, of the stars |
 | -enthe | house, the place of | |
@@ -53,6 +53,7 @@ Elyssan is the ancient and sacred root language of the [[Solaran]], the first gr
 | or | dawn, the rising of the sun | |
 | ruuth | illumination, insight | [[Mokoruuth]] |
 | sol | sun | [[Solara]], [[Solirion]] |
+| thyr | gate | [[Solathyr]], the sun gate |
 
 ---
 

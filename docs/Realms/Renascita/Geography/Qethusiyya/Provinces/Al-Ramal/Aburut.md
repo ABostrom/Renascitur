@@ -31,7 +31,7 @@ No Rahalan can say what makes it holy. It always has been, and their grandmother
 Outsiders have never been told where it is. The few salvagers who have crossed it by accident saw an empty plain and kept going.
 
 ## Behind the Screen
-- **The name.** It was *Averuuth* in [[Elyssan]], the heart of light. *Averis*, heart, is the word in [[Averis Solara]] and *ruuth* is the one in [[Mokoruuth]]. Thousands of years of people saying it without knowing what it meant wore it down to Aburut. The part about the heart survived in translation.
+- **The name.** It was *Averuuth* in [[Elyssan]], the heart of light. *Averis* is the word for heart, and *ruuth* is the one in [[Mokoruuth]]. Thousands of years of people saying it without knowing what it meant wore it down to Aburut. The part about the heart survived in translation.
 - **What is under it.** There are [[Solaran]] ruins far below, buried when the desert came. They were forgotten so completely that no story mentions them, and nothing on the surface gives them away. The Rahalans have no idea.
 - **Why they come.** This is where the [[Solaran|Solarans]] held the festival that became Tafukt n'Ehod. The people who survived kept coming back to the same spot after there was nothing left to see.
 - **What it isn't.** This isn't [[Solara]]. The lost city lies somewhere else under the same desert.

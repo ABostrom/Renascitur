@@ -11,4 +11,4 @@ updated: '2026-12-30'
 ---
 # Sentinel Orders
 
-Guardians of [[Averis Solara]] sites, [[soul]] sanctums and aberrant containment zones.
+Guardians of [[Solathyr]] sites, [[soul]] sanctums and aberrant containment zones.

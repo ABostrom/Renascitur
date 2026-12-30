@@ -34,7 +34,7 @@ updated: '2026-12-30'
 
 Once he was free of his prison under [[Mokoweri]], [[Syuul, The Devourer|Lord Syuul]] attacked [[Aeloria]]. [[Elder Kirex]], who had charge of the city's defence, betrayed the [[Saurian|Saurians]] and sided with him.
 
-The party were in the city, and so was the golden Saurian of [[The Prophecy of the Golden Dawn]]. They fled through the [[Aeloria Averis Solara|Averis Solara]] and only just got out, and the golden Saurian went with them. Aeloria was in a bad way when they left it.
+The party were in the city, and so was the golden Saurian of [[The Prophecy of the Golden Dawn]]. They fled through the [[Aeloria Solathyr|Solathyr]] and only just got out, and the golden Saurian went with them. Aeloria was in a bad way when they left it.
 
 ## The Defence
 

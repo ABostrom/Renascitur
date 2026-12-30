@@ -1943,11 +1943,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Aeloria Averis Solara",
+"name": "Aeloria Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Aeloria Averis Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Aeloria Solathyr.md",
 "place": false
 },
 {
@@ -2039,11 +2039,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Arcane Observatory Averis Solara",
+"name": "Arcane Observatory Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Arcane Observatory Averis Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Arcane Observatory Solathyr.md",
 "place": false
 },
 {
@@ -2181,14 +2181,6 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Dwarven Holds/The Stormbound of Thundrakar/Characters/Aundril Voxhammer.md",
-"place": false
-},
-{
-"name": "Averis Solara",
-"components": [
-"technology"
-],
-"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Technology/Averis Solara.md",
 "place": false
 },
 {
@@ -2376,11 +2368,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Cascadia Averis Solara",
+"name": "Cascadia Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Cascadia Averis Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Cascadia Solathyr.md",
 "place": false
 },
 {
@@ -2856,43 +2848,43 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Elementis Aqua Averis Solara",
+"name": "Elementis Aqua Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Elementis Aqua Averis Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Elementis Aqua Solathyr.md",
 "place": false
 },
 {
-"name": "Elementis Ignis Averis Solara",
+"name": "Elementis Ignis Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Elementis Ignis Averis Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Elementis Ignis Solathyr.md",
 "place": false
 },
 {
-"name": "Elementis Terra Averis Solara",
+"name": "Elementis Terra Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Elementis Terra Averis Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Elementis Terra Solathyr.md",
 "place": false
 },
 {
-"name": "Elementis Ventus Averis Solara",
+"name": "Elementis Ventus Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Elementis Ventus Averis Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Elementis Ventus Solathyr.md",
 "place": false
 },
 {
-"name": "Eltabarr Averis Solara",
+"name": "Eltabarr Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Eltabarr Averis Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Eltabarr Solathyr.md",
 "place": false
 },
 {
@@ -3954,11 +3946,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Lion's Rest Averis Solara",
+"name": "Lion's Rest Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Lion's Rest Averis Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Lion's Rest Solathyr.md",
 "place": false
 },
 {
@@ -3978,11 +3970,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Lunara Averis Solara",
+"name": "Lunara Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Lunara Averis Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Lunara Solathyr.md",
 "place": false
 },
 {
@@ -4114,19 +4106,19 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Mechanum Averis Solara",
-"components": [
-"artifact"
-],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Mechanum Averis Solara.md",
-"place": false
-},
-{
 "name": "Mechanum Pylon",
 "components": [
 "artifact"
 ],
 "path": "Realms/Renascita/Legendarium/Artifacts/Hexweave Pylons/Mechanum Pylon.md",
+"place": false
+},
+{
+"name": "Mechanum Solathyr",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Mechanum Solathyr.md",
 "place": false
 },
 {
@@ -4162,14 +4154,6 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Mokoweri Averis Solara",
-"components": [
-"artifact"
-],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Mokoweri Averis Solara.md",
-"place": false
-},
-{
 "name": "Mokoweri Human",
 "components": [
 "race"
@@ -4183,6 +4167,14 @@ window.VAULT_NOTES = [
 "resource"
 ],
 "path": "Realms/Renascita/Legendarium/Natural Resources/Mokoweri Leaf.md",
+"place": false
+},
+{
+"name": "Mokoweri Solathyr",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Mokoweri Solathyr.md",
 "place": false
 },
 {
@@ -4354,11 +4346,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Onderweld Averis Solara",
+"name": "Onderweld Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Onderweld Averis Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Onderweld Solathyr.md",
 "place": false
 },
 {
@@ -4875,11 +4867,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Solara Averis Solara",
+"name": "Solara Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Solara Averis Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Solara Solathyr.md",
 "place": false
 },
 {
@@ -4928,6 +4920,14 @@ window.VAULT_NOTES = [
 "tradition"
 ],
 "path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Traditions/Solartificers.md",
+"place": false
+},
+{
+"name": "Solathyr",
+"components": [
+"technology"
+],
+"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Technology/Solathyr.md",
 "place": false
 },
 {
@@ -5787,11 +5787,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Thelassia Averis Solara",
+"name": "Thelassia Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Thelassia Averis Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Thelassia Solathyr.md",
 "place": false
 },
 {
