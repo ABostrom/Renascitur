@@ -22,7 +22,7 @@ gender: ''
 role: []
 magic: []
 created: '2024-12-29'
-updated: '2026-12-29'
+updated: '2026-12-30'
 ---
 ## Syuul, The Devourer
 ## The First [[Ilithid]]
@@ -45,7 +45,7 @@ updated: '2026-12-29'
 > [!note]- Behind the screen
 > **The whispers**
 >
-> The [[Endless Sun]] was Brightscale's idea, and he couldn't finish it. He heard [[Ishna|Ishna's]] whispers, and they encouraged him to experiment on himself, because it would give him the knowledge he lacked. He sought the corruption out himself. It was his dark bargain, and he made it in secret. Neither [[Ketharion]] nor [[Iris Andras]] knew.
+> The [[Endless Sun]] was Brightscale's idea, and he couldn't finish it. He heard [[Ishna|Ishna's]] whispers, and they encouraged him to experiment on himself, because it would give him the knowledge he lacked. All the [[Solaran|Solarans]] crave knowledge, and he couldn't leave this question unanswered. He sought the corruption out himself. It was his dark bargain, and he made it in secret. Neither [[Ketharion]] nor [[Iris Andras]] knew.
 >
 > He had also stolen a piece of [[Yōkuro no Ki]] for the machine and lied to Ketharion about it (see [[Endless Sun]]).
 >

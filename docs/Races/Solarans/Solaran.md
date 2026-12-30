@@ -9,7 +9,7 @@ aat-race-tier: elder
 spoken-language: "[[Elyssan]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-29'
+updated: '2026-12-30'
 ---
 
 # Solaran
@@ -25,6 +25,7 @@ The Solarans are an ancient and advanced civilization deeply connected to celest
 
 - Born in the plane of [[Solirion|Libertum]], the Solarans embody cosmic balance and enlightenment.  
 - It never gets dark in Solirion. The Solarans came to [[Renascita]] through [[Mokoruuth]] because they wanted to see the stars, and to explore everything beautiful in the world underneath them.  
+- They crave knowledge. In Solirion everything lies in the light and nothing is hidden. The night sky over Renascita was the first thing they had seen that nobody could explain.  
 - Once rulers of the star city of [[Solara]], their civilization fell after catastrophic events tied to aberrant corruption and entropy.
 
 ---
