@@ -9,7 +9,7 @@ aat-race-tier: distinct
 spoken-language: "[[Dwarven]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-06'
+updated: '2026-12-30'
 ---
 
 # Dwarves
@@ -43,7 +43,8 @@ The Dwarves are descendants of the [[Grundthain]] who embraced Metal as a fifth 
 ## Abilities
 
 - Skilled in metallurgy, rune forging, and elemental magic.  
-- Natural resilience and toughness.
+- Natural resilience and toughness.  
+- They are long lived, as the Grundthain are, and can live for several hundred years.
 
 ---
 
