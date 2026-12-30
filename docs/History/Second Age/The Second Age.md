@@ -13,7 +13,7 @@ followed_by: "[[The Third Age]]"
 defining_events: []
 defining_chronicles: []
 created: '2025-04-20'
-updated: '2026-12-29'
+updated: '2026-12-30'
 ---
 
 ## Age of Twilight’s Convergence
@@ -22,7 +22,7 @@ The Second Age marks the desperate struggle of mortals to resist the creeping en
 
 In the beginning, the [[Elder Races]] rebuild. The [[Kyojin]] fracture after a great spiritual [[The Kyojin Schism|schism]], dividing into the noble [[Races/Kyojin/Leonin/Leonin|Leonin]] and the primal [[Orc|Orcs]]. Their war devastates the spirit of their people, breaking their connection to their World Tree and the [[Aeternum]] [[Sylara]].
 
-In the West, [[Runehart]] becomes a sanctuary of knowledge and resistance. [[Muradin]], long lived as the Grundthain are, spreads his teachings and seals the corrupted [[Grundthain]] [[Typhon, The Archon of Death|Typhon]] into a cursed blade with the Anvil of Eternity. But Runehart collapses soon after, and the weapon is lost.
+In the West, [[Runehart]] becomes a sanctuary of knowledge and resistance. [[Muradin]], long lived even for a Grundthain, spreads his teachings and seals the corrupted [[Grundthain]] [[Typhon, The Archon of Death|Typhon]] into a cursed blade with the Anvil of Eternity. But Runehart collapses soon after, and the weapon is lost.
 
 Elsewhere, [[Vecna]] rises. A mortal scholar and arcanist, he invents **[[Arcanometry]]** — the science of magic without gods. When he learns that [[Ishna]] is corrupting mortal souls, he delves into necromancy in an attempt to create beings that cannot be touched by entropy. Thus are born the **[[Forgeborn]]**, beginning with his own son, Hephaestus.
 
