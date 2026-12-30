@@ -15,7 +15,7 @@ economy: ''
 population: ''
 founded_era: ''
 created: '2025-04-20'
-updated: '2026-12-29'
+updated: '2026-12-30'
 ---
 *The Radiant Crown of the [[Solaran|Solarans]]*
 
@@ -37,7 +37,6 @@ Solara was built atop the **Celestine Convergence**, a nexus of ley lines and so
 Solara's architecture reflected [[Solaran]] ideology:
 
 - **Spiraling towers of crystal and obsidian**, infused with sunlight and singing with energy
-- **Floating terraces**, suspended by gentle gravitational harmonics
 - **Solar ducts** that channeled sunlight through lenses and gems to power the city
 - **Living gardens**, integrated into walls, ceilings, and plazas, harmonizing technology with nature
 - **Arcanometric veins** of light that ran through streets, powered by [[Sun Topaz]] and pulsing with real-time data
