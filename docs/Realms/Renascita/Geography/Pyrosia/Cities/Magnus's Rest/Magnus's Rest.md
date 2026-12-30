@@ -118,7 +118,7 @@ Most [[Dwarf|dwarves]] dismiss it as residual magic or old forge echoes.
 
 But the [[Magnesium Devouts]] know better.
 
-There are rumours of a **sealed [[Solathyr]]** deep within these ruins—an ancient [[Solaran]] gateway that, if reawakened, could lead to lost archives, forgotten worlds, or perhaps **into the flame itself**.
+There are rumours of a **sealed [[Solathyr|solathyr]]** deep within these ruins—an ancient [[Solaran]] gateway that, if reawakened, could lead to lost archives, forgotten worlds, or perhaps **into the flame itself**.
 
 > “Stone remembers. Fire reveals. There is more beneath our feet than magma and myth.”  
 > — [[Brenna Turran]], Ingot Scholar

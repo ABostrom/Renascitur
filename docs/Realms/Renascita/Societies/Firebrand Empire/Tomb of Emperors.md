@@ -17,11 +17,11 @@ When the master of works brought him the finished drawings, there was one measur
 
 It is the largest of the seven, and there has never been anyone in it. That was never kept from people. Unimus didn't come home from the war, and every child in the Empire can tell you so. When Duo was asked what ought to be carved on the lid, he said that his father's work was finished, and they could leave it plain.
 
-At the very centre of the tomb there is a [[Solathyr]], and it is the only way in or out.
+At the very centre of the tomb there is a [[Solathyr|solathyr]], and it is the only way in or out.
 
 > [!note]- Behind the screen
 > - **Where the body is.** Everyone knows that the sarcophagus is empty. They don't know that his body was taken at the [[Obsidian Fortress]], and walks as [[Hyperion, The Fallen|Hyperion]].
-> - **Open: the gate.** Either Duo's builders found the Solathyr already under the ground, or it was brought there and set in place.
+> - **Open: the gate.** Either Duo's builders found the solathyr already under the ground, or it was brought there and set in place.
 
 ## Avenue of Sovereigns
 
@@ -61,7 +61,7 @@ At the very centre of the tomb there is a [[Solathyr]], and it is the only way i
 
 ### Sanctum of Eternity
 
-- **Description**: At the center of the tomb lies the Sanctum of Eternity, where the Empire’s [[Solathyr]] is hidden. The room is circular, with the gate set into the floor, surrounded by a ring of stone pillars. The walls are inscribed with the names and deeds of all the emperors.
+- **Description**: At the center of the tomb lies the Sanctum of Eternity, where the Empire’s [[Solathyr|solathyr]] is hidden. The room is circular, with the gate set into the floor, surrounded by a ring of stone pillars. The walls are inscribed with the names and deeds of all the emperors.
 - **Security**: The gate itself is protected by a **Dimensional Lock**, preventing unauthorized teleportation or planar travel within the tomb. A **Guardian Spirit**, a powerful entity bound to the service of the empire, watches over the gate and can summon reinforcements from any of the other chambers if needed.
 
 

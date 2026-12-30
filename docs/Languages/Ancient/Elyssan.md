@@ -53,7 +53,8 @@ Elyssan is the ancient and sacred root language of the [[Solaran]], the first gr
 | or | dawn, the rising of the sun | |
 | ruuth | illumination, insight | [[Mokoruuth]] |
 | sol | sun | [[Solara]], [[Solirion]] |
-| thyr | gate | [[Solathyr]], the sun gate |
+| solathyr | sun gate, an ordinary word for any of them: *a solathyr*, *the city's solathyr* | [[Solathyr]] |
+| thyr | gate | *solathyr* |
 
 ---
 

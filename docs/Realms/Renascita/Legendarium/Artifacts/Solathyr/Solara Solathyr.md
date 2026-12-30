@@ -11,4 +11,4 @@ historical_bearers: []
 created: '2025-04-20'
 updated: '2026-12-30'
 ---
-Located at the heart of the capital, this [[Solathyr]] served as the nexus of the global network.
+Located at the heart of the capital, this [[Solathyr|solathyr]] served as the nexus of the global network.

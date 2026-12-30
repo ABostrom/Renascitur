@@ -50,7 +50,7 @@ Out among the stars the [[Solaran|Solarans]] had met drakes, which crossed the e
 
 ### The Fall of Solara
 
-When the [[Endless Sun]] broke, Ketharion had a city to empty. The gates of the [[Solathyr]] were failing one after another, and he stood at the last of them and sent his people through. There was no room for animals. She had known there wouldn't be. She was already in the beast houses, opening doors.
+When the [[Endless Sun]] broke, Ketharion had a city to empty. The [[Solathyr|solathyrs]] were failing one after another, and he stood at the last of them and sent his people through. There was no room for animals. She had known there wouldn't be. She was already in the beast houses, opening doors.
 
 They had a few minutes. He gave her the lamp from the altar, the old flame of [[Aelion]] that had burned in that temple since before there was a city around it. She told him his people would need it. He said that he knew the way, and she didn't. Then he went through with the last of them and the gate closed, and neither ever learned that the other had lived.
 

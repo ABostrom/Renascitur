@@ -11,4 +11,4 @@ updated: '2026-12-30'
 ---
 # Sentinel Orders
 
-Guardians of [[Solathyr]] sites, [[soul]] sanctums and aberrant containment zones.
+Guardians of [[Solathyr|solathyr]] sites, [[soul]] sanctums and aberrant containment zones.

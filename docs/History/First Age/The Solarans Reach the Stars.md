@@ -18,4 +18,4 @@ created: '2025-04-20'
 updated: '2026-12-30'
 ---
 
-The [[Solaran|Solarans]] complete the [[Solathyr]], allowing them to travel between worlds and map the leylines of the cosmos. Their golden age of celestial expansion begins.
+The [[Solaran|Solarans]] complete the [[Solathyr|solathyrs]], allowing them to travel between worlds and map the leylines of the cosmos. Their golden age of celestial expansion begins.
