@@ -34,7 +34,7 @@ Each people names and understands them in its own way.
 
 ### Solarans: the Luminarion
 
-Luminarion is the Solaran word for a Divine Soul, or for many of them, and the [[Solaran|Solarans]] revered them. To be born with an ancestor's soul was a great privilege. The Solarans were the first to notice Divine Souls. Their records describe them as rare children, born once a century under unique alignments, whom the [[Sun Speaker]] and their attendants raised as prophetic figures (see [[Solarans]]).
+Luminarion is the Solaran word for a Divine Soul, or for many of them, and the [[Solaran|Solarans]] revered them. To be born with an ancestor's soul was a great privilege. The Solarans were the first to notice Divine Souls. Their records describe them as rare children, born once a century under unique alignments, whom the [[Sun Speaker]] and their attendants raised as prophetic figures (see [[Solarans]]). They were left to find their own path in each life (see [[Sun Speaker]]).
 
 A Luminarion might hear one past life more clearly than all the others. They called that voice *my anelin*, an echo of the soul, and meant it fondly.
 
