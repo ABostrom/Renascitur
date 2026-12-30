@@ -24,7 +24,7 @@ The Kyojin are a primal and spiritual race deeply connected to the cycles of lif
 
 - Born in [[Tasogara]], embodying spirit and harmony.  
 - Came to [[Renascita]] through [[Yōkuro no Ki]] to be shepherds to the living and the dead, and to raise a natural world there.  
-- They crave life, because their home had none. To the Kyojin death is a part of life, and the opposite of life is nothingness.  
+- They crave being, because they came from nothingness. A stone or a bowl is precious to them, as a tree is, because it is there at all. Between being and nothingness lies becoming, where things arrive and pass away, and that is what they find beautiful.  
 - Divided into clans that would give rise to descendants like [[Orc|Orcs]] and [[Leonin]].
 
 ---
@@ -57,6 +57,10 @@ Their World Tree was [[Yōkuro no Ki]]. They were one people until [[The Kyojin 
 > **The feud with the Solarans**
 >
 > It began with a theft from their World Tree (see [[Yōkuro no Ki]]).
+>
+> **What they know of nothingness**
+>
+> [[Ishna]] drags everything back towards nothing (see [[Entropy]]). Of all the peoples, only the Kyojin have come from a place that shows what that would look like.
 
 - Deeply spiritual, with shamanistic traditions and reverence for the [[Machinery of Death]].  
 - Emphasis on honor, family, and the balance of life and death.

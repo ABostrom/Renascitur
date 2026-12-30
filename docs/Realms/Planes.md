@@ -11,7 +11,7 @@ updated: '2026-12-30'
 
 Each tree has three planes. Its people came from the middle one, which is their home plane, with a light plane on one side of it and a dark plane on the other. The planes reflect the traits of that people's [[Aeternum|primal force]].
 
-Each people craves what its home lacked. The [[Grundthain]] came out of chaos and crave order. The [[Solaran|Solarans]] came out of the light and crave what is hidden in the dark. The [[Kyojin]] came out of nothingness and crave life.
+Each people craves what its home lacked. The [[Grundthain]] came out of chaos and crave order. The [[Solaran|Solarans]] came out of the light and crave what is hidden in the dark. The [[Kyojin]] came out of nothingness and crave being.
 
 > [!note]- Behind the screen
 > Each root of a World Tree is a passage through [[Weave|the Weave]], part of a structure that runs all through it. The gates of the [[Ab Solara]] weren't built on the roots, but they tapped into the same structure.

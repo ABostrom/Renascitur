@@ -13,4 +13,4 @@ updated: '2026-12-30'
 ---
 The plane of [[Concorda]] and [[Specular]]
 
-The home plane of the [[Kyojin]]. It is a still and lifeless world, where nothing grows and nothing dies.
+The home plane of the [[Kyojin]]. It is a still and lifeless world, where nothing grows and nothing dies. It is much like the Void before anything was made (see [[Creation Story]]).
