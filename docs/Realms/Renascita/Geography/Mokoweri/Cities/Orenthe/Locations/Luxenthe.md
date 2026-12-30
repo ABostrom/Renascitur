@@ -3,10 +3,11 @@ components: [landmark]
 status: draft
 publish: false
 tags: []
-aliases: []
+aliases:
+  - Sekhet Ruuth
 continent: ''
 province: ''
-inside: "[[Per Akhet]]"
+inside: "[[Orenthe]]"
 nature: ruin
 kind: gardens
 condition: ''
@@ -15,10 +16,10 @@ known_for: []
 dangers: []
 controlled_by: ''
 created: '2026-12-26'
-updated: '2026-12-26'
+updated: '2026-12-30'
 ---
 ## Description
-Sekhet Ruuth, the field of light, was where the [[Solaran|Solarans]] grew [[Sun Topaz]]. It covered the terraces of [[Per Akhet]]'s outer rings: thousands of shallow pools filled with sea water and open to the sky, with a stone growing in each. Some of the larger stones took longer than a lifetime, and were handed down from one keeper to the next.
+Luxenthe, the house of light, was where the [[Solaran|Solarans]] grew [[Sun Topaz]]. It covered the terraces of [[Orenthe]]'s outer rings: thousands of shallow pools filled with sea water and open to the sky, with a stone growing in each. Some of the larger stones took longer than a lifetime, and were handed down from one keeper to the next.
 
 Stones from here powered gates, ships and cities. The finest went up the line to the [[Arcane Observatory]].
 

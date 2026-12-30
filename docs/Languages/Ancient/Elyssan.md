@@ -14,7 +14,7 @@ spoken-by:
 script: ''
 still_spoken: ''
 created: '2025-05-24'
-updated: '2026-12-27'
+updated: '2026-12-30'
 ---
 
 
@@ -38,7 +38,30 @@ Elyssan is the ancient and sacred root language of the [[Solaran]], the first gr
 
 ---
 
+## Known Words
+
+| Word | Meaning | Seen in |
+|---|---|---|
+| averis | heart | |
+| anel | soul | *Aneleia*, the festival of souls |
+| anelin | echo of the soul, dear soul: *my anelin* | a [[Divine Soul]]'s word for the voice of a past life |
+| -ara | of, belonging to | [[Solara]], of the sun; *Nythara*, of the stars |
+| -enthe | house, the place of | |
+| -in | an echo; also added to the name of somebody you love | *anelin* |
+| lux | light | [[Luxan]] |
+| luminarion | bearer of light, one or many | a [[Divine Soul]] |
+| nal | water | |
+| nyth | star | *Nythara*, the dark hour before dawn |
+| or | dawn, the rising of the sun | |
+| ruuth | illumination, insight | [[Mokoruuth]] |
+| sol | sun | [[Solara]], [[Solirion]] |
+| solathyr | sun gate, an ordinary word for any of them: *a solathyr*, *the city's solathyr* | [[Solathyr]] |
+| thyr | gate | *solathyr* |
+
+---
+
 ## Related Languages
+- [[Luxan]] is its formal form, the language of the *Lex Solara*.
 
 - Dialects derived from Elyssan include:
   - [[Zytherin]] ([[Velastri]] dialect)
@@ -49,3 +72,7 @@ Elyssan is the ancient and sacred root language of the [[Solaran]], the first gr
 ## Sample Phrase
 
 - *“Irae solara vethis.”* — “Light of the sun guides us.”
+
+> [!note]- Behind the screen
+> - **The sound.** New words are invented, with the sound of Greek and a few Latin words for light. They shouldn't be real Greek words.
+> - **What is left of it.** The Latin of the [[Firebrand Empire]] is what thousands of years have left of Elyssan. Nobody in the Empire knows it.

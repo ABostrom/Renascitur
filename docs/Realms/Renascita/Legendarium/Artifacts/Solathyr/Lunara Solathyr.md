@@ -9,8 +9,6 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-30'
 ---
-# Cascadia [[Ab Solara]]
-
-Situated near the Eternal Flame, this gate powered the transport of raw [[Sun Topaz]] and bio-essence.
+Built on the hidden moon base of the [[Solaran|Solarans]], this gate was likely used for off-world retreat and advanced experimentation.

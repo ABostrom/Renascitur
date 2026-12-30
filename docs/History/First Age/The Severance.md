@@ -15,9 +15,9 @@ caused_by: []
 caused: []
 chronicled_in: []
 created: '2026-12-26'
-updated: '2026-12-29'
+updated: '2026-12-30'
 ---
-The [[Ab Solara|gate]] to [[Thargrun]] was cut, and has never been joined again. The [[Grundthain]] had come from Thargrun. Those who were on [[Renascita]] that day stayed there.
+The [[Solathyr|gate]] to [[Thargrun]] was cut, and has never been joined again. The [[Grundthain]] had come from Thargrun. Those who were on [[Renascita]] that day stayed there.
 
 > [!note]- Behind the screen
 > The [[Dwarf|dwarves]] and giants come from the Grundthain who were stranded, and have forgotten there was anywhere else.

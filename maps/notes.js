@@ -90,6 +90,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Averenthe",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Locations/Averenthe.md",
+"place": true
+},
+{
 "name": "Bandar-e Marjan",
 "components": [
 "settlement"
@@ -788,6 +796,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Luxenthe",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Locations/Luxenthe.md",
+"place": true
+},
+{
 "name": "Magnus's Rest",
 "components": [
 "settlement"
@@ -884,6 +900,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Nalenthe",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Locations/Nalenthe.md",
+"place": true
+},
+{
 "name": "Nokhost",
 "components": [
 "settlement"
@@ -925,35 +949,19 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Orenthe",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Orenthe.md",
+"place": true
+},
+{
 "name": "Ormsblood",
 "components": [
 "waterway"
 ],
 "path": "Realms/Renascita/Geography/Islands/Thundrakar/Ormsblood.md",
-"place": true
-},
-{
-"name": "Per Ab",
-"components": [
-"landmark"
-],
-"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/Per Ab.md",
-"place": true
-},
-{
-"name": "Per Akhet",
-"components": [
-"settlement"
-],
-"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Per Akhet.md",
-"place": true
-},
-{
-"name": "Per Mu",
-"components": [
-"landmark"
-],
-"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/Per Mu.md",
 "place": true
 },
 {
@@ -1178,14 +1186,6 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Pyrosia/Locations/Sanguine Bridge.md",
-"place": true
-},
-{
-"name": "Sekhet Ruuth",
-"components": [
-"landmark"
-],
-"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/Sekhet Ruuth.md",
 "place": true
 },
 {
@@ -1513,7 +1513,7 @@ window.VAULT_NOTES = [
 "components": [
 "landmark"
 ],
-"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/The Leavers' Ring.md",
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Locations/The Leavers' Ring.md",
 "place": true
 },
 {
@@ -1521,7 +1521,7 @@ window.VAULT_NOTES = [
 "components": [
 "landmark"
 ],
-"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/The Long Ridge.md",
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Locations/The Long Ridge.md",
 "place": true
 },
 {
@@ -1903,14 +1903,6 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
-"name": "Ab Solara",
-"components": [
-"technology"
-],
-"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Technology/Ab Solara.md",
-"place": false
-},
-{
 "name": "Aberrations",
 "components": [
 "race"
@@ -1951,11 +1943,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Aeloria Ab Solara",
+"name": "Aeloria Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Aeloria Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Aeloria Solathyr.md",
 "place": false
 },
 {
@@ -2047,11 +2039,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Arcane Observatory Ab Solara",
+"name": "Arcane Observatory Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Arcane Observatory Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Arcane Observatory Solathyr.md",
 "place": false
 },
 {
@@ -2376,11 +2368,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Cascadia Ab Solara",
+"name": "Cascadia Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Cascadia Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Cascadia Solathyr.md",
 "place": false
 },
 {
@@ -2856,43 +2848,43 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Elementis Aqua Ab Solara",
+"name": "Elementis Aqua Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Elementis Aqua Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Elementis Aqua Solathyr.md",
 "place": false
 },
 {
-"name": "Elementis Ignis Ab Solara",
+"name": "Elementis Ignis Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Elementis Ignis Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Elementis Ignis Solathyr.md",
 "place": false
 },
 {
-"name": "Elementis Terra Ab Solara",
+"name": "Elementis Terra Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Elementis Terra Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Elementis Terra Solathyr.md",
 "place": false
 },
 {
-"name": "Elementis Ventus Ab Solara",
+"name": "Elementis Ventus Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Elementis Ventus Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Elementis Ventus Solathyr.md",
 "place": false
 },
 {
-"name": "Eltabarr Ab Solara",
+"name": "Eltabarr Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Eltabarr Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Eltabarr Solathyr.md",
 "place": false
 },
 {
@@ -3954,11 +3946,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Lion's Rest Ab Solara",
+"name": "Lion's Rest Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Lion's Rest Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Lion's Rest Solathyr.md",
 "place": false
 },
 {
@@ -3978,11 +3970,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Lunara Ab Solara",
+"name": "Lunara Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Lunara Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Lunara Solathyr.md",
 "place": false
 },
 {
@@ -4114,19 +4106,19 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Mechanum Ab Solara",
-"components": [
-"artifact"
-],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Mechanum Ab Solara.md",
-"place": false
-},
-{
 "name": "Mechanum Pylon",
 "components": [
 "artifact"
 ],
 "path": "Realms/Renascita/Legendarium/Artifacts/Hexweave Pylons/Mechanum Pylon.md",
+"place": false
+},
+{
+"name": "Mechanum Solathyr",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Mechanum Solathyr.md",
 "place": false
 },
 {
@@ -4162,14 +4154,6 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Mokoweri Ab Solara",
-"components": [
-"artifact"
-],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Mokoweri Ab Solara.md",
-"place": false
-},
-{
 "name": "Mokoweri Human",
 "components": [
 "race"
@@ -4183,6 +4167,14 @@ window.VAULT_NOTES = [
 "resource"
 ],
 "path": "Realms/Renascita/Legendarium/Natural Resources/Mokoweri Leaf.md",
+"place": false
+},
+{
+"name": "Mokoweri Solathyr",
+"components": [
+"artifact"
+],
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Mokoweri Solathyr.md",
 "place": false
 },
 {
@@ -4354,11 +4346,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Onderweld Ab Solara",
+"name": "Onderweld Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Onderweld Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Onderweld Solathyr.md",
 "place": false
 },
 {
@@ -4875,11 +4867,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Solara Ab Solara",
+"name": "Solara Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Solara Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Solara Solathyr.md",
 "place": false
 },
 {
@@ -4928,6 +4920,14 @@ window.VAULT_NOTES = [
 "tradition"
 ],
 "path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Traditions/Solartificers.md",
+"place": false
+},
+{
+"name": "Solathyr",
+"components": [
+"technology"
+],
+"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Technology/Solathyr.md",
 "place": false
 },
 {
@@ -5787,11 +5787,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Thelassia Ab Solara",
+"name": "Thelassia Solathyr",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Thelassia Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Solathyr/Thelassia Solathyr.md",
 "place": false
 },
 {

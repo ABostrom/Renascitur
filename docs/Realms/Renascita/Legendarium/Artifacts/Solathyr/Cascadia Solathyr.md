@@ -9,6 +9,8 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-30'
 ---
-Hidden beneath the Tomb of the Emperors
+# Cascadia Solathyr
+
+Situated near the Eternal Flame, this [[Solathyr|solathyr]] powered the transport of raw [[Sun Topaz]] and bio-essence.

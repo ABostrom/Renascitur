@@ -9,6 +9,6 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-30'
 ---
-A planar gate leading to the Plane of Air.
+A planar gate leading to the Plane of Fire.

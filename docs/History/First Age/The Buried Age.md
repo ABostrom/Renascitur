@@ -5,19 +5,19 @@ publish: false
 tags: []
 topic: the Solarans of the First Age, and how they were forgotten
 created: '2026-12-26'
-updated: '2026-12-29'
+updated: '2026-12-30'
 ---
 What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sight of it, and what each piece of it looks like today. Years count from [[The World Trees Take Root|the coming of the peoples to Renascita]]. They had many millennia behind them on the outer planes, but nothing before then is recorded.
 
 ## The Morning
 *50 to 1000*
 
-[[Aelion]] [[The Elder Races Are Blessed|blessed]] the Solarans, and they built their first cities in the green basin where [[Solara]] would stand. They lived beside the other [[Elder Races]] in [[Golden Age of Harmony|a long peace]]. The first [[Sun Topaz]] was grown in this time. The morning ended when they finished the [[Ab Solara]].
+[[Aelion]] [[The Elder Races Are Blessed|blessed]] the Solarans, and they built their first cities in the green basin where [[Solara]] would stand. They lived beside the other [[Elder Races]] in [[Golden Age of Harmony|a long peace]]. The first [[Sun Topaz]] was grown in this time. The morning ended when they finished the [[Solathyr|solathyrs]].
 
 ## The High Day
 *1000 to 2750*
 
-The gates took them [[The Solarans Reach the Stars|to other worlds]], and ships followed where there was no gate to step out of. Those early ships may have kept to shorter journeys across the ether. They remade dead worlds until people could live on them. [[Per Akhet]] was built to carry the traffic, with the [[Arcane Observatory]] above it.
+The gates took them [[The Solarans Reach the Stars|to other worlds]], and ships followed where there was no gate to step out of. Those early ships may have kept to shorter journeys across the ether. They remade dead worlds until people could live on them. [[Orenthe]] was built to carry the traffic, with the [[Arcane Observatory]] above it.
 
 It was a true golden age, and nothing was rotten underneath it. No people since have lived as well. Nobody in a Solaran city went hungry, and sickness was something their healers dealt with in an afternoon. There was no money and no crown. People studied, made things and looked after the living world, and were honoured for what they added to it. They lived for centuries, and most of them spent that time getting very good at something they loved.
 
@@ -27,7 +27,7 @@ The great events of it, in order:
 
 - **1150.** [[The First Green World]], when a ship first brought a dead world to life.
 - **1300.** [[The Doors to the Elements]] were opened.
-- **1450.** [[The Raising of the Line]] at Per Akhet.
+- **1450.** [[The Raising of the Line]] at Orenthe.
 - **1650.** [[The Celestar Settle in Imperium]].
 - **1900.** [[The Severance]], when the gate to [[Thargrun]] was cut.
 
@@ -51,7 +51,7 @@ The Endless Sun worked, and it contested Ishna's corruption for as long as it ra
 ## The Evening
 *3000 to 3200*
 
-[[The Fall of the Endless Sun|The Endless Sun broke]], rotted through by [[Ishna]] with Syuul's help. The far worlds went dark one after another and [[Collapse of Solara|Solara fell]] with them, all of it in 3000 and within days or weeks. Per Akhet went under when its light failed. Its people sought refuge on Mokoweri, and stayed. Elsewhere a few ships and a few gates brought home the people who were left, and their children had other names for themselves.
+[[The Fall of the Endless Sun|The Endless Sun broke]], rotted through by [[Ishna]] with Syuul's help. The far worlds went dark one after another and [[Collapse of Solara|Solara fell]] with them, all of it in 3000 and within days or weeks. Orenthe went under when its light failed. Its people sought refuge on Mokoweri, and stayed. Elsewhere a few ships and a few gates brought home the people who were left, and their children had other names for themselves.
 
 The [[Saurian|Saurians]] lived through all of it. The Solarans had made them to withstand corruption, and they did. The Solarans had wronged them badly in the making, had come to know it, and ran out of time to put it right.
 
@@ -65,7 +65,7 @@ Dragons may not belong to [[Renascita]] at all. They may have travelled here acr
 When the Endless Sun was corrupted, the corruption made Tiamat far stronger. Ardanus died fighting her as Solara fell.
 
 ## How It Was Forgotten
-1. **The land covered it.** Sand came over Solara, the sea over Per Akhet and jungle over the works on Mokoweri.
+1. **The land covered it.** Sand came over Solara, the sea over Orenthe and jungle over the works on Mokoweri.
 2. **The survivors split up.** Each people kept the part they understood. The [[Arcanii]] kept magic and the [[Mokuun]] kept living things. The Ferrun kept machines, and a good deal more, but they were behind their own doors and nobody knew they were there.
 3. **War finished it.** Solaran remnants were still dangerous in [[The Second Age]], and the [[The Forge Wars|Forge Wars]] were fought through what was left. Armies still knew the way to Solara then.
 4. **Everything useful was reused.** Walls became foundations, and tools became holy relics. Words stayed in use after their meaning went.
@@ -83,13 +83,13 @@ The [[Ferrun]] do. They were still sealed away when the Schism came, so they nev
 | In the First Age | What it looks like now | What people say it is |
 |---|---|---|
 | [[Solara]], the capital | Desert | Empty sand |
-| [[Per Akhet]], the port | Nothing at all on the surface | Open sea |
+| [[Orenthe]], the port | Nothing at all on the surface | Open sea |
 | The line to the sky | [[The Long Ridge]], covered in coral | A ridge |
 | The [[Arcane Observatory]] | One faint star over Mokoweri that never moves | A star that sailors steer by |
 | The [[Endless Sun]] | [[Umbra]] | A black sun that has always been there |
 | [[Mokoruuth]], the World Tree that Iris Andras remade | [[Irasandra]] | The guardian of the island |
 | Living star vessels that remade worlds | The [[Gaia Vessel|ships]] of the [[Rahalan Nomads]] | Great beasts that belong to the clans |
-| Heb Ba, the festival of souls | [[Tafukt n'Ehod]] | A gathering of the clans at the Black Noon |
+| Aneleia, the festival of souls | [[Tafukt n'Ehod]] | A gathering of the clans at the Black Noon |
 | Sun Topaz, grown by the thousand | A rare stone found by the [[Eternal Flame]] | A gift of the Flame |
-| The refuge of Per Akhet's people | The ruins and old cities of [[Mokoweri]], with the [[Mokuun]] living in them | Home |
+| The refuge of Orenthe's people | The ruins and old cities of [[Mokoweri]], with the [[Mokuun]] living in them | Home |
 | Solaran walls | The foundations of [[Port Zyranzaru]] | Good stone, and older than anyone knows |

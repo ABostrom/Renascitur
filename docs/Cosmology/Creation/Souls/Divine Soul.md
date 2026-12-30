@@ -4,10 +4,10 @@ status: draft
 tags: []
 topic: ''
 created: '2024-12-29'
-updated: '2026-12-29'
+updated: '2026-12-30'
 aliases:
   - Divine Souls
-  - Ba Ntr
+  - Luminarion
 ---
 
 # Divine Soul
@@ -32,9 +32,11 @@ Every one of the [[Quintumvirate|God Hand]], [[Ishna|Ishna's]] five generals, is
 
 Each people names and understands them in its own way.
 
-### Solarans: the Ba Ntr
+### Solarans: the Luminarion
 
-Ba Ntr is the Solaran word for a Divine Soul, and the [[Solaran|Solarans]] revered them. To be born with an ancestor's soul was a great privilege. The Solarans were the first to notice Divine Souls. Their records describe them as rare children, born once a century under unique alignments, whom the [[Sun Speaker]] and their attendants raised as prophetic figures (see [[Solarans]]).
+Luminarion is the Solaran word for a Divine Soul, or for many of them, and the [[Solaran|Solarans]] revered them. To be born with an ancestor's soul was a great privilege. The Solarans were the first to notice Divine Souls. Their records describe them as rare children, born once a century under unique alignments, whom the [[Sun Speaker]] and their attendants raised as prophetic figures (see [[Solarans]]).
+
+A Luminarion might hear one past life more clearly than all the others. They called that voice *my anelin*, an echo of the soul, and meant it fondly.
 
 ### Saurians: the golden child
 

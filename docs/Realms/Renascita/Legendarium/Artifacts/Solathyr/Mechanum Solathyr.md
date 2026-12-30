@@ -9,6 +9,6 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-30'
 ---
-Located at the heart of the capital, this [[Ab Solara]] served as the nexus of the global network.
+A precision-attuned gate connecting to the orderly plane of Mechanum.

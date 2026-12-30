@@ -10,14 +10,14 @@ timelines:
   - first-age
   - solaran
 era: "[[The First Age]]"
-location: "[[Per Akhet]]"
+location: "[[Orenthe]]"
 participants: []
 caused_by: []
 caused: []
 chronicled_in: []
 created: '2026-12-26'
-updated: '2026-12-29'
+updated: '2026-12-30'
 ---
-[[Per Akhet]] was joined to the [[Arcane Observatory]] by a single line, let down out of the sky and caught in the middle of the city. From then on anything too big for a gate went up the line, and starships were loaded at the top of it.
+[[Orenthe]] was joined to the [[Arcane Observatory]] by a single line, let down out of the sky and caught in the middle of the city. From then on anything too big for a gate went up the line, and starships were loaded at the top of it.
 
 What came down of the line lies across the sea bed now, as [[The Long Ridge]].

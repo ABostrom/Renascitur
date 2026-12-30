@@ -27,7 +27,7 @@ titles:
 magic: []
 spouse: "[[Asuthenia]]"
 created: '2023-11-12'
-updated: '2026-12-29'
+updated: '2026-12-30'
 ---
 # The Last Sun Speaker
 Ketharion is a towering figure, standing over 9 feet tall, with broad shoulders and a muscular build. His skin is a deep, rich brown, and his eyes are a piercing golden hue that seem to glow in the right light. He has a bald head with a long, thick beard that hangs down to his chest, giving him an almost regal appearance.
@@ -59,6 +59,6 @@ There was no ascension for him, and no light. He kept his watch in a few small r
 >
 > The [[Kyojin]] had refused him a piece of their World Tree for the Sun. When Aelarion came back with one, Ketharion wondered how he had managed it. Aelarion had stolen it (see [[Endless Sun]]). Ketharion had his doubts and let it pass.
 >
-> He was never the last. The people of [[Per Akhet]] had [[Per Akhet#The Refuge|taken refuge]] on the same island. But he couldn't risk opening the door on Syuul, so he never left his post, and he never found out.
+> He was never the last. The people of [[Orenthe]] had [[Orenthe#The Refuge|taken refuge]] on the same island. But he couldn't risk opening the door on Syuul, so he never left his post, and he never found out.
 >
 > His wife, [[Asuthenia]], lived, and rose to godhood. He died believing she had burned with the city.

@@ -47,7 +47,7 @@ Fire is their element and high summer their season, the long day that never want
 > [!note]- Behind the screen
 > **Open threads**
 >
-> Midsummer is their holiest day; lives are kept in chambers of memory; the [[Divine Soul|Ba Ntr]] are raised as lamps for their people.
+> Midsummer is their holiest day; lives are kept in chambers of memory; the [[Divine Soul|Luminarion]] are raised as lamps for their people.
 
 - Valuing knowledge, wisdom, and cosmic harmony.  
 - Society structured around the [[Sun Speaker]] and their attendants, scholars who kept arcane and scientific knowledge.  
@@ -66,7 +66,7 @@ Fire is their element and high summer their season, the long day that never want
 
 ## Languages
 
-- Speak and write [[Luxan]], the ancient language of the Solarans.
+- Speak and write [[Elyssan]]. [[Luxan]] is its formal form, the language of the *Lex Solara*.
 
 ---
 
