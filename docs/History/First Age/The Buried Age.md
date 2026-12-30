@@ -12,7 +12,7 @@ What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sigh
 ## The Morning
 *50 to 1000*
 
-[[Aelion]] [[The Elder Races Are Blessed|blessed]] the Solarans, and they built their first cities in the green basin where [[Solara]] would stand. They lived beside the other [[Elder Races]] in [[Golden Age of Harmony|a long peace]]. The first [[Sun Topaz]] was grown in this time. The morning ended when they finished the [[Ab Solara]].
+[[Aelion]] [[The Elder Races Are Blessed|blessed]] the Solarans, and they built their first cities in the green basin where [[Solara]] would stand. They lived beside the other [[Elder Races]] in [[Golden Age of Harmony|a long peace]]. The first [[Sun Topaz]] was grown in this time. The morning ended when they finished the [[Averis Solara]].
 
 ## The High Day
 *1000 to 2750*

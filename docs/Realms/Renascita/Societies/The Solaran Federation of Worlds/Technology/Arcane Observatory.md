@@ -15,7 +15,7 @@ The Arcane Observatory, located in geostationary orbit above the material plane,
 
 Now, however, the Observatory is dormant and deserted. Its chambers and laboratories stand empty, and its libraries and archives have been left to gather dust. The once-great Solari who worked here have long since passed away or moved on to other pursuits.
 
-[[Ab Solara]]'s connection to the Arcane Observatory is a tenuous one, as the Observatory is no longer active. Nevertheless, it remains a vital link to the ancient and powerful magic that once flowed through the material plane. Those who are able to access the Observatory can still learn much about the workings of magic and the cosmos, and perhaps even discover forgotten secrets and treasures hidden away in its depths.
+[[Averis Solara]]'s connection to the Arcane Observatory is a tenuous one, as the Observatory is no longer active. Nevertheless, it remains a vital link to the ancient and powerful magic that once flowed through the material plane. Those who are able to access the Observatory can still learn much about the workings of magic and the cosmos, and perhaps even discover forgotten secrets and treasures hidden away in its depths.
 
 > [!note]- Behind the screen
-> The Observatory hung directly above the port city of [[Orenthe]], and a line ran between them. It was how most people and nearly all cargo came up. The line parted when [[Solara]] fell and the city sank, which left the [[Ab Solara]] as the only way in.
+> The Observatory hung directly above the port city of [[Orenthe]], and a line ran between them. It was how most people and nearly all cargo came up. The line parted when [[Solara]] fell and the city sank, which left the [[Averis Solara]] as the only way in.

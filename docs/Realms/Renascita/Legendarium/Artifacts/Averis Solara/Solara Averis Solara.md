@@ -9,6 +9,6 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-30'
 ---
-Rumors suggest a salvaged [[Ab Solara]] was secretly reconstructed beneath the Crimson Spire—its calibration remains unstable.
+Located at the heart of the capital, this [[Averis Solara]] served as the nexus of the global network.

@@ -40,7 +40,7 @@ Orenthe was round, and built in rings that stepped up out of the water towards t
 
 It floated on the sea and hung from the sky, a little of each. From the centre a single line went straight up to the [[Arcane Observatory]]. People and cargo rode up and down it, and starships were loaded at the top.
 
-One enormous [[Sun Topaz]] at the foot of the line powered all of it. It was called the *Ab*, the heart.
+One enormous [[Sun Topaz]] at the foot of the line powered all of it. It was called the *Averis*, the heart.
 
 ## Districts
 From the sea inwards:
@@ -48,10 +48,10 @@ From the sea inwards:
 - **[[Nalenthe]]**, the harbour, underneath the outer ring. Sea ships sailed in below the city to unload.
 - **[[Luxenthe]]**, the gardens, on the terraces of the outer rings, where the Solarans grew Sun Topaz.
 - **[[The Leavers' Ring]]**, the inner ring, where people stayed while they waited to go up the line.
-- **[[Solenthe]]**, the tower in the centre, with the Ab inside it and the line rising from its roof.
+- **[[Averenthe]]**, the tower in the centre, with the Averis inside it and the line rising from its roof.
 
 ## The Sinking
-The Ab drew on Solara. When Solara fell, it dimmed. The line went slack and parted somewhere high above the clouds, and nothing was left to hold the city up. It sank slowly at first, then the sea came over the lowest terraces and it went down beneath the waves.
+The Averis drew on Solara. When Solara fell, it dimmed. The line went slack and parted somewhere high above the clouds, and nothing was left to hold the city up. It sank slowly at first, then the sea came over the lowest terraces and it went down beneath the waves.
 
 ## The Refuge
 The city went down slowly enough for people to get away, and [[Mokoweri]] was the nearest land. They sought refuge there. Solarans had lived and worked on the island for a long time already, and the newcomers moved into what was standing: the harbour town, the villages, the halls in the jungle. When those began to crumble they mended them with what the island gave them, and in time there was more jungle in the walls than stone.
@@ -69,6 +69,6 @@ What came down of the line lies across the sea bed as [[The Long Ridge]].
 The nearest harbour is [[Port Zyranzaru]], which has older Solaran walls in its foundations. [[Clan Deepforge]] keeps submersibles at the [[Tidebound]] docks there, and nothing else on Renascita could make the descent.
 
 ## Behind the Screen
-- **The way up.** The other end of the line still hangs from the [[Arcane Observatory]]. With the Ab burning again and the line joined, the city would be the way to space.
+- **The way up.** The other end of the line still hangs from the [[Arcane Observatory]]. With the Averis burning again and the line joined, the city would be the way to space.
 - **Inspiration.** Atlantis, and Poseidos in James Gurney's *Dinotopia: The World Beneath*.
 - **Open:** how many of its people reached the island, and who else knows the city is there.

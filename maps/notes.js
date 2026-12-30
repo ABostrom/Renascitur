@@ -90,6 +90,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Averenthe",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Locations/Averenthe.md",
+"place": true
+},
+{
 "name": "Bandar-e Marjan",
 "components": [
 "settlement"
@@ -1261,14 +1269,6 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
-"name": "Solenthe",
-"components": [
-"landmark"
-],
-"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Locations/Solenthe.md",
-"place": true
-},
-{
 "name": "Solirion",
 "components": [
 "realm"
@@ -1903,14 +1903,6 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
-"name": "Ab Solara",
-"components": [
-"technology"
-],
-"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Technology/Ab Solara.md",
-"place": false
-},
-{
 "name": "Aberrations",
 "components": [
 "race"
@@ -1951,11 +1943,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Aeloria Ab Solara",
+"name": "Aeloria Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Aeloria Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Aeloria Averis Solara.md",
 "place": false
 },
 {
@@ -2047,11 +2039,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Arcane Observatory Ab Solara",
+"name": "Arcane Observatory Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Arcane Observatory Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Arcane Observatory Averis Solara.md",
 "place": false
 },
 {
@@ -2189,6 +2181,14 @@ window.VAULT_NOTES = [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Dwarven Holds/The Stormbound of Thundrakar/Characters/Aundril Voxhammer.md",
+"place": false
+},
+{
+"name": "Averis Solara",
+"components": [
+"technology"
+],
+"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Technology/Averis Solara.md",
 "place": false
 },
 {
@@ -2376,11 +2376,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Cascadia Ab Solara",
+"name": "Cascadia Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Cascadia Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Cascadia Averis Solara.md",
 "place": false
 },
 {
@@ -2856,43 +2856,43 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Elementis Aqua Ab Solara",
+"name": "Elementis Aqua Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Elementis Aqua Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Elementis Aqua Averis Solara.md",
 "place": false
 },
 {
-"name": "Elementis Ignis Ab Solara",
+"name": "Elementis Ignis Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Elementis Ignis Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Elementis Ignis Averis Solara.md",
 "place": false
 },
 {
-"name": "Elementis Terra Ab Solara",
+"name": "Elementis Terra Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Elementis Terra Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Elementis Terra Averis Solara.md",
 "place": false
 },
 {
-"name": "Elementis Ventus Ab Solara",
+"name": "Elementis Ventus Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Elementis Ventus Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Elementis Ventus Averis Solara.md",
 "place": false
 },
 {
-"name": "Eltabarr Ab Solara",
+"name": "Eltabarr Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Eltabarr Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Eltabarr Averis Solara.md",
 "place": false
 },
 {
@@ -3954,11 +3954,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Lion's Rest Ab Solara",
+"name": "Lion's Rest Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Lion's Rest Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Lion's Rest Averis Solara.md",
 "place": false
 },
 {
@@ -3978,11 +3978,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Lunara Ab Solara",
+"name": "Lunara Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Lunara Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Lunara Averis Solara.md",
 "place": false
 },
 {
@@ -4114,11 +4114,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Mechanum Ab Solara",
+"name": "Mechanum Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Mechanum Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Mechanum Averis Solara.md",
 "place": false
 },
 {
@@ -4162,11 +4162,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Mokoweri Ab Solara",
+"name": "Mokoweri Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Mokoweri Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Mokoweri Averis Solara.md",
 "place": false
 },
 {
@@ -4354,11 +4354,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Onderweld Ab Solara",
+"name": "Onderweld Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Onderweld Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Onderweld Averis Solara.md",
 "place": false
 },
 {
@@ -4875,11 +4875,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Solara Ab Solara",
+"name": "Solara Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Solara Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Solara Averis Solara.md",
 "place": false
 },
 {
@@ -5787,11 +5787,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Thelassia Ab Solara",
+"name": "Thelassia Averis Solara",
 "components": [
 "artifact"
 ],
-"path": "Realms/Renascita/Legendarium/Artifacts/Ab Solara/Thelassia Ab Solara.md",
+"path": "Realms/Renascita/Legendarium/Artifacts/Averis Solara/Thelassia Averis Solara.md",
 "place": false
 },
 {

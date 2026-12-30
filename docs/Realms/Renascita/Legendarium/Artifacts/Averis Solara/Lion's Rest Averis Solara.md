@@ -9,6 +9,6 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-30'
 ---
-The now-severed gate that once bridged to the storm-wracked plane.
+Hidden beneath the Tomb of the Emperors

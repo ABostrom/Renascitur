@@ -9,7 +9,7 @@ inside: ''
 nature: sacred / dungeon
 controlled_by: "[[Firebrand Empire]]"
 created: '2024-12-29'
-updated: '2026-12-27'
+updated: '2026-12-30'
 ---
 Seven emperors of the [[Firebrand Empire]] are laid in the Tomb of Emperors, deep under the ground. It was built by [[Duo - Second Emperor|Duo]], the son of the first of them, in the later years of his reign, when the [[Night War]] was already something that old soldiers talked about. Each emperor since has been given a chamber of their own, and guards to go with it.
 
@@ -17,11 +17,11 @@ When the master of works brought him the finished drawings, there was one measur
 
 It is the largest of the seven, and there has never been anyone in it. That was never kept from people. Unimus didn't come home from the war, and every child in the Empire can tell you so. When Duo was asked what ought to be carved on the lid, he said that his father's work was finished, and they could leave it plain.
 
-At the very centre of the tomb there is an [[Ab Solara]], and it is the only way in or out.
+At the very centre of the tomb there is an [[Averis Solara]], and it is the only way in or out.
 
 > [!note]- Behind the screen
 > - **Where the body is.** Everyone knows that the sarcophagus is empty. They don't know that his body was taken at the [[Obsidian Fortress]], and walks as [[Hyperion, The Fallen|Hyperion]].
-> - **Open: the gate.** Either Duo's builders found the Ab Solara already under the ground, or it was brought there and set in place.
+> - **Open: the gate.** Either Duo's builders found the Averis Solara already under the ground, or it was brought there and set in place.
 
 ## Avenue of Sovereigns
 
@@ -61,7 +61,7 @@ At the very centre of the tomb there is an [[Ab Solara]], and it is the only way
 
 ### Sanctum of Eternity
 
-- **Description**: At the center of the tomb lies the Sanctum of Eternity, where the Empire’s [[Ab Solara]] is hidden. The room is circular, with the gate set into the floor, surrounded by a ring of stone pillars. The walls are inscribed with the names and deeds of all the emperors.
+- **Description**: At the center of the tomb lies the Sanctum of Eternity, where the Empire’s [[Averis Solara]] is hidden. The room is circular, with the gate set into the floor, surrounded by a ring of stone pillars. The walls are inscribed with the names and deeds of all the emperors.
 - **Security**: The gate itself is protected by a **Dimensional Lock**, preventing unauthorized teleportation or planar travel within the tomb. A **Guardian Spirit**, a powerful entity bound to the service of the empire, watches over the gate and can summon reinforcements from any of the other chambers if needed.
 
 

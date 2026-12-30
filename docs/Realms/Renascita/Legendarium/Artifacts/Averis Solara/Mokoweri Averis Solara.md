@@ -9,6 +9,6 @@ current_location: ''
 material: []
 historical_bearers: []
 created: '2025-04-20'
-updated: '2026-12-06'
+updated: '2026-12-30'
 ---
-Built on the hidden moon base of the [[Solaran|Solarans]], this gate was likely used for off-world retreat and advanced experimentation.
+Sealed by [[Irasandra]], the gate here is dormant but once enabled controlled access to the jungle isle.

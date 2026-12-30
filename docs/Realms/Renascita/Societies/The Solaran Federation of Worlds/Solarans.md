@@ -32,7 +32,7 @@ Renowned for their mastery of [[Arcane]] magic, advanced [[Solaran Technology]],
 ## Origins and Expansion  
 According to ancient records, the [[Solaran|Solarans]] descended from celestial progenitors—starborn beings of radiant will and curiosity. On the material plane, they seeded their empire with city-cores of crystal and metal, governed by harmonic principles drawn from the [[Weave]] itself. Their capital, [[Solara]], became a living beacon of magic, technology, and soulcraft.
 
-At the height of their power, the [[Solaran|Solarans]] constructed the [[Ab Solara]], a vast network of arcanometric gateways that allowed instantaneous travel between cities, planes, and research installations. Their knowledge allowed them to manipulate the energies of the world itself, giving rise to marvels such as the [[Endless Sun]], the [[LifeThread Matrix]], and the uplifted race of [[Saurian|Saurians]].
+At the height of their power, the [[Solaran|Solarans]] constructed the [[Averis Solara]], a vast network of arcanometric gateways that allowed instantaneous travel between cities, planes, and research installations. Their knowledge allowed them to manipulate the energies of the world itself, giving rise to marvels such as the [[Endless Sun]], the [[LifeThread Matrix]], and the uplifted race of [[Saurian|Saurians]].
 
 ---
 
@@ -76,7 +76,7 @@ The [[Sun Speaker]] and their attendants often guided them, interpreting omens a
 - [[Sun Speaker]]: The spiritual leader of [[Solaran]] culture, who interpreted the [[Weave]] and kept the [[soul]] rites, with attendants around them.  
 - [[Solartificers]]: Inventors and engineers who blended arcanotechnology with spiritual insight.  
 - Researchers and Scribes: Scholars who preserved the threads of history, genetics, and magic.  
-- [[Sentinel Orders]]: Guardians of [[Ab Solara]] sites, [[soul]] sanctums, and aberrant containment zones.
+- [[Sentinel Orders]]: Guardians of [[Averis Solara]] sites, [[soul]] sanctums, and aberrant containment zones.
 
 Status was earned through legacy—one’s contribution to the harmony of the [[soul]] cycle and the refinement of the world.
 
@@ -110,7 +110,7 @@ Each retained fragments of [[Solaran]] culture, but none could recreate the harm
 
 ## Key Inventions and Relics  
 
-- [[Ab Solara]] – Arcanometric gateways powered by [[Sun Topaz]], capable of planar and continental transport.  
+- [[Averis Solara]] – Arcanometric gateways powered by [[Sun Topaz]], capable of planar and continental transport.  
 - [[LifeThread Matrix]] – A metaphysical map of the interwoven strands of ancestry, genetics, and [[soul]].  
 - [[Endless Sun]] – The [[soul]]-cycle stabilizer turned corrupted engine of entropy.  
 - [[Iris Andras]] and [[Irasandra]] – The scientist and Grove Warden who became one with [[Weave|the Weave]] to protect [[Mokoweri]].

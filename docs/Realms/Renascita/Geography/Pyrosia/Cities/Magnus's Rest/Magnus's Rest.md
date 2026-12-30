@@ -16,7 +16,7 @@ economy: ''
 population: ''
 founded_era: ''
 created: '2025-04-19'
-updated: '2026-12-06'
+updated: '2026-12-30'
 leadership: []
 overseer: "[[Hallen Cannith]]"
 ---
@@ -118,7 +118,7 @@ Most [[Dwarf|dwarves]] dismiss it as residual magic or old forge echoes.
 
 But the [[Magnesium Devouts]] know better.
 
-There are rumours of a **sealed [[Ab Solara]]** deep within these ruins—an ancient [[Solaran]] gateway that, if reawakened, could lead to lost archives, forgotten worlds, or perhaps **into the flame itself**.
+There are rumours of a **sealed [[Averis Solara]]** deep within these ruins—an ancient [[Solaran]] gateway that, if reawakened, could lead to lost archives, forgotten worlds, or perhaps **into the flame itself**.
 
 > “Stone remembers. Fire reveals. There is more beneath our feet than magma and myth.”  
 > — [[Brenna Turran]], Ingot Scholar
