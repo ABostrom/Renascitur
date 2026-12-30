@@ -4,7 +4,8 @@ status: draft
 publish: false
 tags: []
 aliases:
-  - The House of the Horizon
+  - Per Akhet
+  - The House of the Dawn
 realm: ''
 continent: ''
 province: ''
@@ -29,13 +30,13 @@ magic: []
 troubles: []
 known_for: []
 created: '2026-12-26'
-updated: '2026-12-29'
+updated: '2026-12-30'
 ---
 ## Overview
-Per Akhet, the house of the horizon in [[Luxan]], was a [[Solaran]] city on the sea off the coast of [[Mokoweri]]. It was their great port, for ships that crossed the water and ships that left the world. When [[Solara]] fell it sank, and it lies on the sea bed now, too deep for any diver. With Solara, it is one of the two great Solaran cities still hidden on [[Renascita]].
+Orenthe, the house of the dawn in [[Elyssan]], was a [[Solaran]] city on the sea off the coast of [[Mokoweri]]. It was their great port, for ships that crossed the water and ships that left the world. When [[Solara]] fell it sank, and it lies on the sea bed now, too deep for any diver. With Solara, it is one of the two great Solaran cities still hidden on [[Renascita]].
 
 ## The City
-Per Akhet was round, and built in rings that stepped up out of the water towards the middle, each one higher and smaller than the last. Canals ran between the rings, crossed by bridges, and most people got about by boat. The walls were pale stone with gold set into them, and leaned slightly inward, as all Solaran walls did. At night it could be seen from far out at sea, like a second sunset.
+Orenthe was round, and built in rings that stepped up out of the water towards the middle, each one higher and smaller than the last. Canals ran between the rings, crossed by bridges, and most people got about by boat. The walls were pale stone with gold set into them, and leaned slightly inward, as all Solaran walls did. At night it could be seen from far out at sea, like a second sunset.
 
 It floated on the sea and hung from the sky, a little of each. From the centre a single line went straight up to the [[Arcane Observatory]]. People and cargo rode up and down it, and starships were loaded at the top.
 
@@ -44,10 +45,10 @@ One enormous [[Sun Topaz]] at the foot of the line powered all of it. It was cal
 ## Districts
 From the sea inwards:
 
-- **[[Per Mu]]**, the harbour, underneath the outer ring. Sea ships sailed in below the city to unload.
-- **[[Sekhet Ruuth]]**, the gardens, on the terraces of the outer rings, where the Solarans grew Sun Topaz.
+- **[[Nalenthe]]**, the harbour, underneath the outer ring. Sea ships sailed in below the city to unload.
+- **[[Luxenthe]]**, the gardens, on the terraces of the outer rings, where the Solarans grew Sun Topaz.
 - **[[The Leavers' Ring]]**, the inner ring, where people stayed while they waited to go up the line.
-- **[[Per Ab]]**, the tower in the centre, with the Ab inside it and the line rising from its roof.
+- **[[Solenthe]]**, the tower in the centre, with the Ab inside it and the line rising from its roof.
 
 ## The Sinking
 The Ab drew on Solara. When Solara fell, it dimmed. The line went slack and parted somewhere high above the clouds, and nothing was left to hold the city up. It sank slowly at first, then the sea came over the lowest terraces and it went down beneath the waves.
@@ -58,7 +59,7 @@ The city went down slowly enough for people to get away, and [[Mokoweri]] was th
 Their descendants have never left. They are the [[Mokuun]], and they live among the ruins and old cities of that time without knowing whose they were.
 
 ## The City Now
-Per Akhet landed on a slope and lies tilted, with one side dug into the sea bed and the other standing clear of it. The buried side is dark and full of silt. On the high side some of the larger stones have never run down, and a few streets there are still lit.
+Orenthe landed on a slope and lies tilted, with one side dug into the sea bed and the other standing clear of it. The buried side is dark and full of silt. On the high side some of the larger stones have never run down, and a few streets there are still lit.
 
 The Solarans made machines in the shapes of animals to look after the city. Where there is light enough to run them, some still do.
 

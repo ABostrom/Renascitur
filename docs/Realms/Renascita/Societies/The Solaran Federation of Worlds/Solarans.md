@@ -16,7 +16,7 @@ seats_of_power:
 allied_factions: []
 rival_factions: []
 created: '2025-04-20'
-updated: '2026-12-29'
+updated: '2026-12-30'
 ---
 *Ancient Architects of Light, Harmony, and [[Weave|the Weave]]*
 
@@ -130,4 +130,4 @@ Their fall is both a warning and an invitation—a call to restore the balance t
 ![[Final Words of Ketharion]]
 
 > [!note]- Behind the screen
-> Two great Solaran cities are still hidden on [[Renascita]]. [[Solara]] is under the desert of [[Al-Ramal]]. The other is [[Per Akhet]], under the sea off [[Mokoweri]].
+> Two great Solaran cities are still hidden on [[Renascita]]. [[Solara]] is under the desert of [[Al-Ramal]]. The other is [[Orenthe]], under the sea off [[Mokoweri]].

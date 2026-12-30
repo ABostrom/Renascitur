@@ -788,6 +788,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Luxenthe",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Locations/Luxenthe.md",
+"place": true
+},
+{
 "name": "Magnus's Rest",
 "components": [
 "settlement"
@@ -884,6 +892,14 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Nalenthe",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Locations/Nalenthe.md",
+"place": true
+},
+{
 "name": "Nokhost",
 "components": [
 "settlement"
@@ -925,35 +941,19 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
+"name": "Orenthe",
+"components": [
+"settlement"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Orenthe.md",
+"place": true
+},
+{
 "name": "Ormsblood",
 "components": [
 "waterway"
 ],
 "path": "Realms/Renascita/Geography/Islands/Thundrakar/Ormsblood.md",
-"place": true
-},
-{
-"name": "Per Ab",
-"components": [
-"landmark"
-],
-"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/Per Ab.md",
-"place": true
-},
-{
-"name": "Per Akhet",
-"components": [
-"settlement"
-],
-"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Per Akhet.md",
-"place": true
-},
-{
-"name": "Per Mu",
-"components": [
-"landmark"
-],
-"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/Per Mu.md",
 "place": true
 },
 {
@@ -1181,14 +1181,6 @@ window.VAULT_NOTES = [
 "place": true
 },
 {
-"name": "Sekhet Ruuth",
-"components": [
-"landmark"
-],
-"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/Sekhet Ruuth.md",
-"place": true
-},
-{
 "name": "Shadelake Tributary",
 "components": [
 "waterway"
@@ -1266,6 +1258,14 @@ window.VAULT_NOTES = [
 "landmark"
 ],
 "path": "Realms/Renascita/Geography/Mokoweri/Locations/Solaran Research Complex.md",
+"place": true
+},
+{
+"name": "Solenthe",
+"components": [
+"landmark"
+],
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Locations/Solenthe.md",
 "place": true
 },
 {
@@ -1513,7 +1513,7 @@ window.VAULT_NOTES = [
 "components": [
 "landmark"
 ],
-"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/The Leavers' Ring.md",
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Locations/The Leavers' Ring.md",
 "place": true
 },
 {
@@ -1521,7 +1521,7 @@ window.VAULT_NOTES = [
 "components": [
 "landmark"
 ],
-"path": "Realms/Renascita/Geography/Mokoweri/Cities/Per Akhet/Locations/The Long Ridge.md",
+"path": "Realms/Renascita/Geography/Mokoweri/Cities/Orenthe/Locations/The Long Ridge.md",
 "place": true
 },
 {

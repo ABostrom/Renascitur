@@ -10,7 +10,7 @@ society: "[[Rahalan Nomads]]"
 realm: "[[Renascita]]"
 era: ''
 created: '2026-12-26'
-updated: '2026-12-26'
+updated: '2026-12-30'
 ---
 ## Description
 Tafukt n'Ehod, the sun of the night, is the only time all the clans of the [[Rahalan Nomads]] come together. It is held deep in the desert, on the sacred plain of [[Aburut]], on the day of the long Black Noon, when [[Umbra]] crosses the face of [[Sol]] and stays there. Shorter ones come and go. The long one comes about once in a generation, and the elders of every ship keep their own count of the years. Thraysians who have heard of it call it *Layl al-Zuhr*, the night at noon. On that day they stay indoors.
@@ -33,8 +33,8 @@ While the names are being read, the grandmothers watch the small children. Now a
 It hasn't happened for a long time. The last three gatherings had none, and the grandmothers don't like to discuss it.
 
 ## Behind the Screen
-- **What it was.** It was *Heb Ba*, the festival of souls, a [[Solaran]] festival in honour of [[Aelion]], the First Dawn, who conceived the [[Machinery of Death]]. The Solarans called that machinery the Divine Sun. They thanked it for the dead it had taken and the children it had sent back, and the lamps stand for souls going through and coming out again. The Rahalans have kept every step and lost the reason.
-- **The listening.** The Solarans were looking for the *Ba Ntr*, the [[Divine Soul|Divine Souls]], who were born about once a century under rare alignments and who alone could remember a former life. A child who looks up at a dead stranger's name may be one.
+- **What it was.** It was *Aneleia*, the festival of souls, a [[Solaran]] festival in honour of [[Aelion]], the First Dawn, who conceived the [[Machinery of Death]]. The Solarans called that machinery the Divine Sun. They thanked it for the dead it had taken and the children it had sent back, and the lamps stand for souls going through and coming out again. The Rahalans have kept every step and lost the reason.
+- **The listening.** The Solarans were looking for the *Luminarion*, the [[Divine Soul|Divine Souls]], who were born about once a century under rare alignments and who alone could remember a former life. A child who looks up at a dead stranger's name may be one.
 - **Why there are none now.** [[Ishna]] has been taking them for the [[Quintumvirate|God Hand]].
 - **The gold glass.** It is a piece of [[Sun Topaz]] that came out of [[Solara]].
 - **The sun in the way.** The festival is older than Umbra. The Solarans held it under an ordinary eclipse. What crosses the sun now is the [[Endless Sun]], the machine that ruined them, so their descendants gather to honour the dead in its shadow.
