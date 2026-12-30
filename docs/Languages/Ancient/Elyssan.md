@@ -44,8 +44,10 @@ Elyssan is the ancient and sacred root language of the [[Solaran]], the first gr
 |---|---|---|
 | averis | heart | |
 | anel | soul | *Aneleia*, the festival of souls |
+| anelin | echo of the soul, dear soul: *my anelin* | a [[Divine Soul]]'s word for the voice of a past life |
 | -ara | of, belonging to | [[Solara]], of the sun; *Nythara*, of the stars |
 | -enthe | house, the place of | |
+| -in | an echo; also added to the name of somebody you love | *anelin* |
 | lux | light | [[Luxan]] |
 | luminarion | bearer of light, one or many | a [[Divine Soul]] |
 | nal | water | |

@@ -36,6 +36,8 @@ Each people names and understands them in its own way.
 
 Luminarion is the Solaran word for a Divine Soul, or for many of them, and the [[Solaran|Solarans]] revered them. To be born with an ancestor's soul was a great privilege. The Solarans were the first to notice Divine Souls. Their records describe them as rare children, born once a century under unique alignments, whom the [[Sun Speaker]] and their attendants raised as prophetic figures (see [[Solarans]]).
 
+A Luminarion might hear one past life more clearly than all the others. They called that voice *my anelin*, an echo of the soul, and meant it fondly.
+
 ### Saurians: the golden child
 
 The [[Saurian|Saurians]] await a Divine Soul as the golden child of [[The Prophecy of the Golden Dawn]].
