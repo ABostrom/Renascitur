@@ -8,7 +8,7 @@ era_of_invention: ''
 invented_by: "[[Solaran]]"
 discipline: arcanometric transportation
 created: '2025-04-20'
-updated: '2026-12-30'
+updated: '2026-12-31'
 ---
 *Gateways of Light, Folded [[Weave]], and [[Solaran]] Ambition*
 
@@ -37,7 +37,7 @@ Most solathyr stations were housed within enclosed sanctums, watchtowers, or res
 
 ## Functionality  
 
-Activating a solathyr required vast amounts of magical energy and precise alignment of [[Weave|the Weave]]. Only trained [[Solartificers]] and gate-adepts could operate them safely.
+Activating a solathyr required vast amounts of magical energy and precise alignment of [[Weave|the Weave]]. Only trained [[Artheon|artheon]] and gate-adepts could operate them safely.
 
 ### Primary Functions:
 
@@ -97,7 +97,7 @@ Today, the remaining solathyr structures are either:
 Their power is coveted. Their cost is often forgotten.
 
 > _“To travel the fold is to ask [[Weave|the Weave]] a question. One must be prepared for the answer.”_  
-> —Unknown Solartificer
+> —Unknown artheon
 
 > [!note]- Behind the screen
 > It wasn't easy to put a gate close to a World Tree, because the gates tapped into the same structure in [[Weave|the Weave]] as the tree's roots (see [[Planes]]). Before the [[Endless Sun]] was built there was no gate at [[Mokoruuth]] or at the [[Solaran Research Complex]]. The nearest stood at the edge of [[Mokoweri]], by a port. Travellers may have gone on from the port to the complex in a small ship.

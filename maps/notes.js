@@ -2087,6 +2087,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Artheon",
+"components": [
+"tradition"
+],
+"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Traditions/Artheon.md",
+"place": false
+},
+{
 "name": "Arthur Denison",
 "components": [
 "character"
@@ -4912,14 +4920,6 @@ window.VAULT_NOTES = [
 "faction"
 ],
 "path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Solarans.md",
-"place": false
-},
-{
-"name": "Solartificers",
-"components": [
-"tradition"
-],
-"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Traditions/Solartificers.md",
 "place": false
 },
 {
