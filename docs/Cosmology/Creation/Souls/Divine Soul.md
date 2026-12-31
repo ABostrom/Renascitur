@@ -4,7 +4,7 @@ status: draft
 tags: []
 topic: ''
 created: '2024-12-29'
-updated: '2026-12-30'
+updated: '2026-12-31'
 aliases:
   - Divine Souls
   - Luminarion
@@ -15,6 +15,8 @@ aliases:
 A Divine Soul exists outside the [[Machinery of Death]]. When one dies it is not taken into the cycle of rebirth. It is born again straight into a new life as that being's own soul. No other soul holds a memory, but a Divine Soul remembers, after a fashion. It can reach back into every life it has lived, though never at will. The memories come and go. Most lie out of reach until something wakes them, a smell, a word, a stretch of road walked once before, and even then what comes back is patchy: faces without names, a place known on sight, a grief with no cause it can find.
 
 Those lives don't feel like its own. They are more like voices recalling lives that somebody else lived, and they can conflict with its thoughts and challenge them. That is traumatic in its way, and it leaves a Divine Soul unsure what its own identity is.
+
+A Divine Soul may be able to see the disturbances in other people's souls, and that may be what makes them so empathetic.
 
 A Divine Soul gives no [[Luminis]] to the machinery. Yet in each life it lives, the souls around it gather Luminis faster, and great ages tend to gather around them.
 
