@@ -2095,6 +2095,14 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Artificers",
+"components": [
+"tradition"
+],
+"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Traditions/Artificers.md",
+"place": false
+},
+{
 "name": "Ashmantle",
 "components": [
 "artifact"
@@ -4912,14 +4920,6 @@ window.VAULT_NOTES = [
 "faction"
 ],
 "path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Solarans.md",
-"place": false
-},
-{
-"name": "Solartificers",
-"components": [
-"tradition"
-],
-"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Traditions/Solartificers.md",
 "place": false
 },
 {

@@ -15,7 +15,7 @@ economy: ''
 population: ''
 founded_era: ''
 created: '2025-04-20'
-updated: '2026-12-30'
+updated: '2026-12-31'
 ---
 *The Radiant Crown of the [[Solaran|Solarans]]*
 
@@ -66,7 +66,7 @@ The city was divided into concentric circles:
 - **The Harmonic Spire** – Solara's central tower and metaphysical anchor.
 - **The Grand Archive** – A living library encoded in light, memory threads, and crystalline logic.
 - **The Resonant Gardens** – Spaces of contemplation where citizens harmonized their [[soul]] with [[Weave|the weave]].
-- **The Solartificer Assembly** – Guild halls and collaborative design towers where magical machines and living technologies were born.
+- **The Artificers' Assembly** – Guild halls and collaborative design towers where magical machines and living technologies were born.
 - **The Astral Pantheon** – A cosmic observatory-temple for understanding fate, the stars, and the [[soul]] cycle.
 
 ---

@@ -16,7 +16,7 @@ seats_of_power:
 allied_factions: []
 rival_factions: []
 created: '2025-04-20'
-updated: '2026-12-30'
+updated: '2026-12-31'
 ---
 *Ancient Architects of Light, Harmony, and [[Weave|the Weave]]*
 
@@ -74,7 +74,7 @@ The [[Sun Speaker]] and their attendants often guided them, interpreting omens a
 [[Solaran]] society was deeply structured around knowledge, legacy, and contribution to the harmony of all things.
 
 - [[Sun Speaker]]: The spiritual leader of [[Solaran]] culture, who interpreted the [[Weave]] and kept the [[soul]] rites, with attendants around them.  
-- [[Solartificers]]: Inventors and engineers who blended arcanotechnology with spiritual insight.  
+- [[Artificers]]: Inventors and engineers who blended arcanotechnology with spiritual insight.  
 - Researchers and Scribes: Scholars who preserved the threads of history, genetics, and magic.  
 - [[Sentinel Orders]]: Guardians of [[Solathyr|solathyr]] sites, [[soul]] sanctums, and aberrant containment zones.
 
