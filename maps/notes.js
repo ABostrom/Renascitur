@@ -2087,19 +2087,19 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
+"name": "Artheons",
+"components": [
+"tradition"
+],
+"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Traditions/Artheons.md",
+"place": false
+},
+{
 "name": "Arthur Denison",
 "components": [
 "character"
 ],
 "path": "Realms/Renascita/Societies/Thraysian Magocracy/Characters/Arthur Denison.md",
-"place": false
-},
-{
-"name": "Artificers",
-"components": [
-"tradition"
-],
-"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Traditions/Artificers.md",
 "place": false
 },
 {
