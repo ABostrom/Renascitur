@@ -52,7 +52,7 @@ Elyssan is the ancient and sacred root language of the [[Solaran]], the first gr
 | lux | light | [[Luxan]] |
 | luminarion | bearer of light, one or many | a [[Divine Soul]] |
 | nal | water | |
-| nyth | star | *nythara*, the dark hour before dawn |
+| nyth | star | *nythara*, the dark hour before dawn, which a city or a house observes: *the city was observing nythara* |
 | or | dawn, the rising of the sun | |
 | ruuth | illumination, insight | [[Mokoruuth]] |
 | sol | sun | [[Solara]], [[Solirion]] |
