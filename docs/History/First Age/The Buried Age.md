@@ -5,7 +5,7 @@ publish: false
 tags: []
 topic: the Solarans of the First Age, and how they were forgotten
 created: '2026-12-26'
-updated: '2026-12-30'
+updated: '2026-12-31'
 ---
 What the [[Solaran|Solarans]] were in [[The First Age]], how the world lost sight of it, and what each piece of it looks like today. Years count from [[The World Trees Take Root|the coming of the peoples to Renascita]]. They had many millennia behind them on the outer planes, but nothing before then is recorded.
 
@@ -40,7 +40,7 @@ This is by far the longest part of their history. Whole ages of Solaran life cam
 
 Then souls stopped coming back in the numbers they should. That was Ishna's doing, but all the Solarans could see was the loss. They [[Solaran Research of the World Trees|turned to the World Trees]] to find out why, and then to building an answer. [[Iris Andras]] worked on [[Mokoweri]]. Deep beneath [[Mokoruuth]] she found how a World Tree interacts with [[Weave|the Weave]] and with the lines that run along the world, and that let the Solarans engineer its life seeds into star vessels that could bend the Weave and outrun light. [[The Making of Solaran Obsidian|Solaran Obsidian]] was made in 2960, with [[Muradin]]. The best minds of every world were called home, and in 2970 the [[The Endless Sun Is Constructed|Endless Sun]] was lit.
 
-Not everyone agreed to it. Some Solarans rejected the project outright. They, or their children, went underground and sealed themselves away from the world, and became the [[Ferrun]]. Whether they closed the doors before the fall or after it is open.
+Not everyone stood by it. Once the Sun was built, some Solarans rejected it. They, or their children, went underground and sealed themselves away from the world, and became the [[Ferrun]]. Whether they closed the doors before the fall or after it is open.
 
 It was never a cure. The Sun was only meant to keep the [[Machinery of Death]] turning, and it couldn't bring back what had already been lost. To build it they needed a piece of each World Tree. The [[Grundthain]] were pleased to help, and the [[Kyojin]] were not. Aelarion Brightscale, whose idea it was, stole the Kyojin's piece and lied to [[Ketharion]] about how he came by it. The feud between Kyojin and [[Solaran|Solarans]], and between their magic and their science, starts there.
 
