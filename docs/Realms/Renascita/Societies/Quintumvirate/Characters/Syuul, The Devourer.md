@@ -22,7 +22,7 @@ gender: ''
 role: []
 magic: []
 created: '2024-12-29'
-updated: '2026-12-30'
+updated: '2026-12-31'
 ---
 ## Syuul, The Devourer
 ## The First [[Ilithid]]
@@ -41,6 +41,11 @@ updated: '2026-12-30'
 > **Ketharion**
 >
 > [[Ketharion]], who sealed him in, had known him as Aelarion Brightscale, the name on the logs below. One was to be the [[Sun Speaker]] and the other was a scientist. They were friends and equals, and they built the [[Endless Sun]] side by side. Brightscale may also have worked with [[Iris Andras]] on [[Mokoweri]], in the study of aberrant corruption. The logs don't say what Brightscale was doing when it broke.
+
+> [!note]- Behind the screen
+> **His work on souls**
+>
+> Aelarion was a [[Divine Soul]], and he may have been able to see the disturbances in other people's souls. His work may have been an attempt to put that sight into a lens, so that everybody could see what he saw. To do it he was dissecting the magic and the science of something he could do innately. The soul magic of the [[Ferrun]] may go back to this work.
 
 > [!note]- Behind the screen
 > **The whispers**

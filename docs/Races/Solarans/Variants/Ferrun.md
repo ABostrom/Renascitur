@@ -17,7 +17,7 @@ spoken-language:
   - "[[Dwarven]]"
 related-cultures: []
 created: '2025-05-24'
-updated: '2026-12-29'
+updated: '2026-12-31'
 ---
 
 # Ferrun
@@ -68,6 +68,8 @@ The Ferrun are descendants of the [[Solaran|Solarans]] who rejected the arcane a
 
 > [!note]- Behind the screen
 > **Open threads**
+>
+> **Their soul magic.** What the Ferrun can do with souls (see [[Vault of Souls]]) may go back to the work of Aelarion Brightscale, a [[Divine Soul]] who was trying to make his own sight of souls into something anybody could use (see [[Syuul, The Devourer|Syuul]]). How his work reached them, when they had rejected his [[Endless Sun]], remains open.
 >
 > **When they sealed the doors.** It could have been before [[Solara]] fell, over the Endless Sun, or after the fall. If it was before, theirs is a story about hubris. If it was after, it is a story about remorse.
 
