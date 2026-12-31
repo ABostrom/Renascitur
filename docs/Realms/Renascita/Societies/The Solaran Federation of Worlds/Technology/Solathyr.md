@@ -37,7 +37,7 @@ Most solathyr stations were housed within enclosed sanctums, watchtowers, or res
 
 ## Functionality  
 
-Activating a solathyr required vast amounts of magical energy and precise alignment of [[Weave|the Weave]]. Only trained [[Artheons|artheons]] and gate-adepts could operate them safely.
+Activating a solathyr required vast amounts of magical energy and precise alignment of [[Weave|the Weave]]. Only trained [[Artheon|artheon]] and gate-adepts could operate them safely.
 
 ### Primary Functions:
 

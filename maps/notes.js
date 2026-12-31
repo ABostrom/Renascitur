@@ -2087,11 +2087,11 @@ window.VAULT_NOTES = [
 "place": false
 },
 {
-"name": "Artheons",
+"name": "Artheon",
 "components": [
 "tradition"
 ],
-"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Traditions/Artheons.md",
+"path": "Realms/Renascita/Societies/The Solaran Federation of Worlds/Traditions/Artheon.md",
 "place": false
 },
 {

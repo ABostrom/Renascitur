@@ -66,7 +66,7 @@ The city was divided into concentric circles:
 - **The Harmonic Spire** – Solara's central tower and metaphysical anchor.
 - **The Grand Archive** – A living library encoded in light, memory threads, and crystalline logic.
 - **The Resonant Gardens** – Spaces of contemplation where citizens harmonized their [[soul]] with [[Weave|the weave]].
-- **The Artheons' Assembly** – Guild halls and collaborative design towers where magical machines and living technologies were born.
+- **The Artheon Assembly** – Guild halls and collaborative design towers where magical machines and living technologies were born.
 - **The Astral Pantheon** – A cosmic observatory-temple for understanding fate, the stars, and the [[soul]] cycle.
 
 ---
